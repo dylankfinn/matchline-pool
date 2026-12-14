@@ -1,0 +1,26 @@
+# Downloader A batch 3: odd positions 255-387 (master list website / literature_url)
+Blue Ridge Technologies|https://www.blueridgetechnologies.com
+BRD Noise & Vibration Control|https://www.brdnoise.com
+Bry-Air|https://www.bryair.com
+Caleffi|https://www.caleffi.com
+Cambridge Engineering|https://www.cambridge-eng.com
+Canarm|https://www.canarm.com
+Carel|https://www.carel.com
+Carlisle HVAC Brands|https://www.carlislehvac.com
+Cascade Pump Company|https://www.cascadepump.com
+Cemline Corporation|https://www.cemline.com
+Centrotherm Eco Systems|https://www.centrotherm.us.com
+Clean Air Products|https://www.cleanairproducts.com
+CO2Meter|https://www.co2meter.com
+Colmac Coil Manufacturing|https://colmaccoil.com
+Commercial Acoustics|https://www.metalform.com/commercial-acoustics
+Contemporary Controls|https://www.ccontrols.com
+Control Solutions Inc|https://www.controlsolutions.com
+Cooling Tower Systems, Inc.|https://coolingtowersystems.com
+Copeland (Vilter)|https://www.copeland.com
+Crane Pumps & Systems|https://www.cranepumps.com
+Dantherm Group|https://www.danthermgroup.com
+Data Aire|https://dataaire.com
+Dehumidifier Corporation of America|https://dehumidifiercorp.com
+Detroit Radiant Products|https://www.detroitradiant.com
+Discflo Pumps|https://www.discflo.com

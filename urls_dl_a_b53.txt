@@ -1,0 +1,39 @@
+MSA Safety|https://docs.msasafety.com/chillgard5000/en-us/Chillgard%205000/PDF/Chillgard5000_10178535.pdf|Chillgard 5000 manual
+MSA Safety|https://docs.msasafety.com/chillgardremotedisplay/en-us/Content/Chillgard%2010214065/PDF/PDF Chillgard 10214065.pdf|Chillgard remote display manual
+MSA Safety|https://assetlibrary.msasafety.com/m/449c217c3a4e1b93/original/Chillgard_5000_ATO-EN-pdf.pdf|Chillgard 5000 ATO
+MSA Safety|https://www.rockallsafety.co.uk/wp-content/uploads/2023/03/Chillgard-M-100-Operating-Manual-GB.pdf|Chillgard M-100 manual
+MSA Safety|https://flameskill.co.uk/wp-content/uploads/2023/10/MSA-Chillguard-5000-datasheet.pdf|Chillgard 5000 datasheet
+MSA Safety|https://docs.msasafety.com/xseries/en-us/Content/X10_X30_X50_Bacharach/PDF/PDF X10 X30 X50 Bacharach.pdf|X-series (Bacharach) manual
+Saia-Burgess Controls|https://www.contact-evolution.ch/files/2023/SBC/SBC_EN.pdf|SBC product overview
+Saia-Burgess Controls|https://www.rgbautomatyka.pl/de/p/file/51c5ba243e4eb2194601e359de58884c/PLC+CONTROLLER+PCD2.M150+24VDC+SAIA+DATASHEET.pdf|PCD2.M150 datasheet
+S+S Regeltechnik|https://spluss.de/userdata/files/Download-Area/Kataloge/2025/SplusS__Katalog-2025-GB__2025-02-14-web-mLZ.pdf|Catalogue 2025 (EN)
+S+S Regeltechnik|https://www.SplusS.de/userdata/files/Download-Area/Kataloge/2024/SplusS__Katalog-2024-GB__2024-01-23--web-mLZ.pdf|Catalogue 2024 (EN)
+Sierra Monitor (FieldServer)|https://www.mouser.com/datasheet/2/893/DS_QuickServer_1XXX-1862227.pdf|QuickServer datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com/assets/uploads/2017/apr/06-16-30-22_FS-B3510 Multiport-Gateway Datasheet.pdf|FS-B3510 gateway datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com/assets/uploads/imports/datasheets/fieldserver-data-sheet-protonode-protocol-gateway-fpc-n34-35.pdf|ProtoNode FPC-N34/35 datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com/assets/uploads/2021/Nov/FS-8700 - EZ Gateway Data Sheet FS-EZX-MOD-BAC_10-05-10-59.pdf|EZ Gateway datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com//assets/uploads/2019/Mar/DS_QuickServer_2X10_11-17-34-04.pdf|QuickServer 2X10 datasheet
+Sierra Monitor (FieldServer)|https://www.mouser.com/datasheet/2/893/DS_BACnet_Explorer_NG-1266358.pdf|BACnet Explorer NG datasheet
+Surna|https://www.newcannabisventures.com/wp-content/uploads/SurnaTech_Climate-Control.pdf|Climate control overview
+Sensata Technologies|https://www.sensata.com/sites/default/files/a/sensata-p265-pressure-transducer-datasheet.pdf|P265 pressure transducer datasheet
+Sensata Technologies|https://WWW.SENSATA.COM/sites/default/files/a/sensata-p500-ceramic-capacitive-pressure-sensor-datasheet.pdf|P500 pressure sensor datasheet
+Sensata Technologies|https://www.ttiinc.com/content/dam/ttiinc/manufacturers/sensata/Resources/Brochure_Pressure_Sensors_for_HVAC_R_Systems_US_letter.pdf|Pressure sensors for HVAC/R brochure
+Sensata Technologies|https://assets.rs-online.com/image/upload/v1728078307/MKT/LP/Suppliers/sensata/hvac-refrigeration-solutions/sensata-sensors-and-switches-for-air-conditioning-and-refrigeration-solution-flyer.pdf|Sensors and switches for AC/R flyer
+Sensata Technologies|https://www.mouser.com/datasheet/2/657/kavlico_productoverview-1216827.pdf|Kavlico product overview
+Sensata Technologies|https://www.ttieurope.com/content/dam/tti-europe/manufacturers/sensata/resources/sensata-pressure_sensors_co2_r744_hvac_r-applications.pdf|CO2 R744 pressure sensors
+Process Sensing Technologies|https://www.processsensing.com/docs/datasheet/Michell_Instruments_Easidew_Transmitters_EN_Datasheet.pdf|Easidew transmitters datasheet
+Process Sensing Technologies|https://core.instrumart.com/assets/SF52-Datasheet.pdf|SF52 datasheet
+Process Sensing Technologies|https://core.instrumart.com/assets/SF82_99974_US_Datasheet_v2.pdf|SF82 datasheet
+Process Sensing Technologies|https://core.instrumart.com/assets/Easidew-M12-Datasheet.pdf|Easidew M12 datasheet
+Terra Universal|https://www.terrauniversal.com/media/asset-library/W/h/WhisperFlow-Product-Data-and-Submittals-1788-50-Rev21.pdf|WhisperFlow FFU product data and submittals
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/7/1788-49-Combined-FFU-Manual-20260625.pdf|FFU manual
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-1636-H.pdf|6601-1636-H
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22A-H-EC.pdf|6601-22A-H-EC
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-24-H.pdf|6601-24-H
+ThermoTek|https://neurophysics.ucsd.edu/Manuals/ThermoTek/T255P_chiller_manual.pdf|T255P chiller manual
+ThermoTek|https://selectumllc.com/attachments/thermotek/0P1FMTG257_D.pdf|T257 document
+ThermoTek|https://selectumllc.com/attachments/thermotek/0P1FMTGRMB_A.pdf|Rack mount document
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19d.pdf|MH-Z19D manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19e.pdf|MH-Z19E manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19b.pdf|MH-Z19B manual
+Winsen|https://www.winsen-sensor.com/d/files/MH-Z19B.pdf|MH-Z19B datasheet

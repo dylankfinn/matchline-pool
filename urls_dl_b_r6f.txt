@@ -1,0 +1,8 @@
+Siemens Smart Infrastructure (Buildings)|https://cache.industry.siemens.com/dl/files/093/109788093/att_1044847/v2/A6V10304787.pdf|PXC controller technical specification A6V10304787
+Siemens Smart Infrastructure (Buildings)|https://cache.industry.siemens.com/dl/files/471/109787471/att_1044225/v1/A6V10221356.pdf|Building automation technical document A6V10221356
+Siemens Smart Infrastructure (Buildings)|https://assets.new.siemens.com/siemens/assets/api/uuid:a1104938-016b-4727-b12d-1fd992c5c5c1/desigo-automation-building-controllers-final.pdf|Desigo automation building controllers
+Siemens Smart Infrastructure (Buildings)|https://assets.new.siemens.com/siemens/assets/api/uuid:0769a609-d8a1-4d01-a26e-e22bd617b0ce/desigoautomation-pxc-controller-brochure.pdf|Desigo PXC controller brochure
+Siemens Smart Infrastructure (Buildings)|https://assets.new.siemens.com/siemens/assets/api/uuid:fa4210ea-51e8-4afc-99b2-46b49abaa6c7/desigopxc4pxc5salesbrochure.pdf|Desigo PXC4/PXC5 sales brochure
+Siemens Smart Infrastructure (Buildings)|https://www.bacnetinternational.net/catalog/manu/siemens/PXCCompact%20UEC%2004.12.pdf|PXC Compact data sheet (BACnet International listing)
+Carrier Global|https://cdn.shopify.com/s/files/1/0420/0605/3032/files/PAQUETE_CARRIER_MAKER_48-50FC.pdf|WeatherMaker 48/50FC product document (distributor copy)
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-content/uploads/2025/05/Innovation-Installation-Form.pdf|AERCO Innovation installation form (rep website copy)

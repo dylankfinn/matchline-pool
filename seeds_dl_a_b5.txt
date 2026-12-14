@@ -1,0 +1,26 @@
+# Downloader A batch 5: odd positions 513-693 (master list website / literature_url)
+Fluid Line Products|https://www.fluidlineproducts.com
+Franklin Control Systems|https://www.franklincontrolsystems.com
+Freudenberg Filtration Technologies|https://www.freudenberg-filter.com/en-us/
+Galltec Mess- und Regeltechnik|https://www.galltec.de
+Gems Sensors & Controls|https://www.gemssensors.com
+Gorman-Rupp|https://www.grpumps.com
+Hamon (John Cockerill)|https://www.hamon.com
+Hayward Tyler|https://www.haywardtyler.com
+HeatLink Group|https://www.heatlink.com
+HTP (Heat Transfer Products)|https://www.htproducts.com
+Hubbell Building Automation|https://www.hubbell.com
+Hunter Industrial|https://industrialfans.hunterfan.com
+Hydro-Temp Corp|https://www.hydro-temp.com
+IAC Acoustics|https://iacacoustics.com
+Indelac Controls|https://www.indelac.com
+IQAir|https://www.iqair.com
+Iwaki America|https://www.iwakiam.com
+Johns Manville (air filtration media)|https://www.jm.com
+Kaiterra|https://kaiterra.com
+KE Fibertec|https://www.kefibertec.com
+Kelvion|https://www.kelvion.com
+Klimaire Products|https://www.klimaire.com
+KSB|https://www.ksb.com/en-us
+Linx Industries|https://www.linxindustries.com
+LTG Incorporated|https://www.ltg-ag.de

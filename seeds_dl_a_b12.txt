@@ -1,0 +1,36 @@
+# Downloader A batch 12: odd-position makers without a website in the master list (home page; the crawler follows literature links)
+Motivair|https://www.motivaircorp.com/
+MovinCool|https://www.movincool.com/
+Multitherm LLC|https://www.multitherm.com/
+NanoSox|https://www.nanosox.com/
+Nordfab Ducting|https://www.nordfab.com/
+Nyle Systems|https://www.nyle.com/
+Oceanaire|https://www.oceanaireinc.com/
+Oilon|https://www.oilon.com/
+Parameter Generation & Control|https://www.humiditycontrol.com/
+Peerless Boilers|https://www.peerlessboilers.com/
+Pfannenberg|https://www.pfannenbergusa.com/
+Phoenix Controls|https://www.phoenixcontrols.com/
+Power Flame Incorporated|https://www.powerflame.com/
+Precision Coils|https://www.precisioncoils.com/
+Preferred Utilities Manufacturing|https://www.preferred-mfg.com/
+Prihoda Fabric Duct|https://www.prihoda.com/
+Puroflux|https://www.puroflux.com/
+Quantech|https://www.quantech-hvac.com/
+Quiet Flex|https://www.quietflex.com/
+Ralston Metal Products|https://www.ralstonmetal.com/
+RBI Water Heaters|https://www.rbiwaterheaters.com/
+Rosenberg|https://www.rosenbergusa.com/
+Roy Manufacturing|https://www.roymfg.com/
+RuppAir|https://www.ruppair.com/
+Schebler|https://www.schebler.com/
+Solaronics|https://www.solaronicsusa.com/
+Spiral-Helix|https://www.spiral-helix.com/
+Steril-Aire|https://www.steril-aire.com/
+Sunamp|https://sunamp.com/
+SWEP|https://www.swep.net/
+Syncroflo|https://www.syncroflo.com/
+Systecon|https://www.systecon.com/
+TECA (ThermoElectric Cooling America)|https://www.thermoelectric.com/
+Thermaflex|https://www.thermaflex.net/
+Thermogenics|https://www.thermogenics.com/

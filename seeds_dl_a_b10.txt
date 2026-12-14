@@ -1,0 +1,36 @@
+# Downloader A batch 10: odd-position makers without a website in the master list (home page; the crawler follows literature links)
+Accutrol LLC|https://accutrolllc.com/
+Acoustiflo|https://www.acoustiflo.com/
+AIIR|https://aiirproducts.com/
+Aircuity|https://www.aircuity.com/
+Airex Filter Corporation|https://www.airexfilter.com/
+AirFixture|https://www.airfixture.com/
+Airflow Products|https://www.airflowproducts.com/
+Airocide Systems (Akida)|https://www.airocide.com/
+Airzone|https://www.airzonecontrol.com/
+Aldrich Boiler|https://www.aldrichco.com/
+Alton Mfg. Co.|https://www.altonmfg.com/
+Ambi-Rad|https://www.ambirad.co.uk/
+American Wheatley|https://www.american-wheatley.com/
+Anden|https://www.andenproducts.com/
+Applied Companies|https://www.appliedcompanies.com/
+Atlantic Air Products Mfg|https://www.atlanticairproducts.com/
+Babcock & Wilcox|https://www.babcock.com/
+Benjamin Heating Products|https://benjaminheating.com/
+Berg Chilling Systems Inc.|https://www.berg-group.com/
+Biasi|https://www.biasi.com/
+Blender Products|https://www.blenderproducts.com/
+Bromic Heating|https://www.bromicheating.com/
+Buffalo Air Handling|https://www.buffaloair.com/
+Canadian General Filters (CGF)|https://www.cgfilters.com/
+CCI Thermal Technologies|https://www.ccithermal.com/
+Champion Cooler|https://www.championcooler.com/
+Chronomite Laboratories|https://www.chronomite.com/
+ClimateWorx|https://www.climateworx.com/
+Combustion Research Corporation|https://www.combustionresearch.com/
+Compu-Aire|https://www.compu-aire.com/
+Critical Room Control (CRC)|https://www.criticalroomcontrol.com/
+DESA LLC|https://www.desatech.com/
+Direct Coil|https://www.directcoil.com/
+Dry Solutions|https://www.drysolutions.com/
+Dust Free|https://www.dustfree.com/

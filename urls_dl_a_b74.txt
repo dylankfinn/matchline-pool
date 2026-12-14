@@ -1,0 +1,18 @@
+Viking Pump|https://www.axflow.com/globalassets/catalog/ds/viking-universal-seal-datasheet-en.pdf|Universal Seal datasheet (distributor copy)
+White-Rodgers (Emerson)|https://climate.emerson.com/documents/1f95ez-0671-spec-sheet-en-us-1570386.pdf|1F95EZ-0671 spec sheet
+White-Rodgers (Emerson)|https://res.cloudinary.com/aquifer-distribution/raw/upload/Aquifer/Documents/175318_1287_White_Rodgers_1E56N_361_Specification_Sheet.pdf|1E56N-361 spec sheet
+White-Rodgers (Emerson)|https://resource.gemaire.com/is/content/Watscocom/Gemaire/emerson_1f95-0680_article_1377175395767_en_ss.pdf?fmt=pdf|1F95-0680 spec sheet
+White-Rodgers (Emerson)|https://cdn.shopify.com/s/files/1/0749/8894/5442/files/1F83C-11NP_-_CATALOGS.pdf|1F83C-11NP catalog
+Telaire (Amphenol Advanced Sensors)|https://www.cdiweb.com/datasheets/telaire-amphenol/6613.pdf|T6613 CO2 module datasheet
+Nederman|https://www.nederman.com/catalog-images/resources/406040/original/brochure%20s-series_406040.pdf|S-Series brochure
+Nederman|https://www.nederman.com/catalog-images/resources/501483/original/brochure nfpz_501483.pdf|NFPZ brochure
+Nederman|https://www.nederman.com/catalog-images/resources/406034/original/brochure lbr smartfilter nam_406034.pdf|LBR SmartFilter brochure (NAM)
+Nederman|https://www.nederman.com:443/catalog-images/resources/424265/original/brochure mcp smartfilter_424265.pdf|MCP SmartFilter brochure
+Nederman|https://edge.sitecorecloud.io/nedermanhol8b6a-nederman990f-productioneb8a-83b9/media/project/nederman/nedermancom/nederman-us/us---brochures/nam_pak-m-brochure.pdf|PAK-M brochure (US)
+Nederman|https://edge.sitecorecloud.io/nedermanhol8b6a-nederman990f-productioneb8a-83b9/media/project/nederman/nedermancom/nederman-us/us---brochures/nam_lbrs.pdf|LBRS brochure (US)
+Nederman|https://www.nederman.com/catalog-images/resources/514053/original/en_product sheet pdf_pak-m.pdf|PAK-M product sheet
+Nederman|https://www.nederman.com/catalog-images/resources/513993/original/en-us_product sheet pdf_flexpak_dx.pdf|FlexPAK DX product sheet
+Nederman|https://www.nederman.com/catalog-images/Product/29188/Original/en-US/Product_leaflet_FilterMax_C25_29188.pdf|FilterMax C25 leaflet
+Tsurumi Pump|https://cdn.shopify.com/s/files/1/0707/7822/4929/files/Tsurumi_Pump_Wastewater_Catalog.pdf|Wastewater catalog
+Tsurumi Pump|https://lmt-group.biz/wp-content/uploads/35-TSURUMI/Catalogue/CONSTRUCTION%20_%20MINING.pdf|Construction and mining catalog
+Tsurumi Pump|https://lmt-group.biz/wp-content/uploads/35-TSURUMI/Catalogue/INDUSTRY_WASTEWATER_TREATMENT.pdf|Industry wastewater treatment catalog

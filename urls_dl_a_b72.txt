@@ -1,0 +1,14 @@
+Blackmer|https://dev.psgdover.com/docs/default-source/blackmer-docs/brochures/001-100.pdf|Blackmer brochure 001-100
+Hubbell Building Automation|https://hubbellcdn.com/brochure/1025_sensor_brochure_2012.pdf|Sensor brochure
+Hubbell Building Automation|https://hubbellcdn.com/brochure/HCS_Dimming_WASP_SS.pdf|WASP dimming sensor spec sheet
+Hubbell Building Automation|https://hubbellcdn.com/specsheet/SL_HCS_LightHAWK2-Passive-Infrared_spec_sheet.pdf|LightHAWK2 PIR spec sheet
+Hubbell Building Automation|https://www.enocean-alliance.org/wp-content/uploads/2016/11/hubbel_hba_wis_osc_cutsheet.pdf|HBA wireless occupancy sensor cutsheet
+Hubbell Building Automation|https://www.stoneway.com/resources/Hubbel-Building-Automation-Hba/LHD-IRS3-N-WH/Specification-Sheet.pdf|LHD-IRS3 spec sheet
+Hubbell Building Automation|https://hubbellcdn.com/ohwassets/HCE/Hubbell Canada/Landing-Pages/Assisted-Living/Resources/Sensors.pdf|Sensors overview
+Eaton|https://www.eaton.com/content/dam/eaton/products/industrialcontrols-drives-automation-sensors/variable-frequency-drives/vfd-overview-brochure-br040002en.pdf|VFD overview brochure
+Eaton|https://www.precision-elec.com/wp-content/uploads/2025/09/Eaton-H-MAX-Variable-Frequency-Drives-VFDs-–-Technical-Overview.pdf|H-Max technical overview
+Klimor|https://klimor.com/wp-content/themes/klimor/files/KLIMOR_EVO_CATALOG_2019.PDF|EVO catalog 2019
+Klimor|https://www.klimor.com/es/files/page_files/817/klimor-portfolio-produktowe-en-2026-5.pdf|Product portfolio 2026
+Klimor|https://www.klimor.com/de/files/page_files/129/product-guide-2020.pdf|Product guide 2020
+Klimor|https://www.klimor.com/es/files/page_files/817/evo-r-2026-ulotka-eng-13.pdf|EVO-R 2026 leaflet
+Discflo Pumps|https://www.johnbrooks.ca/hubfs/JohnBrooks/Resources/DISCFLO-Disc-Pumps-Sanitary.pdf|Disc pumps sanitary (rep copy)

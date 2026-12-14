@@ -1,0 +1,261 @@
+EnOcean|https://enocean.com/wp-content/uploads/STM-550-DC-Datasheet.pdf|STM 550 datasheet
+EnOcean|https://www.enocean.com/wp-content/uploads/downloads-produkte/en/products/enocean_modules_928mhz/iot-multisensor-emsij-oem/data-sheet-pdf/STM-550J-KIT-Datasheet.pdf|STM 550J kit datasheet
+EnOcean|https://www.enocean.com/wp-content/uploads/downloads-produkte/en/products/enocean_modules_24ghz_ble/iot-multisensor-emsib/data-sheet-pdf/STM-550B-KIT-Datasheet.pdf|STM 550B kit datasheet
+EnOcean|https://enocean.com/wp-content/uploads/STM-550B-DB-Datasheet.pdf|STM 550B datasheet
+EnOcean|https://www.farnell.com/datasheets/3541712.pdf|EnOcean datasheet (Farnell)
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/specsheet_for_aeramax_pro_iii_iv_wall-mount_air_purifier.pdf|AeraMax Pro III/IV spec sheet
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/specsheet_for_aeramax_pro_ii_wall-mount_air_purifier.pdf|AeraMax Pro II spec sheet
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/ftw_pro_sellsheets_am4_pc_editable.pdf|AM4 PC sell sheet
+Fellowes Brands (AeraMax Professional)|https://argo.webstaurantstore.com/documents/specsheets/am4_pro_flex_sellsheets-052322-v2.pdf|AM4 Pro Flex sell sheet
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/am3pc_pro_ftw_sellsheets_us_061722_press-ready.pdf|AM3 PC sell sheet
+Fellowes Brands (AeraMax Professional)|https://argo.webstaurantstore.com/documents/specsheets/se_ap_pro_sellsheets_us_0513222.pdf|SE AP Pro sell sheet
+Fellowes Brands (AeraMax Professional)|https://apps.fellowes.com/promos/Resource-Center-Basics-Group/inner_links/air_purifiers/materials/AMP-Brochure-061120 R8-CanadaENG-singles.pdf|AeraMax Professional brochure
+Fellowes Brands (AeraMax Professional)|https://apps.fellowes.com/promos/Resource-Center-Basics-Group/inner_links/air_purifiers/materials/AeraMax Professional - Maximum Virus Protection Flyer.pdf|AeraMax Professional flyer
+Fellowes Brands (AeraMax Professional)|https://cdn.shopify.com/s/files/1/0197/4091/7824/files/AeraMaxPro-PureViewTechnology.pdf|PureView technology
+Extech Instruments (Teledyne FLIR)|https://landings.mexicoindustry.com/extech/extech_catalog.pdf|Extech catalog
+Extech Instruments (Teledyne FLIR)|https://vfds.com/manuals/extech-catalog.pdf|Extech catalog (distributor)
+Blackmer|https://www.acomee.com.mx/catalogos/catalogosb/BLACKMER PRODUCTS OVERVIEW.pdf|Products overview (distributor)
+Blackmer|https://cdn.shopify.com/s/files/1/0017/8749/4463/files/brochure-blackmer-gnx-gnxh-series-101-007.pdf|GNX/GNXH series brochure
+Discflo Pumps|https://www.johnbrooks.ca/hubfs/JohnBrooks/Resources/DISCFLO-Disc-Pumps-Sanitary.pdf|Disc pumps sanitary (distributor)
+Iwaki America|https://pumpworld.com/assets/iwaki-mxm-chemical-magnetic-drive-pump-manual-v2.pdf|MXM magnetic drive pump manual
+Medify Air|https://medifyair.com/cdn/shop/files/MA-112_Sales_Sheet_Resellers_Apr17_25.pdf|MA-112 sales sheet
+Medify Air|https://medifyair.com/cdn/shop/files/MA-112_Pro_SalesSheet_Resellers_Mar2_25_v2.pdf|MA-112 Pro sales sheet
+Medify Air|https://cdn.shopify.com/s/files/1/0093/5378/9487/files/MA-112-US-rev061423.pdf|MA-112 manual
+Medify Air|https://cdn.shopify.com/s/files/1/0093/5378/9487/files/MA-112UV-US-rev061423.pdf|MA-112UV manual
+Medify Air|https://cdn.shopify.com/s/files/1/0093/5378/9487/files/MA-112_PRO-US-rev082423_d1698769-32a9-40e4-9121-955dc9bcfb14.pdf|MA-112 Pro manual
+Regal Rexnord (motors)|https://www.regalrexnord.com/-/media/project/rglb/regalbeloit/files/genteq-technical-files/9171_spec_sheet_fnl_142.pdf|Genteq 9171 spec sheet
+Regal Rexnord (motors)|https://www.regalrexnord.com/-/media/project/rglb/regalbeloit/files/industries/glacair-motor-brochure.pdf|Glacair motor brochure
+Regal Rexnord (motors)|https://rds.mep.ca/Public/pdf/Genteq Evergreen Brochure - G2100E.pdf|Genteq Evergreen brochure
+Regal Rexnord (motors)|https://rds.mep.ca/Public/pdf/HVAC-R Stock Catalogue - MB0097E.pdf|HVAC-R stock catalogue
+Regal Rexnord (motors)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Genteq Motors-6203X-Install-Instructions.pdf|Genteq 6203X install
+Regal Rexnord (motors)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Genteq-Motors-6505VUI-Install-Instructions.pdf|Genteq 6505VUI install
+Regal Rexnord (motors)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Genteq_6205X_Specsheet_Sept2026.pdf|Genteq 6205X spec sheet
+Regal Rexnord (motors)|https://northstock.com/content/product-catalogs/parts/Regal Rexnord - Genteq-5K010V-Product Overview.pdf|Genteq 5K010V overview
+Regal Rexnord (motors)|https://hf-files-oregon.s3.amazonaws.com/hdpjswmi_kb_attachments/2023/05-16/11573520-8b58-4d6e-bc9f-3671faf336d3/G0082E_1.pdf|Genteq G0082E
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/am/resource-center/drawings-and-specifications/382889882eb24bd38d498166aa9db917/15830-spec-05_1_2014|Revolution HVLS fan 15830 spec
+Rite-Hite Engineered Solutions Group|https://ritehite.com/en/am/resource-center/manuals/f8b538e68f61499caffdf270ec1af88c/revolution_fan_rev23,-d-,3web|Revolution fan manual
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/eu/resource-center/literature/2556b09d43b24806af2cab6c3ef8150b/ravespecsheet|Rave fan spec sheet
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/am/resource-center/literature/b1fd654971fc46fabe52062d9f405ed5/fanplanner|Fan planner
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/am/resource-center/Manuals/F565165CC0B74817867BC0D8A154846B/revolution_rogue_manual_0319|Revolution Rogue manual
+Sheet Metal Connectors Inc|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Spin%20In%20Specification%20Sheet.pdf|Spin-in specification sheet (distributor)
+Teikoku USA|https://centennialequipment.com/content/TeikokuPDFs/Teikoku-Canned-Motor-Pumps-Brochure.pdf|Canned motor pumps brochure
+Teikoku USA|https://www.genemco.com/cdn/shop/files/teikoku.pdf|Teikoku brochure (distributor)
+Tsurumi Pump|https://cdn.shopify.com/s/files/1/0707/7822/4929/files/Tsurumi_Pump_Wastewater_Catalog.pdf|Wastewater pump catalog
+Vertiflo Pump|https://pfcestore.com/wp-content/uploads/2022/04/Vertiflo_Series_700_Section.pdf|Series 700 section
+Vertiflo Pump|https://pfcestore.com/wp-content/uploads/2022/04/Vertiflo_Series_1500_Section.pdf|Series 1500 section
+Vertiflo Pump|https://pfcestore.com/wp-content/uploads/2022/04/Vertiflo_Series_1600_Section.pdf|Series 1600 section
+Vertiflo Pump|https://assets.dultmeier.com/assets/pdfs/Vertiflo-Pump-1424-Schematic.pdf|1424 schematic
+Thermax|https://www.thermaxglobal.com/wp-content/uploads/2024/03/Thermax-Corporate-Brochure.pdf|Corporate brochure
+Thermax|https://www.thermaxglobal.com/wp-content/uploads/2021/03/Trigeneration-Poster_Final.pdf|Trigeneration poster
+Thermax|https://thermaxglobal.com/wp-content/uploads/2021/01/Control-Room-Cooling-Poster_4.pdf|Control room cooling
+Thermax|https://thermaxglobal.com/wp-content/uploads/2021/01/Inlet-Air-Cooling-Poster_3.pdf|Inlet air cooling
+Sound Seal|https://www.soundseal.com/files/content/industrial/products/specialty_products/specialty-products-brochure.pdf|Specialty products brochure
+Sound Seal|https://soundreduction.co.uk/content/files/soundseal_datasheet_3.pdf|Sound Seal datasheet (distributor)
+MSA Safety|https://docs.msasafety.com/chillgard5000/en-us/Chillgard%205000/PDF/Chillgard5000_10178535.pdf|Chillgard 5000 manual
+MSA Safety|https://docs.msasafety.com/chillgardremotedisplay/en-us/Content/Chillgard%2010214065/PDF/PDF Chillgard 10214065.pdf|Chillgard remote display manual
+MSA Safety|https://assetlibrary.msasafety.com/m/449c217c3a4e1b93/original/Chillgard_5000_ATO-EN-pdf.pdf|Chillgard 5000 ATO
+MSA Safety|https://www.rockallsafety.co.uk/wp-content/uploads/2023/03/Chillgard-M-100-Operating-Manual-GB.pdf|Chillgard M-100 manual
+MSA Safety|https://flameskill.co.uk/wp-content/uploads/2023/10/MSA-Chillguard-5000-datasheet.pdf|Chillgard 5000 datasheet
+MSA Safety|https://docs.msasafety.com/xseries/en-us/Content/X10_X30_X50_Bacharach/PDF/PDF X10 X30 X50 Bacharach.pdf|X-series (Bacharach) manual
+Saia-Burgess Controls|https://www.contact-evolution.ch/files/2023/SBC/SBC_EN.pdf|SBC product overview
+Saia-Burgess Controls|https://www.rgbautomatyka.pl/de/p/file/51c5ba243e4eb2194601e359de58884c/PLC+CONTROLLER+PCD2.M150+24VDC+SAIA+DATASHEET.pdf|PCD2.M150 datasheet
+S+S Regeltechnik|https://spluss.de/userdata/files/Download-Area/Kataloge/2025/SplusS__Katalog-2025-GB__2025-02-14-web-mLZ.pdf|Catalogue 2025 (EN)
+S+S Regeltechnik|https://www.SplusS.de/userdata/files/Download-Area/Kataloge/2024/SplusS__Katalog-2024-GB__2024-01-23--web-mLZ.pdf|Catalogue 2024 (EN)
+Sierra Monitor (FieldServer)|https://www.mouser.com/datasheet/2/893/DS_QuickServer_1XXX-1862227.pdf|QuickServer datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com/assets/uploads/2017/apr/06-16-30-22_FS-B3510 Multiport-Gateway Datasheet.pdf|FS-B3510 gateway datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com/assets/uploads/imports/datasheets/fieldserver-data-sheet-protonode-protocol-gateway-fpc-n34-35.pdf|ProtoNode FPC-N34/35 datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com/assets/uploads/2021/Nov/FS-8700 - EZ Gateway Data Sheet FS-EZX-MOD-BAC_10-05-10-59.pdf|EZ Gateway datasheet
+Sierra Monitor (FieldServer)|https://cdn.chipkin.com//assets/uploads/2019/Mar/DS_QuickServer_2X10_11-17-34-04.pdf|QuickServer 2X10 datasheet
+Sierra Monitor (FieldServer)|https://www.mouser.com/datasheet/2/893/DS_BACnet_Explorer_NG-1266358.pdf|BACnet Explorer NG datasheet
+Surna|https://www.newcannabisventures.com/wp-content/uploads/SurnaTech_Climate-Control.pdf|Climate control overview
+Sensata Technologies|https://www.sensata.com/sites/default/files/a/sensata-p265-pressure-transducer-datasheet.pdf|P265 pressure transducer datasheet
+Sensata Technologies|https://WWW.SENSATA.COM/sites/default/files/a/sensata-p500-ceramic-capacitive-pressure-sensor-datasheet.pdf|P500 pressure sensor datasheet
+Sensata Technologies|https://www.ttiinc.com/content/dam/ttiinc/manufacturers/sensata/Resources/Brochure_Pressure_Sensors_for_HVAC_R_Systems_US_letter.pdf|Pressure sensors for HVAC/R brochure
+Sensata Technologies|https://assets.rs-online.com/image/upload/v1728078307/MKT/LP/Suppliers/sensata/hvac-refrigeration-solutions/sensata-sensors-and-switches-for-air-conditioning-and-refrigeration-solution-flyer.pdf|Sensors and switches for AC/R flyer
+Sensata Technologies|https://www.mouser.com/datasheet/2/657/kavlico_productoverview-1216827.pdf|Kavlico product overview
+Sensata Technologies|https://www.ttieurope.com/content/dam/tti-europe/manufacturers/sensata/resources/sensata-pressure_sensors_co2_r744_hvac_r-applications.pdf|CO2 R744 pressure sensors
+Process Sensing Technologies|https://www.processsensing.com/docs/datasheet/Michell_Instruments_Easidew_Transmitters_EN_Datasheet.pdf|Easidew transmitters datasheet
+Process Sensing Technologies|https://core.instrumart.com/assets/SF52-Datasheet.pdf|SF52 datasheet
+Process Sensing Technologies|https://core.instrumart.com/assets/SF82_99974_US_Datasheet_v2.pdf|SF82 datasheet
+Process Sensing Technologies|https://core.instrumart.com/assets/Easidew-M12-Datasheet.pdf|Easidew M12 datasheet
+Terra Universal|https://www.terrauniversal.com/media/asset-library/W/h/WhisperFlow-Product-Data-and-Submittals-1788-50-Rev21.pdf|WhisperFlow FFU product data and submittals
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/7/1788-49-Combined-FFU-Manual-20260625.pdf|FFU manual
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-1636-H.pdf|6601-1636-H
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22A-H-EC.pdf|6601-22A-H-EC
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-24-H.pdf|6601-24-H
+ThermoTek|https://neurophysics.ucsd.edu/Manuals/ThermoTek/T255P_chiller_manual.pdf|T255P chiller manual
+ThermoTek|https://selectumllc.com/attachments/thermotek/0P1FMTG257_D.pdf|T257 document
+ThermoTek|https://selectumllc.com/attachments/thermotek/0P1FMTGRMB_A.pdf|Rack mount document
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19d.pdf|MH-Z19D manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19e.pdf|MH-Z19E manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19b.pdf|MH-Z19B manual
+Winsen|https://www.winsen-sensor.com/d/files/MH-Z19B.pdf|MH-Z19B datasheet
+MOKON|https://mokon.s3.amazonaws.com/pdf/Brochures/mokon-product-brochure.pdf|Product brochure
+MOKON|https://mokon.s3.amazonaws.com/pdf/Brochures/MOKON_Xtreme+Therm_Brochure.pdf|Xtreme Therm brochure
+MOKON|https://s3.amazonaws.com/mokon/pdf/manuals/2026/Water+Systems/Standard+Water+Manual+REV.F.pdf|Standard water system manual
+MOKON|https://s3.amazonaws.com/mokon/pdf/manuals/2026/Water+Systems/NPS+DURATHERM+STANDARD+WATER+MANUAL.pdf|Duratherm water manual
+MOKON|https://s3.amazonaws.com/mokon/pdf/manuals/2026/HTF+System/Oil+manual+for+NEGATIVE+PRESSURE+UNIT.pdf|HTF oil system manual
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://parker.com/Literature/IGFG/PDF-Files/SmogHog-PSH-Modular-ESP-Mist-Collector-Brochure-PH1904-038.pdf|SmogHog PSH brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/IAF/SmogHog_PSG_Industrial_Food_Brochure.pdf|SmogHog PSG industrial food brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/SmogHog-PSG-Series-Kitchen-Emission-Control-Systems-Brochure-PH2202-017_012023%20.pdf|SmogHog PSG kitchen emission brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_SHN_062023.pdf|SHN IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_SGN-Electrostatic-Precipitator_082721.pdf|SGN ESP IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_PSG_2024 Combined Rev B.pdf|PSG IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/Smog-Hog-Model-MSH-Compact-Machine-Mount-Mist-Collector-Data-Sheet-PH1810-002.pdf|MSH data sheet
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/PIS_IOU_Dust-Mist-Overview_042026.pdf|Dust/mist overview
+Hamon (John Cockerill)|https://www.the-eic.com/Portals/0/Website/Events/BankableEnergies/pdf/John_Cockerill_Hamon_CoolingTowers-Leaflet-EN.pdf|Cooling towers leaflet
+M.H. Rhodes / Cramer Company|https://acomee.com.mx/catalogos/catalogosc/CRAMER SERIES C10 AND C11 MOTORIZED CYCLE TIMERS.pdf|Series C10/C11 cycle timers
+M.H. Rhodes / Cramer Company|https://acomee.com.mx/catalogos/catalogosc/CRAMER MARKTIME IN-WALL SERIES TIME SWITCHES.pdf|Marktime in-wall time switches
+M.H. Rhodes / Cramer Company|https://www.hvacquick.com/catalog_files/Marktime_42E_Series_Catalog.pdf|Marktime 42E catalog
+M.H. Rhodes / Cramer Company|https://www.hvacquick.com/catalog_files/Marktime_93516_Specs.pdf|Marktime 93516 specs
+M.H. Rhodes / Cramer Company|https://www.hvacquick.com/catalog_files/Marktime_Inwall_Catalog.pdf|Marktime in-wall catalog
+M.H. Rhodes / Cramer Company|https://www.hvacquick.com/catalog_files/Marktime_93503_Specs.pdf|Marktime 93503 specs
+Fiorentini|https://fiorentini.com/wp-content/uploads/2024/08/cirval_technicalbrochure_USA_revL.pdf|Cirval technical brochure USA
+Fiorentini|https://fiorentini.com/wp-content/uploads/2024/05/cirval_flyer_USA_revE.pdf|Cirval flyer USA
+Fiorentini|https://www.fiorentini.com/wp-content/uploads/2023/07/governors_technicalbrochure_ENG_revB.pdf|Governors technical brochure
+Fiorentini|https://fiorentini.com/wp-content/uploads/2024/12/cirvalCE_flyer_ENG_revA.pdf|Cirval CE flyer
+Fiorentini|https://www.fiorentini.com/wp-content/uploads/2022/03/modfe_technicalbrochure_ENG_revA.pdf|ModFE technical brochure
+Fiorentini|https://www.fiorentini.com/wp-content/uploads/2021/03/reflux819fo_flyer_ENG_revA.pdf|Reflux 819 FO flyer
+Fiorentini|https://cdn.shopify.com/s/files/1/1467/2928/files/dival_500_bulletin.pdf|Dival 500 bulletin
+Fiorentini|https://cdn.shopify.com/s/files/1/1467/2928/files/pf400_flyer_USA_revC.pdf|PF400 flyer USA
+Fiorentini|https://cdn.shopify.com/s/files/1/1467/2928/files/Govenor_Brochure.pdf|Governor brochure
+Metz Connect|https://wga.metz-connect.com/media/file/8a8a80ea6e17c2e6016e3b70f3b22691/bacnet_ms_tp_en.pdf|BACnet MS/TP components
+Metz Connect|https://ccontrols.com/pdf/io/BMT-DIO4-2.pdf|BMT-DIO4/2 datasheet
+Metz Connect|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/m/282700/METZ_ss2.pdf|Metz sell sheet
+Metz Connect|https://media.distrelec.com/Web/Downloads/_t/ds/1108861321_eng_tds.pdf|1108861321 datasheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/04/bp848_DIO-spec-sheet-240115.pdf|bp848 DIO spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2025/03/SLC_bacplus-mstp-bp848CAHU-spec-sheet-2400523-1.pdf|bp848 CAHU spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/SLC_bacplus-mstp-bp848_Boiler-spec-sheet-230605.pdf|bp848 boiler spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/02/SLC_bacplus-mstp-b848-spec-sheet-230721V2.pdf|b848 spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/SLC_bacwall-bw437-RTU-spec-sheet-230428.pdf|bw437 RTU spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/SLC_bacplus-mstp-bp848-spec-sheet-260518.pdf|bp848 spec sheet 2026
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2025/06/OCR-Spec-sheet-June-2025-rev-0.pdf|OCR spec sheet
+Strato Automation|https://bacnetinternational.net/btl/listings/strato automation inc./BTL_Listing_24393_Strato_BACplus-IP.pdf|BTL listing BACplus-IP
+Peterson Equipment Co.|https://trutechtools.com/content/brands/petesplug/documents/petes-plug-catalog-small.pdf|Pete's Plug catalog
+Peterson Equipment Co.|https://cdn.shopify.com/s/files/1/1467/2928/files/petes_plugII_ccl.pdf|Pete's Plug II
+Peterson Equipment Co.|https://www.hvacdiscounters.com/customer/docs/skudocs/petes-plug-catalog-cat.pdf|Pete's Plug catalog (distributor)
+Olmo|https://pdf.lowes.com/productdocuments/f2614448-abc9-4472-b522-9b940da95e5d/67048290.pdf|Olmo product document
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/bp848_DIO-spec-sheet-260518.pdf|BP848-DIO cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/SLC_bacplus-mstp-bp848_Chiller-spec-sheet-230605.pdf|BP848-CLR chiller cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2025/10/SLC_MEXP-spec-sheet-260518.pdf|MEXP I/O cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/10/OSV424-OSTV424-Spec-sheet-Oct-2026-rev-0-.pdf|OpenStat VAV 424 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/07/OST537-Spec-sheet-July-2026-rev-3.pdf|OpenStat Touch 537 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/OS537x-Spec-sheet-May-2026-rev-3.pdf|OpenStat 537 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/OS214x-Spec-sheet-May-2026-rev-3.pdf|OpenStat 214 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/SLC_baczone-bz424-spec-sheet-230428.pdf|BZ424 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/SLC_baczone-bz424x-spec-sheet-240211.pdf|BZ424X cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/SLC_baczone-bz122-spec-sheet-260518.pdf|BZ122 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/TZone-tz200-spec.pdf|TZ200 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/TZone-tz100-spec.pdf|TZ100 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/OCR-Spec-sheet-May-2026-rev-0.pdf|OCR+ cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/BW437.pdf|BW437 cutsheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/OCN-Server-Spec_May2026.pdf|OCN server cutsheet
+Caleffi|https://www.caleffi.com/sites/default/files/media/file/2026_Plumbing%20and%20Hydronics%20Catalog%20MASTER_website_1.pdf|2026 plumbing and hydronics catalog
+Caleffi|https://www.caleffi.com/sites/default/files/media/file/Idronics_i36-fnl-website.pdf|idronics 36 hydronic zoning
+Caleffi|https://www.caleffi.com/sites/default/files/media/file/Idronics_i35_0125-compress.pdf|idronics 35
+Ebtron|https://ebtron.com/wp-content/uploads/CondensedCatalog_compressed.pdf|CondensedCatalog_compressed
+Ebtron|https://ebtron.com/wp-content/uploads/ProductComparison.pdf|ProductComparison
+Ebtron|https://ebtron.com/wp-content/uploads/GTx116e-P_Overview.pdf|GTx116e-P_Overview
+Ebtron|https://ebtron.com/wp-content/uploads/GTx116e-P_SensorDensity.pdf|GTx116e-P_SensorDensity
+Ebtron|https://ebtron.com/wp-content/uploads/A4_EF2_OM_Manual-compressed.pdf|A4_EF2_OM_Manual-compressed
+Ebtron|https://ebtron.com/wp-content/uploads/Placement_Duct_Plenum_Probe.pdf|Placement_Duct_Plenum_Probe
+Ebtron|https://ebtron.com/wp-content/uploads/Installation_-P_Rect_Insertion.pdf|Installation_-P_Rect_Insertion
+Ebtron|https://ebtron.com/wp-content/uploads/Installation_-P_Rect_Internal.pdf|Installation_-P_Rect_Internal
+Ebtron|https://ebtron.com/wp-content/uploads/Installation_-P_Rect_Standoff.pdf|Installation_-P_Rect_Standoff
+Ebtron|https://ebtron.com/wp-content/uploads/Installation_-P_Rnd_Insertion.pdf|Installation_-P_Rnd_Insertion
+Ebtron|https://ebtron.com/wp-content/uploads/Installation_Transmitter_Gold_Series.pdf|Installation_Transmitter_Gold_Series
+Ebtron|https://ebtron.com/wp-content/uploads/Wiring_GTA116e-P.pdf|Wiring_GTA116e-P
+Ebtron|https://ebtron.com/wp-content/uploads/Wiring_GTB116e-P.pdf|Wiring_GTB116e-P
+Ebtron|https://ebtron.com/wp-content/uploads/Wiring_GTC116e-P.pdf|Wiring_GTC116e-P
+Ebtron|https://ebtron.com/wp-content/uploads/Startup_GTA116e-P.pdf|Startup_GTA116e-P
+Ebtron|https://ebtron.com/wp-content/uploads/Startup_GTB116e-P.pdf|Startup_GTB116e-P
+Ebtron|https://ebtron.com/wp-content/uploads/Network_BACnet_Object_List.pdf|Network_BACnet_Object_List
+Ebtron|https://ebtron.com/wp-content/uploads/Network_Modbus_Register_Map.pdf|Network_Modbus_Register_Map
+Aermec|https://global.aermec.com/wp-content/uploads/2026/04/Aermec_poket_guide-_NA60_no_ref.pdf|Products pocket guide North America 60Hz
+Aermec|https://global.aermec.com/wp-content/uploads/2026/02/Aermec_AHRI_NRB_60Hz_Certification.pdf|AHRI NRB 60Hz
+Aermec|https://global.aermec.com/wp-content/uploads/2026/02/Aermec_AHRI_NRL_Certification.pdf|AHRI NRL
+Aermec|https://global.aermec.com/wp-content/uploads/2026/02/Aermec_AHRI_WRL_60Hz_Certification.pdf|AHRI WRL 60Hz
+Aermec|https://global.aermec.com/wp-content/uploads/2026/02/Aermec_AHRI_NXW_60Hz_Certification.pdf|AHRI NXW 60Hz
+Aermec|https://global.aermec.com/wp-content/uploads/2026/02/Aermec_AHRI_WWM_60Hz_Certification.pdf|AHRI WWM 60Hz
+Seeley International|https://www.seeleyinternational.com/sa/artefact/tbsi-technical-specifications-submittal-sheet/|Breezair TBSI submittal
+Seeley International|https://www.seeleyinternational.com/sa/artefact/breezair-evap-tbqv-submittal-sheet-english/|Breezair TBQV submittal
+Seeley International|https://www.seeleyinternational.com/sa/artefact/cwh-technical-specifications-imperial/|Climate Wizard CW-H submittal (imperial)
+Seeley International|https://www.seeleyinternational.com/sa/artefact/climate-wizard-indirect-evap-cw3-submittal-sheet-english/|Climate Wizard CW3 submittal
+Seeley International|https://www.seeleyinternational.com/sa/artefact/convair-cta500-technical-specifications-imperial/|Convair CTA500 submittal
+Seeley International|https://www.seeleyinternational.com/sa/artefact/convair-cta-series-brochure-2/|Convair CTA brochure
+Seeley International|https://www.seeleyinternational.com/sa/artefact/breezair-tbs-580/|Breezair TBS 580
+Enertech Global|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/1748c44b2c6077e4587fdb57ca5caff9fe5bce06132a9bb5e16c1567cff538b5/20D218-46NN%20-%20ZS-ZT%20IOM%20-%20Revision%20G%20models.pdf|ZS/ZT IOM Rev G
+Enertech Global|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/b1a2d2d8170deda767f0fbbbc0a6d182cc4d9929647f781a05d579a20135c38c/20D214-23NN%20-%20ZS-ZT%20EDSM%20-%20Revision%20G%20models.pdf|ZS/ZT engineering submittal data Rev G
+Enertech Global|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/8235955796f6aa0c49ebb30c39adb6fd7709d1e2106b63f9a0935910dcebf541/20D218-02NN%20-%20VS-VT%20IOM%20-%20Rev%20A.pdf|VS/VT IOM Rev A
+Enertech Global|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/a92810b3b4fbdb0d749cf4f6944b3cb2cbd46b69fd81bd22619eeda6aa631ecc/20D214-02NN%20-%20VS-VT%20EDSM%20-%20Rev%20A.pdf|VS/VT engineering submittal data Rev A
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.01.pdf|Victaulic submittal 06.01
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.02.pdf|Victaulic submittal 06.02
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.03.pdf|Victaulic submittal 06.03
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.04.pdf|Victaulic submittal 06.04
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.05.pdf|Victaulic submittal 06.05
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.06.pdf|Victaulic submittal 06.06
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.07.pdf|Victaulic submittal 06.07
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.08.pdf|Victaulic submittal 06.08
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.09.pdf|Victaulic submittal 06.09
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.10.pdf|Victaulic submittal 06.10
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.11.pdf|Victaulic submittal 06.11
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/06.12.pdf|Victaulic submittal 06.12
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.01.pdf|Victaulic submittal 07.01
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.02.pdf|Victaulic submittal 07.02
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.03.pdf|Victaulic submittal 07.03
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.04.pdf|Victaulic submittal 07.04
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.05.pdf|Victaulic submittal 07.05
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.06.pdf|Victaulic submittal 07.06
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.07.pdf|Victaulic submittal 07.07
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.08.pdf|Victaulic submittal 07.08
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.09.pdf|Victaulic submittal 07.09
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.10.pdf|Victaulic submittal 07.10
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.11.pdf|Victaulic submittal 07.11
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/07.12.pdf|Victaulic submittal 07.12
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.01.pdf|Victaulic submittal 08.01
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.02.pdf|Victaulic submittal 08.02
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.03.pdf|Victaulic submittal 08.03
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.04.pdf|Victaulic submittal 08.04
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.05.pdf|Victaulic submittal 08.05
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.06.pdf|Victaulic submittal 08.06
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.07.pdf|Victaulic submittal 08.07
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.08.pdf|Victaulic submittal 08.08
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.09.pdf|Victaulic submittal 08.09
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.10.pdf|Victaulic submittal 08.10
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.11.pdf|Victaulic submittal 08.11
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/08.12.pdf|Victaulic submittal 08.12
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.01.pdf|Victaulic submittal 09.01
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.02.pdf|Victaulic submittal 09.02
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.03.pdf|Victaulic submittal 09.03
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.04.pdf|Victaulic submittal 09.04
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.05.pdf|Victaulic submittal 09.05
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.06.pdf|Victaulic submittal 09.06
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.07.pdf|Victaulic submittal 09.07
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.08.pdf|Victaulic submittal 09.08
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.09.pdf|Victaulic submittal 09.09
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.10.pdf|Victaulic submittal 09.10
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.11.pdf|Victaulic submittal 09.11
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/09.12.pdf|Victaulic submittal 09.12
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.02.pdf|Victaulic submittal 10.02
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.03.pdf|Victaulic submittal 10.03
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.04.pdf|Victaulic submittal 10.04
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.05.pdf|Victaulic submittal 10.05
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.06.pdf|Victaulic submittal 10.06
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.07.pdf|Victaulic submittal 10.07
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.08.pdf|Victaulic submittal 10.08
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.09.pdf|Victaulic submittal 10.09
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.10.pdf|Victaulic submittal 10.10
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.11.pdf|Victaulic submittal 10.11
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/10.12.pdf|Victaulic submittal 10.12
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.01.pdf|Victaulic submittal 17.01
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.02.pdf|Victaulic submittal 17.02
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.03.pdf|Victaulic submittal 17.03
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.04.pdf|Victaulic submittal 17.04
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.05.pdf|Victaulic submittal 17.05
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.06.pdf|Victaulic submittal 17.06
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.07.pdf|Victaulic submittal 17.07
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.08.pdf|Victaulic submittal 17.08
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.09.pdf|Victaulic submittal 17.09
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.10.pdf|Victaulic submittal 17.10
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.11.pdf|Victaulic submittal 17.11
+Victaulic|https://assets.victaulic.com/assets/uploads/literature/17.12.pdf|Victaulic submittal 17.12

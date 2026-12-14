@@ -1,0 +1,37 @@
+# Downloader A batch 19: direct literature for odd-ranked makers 61-99
+First Co.|https://firstco.com/wp-content/uploads/2021/08/VFB_VSB_VCB_WCB_08_06_2025.pdf|VFB/VSB/VCB/WCB fan coils
+First Co.|https://firstco.com/wp-content/uploads/2021/08/vfb821.pdf|VFB fan coil
+First Co.|https://firstco.com/wp-content/uploads/2021/08/hh1017.pdf|HH series
+First Co.|https://firstco.com/wp-content/uploads/2021/08/HBXBX-HW420.pdf|HBX hot water
+First Co.|https://firstco.com/wp-content/uploads/2024/08/HBC-SERIES_10_29_2025.pdf|HBC series
+First Co.|https://firstco.com/wp-content/uploads/2021/08/cw-cwx-08-01-23-1.pdf|CW/CWX series
+First Co.|https://firstco.com/wp-content/uploads/2022/11/FWA-HW_6-20-24-First-Co.pdf|FWA hot water
+First Co.|https://firstco.com/wp-content/uploads/2021/08/HH_Spec_5-1-2024-First-Co.pdf|HH spec
+First Co.|https://firstco.com/wp-content/uploads/2021/07/CDX-5-27-2021.pdf|CDX series
+First Co.|https://firstco.com/wp-content/uploads/2021/07/HX-Series_04_28_2025.pdf|HX series
+First Co.|https://firstco.com/wp-content/uploads/2021/08/IOM5501.pdf|IOM 5501
+First Co.|https://firstco.com/wp-content/uploads/2022/05/Double-Wall-ECM-specification-6-3-22.pdf|Double wall ECM spec
+First Co.|https://firstco.com/product-motor/ecm/
+Hart & Cooley|https://hartandcooley.com/literature/HC_GRD-COM_CT-001E_03-26_web.pdf|Commercial GRD catalog
+Hart & Cooley|https://hartandcooley.com/grilles-registers-and-diffusers-grd/commercial-grds
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/04/Bulletin-A-120-O-1.pdf|Bulletin A-120
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/04/Adjustable-Pitch-Vaneaxial-Fans-A-142.pdf|Adjustable pitch vaneaxial fans A-142
+Hartzell Air Movement|https://hartzellairmovement.com/wp-content/uploads/2023/04/Lit-Industrial-Exhausters-A-155.pdf|Industrial exhausters A-155
+Hartzell Air Movement|https://hartzellairmovement.com/wp-content/uploads/2023/05/Bulletin-A-157-L.pdf|Bulletin A-157
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/04/Engineering-Guide-A-108-2.pdf|Engineering guide A-108
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/04/Vaneaxial-Fans-A-110.pdf|Vaneaxial fans A-110
+Hartzell Air Movement|https://hartzellairmovement.com/wp-content/uploads/2024/08/Engineering-Guide-A-108-Q-1.pdf|Engineering guide A-108-Q
+Hartzell Air Movement|https://hartzellairmovement.com/wp-content/uploads/2023/04/L-Marine-Duty-Fans-Blowers-A-143.pdf|Marine duty fans A-143
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/04/Lit-Steel-In-Line-Centrifugal-Fans-A-154.pdf|Steel in-line centrifugal A-154
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/04/Backward-Curved-Centrifugal-Fans-A-147.pdf|Backward curved centrifugal A-147
+Hartzell Air Movement|https://hartzellairmovement.com/wp-content/uploads/2023/04/Hartzell_Industrial_Fan_Guide_High-res-1.pdf|Industrial fan guide
+Hartzell Air Movement|https://hartzellairmovement.com/wp-content/uploads/2023/07/25524-Hartzell-Adjustable-Pitch-Fans-Catalog-RA.pdf|Adjustable pitch fans catalog
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/05/Panel-Fans-V3.pdf|Panel fans
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/05/Series_65_guide_spec.pdf|Series 65 guide spec
+Hartzell Air Movement|https://www.hartzellairmovement.com/wp-content/uploads/2023/04/Tech_Data_A-111-92.pdf|Tech data A-111
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/MC4400_04_24_Submittal_Data_Book.pdf|Submittal data book MC4400
+AMTROL|https://www.amtrol.com/wp-content/uploads/2019/06/MC10323-06_19-Hydronic-Expansion-Tank-Typical-Spec.pdf|Hydronic expansion tank typical spec
+DriSteem|https://www.specifiedby.com/dristeem/pressurized-steam-dispersion-multiple-tube-humidifiers/si-cat-en_23000b15.pdf|Steam injection humidifier catalog
+DriSteem|https://www.specifiedby.com/dristeem/pressurized-steam-dispersion-multiple-tube-humidifiers/si-bro-en_4783f845.pdf|Steam injection brochure
+DriSteem|https://www.specifiedby.com/dristeem/low-maintenance-humidification-system/lmh-iom-en_b8d2f8f1.pdf|LMH IOM
+DriSteem|https://www.specifiedby.com/dristeem/low-maintenance-humidification-system/lmh-bro-en_15fdb1f8.pdf|LMH brochure

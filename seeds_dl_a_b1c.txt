@@ -1,0 +1,33 @@
+# Downloader A batch 1c: batch 1 pages split (batch 1 ran out of time before downloading)
+Multistack|https://www.multistack.com/
+Smardt Chiller Group|https://smardt.com/products/ad-series
+Smardt Chiller Group|https://www.smardt.com/
+Air Enterprises|https://www.airenterprises.com/
+Desert Aire|https://www.desert-aire.com/
+Seresco|https://serescodehumidifiers.com/products/ne-compact-series/
+Seresco|https://www.serescodehumidifiers.com/
+TROX|https://www.trox.de/en/ceiling-diffusers/rfd-dc72f8222b4fce4b
+TROX|https://www.troxusa.com/
+Acme Engineering & Manufacturing|https://amca.org/certified-listed/products.html?c=881
+Acme Engineering & Manufacturing|https://www.acmefan.com/
+Hartzell Air Movement|https://www.hartzellairmovement.com/resources/literature/
+Hartzell Air Movement|https://www.hartzellair.com/
+Ziehl-Abegg|https://www.ziehl-abegg.com/en-us/products/p-series
+Ziehl-Abegg|https://www.ziehl-abegg.com/us-en/
+Hart & Cooley|https://hartandcooley.com/resources/
+Hart & Cooley|https://www.hartandcooley.com/
+First Co.|https://www.firstco.com/products/multi-occupant/wall-mount-fan-coils/uc-series/
+First Co.|https://www.firstco.com/
+NuClimate Air Quality Systems|https://www.nuclimate.com/
+Addison HVAC|https://www.addison-hvac.com/document-library/
+Addison HVAC|https://www.addison-hvac.com/
+TPI Corporation|https://www.tpicorp.com/
+DriSteem|https://www.dristeem.com/support-and-literature/literature-product-resources/by-product/xt-series
+DriSteem|https://www.dristeem.com/
+AMTROL|https://www.amtrol.com/
+ABB (HVAC drives)|https://new.abb.com/drives/segments/hvac
+Camfil|https://www.camfil.com/en-us/products/general-ventilation-filters/compact-filters_header-frame/opakfil/durafil-es--_-68947
+Camfil|https://www.camfil.com/en-us
+Distech Controls|https://www.distech-controls.com/
+Delta Controls|https://www.deltacontrols.com/
+Schneider Electric (Buildings)|https://www.se.com/us/en/work/products/building-management-system/

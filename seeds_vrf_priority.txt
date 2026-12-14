@@ -1,0 +1,8 @@
+Hisense|https://www.hisensecomfort.com/documents
+Hitachi|https://www.hitachiaircon.com/us/products/vrf-systems
+Hitachi|https://www.hitachiaircon.com/us/products/vrf-systems/air365-max
+Mitsubishi Electric (METUS)|https://www.mitsubishicomfort.com/products/cm-series
+Daikin Industries|https://daikincomfort.com/resource-center?tab=submittal-data
+LG Electronics (HVAC)|https://lghvac.com/commercial/
+Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/downloads
+Haier (GE Appliances)|https://www.haierappliances.com/content/downloads/ductless/

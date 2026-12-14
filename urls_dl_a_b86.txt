@@ -1,0 +1,24 @@
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/GeoComfort-catalog-2023.pdf|GeoComfort catalog 2023
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/Geocomfort-Residential-Product-Catalog-(1).pdf|GeoComfort Residential Product Catalog
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/rt-product-brochure-2022.pdf|GeoComfort RT product brochure 2022
+GeoComfort|https://enertechusa.com/wp-content/uploads/products/emel1001-residential-catalog-web.pdf|Enertech residential catalog
+GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Vertical-Combination-Engineering-Cut-Sheet-1.pdf|Vertical Combination engineering cut sheet
+GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Outdoor-Split-Engineering-Cut-Sheet-1.pdf|Outdoor Split engineering cut sheet
+GeoComfort|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/2c8dacea1150ec0b5e7f2b67f99c75c3099d817d37656328075807abef493482/20D214-05NN%20-%20CT%20EDSM%20-%20Rev%20A.pdf|CT engineering design and submittal manual
+GeoComfort|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/14a4e81e15b2c6d156188d25fa2eb4158670e3f48e1e91efcd58b699374cf5b2/20D817-22NN%20-%20WS%20EDSM%20-%20Revision%20E%20models.pdf|WS engineering design and submittal manual
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/RAE-Coils-Booster-Coil-Flyer.pdf|Booster coil flyer
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/Blank-Coil-Drawings.pdf|Blank coil drawings
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/Chilled-Water-Coil-Installers-Guide.pdf|Chilled water coil installers guide
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/coils_ref_guide_new-4.pdf|Coils reference guide
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/evaporator_expansion-1.pdf|Evaporator expansion coil
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/insulated-coil-boxes-1.pdf|Insulated coil boxes
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-radiant-airtite-ar-b-installation.pdf|Metalworks Radiant Airtite installation
+Armstrong Ceiling Solutions (radiant ceilings)|https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/data-sheets/metalworks-radiant-airtite-data-sheet.pdf|Metalworks Radiant Airtite data sheet
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/brochures/metalworks-radiant-ceiling-systems-airtite-brochure.pdf|Radiant ceiling systems Airtite brochure
+Armstrong Ceiling Solutions (radiant ceilings)|https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/fr-ca/installation/metalworks-airtite-ar-b-installation.pdf|Metalworks Airtite AR-B installation (fr-ca)
+Panasonic (HVAC)|https://panasonic.ca/brochures/EN/housing/ventilation/submittals-forms_OI/WhisperGreen/OI_WhisperGreenSelect_05-11VKL1_11-15VKL1_05-11VKSL1_en.pdf|WhisperGreen Select installation instructions
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/Panasonic/ca/en/PDF/FV-0810RS1_EN.pdf|FV-0810RS1 fan document
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/Panasonic/ca/en/PDF/FV0811RQC1_EN_LR.pdf|FV-0811RQC1 fan document
+Panasonic (HVAC)|https://panasonic.ca/brochures/FR/housing/ventilation/submittals-forms_OI/WhisperValue/OI_WhisperValueDC_FV-0510VSL1_fr.pdf|WhisperValue DC FV-0510VSL1 instructions (French)
+Panasonic (HVAC)|https://panasonic.ca/brochures/EN/housing/ventilation/submittals-forms_OI/WhisperFresh/WhisperFresh_Select_FV-15NLFS1_Installation_en.pdf|WhisperFresh Select FV-15NLFS1 installation
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0510VSA1-Submittal.pdf|FV-0510VSA1 submittal

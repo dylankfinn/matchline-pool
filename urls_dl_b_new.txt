@@ -1,0 +1,12 @@
+# Downloader B: latest batch only (also in urls_dl_b.txt); overwritten each batch
+Amiad Water Systems|https://us.amiad.com/wp-content/uploads/2021/02/Products-Industry-Catalog-Letter.pdf|Industry Products Catalog (US Letter)
+Amiad Water Systems|https://amiad.com/wp-content/uploads/2021/01/Industry-Catalogue-EN.pdf|Industry Catalogue EN
+Airtecnics|https://www.airtecnics.com/download/file/11897/catalogue-air-curtains-general.pdf|Air curtains general catalogue
+Airtecnics|https://airtecnics.com/download/file/8017/air-curtains-catalogue-2019.pdf|Air curtains catalogue 2019
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/high_ambient_airmaster_fans.pdf|High ambient Airmaster fans
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_da71af8fca3d46f7927c0f59d2726e77.pdf|Airmaster product literature
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_f0913aa3eea44970b218b3557b27b2db.pdf|Airmaster product literature
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_4a9846e607db495fbd427de10438cbd5.pdf|Airmaster product literature
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_d9736cd54a5343989b64829773169018.pdf|Airmaster product literature
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_9da9ea96d4704a11b25b63e7a0abc547.pdf|Airmaster product literature
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_4ec40151cf314d95b78bd0fc74a5b1c4.pdf|Airmaster product literature

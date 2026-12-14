@@ -1,0 +1,26 @@
+# Downloader A batch 6: odd positions 695-807 (master list website / literature_url)
+Lux Products|https://www.luxproducts.com
+Lynxspring|https://www.lynxspring.com
+M.H. Rhodes / Cramer Company|https://www.mhcramer.com
+MacroAir Technologies|https://macroairfans.com
+Magic Pak|https://www.magicpak.com
+MAMAC Systems|https://www.mamacsys.com
+McGill AirFlow|https://www.mcgillairflow.com
+Medify Air|https://medifyair.com
+Metraflex Company|https://www.metraflex.com
+Metz Connect|https://www.metz-connect.com
+Miljoco|https://www.miljoco.com
+Miller-Picking Corporation|https://www.millerpicking.com
+MOKON|https://www.mokon.com
+MSA Safety|https://us.msasafety.com
+MUE (Heat Exchangers)|https://www.muel.com
+Nederman|https://www.nederman.com
+Neurologic Research|https://www.neurologic.com
+Nidec Motor Corporation|https://acim.nidec.com/motors/usmotors
+NTI (Northern Thermal Inc.)|https://www.ntiboilers.com
+NuAire|https://www.nuaire.com
+Olmo|https://www.olmoair.com
+ONICON|https://www.onicon.com
+Oxygen8|https://www.oxygen8.com
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com
+Patterson Pump Company|https://www.pattersonpump.com

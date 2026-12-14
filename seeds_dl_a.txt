@@ -1,0 +1,815 @@
+# Downloader A: literature pages (Manufacturer|page URL), cumulative
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sb-sb-pd/submittal-2/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sb-sb-pd/installation-instructions/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sb-sb-pd/specifications/
+Design Architectural Heating|https://designarchitecturalheating.com/hot-water-draft-barriers/model-wsbt-wsbf-wsbst/specifications/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-lb-lb-pd/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sbst-sbst-pd/submittal-2/st-1/
+Kinetics Noise Control|https://kineticsnoise.com/fds/free-standing-spring-isolator
+Kinetics Noise Control|https://kineticsnoise.com/fls/restrained-spring-isolator
+Kinetics Noise Control|https://kineticsnoise.com/rh/neoprene-isolation-hanger
+Kinetics Noise Control|https://kineticsnoise.com/srh/spring-rubber-isolation-hanger
+Kinetics Noise Control|https://kineticsnoise.com/essr/sound-and-vibration-curb
+Kinetics Noise Control|https://kineticsnoise.com/kscr/roof-curb-vibration-isolation-rail
+Kinetics Noise Control|https://kineticsnoise.com/ksr/vibration-isolation-rail
+Kinetics Noise Control|https://kineticsnoise.com/sm/housed-spring-isolator
+Kinetics Noise Control|https://kineticsnoise.com/fhs/seismic-control-spring-isolator
+S&P|https://www.solerpalau-usa.com/resources/literature.html
+S&P|https://mediacenter.solerpalau.com/
+Kees|https://kees.com/
+Panasonic|https://na.panasonic.com/us/hvac
+Trane Technologies|https://elibrary.tranetechnologies.com/public/search?page=158
+Trane Technologies|https://www.trane.com/commercial/north-america/us/en.html
+Johnson Controls (YORK)|https://york.com/commercial-equipment/professionals
+Johnson Controls (YORK)|https://www.york.com/
+Lennox International|https://www.lennox.com/commercial/resources/product-documentation
+Lennox International|https://www.lennoxcommercial.com/
+Madison Air Solutions|https://assets.reznorhvac.com/products/gas-unit-heaters
+Madison Air Solutions|https://www.nortekair.com/
+Greenheck Group|https://www.greenheck.com/resources/library
+Greenheck Group|https://www.greenheck.com/
+SPX Technologies (HVAC segment)|https://www.weil-mclain.com/architects-engineers
+SPX Technologies (HVAC segment)|https://spx.com/our-businesses/hvac/
+LG Electronics (HVAC)|https://lghvac.com/
+Price Industries|https://priceindustries.com/product-category/resources/
+Price Industries|https://www.priceindustries.com/
+A. O. Smith (Lochinvar)|https://www.lochinvar.com/en_US/find-documents-and-videos?prefn1=categories&prefv1=Boilers
+A. O. Smith (Lochinvar)|https://www.lochinvar.com/
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/
+Mestek|https://www.anemostat-hvac.com/Tech_Center/iom_manuals.asp
+Mestek|https://www.mestek.com/
+Baltimore Aircoil Company|https://baltimoreaircoil.com/knowledge-center/brochures
+Baltimore Aircoil Company|https://www.baltimoreaircoil.com/
+Taco Comfort Solutions|https://www.tacocomfort.com/knowledge-base/tech-support-documents/
+Taco Comfort Solutions|https://www.tacocomfort.com/
+NIBE (ClimateMaster, WaterFurnace)|https://www.waterfurnace.com/commercial/products/literature
+NIBE (ClimateMaster, WaterFurnace)|https://www.climatemaster.com/
+Loren Cook Company|https://lorencook.com/
+Midea Group|https://www.clivet.com/en/professionals/product-catalogs-brochure
+Midea Group|https://us.midea.com/
+Haier (GE Appliances)|https://www.geappliances.com/ge/zoneline/literature.htm
+Haier (GE Appliances)|https://www.geappliances.com/
+Panasonic (HVAC)|https://na.panasonic.com/us/hvac
+Honeywell Building Automation|https://buildings.honeywell.com/us/en/products
+Danfoss (Climate Solutions)|https://www.danfoss.com/en-us/
+Systemair (incl. Fantech)|https://www.fantech.net/
+Munters|https://www.munters.com/en-us/
+STULZ|https://www.stulz.com/en-us/documentation/
+STULZ|https://www.stulz-usa.com/
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=12&nm=8AA-Wall-Mount-Heat-Pumps
+Marvair|https://www.marvair.com/
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/resources/
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/
+Bradford White (Laars)|https://www.laars.com/document-library?cats=31
+Bradford White (Laars)|https://www.laars.com/
+Multistack|https://www.multistack.com/literature/product-catalogs/
+Multistack|https://www.multistack.com/
+Smardt Chiller Group|https://smardt.com/products/ad-series
+Smardt Chiller Group|https://www.smardt.com/
+Air Enterprises|https://www.airenterprises.com/
+Desert Aire|https://www.desert-aire.com/
+Seresco|https://serescodehumidifiers.com/products/ne-compact-series/
+Seresco|https://www.serescodehumidifiers.com/
+TROX|https://www.trox.de/en/ceiling-diffusers/rfd-dc72f8222b4fce4b
+TROX|https://www.troxusa.com/
+Acme Engineering & Manufacturing|https://amca.org/certified-listed/products.html?c=881
+Acme Engineering & Manufacturing|https://www.acmefan.com/
+Hartzell Air Movement|https://www.hartzellairmovement.com/resources/literature/
+Hartzell Air Movement|https://www.hartzellair.com/
+Ziehl-Abegg|https://www.ziehl-abegg.com/en-us/products/p-series
+Ziehl-Abegg|https://www.ziehl-abegg.com/us-en/
+Hart & Cooley|https://hartandcooley.com/resources/
+Hart & Cooley|https://www.hartandcooley.com/
+First Co.|https://www.firstco.com/products/multi-occupant/wall-mount-fan-coils/uc-series/
+First Co.|https://www.firstco.com/
+NuClimate Air Quality Systems|https://www.nuclimate.com/
+Addison HVAC|https://www.addison-hvac.com/document-library/
+Addison HVAC|https://www.addison-hvac.com/
+TPI Corporation|https://www.tpicorp.com/
+DriSteem|https://www.dristeem.com/support-and-literature/literature-product-resources/by-product/xt-series
+DriSteem|https://www.dristeem.com/
+AMTROL|https://www.amtrol.com/
+ABB (HVAC drives)|https://new.abb.com/drives/segments/hvac
+Camfil|https://www.camfil.com/en-us/products/general-ventilation-filters/compact-filters_header-frame/opakfil/durafil-es--_-68947
+Camfil|https://www.camfil.com/en-us
+Distech Controls|https://www.distech-controls.com/
+Delta Controls|https://www.deltacontrols.com/
+Schneider Electric (Buildings)|https://www.se.com/us/en/work/products/building-management-system/
+4Front Engineered Solutions|https://www.4frontes.com
+Aalberts Hydronic Flow Control|https://www.aalberts-hfc.com
+Abatement Technologies|https://abatement.com
+AbsolutAire|https://www.absolutaire.com
+ACP (Air Conditioning Products)|https://acpshutters.com
+ADEY (Adey Professional Heating Solutions)|https://www.adey.com
+Aermec|https://www.aermec.com
+Aero Tech Manufacturing|https://aerotechmfg.com/
+Aggreko|https://www.aggreko.com/en-us/products/hvac
+Air Monitor Corporation|https://www.airmonitor.com
+AirGradient|https://www.airgradient.com
+Airthings|https://www.airthings.com/business
+American Auto-Matrix|https://www.aamatrix.com
+American Standard Water Heaters (commercial)|https://www.americanstandardwaterheaters.com
+Antec Controls|https://michiganair.com/Manufacturers/anteccontrols
+Aranet|https://aranet.com
+Arzel Zoning Technology|https://www.arzelzoning.com
+Ashcroft|https://www.ashcroft.com
+Atco Rubber Products|https://www.atcoflex.com
+Automation Components Inc (ACI)|https://www.workaci.com
+Azbil Corporation|https://www.azbil.com
+Bacharach|https://www.mybacharach.com
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com
+Beckhoff Automation|https://www.beckhoff.com
+Blackmer|https://www.blackmer.com
+Blue Ridge Technologies|https://www.blueridgetechnologies.com
+BRD Noise & Vibration Control|https://www.brdnoise.com
+Bry-Air|https://www.bryair.com
+Caleffi|https://www.caleffi.com
+Cambridge Engineering|https://www.cambridge-eng.com
+Canarm|https://www.canarm.com
+Carel|https://www.carel.com
+Carlisle HVAC Brands|https://www.carlislehvac.com
+Cascade Pump Company|https://www.cascadepump.com
+Cemline Corporation|https://www.cemline.com
+Centrotherm Eco Systems|https://www.centrotherm.us.com
+Clean Air Products|https://www.cleanairproducts.com
+CO2Meter|https://www.co2meter.com
+Colmac Coil Manufacturing|https://colmaccoil.com
+Commercial Acoustics|https://www.metalform.com/commercial-acoustics
+Contemporary Controls|https://www.ccontrols.com
+Control Solutions Inc|https://www.controlsolutions.com
+Cooling Tower Systems, Inc.|https://coolingtowersystems.com
+Copeland (Vilter)|https://www.copeland.com
+Crane Pumps & Systems|https://www.cranepumps.com
+Dantherm Group|https://www.danthermgroup.com
+Data Aire|https://dataaire.com
+Dehumidifier Corporation of America|https://dehumidifiercorp.com
+Detroit Radiant Products|https://www.detroitradiant.com
+Discflo Pumps|https://www.discflo.com
+DiversiTech|https://diversitech.com
+Doucette Industries|https://www.doucetteindustries.com
+Dri-Eaz (Legend Brands)|https://www.dri-eaz.com
+DuctSox|https://ductsox.com
+DuraVent|https://duravent.com
+Duro Dyne|https://www.durodyne.com
+DwyerOmega|https://www.dwyeromega.com
+E+E Elektronik|https://www.epluse.com
+EasyIO|https://www.easyiocontrols.com
+Eaton|https://www.eaton.com
+EBAC Industrial Products|https://www.ebac.com
+Ebtron|https://ebtron.com
+Echelon|https://www.echelon.com
+Edpac International|https://www.edpac.com
+Elcoma|https://www.elcoma.com
+Electro Industries (Electro Boilers)|https://www.electromn.com
+Enertech Global|https://enertechusa.com
+EnOcean|https://www.enocean.com
+EvapTech|https://www.evaptech.com
+Extech Instruments (Teledyne FLIR)|https://www.extech.com
+Fellowes Brands (AeraMax Professional)|https://www.fellowes.com
+Fiorentini|https://www.fiorentini.com
+Flexmaster USA|https://flexmasterusa.com
+Flow Control Industries|https://www.flowcontrolindustries.com
+Flowserve|https://www.flowserve.com
+Fluid Line Products|https://www.fluidlineproducts.com
+Franklin Control Systems|https://www.franklincontrolsystems.com
+Freudenberg Filtration Technologies|https://www.freudenberg-filter.com/en-us/
+Galltec Mess- und Regeltechnik|https://www.galltec.de
+Gems Sensors & Controls|https://www.gemssensors.com
+Gorman-Rupp|https://www.grpumps.com
+Hamon (John Cockerill)|https://www.hamon.com
+Hayward Tyler|https://www.haywardtyler.com
+HeatLink Group|https://www.heatlink.com
+HTP (Heat Transfer Products)|https://www.htproducts.com
+Hubbell Building Automation|https://www.hubbell.com
+Hunter Industrial|https://industrialfans.hunterfan.com
+Hydro-Temp Corp|https://www.hydro-temp.com
+IAC Acoustics|https://iacacoustics.com
+Indelac Controls|https://www.indelac.com
+IQAir|https://www.iqair.com
+Iwaki America|https://www.iwakiam.com
+Johns Manville (air filtration media)|https://www.jm.com
+Kaiterra|https://kaiterra.com
+KE Fibertec|https://www.kefibertec.com
+Kelvion|https://www.kelvion.com
+Klimaire Products|https://www.klimaire.com
+KSB|https://www.ksb.com/en-us
+Linx Industries|https://www.linxindustries.com
+LTG Incorporated|https://www.ltg-ag.de
+Lux Products|https://www.luxproducts.com
+Lynxspring|https://www.lynxspring.com
+M.H. Rhodes / Cramer Company|https://www.mhcramer.com
+MacroAir Technologies|https://macroairfans.com
+Magic Pak|https://www.magicpak.com
+MAMAC Systems|https://www.mamacsys.com
+McGill AirFlow|https://www.mcgillairflow.com
+Medify Air|https://medifyair.com
+Metraflex Company|https://www.metraflex.com
+Metz Connect|https://www.metz-connect.com
+Miljoco|https://www.miljoco.com
+Miller-Picking Corporation|https://www.millerpicking.com
+MOKON|https://www.mokon.com
+MSA Safety|https://us.msasafety.com
+MUE (Heat Exchangers)|https://www.muel.com
+Nederman|https://www.nederman.com
+Neurologic Research|https://www.neurologic.com
+Nidec Motor Corporation|https://acim.nidec.com/motors/usmotors
+NTI (Northern Thermal Inc.)|https://www.ntiboilers.com
+NuAire|https://www.nuaire.com
+Olmo|https://www.olmoair.com
+ONICON|https://www.onicon.com
+Oxygen8|https://www.oxygen8.com
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com
+Patterson Pump Company|https://www.pattersonpump.com
+Pegasus Automation International|https://www.pegasusautomation.com
+Pentair (Aurora, Berkeley, Fairbanks Nijhuis, Myers)|https://www.pentair.com
+Perfect Aire|https://www.perfectaire.com
+Peterson Equipment Co.|https://www.petersonequipment.com
+Pioneer (Parker Davis HVAC Systems)|https://www.pioneerminisplit.com
+Plymovent|https://plymovent.com
+Portacool|https://www.portacool.com
+Powered Aire|https://www.achrnews.com/directories/2937-hvacr-directory/listing/10857-powered-aire-inc
+Process Sensing Technologies|https://www.processsensing.com
+Propak Systems|https://www.propaksystems.com
+Purafil|https://www.purafil.com
+Rectorseal (GRD)|https://rectorseal.com
+Regal Rexnord (motors)|https://motors.regalrexnord.com
+REHAU|https://www.rehau.com
+Resonix|https://www.csemag.com/products/resonix-rgd-series-refrigerant-leak-detection-sensor/
+RGF Environmental Group|https://rgf.com
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com
+RKI Instruments|https://www.rkiinstruments.com
+Roth North America|https://www.roth-usa.com
+Rotronic|https://www.rotronic.com
+S+S Regeltechnik|https://www.spluss.de
+Saia-Burgess Controls|https://www.saia-pcd.com
+Sanuvox Technologies|https://www.sanuvox.com
+Seasons 4|https://www.seasons4.com
+Seeley International|https://seeleyinternational.com
+Selkirk|https://www.selkirkcorp.com
+Sensata Technologies|https://sensata.com
+Sensocon|https://www.sensocon.com
+Senva|https://www.senvainc.com
+Setra Systems|https://www.setra.com
+Sheet Metal Connectors Inc|https://www.smconnectors.com
+Sierra Monitor (FieldServer)|https://www.fieldserver.com
+Smith & Loveless|https://www.smithandloveless.com
+Sontay|https://www.sontay.com
+Sound Seal|https://soundseal.com
+Spirax Sarco|https://www.spiraxsarco.com
+Strato Automation|https://www.stratoautomation.com
+Superior Boiler|https://www.superiorboiler.com
+Surna|https://www.surna.com
+Tasseron Sensors & Controls|https://www.tasseron.com
+Teikoku USA|https://www.teikokuusa.com
+Telaire (Amphenol Advanced Sensors)|https://www.amphenol-sensors.com
+Terra Universal|https://www.terrauniversal.com
+Therma-Stor|https://www.thermastor.com
+Thermax|https://www.thermaxglobal.com
+ThermoTek|https://thermotek.com
+Tjernlund Products|https://www.tjernlund.com
+Tower Tech|https://www.towertechinc.com
+Tranter|https://www.tranter.com
+Triangle Tube|https://www.triangletube.com
+Trion|https://www.trioniaq.com
+Tsurumi Pump|https://www.tsurumipump.com
+Tutco|https://www.tutco.com
+Ultravation|https://www.ultravation.com
+Unico|https://www.unicosystem.com
+United Electric Controls|https://www.ueonline.com
+UV Resources|https://www.uvresources.com
+Vaisala|https://www.vaisala.com
+VAWSystems|https://www.vawsystems.com
+Ventex|https://www.ventexinc.com/en
+Vertiflo Pump|https://www.vertiflo.com
+Victaulic|https://www.victaulic.com
+Viking Pump|https://www.vikingpump.com
+VTS|https://www.vtsgroup.com
+Weksler Instruments|https://www.weksler.com
+Westank|https://www.westank.com
+White-Rodgers (Emerson)|https://www.white-rodgers.com
+Williams Comfort Products|https://www.williamscomfortproducts.com
+Winsen|https://www.winsen-sensor.com
+Young Regulator|https://www.youngregulator.com
+Accutrol LLC|https://accutrolllc.com/
+Acoustiflo|https://www.acoustiflo.com/
+AIIR|https://aiirproducts.com/
+Aircuity|https://www.aircuity.com/
+Airex Filter Corporation|https://www.airexfilter.com/
+AirFixture|https://www.airfixture.com/
+Airflow Products|https://www.airflowproducts.com/
+Airocide Systems (Akida)|https://www.airocide.com/
+Airzone|https://www.airzonecontrol.com/
+Aldrich Boiler|https://www.aldrichco.com/
+Alton Mfg. Co.|https://www.altonmfg.com/
+Ambi-Rad|https://www.ambirad.co.uk/
+American Wheatley|https://www.american-wheatley.com/
+Anden|https://www.andenproducts.com/
+Applied Companies|https://www.appliedcompanies.com/
+Atlantic Air Products Mfg|https://www.atlanticairproducts.com/
+Babcock & Wilcox|https://www.babcock.com/
+Benjamin Heating Products|https://benjaminheating.com/
+Berg Chilling Systems Inc.|https://www.berg-group.com/
+Biasi|https://www.biasi.com/
+Blender Products|https://www.blenderproducts.com/
+Bromic Heating|https://www.bromicheating.com/
+Buffalo Air Handling|https://www.buffaloair.com/
+Canadian General Filters (CGF)|https://www.cgfilters.com/
+CCI Thermal Technologies|https://www.ccithermal.com/
+Champion Cooler|https://www.championcooler.com/
+Chronomite Laboratories|https://www.chronomite.com/
+ClimateWorx|https://www.climateworx.com/
+Combustion Research Corporation|https://www.combustionresearch.com/
+Compu-Aire|https://www.compu-aire.com/
+Critical Room Control (CRC)|https://www.criticalroomcontrol.com/
+DESA LLC|https://www.desatech.com/
+Direct Coil|https://www.directcoil.com/
+Dry Solutions|https://www.drysolutions.com/
+Dust Free|https://www.dustfree.com/
+Dynamic Air Quality Solutions|https://www.dynamicaqs.com/
+ECR Technologies|https://www.ecrtech.com/
+Elgen Manufacturing|https://www.elgenmfg.com/
+Embassy Industries|https://www.embassyind.com/
+Empire Comfort Systems|https://www.empirecomfort.com/
+Enerco Technical Products|https://www.enerco.com/
+Energy Labs|https://www.energylabs.com/
+Enervex|https://www.enervex.com/
+Envira-North Systems|https://www.envira-north.com/
+Exhausto|https://www.exhausto.com/
+Fabric Duct Systems|https://www.fabricductsystems.com/
+Fisair|https://www.fisair.com/
+FTF Chilled Beams|https://www.ftfgroup.com/
+Gaylord Industries|https://www.gaylordventilation.com/
+Glasco UV|https://www.glascouv.com/
+Glen Dimplex Americas|https://www.dimplex.com/
+Gustafson|https://www.gustafsonfab.com/
+Heat Pipe Technology|https://www.heatpipe.com/
+Hercules Industries|https://www.herculesindustries.com/
+Hoffman Specialty|https://www.hoffmanspecialty.com/
+ICM Inc.|https://www.icmcontrols.com/
+Industrial Louvers Inc|https://www.industriallouvers.com/
+Infrared Dynamics|https://www.infrareddynamics.com/
+Intellihot|https://www.intellihot.com/
+J.P. Lamborn|https://www.jplamborn.com/
+Johnson Thermal Systems|https://www.johnsonthermal.com/
+Kathabar Dehumidification Systems|https://www.kathabar.com/
+King Electric|https://www.king-electric.com/
+Klimor|https://www.klimor.com/
+KwiKool Portable Cooling Systems|https://www.kwikool.com/
+Leading Edge Ventilation Products|https://www.leadingedgefans.com/
+Maritime Geothermal|https://www.nordicghp.com/
+MeeFog|https://www.meefog.com/
+MicroMetl|https://www.micrometl.com/
+Monoxivent|https://www.monoxivent.com/
+Motivair|https://www.motivaircorp.com/
+MovinCool|https://www.movincool.com/
+Multitherm LLC|https://www.multitherm.com/
+NanoSox|https://www.nanosox.com/
+Nordfab Ducting|https://www.nordfab.com/
+Nyle Systems|https://www.nyle.com/
+Oceanaire|https://www.oceanaireinc.com/
+Oilon|https://www.oilon.com/
+Parameter Generation & Control|https://www.humiditycontrol.com/
+Peerless Boilers|https://www.peerlessboilers.com/
+Pfannenberg|https://www.pfannenbergusa.com/
+Phoenix Controls|https://www.phoenixcontrols.com/
+Power Flame Incorporated|https://www.powerflame.com/
+Precision Coils|https://www.precisioncoils.com/
+Preferred Utilities Manufacturing|https://www.preferred-mfg.com/
+Prihoda Fabric Duct|https://www.prihoda.com/
+Puroflux|https://www.puroflux.com/
+Quantech|https://www.quantech-hvac.com/
+Quiet Flex|https://www.quietflex.com/
+Ralston Metal Products|https://www.ralstonmetal.com/
+RBI Water Heaters|https://www.rbiwaterheaters.com/
+Rosenberg|https://www.rosenbergusa.com/
+Roy Manufacturing|https://www.roymfg.com/
+RuppAir|https://www.ruppair.com/
+Schebler|https://www.schebler.com/
+Solaronics|https://www.solaronicsusa.com/
+Spiral-Helix|https://www.spiral-helix.com/
+Steril-Aire|https://www.steril-aire.com/
+Sunamp|https://sunamp.com/
+SWEP|https://www.swep.net/
+Syncroflo|https://www.syncroflo.com/
+Systecon|https://www.systecon.com/
+TECA (ThermoElectric Cooling America)|https://www.thermoelectric.com/
+Thermaflex|https://www.thermaflex.net/
+Thermogenics|https://www.thermogenics.com/
+TMI Climate Solutions|https://www.tmiclimatesolutions.com/
+Tricon Piping Systems|https://www.triconpiping.com/
+Twin City Hose|https://www.twincityhose.com/
+United Metal Products|https://www.unitedmetal.com/
+Vanaire|https://www.vanaire.com/
+Wakefield Acoustics|https://www.wakefieldacoustics.com/
+Warren Technology|https://www.warrentech.com/
+Wayne Combustion Systems|https://www.waynecombustion.com/
+Webstone|https://www.webstonevalves.com/
+Woods Fans|https://www.woodsfans.com/
+Xnrgy Climate Systems|https://www.xnrgy.com/
+Zephyr Fans|https://www.zephyrfans.com/
+ZONEFIRST|https://www.zonefirst.com/
+Chelsea Fan|https://www.chelseafan.com/
+Delta Electronics Ventilation|https://www.deltabreez.com/
+EIC Solutions|https://www.eicsolutions.com/
+Iceotope Technologies|https://www.iceotope.com/
+Green Revolution Cooling (GRC)|https://www.grcooling.com/
+Submer|https://submer.com/
+Laminar Flow Inc.|https://www.laminarflowinc.com/
+Linea ModWerks|https://www.lineamodwerks.com/
+Nimbus Adiabatic Cooling|https://www.nimbusadiabatic.com/
+Thermal Edge|https://www.thermal-edge.com/
+Isolate, Inc.|https://www.isolateinc.com/
+Air Innovations|https://www.airinnovations.com/
+Air Energy Systems|https://www.airenergysystems.com/
+Air2O|https://www.air2o.com/
+Airtechni|https://www.airtechni.com/
+Alliance Air Products|https://www.allianceairproducts.com/
+AspenAir|https://www.aspenaircorp.com/
+Arctic Heat Pumps|https://www.arcticheatpumps.com/
+Barker Metalcraft|https://www.barkermetalcraft.com/
+Bulldog Heat Pumps|https://www.bulldogheatpumps.com/
+Branch Environmental Solutions|https://www.branchenviro.com/
+Systemair (incl. Fantech)|https://www.fantech.net/support/downloads/
+Johnson Controls (YORK)|https://www.york.com/commercial-equipment/packaged-split-dx/packaged-rooftop-units/27550tselectac_ds/york-sun-select-rooftop-units
+Johnson Controls (YORK)|https://york.com/commercial-equipment/packaged-split-dx/packaged-rooftop-units/3125tcoreachp_ds/york-sun-core-packaged-rooftop-units
+Johnson Controls (YORK)|https://www.york.com/for-your-workplace/packaged-and-split-dx-systems/packaged-rooftop-units/sun-pro-series
+Baltimore Aircoil Company|https://baltimoreaircoil.com/products?page=1
+STULZ|https://www.stulz.com/en-us/products/detail/cyberaircwanddx
+Bradford White (Laars)|https://www.laars.com/document-library
+Bradford White (Laars)|https://www.laars.com/document-library?cats=37
+Bradford White (Laars)|https://www.laars.com/document-library?cats=84
+Multistack|https://www.multistack.com/literature/product-catalogs/
+Honeywell Building Automation|https://buildings.honeywell.com/content/hbtbt/us/en/products/by-category/building-management/controllers/temperature-controllers.html
+Danfoss (Climate Solutions)|https://www.danfoss.com/en-gb/products/dds/low-voltage-drives/vlt-drives/vlt-hvac-drive-fc-102/
+Burnham Holdings (Commercial)|https://burnhamcommercial.com/product/c-series-firetube
+Kees|https://www.keesinc.com/
+Accord Ventilation Products|https://www.accordventilation.com/
+Air Distribution Concepts|https://www.adcair.com/
+Air Quality Engineering|https://www.air-quality-eng.com/
+AMP Promatic|https://www.amppromatic.com/
+Atmos-Tech Industries|https://www.atmos-tech.com/
+Bitzer Canada|https://www.bitzer.ca/
+Breidert Air Products|https://www.breidert.com/
+Broad USA / Broad Group|https://www.broad-usa.com/
+Cannatrol|https://www.cannatrol.com/
+Coen Burners Canada|https://www.coen.com/
+Compax Chiller|https://www.compaxchiller.com/
+Cooney Technologies|https://www.cooneytech.com/
+DDR Americas (De Dietrich boilers)|https://www.ddrboilers.com/
+Della|https://www.dellausa.com/
+DeltaP Valves|https://www.deltapvalves.com/
+DN Tanks|https://www.dntanks.com/
+Draabe|https://www.draabe.com/
+DST America|https://www.dst-sg.com/
+Ducon Environmental Systems|https://www.ducon.com/
+DuraFin Tube|https://www.durafintube.com/
+ENEXIO|https://www.enexio.com/
+Engineered Fluids|https://www.engineeredfluids.com/
+Etter Engineering|https://www.etterengineering.com/
+Fabtek Aero|https://www.fabtekaero.com/
+Fraser-Johnston|https://www.fraser-johnston.com/
+Frore Systems|https://www.froresystems.com/
+G&D Chillers|https://www.gdchillers.com/
+Geoflex Systems|https://www.geoflexsystems.com/
+Gradian Thermal Solutions|https://www.gradianthermal.com/
+Groupe ACD / Ouellet|https://www.ouellet.com/
+HaVACo Technologies|https://www.havaco.com/
+HDT Global|https://www.hdtglobal.com/
+Hecoclima|https://www.hecoclima.com/
+Hero Fabric Duct|https://www.herofabricduct.com/
+Hydronic Specialties|https://www.hydronicspecialties.com/
+IMI Flow Design|https://www.flowdesign.com/
+Imperial Manufacturing Group|https://www.imperialgroup.ca/
+Innovair Solutions|https://www.innovairsolutions.com/
+Intec Controls|https://www.inteccontrols.com/
+Jetson|https://www.jetsonhome.com/
+Jordan Valve|https://www.jordanvalve.com/
+Koch Air|https://www.kochair.com/
+Konvekta|https://www.konvekta.com/
+Krack|https://www.krack.com/
+Lairthermal|https://www.lairthermal.com/
+LES Boilers|https://www.lesboilers.com/
+Louvers & Dampers Inc|https://www.louvers-dampers.com/
+Mojave Air Products|https://www.mojaveair.com/
+Nationwide Coils|https://www.nationwidecoils.com/
+Nex Flow Air Products|https://www.nexflow.com/
+North American Kitchen Solutions (NAKS)|https://www.naks.com/
+Novair Heat Pumps|https://www.novairheatpumps.com/
+Panelbloc|https://www.panelbloc.com/
+Plasticade / American Louver|https://www.americanlouver.com/
+Pro Hydronic Specialties|https://www.prohydronicspecialties.com/
+R&J Manufacturing (Air Trac)|https://www.airtrac.com/
+Radiant Hydronics (Thermal Hydronics)|https://www.thermalhydronics.com/
+ReviveAire|https://www.reviveaire.com/
+Robert Soper Limited|https://www.robertsoper.com/
+SecureAire|https://www.secureaire.com/
+Siebring Mfg|https://www.siebring.com/
+Skidmore Pump|https://www.skidmorepump.com/
+Spring Air Systems|https://www.springairsystems.com/
+Sunpentown (SPT Appliance)|https://www.sunpentown.com/
+Tempmaster|https://www.tempmaster.com/
+Thermoplus Air|https://www.thermoplusair.com/
+Turner EnviroLogic|https://www.turnerenvirologic.com/
+Unison Comfort Technologies|https://www.unisoncomfort.com/
+USA Coil & Air|https://www.usacoil.com/
+Ventrol Air Handling Systems|https://www.ventrol.com/
+VMC Group|https://www.vmc-group.com/
+WellStat|https://www.wellstat.com/
+Xenon Corporation|https://www.xenoncorp.com/
+Zoo Fans|https://www.zoofans.com/
+Engineered Air|https://engineeredair.com/index.php/our_products
+Engineered Air|https://engineeredair.com/index.php/our_products/category/heat-transfer
+Engineered Air|https://www.engineeredair.com/index.php/our_products/category/direct-gas
+Engineered Air|https://engineeredair.com/index.php/our_products/category/air-handling-and-construction
+Engineered Air|https://www.engineeredair.com/airtex-radiant-ceiling-systems/
+Engineered Air|https://www.engineeredair.com/engflo-series/
+Airius|https://airiusfans.com/designer-series-2/
+Airius|https://airiusfans.com/air-pear/
+Airius|https://airiusfans.com/catalog/Q
+Airius|https://airiusfans.com/catalog/D/
+First Co.|https://firstco.com/product-motor/ecm/
+Hart & Cooley|https://hartandcooley.com/grilles-registers-and-diffusers-grd/commercial-grds
+TROX|https://www.trox.de/products/air-diffusers-bae165d6816ec372
+Engineered Air|https://engineeredair.com/index.php/our_products
+Engineered Air|https://www.engineeredair.com/index.php/our_products/category/direct-gas
+Engineered Air|https://engineeredair.com/index.php/our_products/category/heat-transfer
+Modine|https://www.modinehvac.com/resources/product-literature/
+Modine|https://www.modinehvac.com/resources/product-literature/page/2/
+Modine|https://www.modinehvac.com/resources/product-literature/page/3/
+Modine|https://www.modinehvac.com/resources/product-literature/page/4/
+Modine|https://www.modinehvac.com/resources/product-literature/page/5/
+Modine|https://www.modinehvac.com/resources/product-literature/page/6/
+Modine|https://www.modinehvac.com/resources/product-literature/page/7/
+Modine|https://www.modinehvac.com/resources/product-literature/page/8/
+Modine|https://www.modinehvac.com/resources/product-literature/page/9/
+Modine|https://www.modinehvac.com/resources/product-literature/page/10/
+Modine|https://www.modinehvac.com/resources/product-literature/page/11/
+Modine|https://www.modinehvac.com/resources/product-literature/page/12/
+Modine|https://www.modinehvac.com/resources/product-literature/page/13/
+Modine|https://www.modinehvac.com/resources/product-literature/page/14/
+Modine|https://www.modinehvac.com/resources/product-literature/page/15/
+Modine|https://www.modinehvac.com/resources/product-literature/page/16/
+Modine|https://www.modinehvac.com/resources/product-literature/page/17/
+Modine|https://www.modinehvac.com/resources/product-literature/page/18/
+RAE Coils|https://northstock.com/rae-coils
+Multiaqua|https://northstock.com/multiaqua
+PolyBloc|https://polybloc.odoo.com/downloads
+Phase Change Solutions|https://phasechange.com/technical-papers/
+Shorefit HVAC|https://www.havtech.com/?p=12775
+APV (plate heat exchangers)|https://www.spxflow.com/apv/products/industrial-plate-heat-exchangers/
+ChillMaster|https://www.svl.com/manufacturer/chillmaster/chillmaster-chillers/
+Climate by Design International|https://www.hts.com/?p=26874
+Climate by Design International|https://www.svl.com/?p=2034
+Climate by Design International|https://www.svl.com/?p=2052
+Fab-Tex Filtration|https://www.thomasnet.com/company/fab-tex-filtration-30215593/catalog
+Woods Fans|https://www.woodsairmovement.com/en-us/products/product-overview/axial-fans
+Wakefield Acoustics|https://cecoenviro.com/resources/wakefield-attenuator-flyer-2024
+Alliance Air Products|https://www.havtech.com/manufacturer/alliance-air-products/
+Pate Company|http://www.patecurbs.com/catalog/index.htm
+Pate Company|http://www.patecurbs.com/
+Raymon|http://www.raymon-hvac.com/default.aspx
+Air Distribution Technologies (ADT)|https://www.titus-hvac.com/main/Literature/Catalogs
+Air Distribution Technologies (ADT)|https://www.titus-hvac.com/
+Eliwell|https://www.eliwell.com
+EMI Retroaire|https://www.retroaire.com
+FabricAir|https://www.fabricair.com
+Filtration Group (HVAC Filtration)|https://www.filtrationgroup.com
+Fireye|https://www.fireye.com
+Functional Devices|https://www.functionaldevices.com
+GEA North America|https://www.gea.com
+Glasfloss Industries|https://www.glasfloss.com
+GPS Air|https://www.gpsair.com
+Greystone Energy Systems|https://www.greystoneenergy.com
+Hager Group|https://www.hager.com
+Halton|https://www.halton.com/downloads/page/5
+Halton|https://www.halton.com/
+Haskris|https://www.haskris.com
+HeatFab|https://heatfab.com
+Herborner Pumps|https://www.herborner.com
+Hermetic-Pumps|https://www.hermetic-pumps.com
+Hidrostal North America|https://www.hidrostal.com
+Hranec Corporation|https://hranec.com
+Hurst Boiler & Welding|https://www.hurstboiler.com
+Indeck Power Equipment|https://www.indeck.com
+Intesis (HMS Networks)|https://www.intesis.com
+Kadant Johnson|https://www.kadant.com
+Kees Inc.|https://kees.com
+Kieback&Peter|https://www.kieback-peter.com
+Loytec|https://www.loytec.com
+Lumalier|https://www.lumalier.com
+Lydall Filtration|https://www.lydall.com
+Macurco (Aerionic)|https://www.macurco.com
+MANN+Hummel|https://airfiltration.mann-hummel.com/us-en/insights/downloads.html
+MANN+Hummel|https://airfiltration.mann-hummel.com/us-en
+Maxitrol|https://www.maxitrol.com
+Mee Industries|https://www.meefog.com
+Mojave HVAC|https://mojaveenergysystems.com
+MRCOOL|https://mrcool.com
+OEMCtrl|https://www.oemctrl.com
+OJ Electronics|https://www.ojelectronics.com
+Optergy|https://www.optergy.com
+Petra Engineering Industries|https://www.petraair.com
+Phoenix Mfg|https://www.phoenixmfg.com
+Plasma Air International|https://plasma-air.com
+Poolpak|https://www.poolpak.com
+Price Pump Company|https://www.pricepump.com
+Proco Products|https://www.procoproducts.com
+Prolon Controls|https://www.prolon.net
+PumpWorks|https://www.pumpworks.com
+Purmo (Purmo USA / QHT)|https://www.purmo.com
+Quilt|https://www.quilt.com
+R.W. Beckett Corporation|https://www.beckettcorp.com
+RAE Corporation|https://www.raecoils.com
+Redd-i|https://www.havtech.com/manufacturer/redd-i/
+Rensa Filtration|https://www.rensafiltration.com
+Resideo|https://www.resideo.com
+Rittal|https://www.rittal.com
+RLE Technologies|https://www.rletech.com
+Robur|https://www.robur.com
+Rotork|https://www.rotork.com
+Rovanco Piping Systems|https://www.rovanco.com
+SE-Elektronic|https://www.se-elektronic.de
+Security Chimneys|https://securitychimneys.com
+Sensidyne|https://www.sensidyne.com
+Senville|https://www.senville.com
+Sierra Fresh Air Systems|https://www.sierrafreshair.com
+Sisco Manufacturing|https://www.siscomfg.com
+SJE Inc.|https://www.sjerhombus.com
+SPP Pumps|https://www.spppumps.com
+Sulzer|https://www.sulzer.com
+Tecogen|https://www.tecogen.com
+Temspec|https://www.temspec.com
+Tex-Air Filters|https://www.texairfilters.com
+Thermaduct|https://thermaduct.com
+Thermal Care, Inc.|https://www.thermalcare.com
+Thermokon Sensortechnik|https://www.thermokon.com
+Trerice|https://www.trerice.com
+Ultraviolet Devices Inc (UVDI)|https://www.uvdi.com
+United CoolAir (UCA)|https://www.unitedcoolair.com
+United Enertech|https://unitedenertech.com
+Vibration Eliminator Co.|https://www.vibrationeliminator.com
+WAGO|https://www.wago.com
+Wanner Engineering (Hydra-Cell)|https://www.wannereng.com
+WIKA|https://www.wika.com
+Van-Packer|http://vpstack.com/
+Rinnai America|https://www.rinnai.us/commercial/technical-documents
+Viega|https://www.viega.us/en/products/ProPress/Downloads.html
+Viega|https://www.viega.us/en/products/MegaPress/Downloads.html
+Viega|https://www.viega.us/en/products/Valves/Downloads.html
+Viega|https://www.viega.us/en/products/PureFlow-Press/Downloads.html
+Tekmar Controls|https://www.watts.com/our-story/brands/tekmar/resources
+Space-Ray|https://www.spaceray.com/
+Gas Fired Products|https://www.spaceray.com/
+Energy Kinetics|https://energykinetics.com/?p=65
+Energy Kinetics|https://energykinetics.com/?p=64
+Energy Kinetics|https://energykinetics.com/?p=6572
+TLV|https://www.tlv.com/en-us/download/technical-documents
+Tempeff North America|https://tempeff.com/dcp
+Plasticair|https://www.plasticair.com/
+Permatron|https://www.permatron.com/
+Pure Humidifier|https://www.arcat.com/company/pure-humidifier-co-47639
+Hotpoint (PTAC brand)|https://products.geappliances.com/appliance/hotpoint-specs/AH12H12D5B
+Hotpoint (PTAC brand)|https://products.geappliances.com/appliance/hotpoint-specs/AH11E15D5B
+Tolihan Corp.|https://datasheets.globalspec.com/ds/3806/Tolihan
+Thermotech (Thermowheel)|https://www.svl.com/?p=19269
+Polaris Heat Exchangers|https://www.svl.com/?p=3402
+Thermo Dynamics|https://www.energy-xprt.com/downloads/model-g-series-solar-collectors-system-brochure-337799
+Sage Metering|https://sagemetering.com/product-literature-downloads/
+Tecogen|https://www.tecogen.com/chillers
+Tecogen|https://www.tecogen.com/chillers/tecochill-air-cooled-chillers
+Tandem Chillers|https://www.arcat.com/company/tandem-chillers-43063
+Reymsa Cooling Towers|https://www.arcat.com/company/reymsa-cooling-towers-inc-47654
+Mikros Technologies|https://www.jabil.com/industries/cloud-data-centers/mikros-factsheets.html
+Industrial Heat Transfer|https://www.arcat.com/company/industrial-heat-transfer-inc-47513
+Infinitum Electric|https://goinfinitum.com/document-library-2/
+Kalamazoo Industries|https://kalamazooind.com/?p=185
+Hammond Manufacturing|https://www.hammfg.com/EE_AIR.htm
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/en/data-center-facility/netcol8000a.html
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/en/data-center-facility/tmu-brochure
+NAD Klima|https://www.arcat.com/company/nad-klima-47579
+Seiho International|https://www.arcat.com/company/seiho-international-inc-35426
+Atomizing Systems Inc.|https://www.environmental-expert.com/companies/atomizing-systems-inc-65708/products
+DCX Liquid Cooling Systems|https://www.directindustry.com/prod/dcx/product-212469-2636609.html
+M&M Carnot|https://www.environmental-expert.com/companies/m-m-carnot-159927/products/family-packaged-systems-1167887
+Kaori Thermal Technology|https://www.energy-xprt.com/companies/kaori-heat-treatment-co-ltd-78173/products
+Industrial Accessories Company (IAC)|https://www.environmental-expert.com/companies/iac-980/products
+Gofog|https://www.environmental-expert.com/downloads/gofog-humidification-and-evaporative-cooling-brochure-844175
+PhaseStor|https://www.hts.com/product/phasestor/
+Envirosep|https://www.environmental-expert.com/companies/envirosep-inc-32594/products
+Composite Cooling Solutions|https://www.arcat.com/company/composite-cooling-solutions-l-p-47397
+Composite Cooling Solutions|https://www.environmental-expert.com/companies/composite-cooling-solutions-ccs-57283/products
+P. Lemmens Company|https://www.archiexpo.com/prod/p-lemmens-company/product-102078-2322245.html
+P. Lemmens Company|https://www.archiexpo.com/prod/p-lemmens-company/product-102078-2322244.html
+Roof Products and Systems|https://sweets.construction.com/swts_content_files/1331/P86950.htm
+Roof Products and Systems|https://sweets.construction.com/swts_content_files/1331/P86971.htm
+Mainstream Engineering / Mainstream fan arrays|https://www.mmsus.com/manufacturers-mms/mainstream
+Russells Technical Products|https://www.environmental-expert.com/companies/russells-technical-products-120715/products
+Russells Technical Products|https://www.environmental-expert.com/downloads/russells-model-rh-series-altitude-chamber-brochure-1047941
+Stamped Fittings LLC|https://www.arcat.com/arcatcos/cos50/arc50119.html
+Thermal Edge|https://datasheets.globalspec.com/ds/3401/ThermalEdge
+Systemair (incl. Fantech)|https://www.systemair.com/en-us/products
+TS Airtech Co., Ltd|https://www.amca.org/certified-listed/products.html?c=2850
+Zhejiang Jindun Fans Holding Co Ltd.|https://amca.org/certified-listed/products.html?c=2729
+Imperial Air Technologies|https://www.arcat.com/company/imperial-air-technologies-inc-47511
+Spinnaker Industries|https://spinnakerindustries.com/portfolio-items/combination-supplyreturn-diffusers
+Spinnaker Industries|https://spinnakerindustries.com/?p=11937
+All American Wood Registers|https://www.arcat.com/company/all-american-wood-registers-50045
+STULZ|https://www.stulz.com/products/detail/cyberair-3pro-dx/
+STULZ|https://www.stulz.com/products/detail/cyberair-3pro-cw/
+Delta Controls|https://deltacontrols.com/?p=23467
+MAFNA Air Technologies|https://www.arcat.com/company/mafna-air-technologies-inc-47555
+Smart Fog|https://www.arcat.com/company/smart-fog-inc-54165
+Smart Fog|https://www.environmental-expert.com/companies/smart-fog-133364/products
+GeoComfort|https://www.arcat.com/company/geocomfort-geothermal-systems-51783
+Enertech Global|https://enertechusa.com/geothermal-product-catalog
+Enertech Global|https://enertechusa.com/legacy-products
+Ebtron|https://ebtron.com/docs/documentation-for-gtx116e-p/
+Caleffi|https://www.caleffi.com/usa/en-us
+Aermec|https://global.aermec.com/en/download/
+Tranter|https://www.tranter.com/literature/heat-exchanger-products
+Tutco|https://tutco.com/category/duct
+Plymovent|https://shop.plymovent.com/en-us/collections/welding-fume-extraction
+Weksler Instruments|https://www.mmcontrol.com/weksler/thermometers.php
+Weksler Instruments|https://mmcontrol.com/weksler/accessories.php
+Enertech Global|https://enertechusa.com/technical-documents
+Air Enterprises|https://monman.com/air-enterprises-custom-air-handlers
+Aircuity|https://www.thrivebuildings.com/aircuity/brochures/
+Airzone|https://support.airzonecontrol.com/na/en/technical-documentation/
+Ambi-Rad|https://www.reznor.co.uk/literature/ambirad-vt-installation-manual-en-2016-10/
+Babcock & Wilcox|https://www.babcock.com/en/products/package-boilers
+Bitzer Canada|https://bitzer.de/mv/en/condensing-units
+Buffalo Air Handling|https://buffaloair.com/resource-library
+Dust Free|https://dustfree.com/resources/document-library/
+Enervex|https://enervex.com/library/brochures-catalogs
+Exhausto|https://www.manualslib.com/brand/exhausto/fan.html
+Fisair|https://fisair.com/
+Gaylord Industries|https://www.gaylordventilation.com/resource-center
+Glen Dimplex Americas|https://www.dimplexthermal.com/en-us/resources
+Glen Dimplex Americas|https://www.dimplex.com/en-us/heat/technical-documents
+Heat Pipe Technology|https://www.heatpipe.com/
+Hoffman Specialty|https://www.xylem.com/en-us/brands/bell-gossett/bg-steam-team-home/
+Intellihot|https://intellihot.com/resources/downloads/gen-ii/profile/the-b-neuron-b-series
+Jordan Valve|https://www.jordanvalve.com/
+Kathabar Dehumidification Systems|https://www.alfalaval.us/kathabar
+King Electric|https://king-electric.com/
+LES Boilers|https://www.lesboilers.com
+Metraflex Company|https://metraflex.navigator.traceparts.com/printitem/strainers/125-flanged-basket-strainers-model-b-1-t-1/b1t0250
+MicroMetl|https://www.micrometl.com/
+Multitherm LLC|https://www.multitherm.com/media.html
+Nordfab Ducting|https://www.arcat.com/company/nordfab-ducting-40768/catalog
+Nyle Systems|https://www.bimobject.com/en/nyle-water-heating-systems
+Peerless Boilers|https://www.peerlessboilers.com/
+Pfannenberg|https://products.pfannenberg.com/PC-2500-230V-Air-Cooled-Active-Liquid-Cooler/42160253003
+Phoenix Controls|https://buildings.honeywell.com/us/en/brands/our-brands/phoenix-controls/resources/bim-revit-drawings
+Preferred Utilities Manufacturing|https://www.preferred-mfg.com/
+Quantech|https://docs.johnsoncontrols.com/chillers/v/u/Quantech/en-US/QRC3-Style-A-QRC3055R-QRC3060R-QRC3070R-QRC3080R-QRC3100R-QRC3105R-QRC3125R-QRC3140R-QRC3170R-Remote-Condenser-Scroll-Water-Cooled-Chiller/617
+Quiet Flex|https://www.quietflex.com/resources
+RBI Water Heaters|https://www.literature.mestek.com/dms/RBI%20Water%20Heaters/
+Rosenberg|https://rosenbergusa.com/downloads/
+Rosenberg|https://www.rosenberg-gmbh.com/en/infocenter/downloads/catalogues
+Solaronics|https://solaronicsusa.com/product-manuals/
+Sontay|https://www.sontay.com/en-gb/applications/application-leaflets-download/?edit_off=true
+SWEP|https://www.swep.net/support/downloads-certificates/
+Syncroflo|https://www.syncroflo.com/
+Systecon|https://www.systecon.com/
+Tempmaster|https://docs.johnsoncontrols.com/ductedsystems/v/u/TempMaster/en-US/Installation-Manual-TempMaster-OmniTM-Select-TV28-to-TV50-R-410A-Single-Package-Air-Conditioner/B
+Thermaflex|https://www.thermaflex.net/
+Thermogenics|https://thermogenicsboilers.com/boiler-products/products-steam-boilers/
+Webstone|http://www.webstonevalves.com/customer/wecoin/PDF/Catalogue-0217-web.pdf
+Woods Fans|https://www.woodsairmovement.com/en-us/downloads/
+Zephyr Fans|https://www.brooklynfan.com/?p=334
+Aldrich Boiler|http://www.aldrichco.com/
+Alliance Air Products|https://www.havtech.com/manufacturer/alliance-air-products/
+Alliance Air Products|https://www.long.com/resources/alliance-crac-units-brochure/
+Cooney Technologies|https://cooneyengineeredsolutions.com/
+IMI Flow Design|https://climatecontrol.imiplc.com/en-us/product-finder?filter_by_brand=IMI%20FLOW%20DESIGN
+IMI Flow Design|https://climatecontrol.imiplc.com/imi-flow-design
+Industrial Louvers Inc|http://www.industriallouvers.com/
+Industrial Louvers Inc|https://www.arcat.com/company/industrial-louvers-33253
+Monoxivent|https://www.environmental-expert.com/downloads/monoxivent-portable-eliminator-with-fan-hose-reel-brochure-1167303
+Nex Flow Air Products|https://pdf.directindustry.com/pdf/nex-flow-air-products-corp-54188.html
+Nimbus Adiabatic Cooling|https://www.nimbus.cool/
+Parameter Generation & Control|https://datasheets.globalspec.com/ds/2116/ParameterGenerationandControl
+NIBE (ClimateMaster, WaterFurnace)|https://www.waterfurnace.com/commercial/products/literature
+NIBE (ClimateMaster, WaterFurnace)|https://www.waterfurnace.com/commercial/products/controls/direct-digital-controls-ddc-literature
+Bradford White (Laars)|https://www.laars.com/document-library
+Madison Air Solutions|https://www.nortekair.com/resources/page/7
+Madison Air Solutions|https://www.nortekair.com/resources/page/8
+Madison Air Solutions|https://nortekair.com/resources/page/9
+Madison Air Solutions|https://nortekair.com/category/product-literature/page/3
+Madison Air Solutions|https://nortekair.com/category/product-literature/page/4
+Loren Cook Company|https://lorencook.com/product/ace/
+Broad USA / Broad Group|https://broadusa.com/broad/?p=1335
+Cannatrol|https://www.cannatrols.com/faqs
+Energy Labs|https://energylabs.vertiv.com/en-us/engineering--design/
+Galltec Mess- und Regeltechnik|https://galltec-mela.de/en/products/
+Green Revolution Cooling (GRC)|https://www.grcooling.com/asset-document-type/data-sheets/
+Intellihot|https://intellihot.com/engineers-portal/
+Leading Edge Ventilation Products|https://marleymep.com/leading-edge
+Linx Industries|https://li-hvac.com/products
+MeeFog|https://meefog.com/downloads
+Oilon|https://oilon.com/en-gb/products-gb/industrial-heat-pumps
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/us/en/divisions/industrial-gas-filtration-and-generation-division/solutions/smoghog-dusthog/products/psg-mist-collector.html
+Sheet Metal Connectors Inc|https://www.smconnectors.com
+GeoComfort|https://enertechusa.com/legacy-products
+Kinetics Noise Control|https://www.kineticsnoise.com/hvac/fds.html

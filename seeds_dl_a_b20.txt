@@ -1,0 +1,25 @@
+# Downloader A batch 20: TROX, Camfil, Distech, Delta Controls, Ziehl-Abegg
+TROX|https://cdn.trox.de/3d599bf0d121fee4/1ff28a12d912/L04119e.pdf|TROX document L04119e
+TROX|https://www.trox.de/en/ceiling-diffusers/rfd-v-f0f2bad702a39e7b.pdf|RFD-V ceiling diffuser
+TROX|https://www.trox.de/products/air-diffusers-bae165d6816ec372
+Camfil|https://camfil.com/damdocuments/38725/91088/camfil-usa-product-catalog.pdf|Camfil USA product catalog
+Camfil|https://www.camfil.com/damdocuments/29582/29415/brochure-general-products.pdf|General products brochure
+Camfil|https://www.camfil.com/dam/files/214856/1672861/Data-Sheet---International--en----Hi-Flo.pdf|Hi-Flo data sheet
+Camfil|https://www.camfil.com/dam/files/14623/1652626/Data-Sheet---International--en----Hi-Flo-M-P-TM.pdf|Hi-Flo M P TM data sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-TU_IG/raw/resource/enus/ECY-TU_IG.pdf|ECY-TU install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-STAT_SP/raw/resource/enus/ECY-STAT_SP.pdf|ECY-STAT spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-Equipment-Series_SS/raw/resource/enus/ECY-Equipment-Series_SS.pdf|ECY equipment series spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-CSC_IG/raw/resource/enus/ECY-CSC_IG.pdf|ECY-CSC install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-S1000_SP/raw/resource/enus/ECY-S1000_SP.pdf|ECY-S1000 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-400-Series_IG/raw/resource/enus/ECY-400-Series_IG.pdf|ECY-400 install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-IO-Modules_SP/raw/resource/enus/ECY%20IO%20Modules_SP.pdf|ECY IO modules spec sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3_Sensor_Hub_2.0_Catalog_Sheet.pdf|O3 Sensor Hub 2.0 catalog sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3-HUB-EnXXX_Catalog_Sheet-1.pdf|O3 HUB EnOcean catalog sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3-Sensor-Hub-2-Rev4.pdf|O3 Sensor Hub 2
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3-HUB-Application-Guide.pdf|O3 HUB application guide
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_O3-Hub.pdf|Product catalog O3 Hub
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_O3-Sense.pdf|Product catalog O3 Sense
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/ZIEHL-ABEGG-Flyer-ZAplus-english.pdf|ZAplus flyer
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/campaigns/ZAplus_Next_Generation/Flyer_ZAplus_NextGen_00712197_EN_SCREEN.pdf|ZAplus NextGen flyer
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/Brochure-System-solutions-Centrifugal-fans-for-air-conditioning-technology-english.pdf|Centrifugal fans for air conditioning brochure
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/Flyer-Fans-for-heat-pumps.pdf|Fans for heat pumps flyer

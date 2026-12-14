@@ -1,0 +1,26 @@
+Canarm|https://www.hvacquick.com/catalog_files/Leader_Full_Catalog.pdf|Leader Fan (Canarm) full catalog
+Canarm|https://hvacquick.com/catalog_files/Leader_AX_Catalog.pdf|Leader AX catalog
+Canarm|https://hvacquick.com/catalog_files/Leader_ALXDB_FanCurves.pdf|Leader ALXDB fan curves
+Canarm|https://hvacdirect.com/media/pdf/ag_SD_StandardFans_brochure.pdf|Standard fans brochure
+Canarm|https://hvacdirect.com/media/pdf/CAAG_BasketTypeCirculatingFans_Literature.pdf|Basket circulating fans literature
+Carel|https://digitalassets.reecegroup.com.au/m/12e0307b01565488/original/Technical-Guide-CAREL-PCO5-Plus.pdf|pCO5+ technical guide (distributor copy)
+Carel|https://cdn.shopify.com/s/files/1/2139/8037/files/030220336.pdf|Carel manual 030220336 (distributor copy)
+Detroit Radiant Products|https://www.raymurray.com/wp-content/uploads/hvac-fuel-oil-products/application/pdf/drpcatalog.pdf|Detroit Radiant catalog (distributor copy)
+Detroit Radiant Products|https://hvacdirect.com/media/pdf/DSRL Submittal Sheets.pdf|DSRL submittal sheets
+Detroit Radiant Products|https://www.sidharvey.com/documents/DR30-NFS2-120_SPEC.pdf|DR30 spec sheet
+Detroit Radiant Products|https://morelectricheating.com/media/assets/product/documents/Re-Verber-Ray-DSS-Submittal.pdf|Re-Verber-Ray DSS submittal
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com/wp-content/uploads/VOC_BAPIStat3_NoPrice-v17.pdf|BAPI-Stat 3 data sheet
+BAPI (Building Automation Products Inc.)|https://bapihvac.com/wp-content/uploads/Immersion_Probe_SS-v17.pdf|Immersion probe data sheet
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com/wp-content/uploads/Wireless_BLE_Immersion_Temp.pdf|Wireless BLE immersion temp
+BAPI (Building Automation Products Inc.)|https://bapihvac.com/wp-content/uploads/Remote_Sensors_Probes-v17.pdf|Remote sensors and probes
+BAPI (Building Automation Products Inc.)|https://www.cochranesupply.com/media/assets/product/documents/BAPI/VOC_Quantum_Prime v17.pdf|Quantum Prime room sensor
+BAPI (Building Automation Products Inc.)|https://www.cochranesupply.com/media/assets/product/documents/BAPI/BA_20K-H200-O-BB_Datasheet.pdf|Outside air sensor datasheet
+BAPI (Building Automation Products Inc.)|https://acomee.com.mx/catalogos/catalogosb/BAPI SENSORS FOR HVACR.pdf|Sensors for HVACR catalog
+Bacharach|https://www.mybacharach.com/wp-content/uploads/pdf/MGS-400/mgs400-br-mktg135-en.pdf|MGS-400 brochure
+Bacharach|https://www.mybacharach.com/wp-content/uploads/2020/06/refrigerant-monitoring-br-MKTG00087-en-1-single.pdf|Refrigerant monitoring brochure
+Bacharach|https://www.mybacharach.com/wp-content/uploads/2021/06/Industrial-Refrigeration-Brochure-c.pdf|Industrial refrigeration brochure
+Bacharach|https://www.mybacharach.com/wp-content/uploads/2020/06/4-page-gas-detection-safety-compliance-br-MTKG00148-en-3-SINGLE-PAGES.pdf|Gas detection safety compliance brochure
+Bacharach|https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Bacharach_MGS-250_Datasheet.pdf|MGS-250 datasheet
+Bacharach|https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Bacharach_Fixed_Gas_Detection_Products_and_System_Design_Guide_Catalog.pdf|Fixed gas detection design guide catalog
+Bacharach|https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Bacharach_MGS-460_-_Datasheet.pdf|MGS-460 datasheet
+Bacharach|https://assets.testequity.com/te1/Documents/pdf/bacharach/Bacharach_Natural_Refrigerant_Gas_Detection_Brochure_1024.pdf|Natural refrigerant gas detection brochure

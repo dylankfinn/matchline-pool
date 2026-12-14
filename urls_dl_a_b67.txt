@@ -1,0 +1,25 @@
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/Dehumidifier_Specification_Data_454B.pdf|Dehumidifier specification data 454B
+Dehumidifier Corporation of America|https://www.dehumidifiercorp.com/wp-content/uploads/3300-pdf.pdf|3300 data sheet
+Dehumidifier Corporation of America|https://www.dehumidifiercorp.com/wp-content/uploads/1400-pdf.pdf|1400 data sheet
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/11000T-Performance.pdf|11000T performance
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/900T-Performance.pdf|900T performance
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/650A-Performance.pdf|650A performance
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/3000T-Performance.pdf|3000T performance
+Duro Dyne|https://dev.nsiindustries.com/wp-content/uploads/2023/02/DuroDyne-ProductReferenceGuide-2022.pdf|Product reference guide 2022
+Duro Dyne|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Duro_Dyne_2002_Catalog.pdf|Duro Dyne catalog (distributor copy)
+Duro Dyne|https://econtent.adhq.com/dam/Original/760/Duro_Dyne_13215_Catalog.pdf|Catalog sheet 13215
+Duro Dyne|https://econtent.adhq.com/dam/Original/28/Duro_Dyne_14159_Catalog.pdf|Catalog sheet 14159
+Duro Dyne|https://econtent.adhq.com/dam/Original/156/Duro_Dyne_23002_Catalog.pdf|Catalog sheet 23002
+Duro Dyne|https://econtent.adhq.com/dam/Original/278/Duro_Dyne_10171_Manual.pdf|Manual 10171
+Duro Dyne|https://durodyne.com/wp-content/legacy/installation/Roc-Loc Machine Assembly & Operation Guide.pdf|Roc-Loc machine guide
+Freudenberg Filtration Technologies|https://www.engnetglobal.com/documents/pdfcatalog/FIL001_130617050016_9. ProdSelectGuide_Viledon.pdf|Viledon product selection guide
+Freudenberg Filtration Technologies|https://store.dealershopusa.com//download/viledon_560010_catalog.pdf|Viledon catalog
+Hydro-Temp Corp|https://cdn.shopify.com/s/files/1/0010/8458/8093/files/Geothermal_HP_Brochure_3.pdf|Geothermal heat pump brochure
+Hydro-Temp Corp|https://cdn.shopify.com/s/files/1/0010/8458/8093/files/GEO0406080V1LM_REV2.pdf|GEO04-08 spec sheet
+Klimaire Products|https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Klimaire/MULTIZONE/KLIMAIRE%202024%20MULTIZONE%20SERIES%20-%20BROCHURE.pdf|2024 multizone brochure
+Klimaire Products|https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Klimaire/KIWQ-KOIQ-DIY-5T/KIWQ-KOIQ%20DIY%20-%20BROCHURE.pdf|KIWQ/KOIQ brochure
+Klimaire Products|https://attachments.heatandcool.com/1476/KSIE_WIFI_2022_SERIES_-_BROCHURE.pdf|KSIE 2022 brochure
+Klimaire Products|https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Klimaire/KSIV-2022/KSIV-2022-SERIES%20-%20BROCHURE.pdf|KSIV 2022 brochure
+Dantherm Group|https://www.sitebox.ltd.uk/docs/Dantherm_CDT_MKIII/mobile-dehumidifiers-cdt-30-30s-40-40s-60-90-mk-iii-datasheet_en.pdf|CDT MK III datasheet
+Dantherm Group|https://www.sitebox.ltd.uk/docs/Dantherm_CDT_MKIII/mobile-dehumidification-cdt-30-40-60-90-mk-iii-brochure_en.pdf|CDT MK III brochure
+Dantherm Group|https://danthermpublicfiles.blob.core.windows.net/en-dantherm-manuals/Dantherm-CDT-30S-40S-MKIII-service-manual-053326-EN.pdf|CDT 30S/40S service manual

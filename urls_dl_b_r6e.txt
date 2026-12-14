@@ -1,0 +1,28 @@
+New York Blower|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/1019.5/Catalog/nyb_bulletin_13000Final.pdf|Bulletin 13000 (AMCA-listed catalog)
+New York Blower|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/1013.2/Catalog/161%20Updated%2012.15.22.pdf|Bulletin 161 (AMCA-listed catalog)
+New York Blower|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5664/19508.0/Catalog/19826_Catalog_461%20October%202014.pdf|Bulletin 461 (AMCA-listed catalog)
+New York Blower|https://www.enviroequipment.com/sites/default/files/documents/media/2024/06/451-Pressure-Blowers.pdf|Bulletin 451 pressure blowers (distributor copy)
+New York Blower|https://www.enviroequipment.com/sites/default/files/documents/media/2024/06/IM-140.pdf|IM-140 installation manual (distributor copy)
+Paloma Rheem (Rheem, Fujitsu General)|https://files.myrheem.com/webpartners/ProductDocuments/0391112A-56D5-4F22-84D0-E9CEA49775EA.pdf|Rheem Renaissance rooftop product document
+Paloma Rheem (Rheem, Fujitsu General)|https://files.myrheem.com/webpartners/ProductDocuments/224C28FB-AB76-4D3B-A17D-0F452CFD926A.pdf|Rheem Renaissance rooftop product document
+Paloma Rheem (Rheem, Fujitsu General)|https://files.myrheem.com/webpartners/ProductDocuments/3E7AB7C7-A1C6-4FAF-917B-15695CD5FFA4.pdf|Rheem Renaissance rooftop product document
+Paloma Rheem (Rheem, Fujitsu General)|https://files.myrheem.com/webpartners/ProductDocuments/A2668A1A-5513-4B92-A246-C5FF8F1C83F7.pdf|Rheem Renaissance rooftop product document
+Alfa Laval|https://assets.alfalaval.com/documents/pf6b5d6b/alfa-laval-cb112aq-product-leaflet-en.pdf|CB112AQ brazed plate HX leaflet
+Alfa Laval|https://assets.alfalaval.com/documents/pcbab67dd/alfa-laval-cb210-product-leaflet-en-en.pdf|CB210 brazed plate HX leaflet
+Alfa Laval|https://assets.alfalaval.com/documents/pe2d6b2e6/alfa-laval-cb62-product-leaflet-en.pdf|CB62 brazed plate HX leaflet
+Alfa Laval|https://assets.alfalaval.com/documents/p1c78170d/alfa-laval-cb16aq-product-leaflet-en.pdf|CB16AQ brazed plate HX leaflet
+Alfa Laval|https://www.zoro.com/static/cms/enhanced_pdf/Alfa%20Laval%20Inc_Alfaxx20Lavalxx202020xx20Brazedxx20Platexx20Heatxx20Exchangerxx20Catalogxx20xxinteractivexxxxa514d2.pdf|Brazed plate heat exchanger catalog 2020 (distributor copy)
+Metal Industries (Metalaire)|https://admincontent.bimobject.com/v1/public/brand/5ef74f18-693e-4d32-897b-d0ee670f38f6/pdf/0781cf28-81be-4e44-9698-3da49c236980/document|Metalaire product document (BIMobject)
+Mitsubishi Electric (METUS)|https://climacom.com/wp-content/uploads/2025/07/PUHY-new.pdf|City Multi PUHY Y-series document (rep website copy)
+Mitsubishi Electric (METUS)|https://confort.mitsubishielectric.fr/system/files/imported/1722950873-CITYMULTI-PUHY-M_YNW-A1-DATABOOK-MEES24K017_JL24.pdf|City Multi PUHY-M YNW-A1 data book (EU)
+Mitsubishi Electric (METUS)|https://www.mitsubishi-electric.co.nz/materials/CityMulti/brochures/CatalogueSections/CM11WD_PUHY-P.pdf|City Multi PUHY-P catalogue section (NZ)
+Mitsubishi Electric (METUS)|https://www.mitsubishi-electric.co.nz/materials/PRODUCT/Aircon-VRF/PUHY-M_YXM-A(-BS)/01_Specifications/SPC_PUHY-M_YXM-A(-BS)_Specifications.pdf|PUHY-M YXM-A specifications (NZ)
+RAE Corporation|https://northstock.com/content/product-catalogs/rae-coils/RAE-Coils-Booster-Coil-Flyer.pdf|RAE Coils booster coil flyer (distributor copy)
+RAE Corporation|https://www.hts.com/wp-content/uploads/2019/03/evaporator_expansion-1.pdf|RAE evaporator / DX coil document (rep website copy)
+Proco Products|https://www.acomee.com.mx/catalogos/catalogosp/PROCO-PRODUCTS%20EXPANSION%20JOINTS%20CATALOG.pdf|Expansion joints catalog (distributor copy)
+Proco Products|https://www.acomee.com.mx/catalogos/catalogosp/PROCO-PRODUCTS%20SERIES%20231.pdf|Series 231 expansion joint (distributor copy)
+Proco Products|https://cdn1.shipserv.com/ShipServ/pages/profiles/212088/documents/261R.pdf|Series 261 data sheet
+Proco Products|https://cdn1.shipserv.com/ShipServ/pages/profiles/212088/brochures/260R%20(MR)%209-14.pdf|Series 260 data sheet
+Proco Products|https://ontariohose.com/wp-content/uploads/2018/12/271-HR-9-14-2.pdf|Series 271 data sheet (distributor copy)
+Proco Products|https://www.pdblowers.com/wp-content/uploads/2019/07/Proco-Style-240-242-2013-IOM-Sphere-Type.pdf|Style 240/242 sphere type IOM (third-party copy)
+Ultraviolet Devices Inc (UVDI)|https://www.hts.com/wp-content/uploads/2019/03/VMAX_GRID_Low_Res_Brochure-2.pdf|V-MAX GRID brochure (rep website copy)

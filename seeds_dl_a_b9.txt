@@ -1,0 +1,21 @@
+# Downloader A batch 9: odd positions 1041-1119 (master list website / literature_url)
+Trion|https://www.trioniaq.com
+Tsurumi Pump|https://www.tsurumipump.com
+Tutco|https://www.tutco.com
+Ultravation|https://www.ultravation.com
+Unico|https://www.unicosystem.com
+United Electric Controls|https://www.ueonline.com
+UV Resources|https://www.uvresources.com
+Vaisala|https://www.vaisala.com
+VAWSystems|https://www.vawsystems.com
+Ventex|https://www.ventexinc.com/en
+Vertiflo Pump|https://www.vertiflo.com
+Victaulic|https://www.victaulic.com
+Viking Pump|https://www.vikingpump.com
+VTS|https://www.vtsgroup.com
+Weksler Instruments|https://www.weksler.com
+Westank|https://www.westank.com
+White-Rodgers (Emerson)|https://www.white-rodgers.com
+Williams Comfort Products|https://www.williamscomfortproducts.com
+Winsen|https://www.winsen-sensor.com
+Young Regulator|https://www.youngregulator.com

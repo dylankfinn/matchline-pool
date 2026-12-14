@@ -1,0 +1,68 @@
+RenewAire|https://renewaire.com/wp-content/uploads/2018/04/HE1XINMan_105599_012_MAY22.pdf|HE1XIN installation manual
+RenewAire|https://renewaire.com/wp-content/uploads/2024/01/HE1.5XINMan_138254_011_MAY24.pdf|HE1.5XIN installation manual
+RenewAire|https://www.renewaire.com/wp-content/uploads/2019/01/EV450HESeriesComercialERVCatalog-June2023.pdf|EV450/HE series commercial ERV catalog
+RenewAire|https://renewaire.com/wp-content/uploads/2025/05/HE10IN.pdf|HE10IN submittal
+RenewAire|https://renewaire.com/wp-content/uploads/2025/03/LIT-127-HE-Series-ERV-Brochure.pdf|HE series ERV brochure
+CaptiveAire|https://www.captiveaire.com/MANUALS/HOODS/OEM/DOC/HOODMAN.PDF|Hood manual
+CaptiveAire|https://captiveaire.com/MANUALS/HOODS/OEM/DOC/HOOD%20O&IM.PDF|Hood installation, operation and maintenance manual
+CaptiveAire|https://www.captiveaire.com/manuals/exhaustfans/exhaust-oim.pdf|Exhaust fan IOM
+CaptiveAire|https://www.captiveaire.com/MANUALS/HOODS/SELF%20CLEANING%20O&IM.PDF|Self-cleaning hood IOM
+CaptiveAire|https://www.captiveaire.com/CatalogContent/Hoods/VHB/doc/vhb.pdf|VHB hood catalog
+CaptiveAire|https://captiveaire.com/manuals/hoods/recirculating-hood-oim.pdf|Recirculating hood IOM
+ClimaCool|https://www.hts.com/wp-content/uploads/2019/03/UCWH_Brochure-2.pdf|UCW-H modular chiller brochure (rep website copy)
+ClimaCool|https://www.hts.com/wp-content/uploads/2019/03/UCA_Brochure-1.pdf|UCA air-cooled modular chiller brochure (rep website copy)
+ClimaCool|https://www.hts.com/wp-content/uploads/2019/03/UGW_Brochure-1.pdf|UGW modular chiller brochure (rep website copy)
+Magic Aire|https://www.genemco.com/cdn/shop/files/magicaireairhandler180-BMW-6.pdf|BMW air handler document (reseller copy)
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc771008301d_bosch_cl_ess_09.2026.pdf|CL series WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc771608301c_bosch_cp_ess_09.2026.pdf|CP series WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc771408301e_bosch_cf_ess_09.2026.pdf|CF series WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc761308103g_bosch_ca_ess_09.2026.pdf|CA series WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc771608302c_bosch_cp_split_ess_09.2026.pdf|CP split WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc771008301h_bosch_ec_r454b_ess_09.2026.pdf|EC R-454B WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc761208102h_bosch_mc_ess_09.2026.pdf|MC series WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-water-water-source-heat-pumps/btc761408103f_bosch_wwwt_ess_09.2026.pdf|WWWT water-to-water heat pump engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc760408104g_lm_ess_11.2023.pdf|LM series WSHP engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc760408102e_lm_split_cs_ess_08.2024.pdf|LM split CS engineering submittal
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/media/country_pool/documents/engineering-submittal-sheets/water-to-air-water-source-heat-pumps/btc760408103e_lm_split_ah_ess_08.2024.pdf|LM split AH engineering submittal
+Swegon North America|https://swegon.com/siteassets/_products-documents-archive/air-handling-units/gold-version-e-2013-2017/general/_en/gold_us-6p-v4a.pdf|GOLD US brochure
+Swegon North America|https://swegon.com/siteassets/_products-documents-archive/air-handling-units/gold-version-e-2013-2017/general/_en/gold-naguide_002.pdf|GOLD North America guide
+Swegon North America|https://www.swegon.com/globalassets/digizuite/9303-en-goldrx_productcatalogue_en-us.pdf|GOLD RX product catalogue (US)
+Swegon North America|https://www.swegon.com/globalassets/digizuite/19490-en-gold_version_g_brochure_en.pdf|GOLD version G brochure
+Swegon North America|https://www.swegon.com/globalassets/digizuite/8400-en-gold_f_functions_productcatalogue_en.pdf|GOLD F functions catalogue
+Swegon North America|https://www.swegon.com/globalassets/digizuite/8415-en-goldrx_f_dimensioning_productcatalogue_en.pdf|GOLD RX F dimensioning catalogue
+Swegon North America|https://www.swegon.com/globalassets/digizuite/8624-en-ahu_overview_brochure_en.pdf|AHU overview brochure
+Swegon North America|https://www.swegon.com/globalassets/digizuite/9314-en-gold_g_accessories_productcatalogue_en.pdf|GOLD G accessories catalogue
+Islandaire|https://www.partstown.com/modelManual/ILD-EZ26_pm.pdf|EZ26 parts manual (distributor copy)
+Islandaire|https://cdn.shopify.com/s/files/1/0100/6062/8065/files/EZSeries5R.pdf|EZ series spec (distributor copy)
+Islandaire|https://www.hometradestandards.com/wp-content/uploads/2021/06/Islandaire-PTAC-Unit-EZ-Series-JK-Slant-Fin-PTAC-Replacement-Brochure.pdf|EZ series JK Slant/Fin replacement brochure (distributor copy)
+Islandaire|https://www.hometradestandards.com/wp-content/uploads/2021/06/Islandaire-PTAC-Unit-EZ-Series-GS-Model-Brochure-1-1.pdf|EZ series GS model brochure (distributor copy)
+Islandaire|https://resource.gemaire.com/is/content/Watscocom/Gemaire/islandaire_ezvr09b2c1n45aa_article_14273646361725772_en_ii.pdf|EZ VR installation instructions (distributor copy)
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/products/downloads/pdf/KXZ2_Leaflet.pdf|KXZ2 VRF leaflet
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/products/downloads/pdf/kxz_series_2022.pdf|KXZ series catalog 2022
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/products/downloads/pdf/kxz_high_latin_2023.pdf|KXZ high efficiency catalog (Latin America) 2023
+Grundfos|https://www.grundfos.com/content/dam/local/en-us/catalogues/_jcr_content1/CBS%20Plumbing%20Systems%20Brochure-0822-LGPSL001-singlepg.pdf|Commercial building services plumbing systems brochure
+Grundfos|https://grundfos.com/content/dam/local/en-us/catalogues/_jcr_content1/CBS-Data%20Centers-Case%20Studies%20Booklet-US.pdf|Data centers case studies booklet (US)
+Grundfos|https://www.grundfos.com/content/dam/global/page-assets/products-and-services/products/documents/cbs-aftermarket-brochure-2026-master-v2.pdf|Commercial building services aftermarket brochure 2026
+Grundfos|https://www.lenntech.com/uploads/grundfos/97924255/Grundfos_MAGNA3-32-60.pdf|MAGNA3 32-60 data sheet (distributor copy)
+Grundfos|https://www.lenntech.com/uploads/grundfos/97924245/Grundfos_MAGNA3-25-60.pdf|MAGNA3 25-60 data sheet (distributor copy)
+Grundfos|https://www.gtsanders.com/userfiles/documents/G/Grundfos_52722330_Manual.pdf|Grundfos 52722330 manual (distributor copy)
+Grundfos|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Grundfos_9854811__-Brochure.pdf|Grundfos 9854811 brochure (distributor copy)
+Uponor (radiant)|https://blog.twinsprings.com/wp-content/uploads/2013/05/Uponor-Radiant-Heating-and-Cooling-Design-Assistance-Manual-Part-1.pdf|Radiant heating and cooling design assistance manual part 1 (third-party copy)
+Uponor (radiant)|https://constructioninstruction.com/wp-content/uploads/2020/11/Uponor-CDAM_Manual_0611_web.pdf|Complete design assistance manual (third-party copy)
+Uponor (radiant)|https://constructioninstruction.com/wp-content/uploads/2020/11/Uponor-QuikTrak_InsMan_70271_0118.pdf|Quik Trak installation manual (third-party copy)
+Uponor (radiant)|https://res.cloudinary.com/consolidated-supply/resource/raw/uponor_d4020500_manual.pdf|Uponor D4020500 manual (distributor copy)
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5901ACE_92503508E.pdf|BAC-5901ACE data sheet
+KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5901_92503501W.pdf|BAC-5901 data sheet
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_BAC-5900A_92501907A.pdf|BAC-5900A installation guide
+KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/IO_BAC-5900_92501901J.pdf|BAC-5900 installation guide
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/DS_CAN-590x_92503503O.pdf|CAN-590x data sheet
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_ConnectLite_91001912L.pdf|Connect Lite installation guide
+KMC Controls|https://www.KMCControls.com/wp-content/uploads/kmc_documents/KMC-Product-Brochure-May2018.pdf|Product brochure
+KMC Controls|https://www.stromquist.com/customer/docs/KMC/Conquest_Selection_Guide_AG150102O.pdf|Conquest selection guide (distributor copy)
+Wilo|https://cms.media.wilo.com/cdndoc/wilo282183/3980475/wilo282183.pdf|Wilo Stratos MAXO document 282183
+Wilo|https://cms.media.wilo.com/cdndoc/wilo282184/7056316/wilo282184.pdf|Wilo Stratos MAXO document 282184
+Wilo|https://cms.media.wilo.com/cdndoc/wilo282185/3684544/wilo282185.pdf|Wilo Stratos MAXO document 282185
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo283785/6604094/wilo283785.pdf|Wilo Stratos MAXO document 283785
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo535000/6603902/wilo535000.pdf|Wilo Stratos MAXO document 535000
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo534997/6603872/wilo534997.pdf|Wilo Stratos MAXO document 534997
+Wilo|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Wilo-2164626-Product-Overview.pdf|Wilo 2164626 product overview (distributor copy)

@@ -1,0 +1,25 @@
+Copeland (Vilter)|https://media.copeland.com/65c0863c-9db6-463e-905b-b16d0016036e/2006ECT-218%20R7%20Brochure%20Copeland%20Scroll%20Compressors%20for%20Commercial%20Air%20Conditioning%20Applications.pdf|Scroll compressors for commercial AC brochure
+Copeland (Vilter)|https://media.copeland.com/53b235cc-5532-4229-8ab8-b16b00f84cb3/2005ECT-165 R8 Brochure Copeland Scroll Digital Compressors.pdf|Scroll digital compressors brochure
+Copeland (Vilter)|https://emerson.com/documents/commercial-residential/view-modulation-solutions-en-us-15746.pdf|Modulation solutions
+Copeland (Vilter)|https://climate.emerson.com/documents/copeland-scroll-field-guide-en-ca-6631874.pdf|Scroll field guide
+Copeland (Vilter)|https://climate.emerson.com/documents/copeland-scroll-variable-speed-compressors-motor-control-drives-for-residential-applications-en-us-1561182.pdf|Variable speed scroll and drives
+Copeland (Vilter)|https://climate.emerson.com/documents/copeland-alco-controls-general-product-catalogue-2022-en-gb-5288442.pdf|Alco controls general catalogue 2022
+DwyerOmega|https://assets.dwyeromega.com/spec/PX3005-DIFF.pdf|PX3005 differential pressure transmitter
+DwyerOmega|https://assets.dwyeromega.com/spec/765.pdf|Series 765 spec
+DwyerOmega|https://dwyer-inst.com/media/customuploads/files/IDPT.pdf|IDPT spec
+DwyerOmega|https://dwyer-inst.com/media/customuploads/files/P-IDPT.pdf|IDPT product sheet
+DwyerOmega|https://dwyer-inst.com/media/customuploads/files/629C.pdf|629C spec
+DwyerOmega|https://assets.omega.com/manuals/ISDP_Manual.pdf|ISDP manual
+EasyIO|https://www.cochranesupply.com/media/assets/product/documents/EasyIO/easyio_controls_line.pdf|EasyIO controls line
+EasyIO|https://manuals.plus/easyio/fw-14-v3-wifi-controller-manual.pdf|FW-14 v3 manual
+EasyIO|https://www.cochranesupply.com/media/assets/product/documents/EasyIO/FW-ANT-1.pdf|FW-ANT-1
+Dri-Eaz (Legend Brands)|https://www.legendbrands.com/media/bkajce2c/lgr_6000li_specsheet-10-27-2021.pdf|LGR 6000Li spec sheet
+Dri-Eaz (Legend Brands)|https://www.legendbrands.com/media/b0kfikc2/lgr_7000xli_specsheet-10-27-2021.pdf|LGR 7000XLi spec sheet
+Dri-Eaz (Legend Brands)|https://www.legendbrands.com/media/f2dahxjq/revolution_lgr_specsheet-10-27-2021.pdf|Revolution LGR spec sheet
+Dri-Eaz (Legend Brands)|https://argo.webstaurantstore.com/documents/specsheets/110128_lgr_2800i_spec_sheet.pdf|LGR 2800i spec sheet
+Dri-Eaz (Legend Brands)|https://argo.webstaurantstore.com/documents/specsheets/110133_lgr_3500i_spec_sheet.pdf|LGR 3500i spec sheet
+Dri-Eaz (Legend Brands)|https://www.legendbrands.com/fileshare/productmanuals/Revolution/Revolution_DE/110485_O_Revo_Manual_online.pdf|Revolution manual
+Blue Ridge Technologies|https://www.cochranesupply.com/media/assets/product/documents/ASI/BACiQ-HP_Data Sheet.pdf|BACiQ-HP data sheet
+IQAir|https://cdn.shopify.com/s/files/1/0197/4091/7824/files/1.25_105.01.00.20_IN_TS_GCMG_230V_18_EN.pdf|GC MultiGas technical spec
+IQAir|https://cdn.shopify.com/s/files/1/0515/2532/0892/files/IQAir_GC_Multigas_Product_Summary.pdf|GC MultiGas product summary
+IQAir|https://cdn.shopify.com/s/files/1/0515/2532/0892/files/IQAir_GC-GCX_Series.pdf|GC/GCX series

@@ -1,0 +1,8 @@
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/50fc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48fc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30rb/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30xv/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30rc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42v/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42d/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42s/technical-specifications/

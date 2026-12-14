@@ -1,0 +1,9 @@
+Daikin Industries|https://daikincomfort.com/docs/default-source/wall-mounted-units/pb-vrv-indoor-units.pdf|VRV indoor units product brochure
+Daikin Industries|https://daikinac.com/docs/default-source/wall-mounted-units/em-fxaq_pvju-(edus391100a-f6).pdf|FXAQ-PVJU wall mounted engineering data
+Daikin Industries|https://daikinac.com/docs/default-source/general/vrv/pm-vrvline.pdf|VRV product line card
+Daikin Industries|https://daikincomfort.com/docs/default-source/general/vrv/rg-pm-dvrv_09-22.pdf|VRV product guide
+Daikin Industries|https://daikincomfort.com/docs/default-source/vista-2x2-cassette-unit-for-vrv/sds-dc_fxzq07tavju.pdf|FXZQ07TAVJU submittal
+Daikin Industries|https://daikincomfort.com/docs/default-source/vista-2x2-cassette-unit-for-vrv/sds-dc_fxzq09tavju.pdf|FXZQ09TAVJU submittal
+Daikin Industries|https://daikincomfort.com/docs/default-source/vista-2x2-cassette-unit-for-vrv/sds-dc_fxzq15tavju.pdf|FXZQ15TAVJU submittal
+Mitsubishi Electric (METUS)|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/VRF-PRC079A-EN_05282025.pdf|Trane / Mitsubishi Electric CITY MULTI VRF product catalog 2025
+Mitsubishi Electric (METUS)|https://elibrary.tranetechnologies.com/public/trane-history/Literature/Product%20Catalog/VRF-PRC054A-EN_05012018.pdf|CITY MULTI VRF product catalog 2018

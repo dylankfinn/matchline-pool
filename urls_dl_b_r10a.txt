@@ -1,0 +1,75 @@
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/air-filter-product-catalogue-en.pdf/_jcr_content/renditions/original./air-filter-product-catalogue-en.pdf|Air filter product catalogue
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/product-overview-brochure-en.pdf/_jcr_content/renditions/original./product-overview-brochure-en.pdf|Air filter product overview
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/molecular-air-filter-product-overview.pdf/_jcr_content/renditions/original./molecular-air-filter-product-overview.pdf|Molecular air filter overview
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/nanoclass-terminal-housings-epa-hepa-ulpa-filter-housings-en.pdf/_jcr_content/renditions/original./nanoclass-terminal-housings-epa-hepa-ulpa-filter-housings-en.pdf|Nanoclass terminal housings
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/hvac-upgrade-brochure-en.pdf/_jcr_content/renditions/original./hvac-upgrade-brochure-en.pdf|HVAC filter upgrade
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/fire-protection-brochure-en.pdf/_jcr_content/renditions/original./fire-protection-brochure-en.pdf|Fire protection HVAC filters
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/clean-air-in-datacenters.pdf/_jcr_content/renditions/original./clean-air-in-datacenters.pdf|Data centers
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/ias-freciouscomfort-brochure-en.pdf/_jcr_content/renditions/original./ias-freciouscomfort-brochure-en.pdf|Frecious Comfort
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/scandvane-brochure-en.pdf/_jcr_content/renditions/original./scandvane-brochure-en.pdf|ScandVane
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/nanoclass-safe-change-housing-systems-en.pdf/_jcr_content/renditions/original./nanoclass-safe-change-housing-systems-en.pdf|Safe change housings
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/nanoclass-ffu-en.pdf/_jcr_content/renditions/original./nanoclass-ffu-en.pdf|Nanoclass FFU
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/further-documents-for-website/energy-efficiency/energy-efficient-air-filtration-for-facility-managers.pdf/_jcr_content/renditions/original./energy-efficient-air-filtration-for-facility-managers.pdf|Energy efficiency FM
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/room-air-purifiers/hepa-make-the-right-choice-en.pdf/_jcr_content/renditions/original./hepa-make-the-right-choice-en.pdf|HEPA EN1822
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/laminar-flow-systems-en.pdf/_jcr_content/renditions/original./laminar-flow-systems-en.pdf|Laminar flow systems
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/cleanroom-brochure-en.pdf/_jcr_content/renditions/original./cleanroom-brochure-en.pdf|Cleanroom
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/exhaust-air-systems-for-cleanrooms.pdf/_jcr_content/renditions/original./exhaust-air-systems-for-cleanrooms.pdf|Exhaust air systems
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/duct-filter-housing-en.pdf/_jcr_content/renditions/original./duct-filter-housing-en.pdf|Duct filter housings
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/air-filtration-americas/product-related-assets/literature/high-purity---microbarrier/1300-3_Microbarrier-HEPA-MP-and-HEPAMAX-MP-Brochure-S.pdf|Microbarrier HEPA MP
+MANN+Hummel|https://airfiltration.mann-hummel.com/fileadmin/_user_upload/download_center/Product_catalogues/Air_Filter_Product_Catalogue.pdf|Air filter product catalogue (old)
+MANN+Hummel|https://cci-dialog.de/wp-content/uploads/2021/02/Air_Filter_Product_Catalogue.pdf|Air filter product catalogue (copy)
+Rittal|https://www.rittal.com/imf/none/3_15084/3412800_Instructions_ndash_R_1234yf_EN|Blue e+ instructions R1234yf
+Rittal|https://rittal.com/imf/none/21_4105/3186930_Additional_instructions_US|Additional instructions US
+Rittal|https://rittal.com/it-solutions/fileadmin/Redakteur/Downloads/dri1907061en.pdf|IT solutions
+Rittal|https://www.rittal.com/pdf-creator/variant/us-en/3329540|Cooling unit data sheet 3329540
+Rittal|https://www.rittal.com/pdf-creator/variant/ca-en/3361540|Cooling unit data sheet 3361540
+Rittal|https://rittal.com/pdf-creator/variant/com-en/3305540|Cooling unit data sheet 3305540
+Rittal|https://www.rittal.com/pdf-creator/variant/com-en/3328544|Cooling unit data sheet 3328544
+Rittal|https://rittal.com/pdf-creator/variant/com-en/3329510|Cooling unit data sheet 3329510
+Rittal|https://docs.rs-online.com/b62d/A700000015074538.pdf|Blue e+ (RS copy)
+Rittal|https://docs.rs-online.com/511b/A700000015074549.pdf|Blue e+ (RS copy)
+Rittal|https://docs.rs-online.com/d0ed/A700000015074526.pdf|Cooling unit (RS copy)
+Rittal|https://docs.rs-online.com/fbf7/A700000015074686.pdf|TopTherm (RS copy)
+Rittal|https://docs.rs-online.com/e1d2/A700000008033513.pdf|TopTherm (RS copy)
+Rittal|https://docs.rs-online.com/b731/A700000015074679.pdf|TopTherm (RS copy)
+Rittal|https://docs.rs-online.com/e0a2/A700000015074597.pdf|TopTherm (RS copy)
+Rittal|https://docs.rs-online.com/8442/A700000015074703.pdf|TopTherm (RS copy)
+Rittal|https://www.zajadacz.de/documents/assets_6a96a5d7-6f2b-47d5-a1e1-99ccfd9d95a6_74524558-9c85-43b8-a556-e697a26d4879.pdf|Blue e+ documentation
+WIKA|https://cn.shop.wika.com/upload/DS_PM0201_en_co_3661.pdf|Data sheet PM 02.01
+WIKA|https://newsletter.wika.com/upload/DS_PM0105_en_co_4022.pdf|Data sheet PM 01.05
+WIKA|https://www.WIKA.com.au/upload/BR_UHP_en_co_6428.pdf|UHP brochure
+WIKA|https://docs.rs-online.com/e3fd/A700000007855161.pdf|Gauge (RS copy)
+WIKA|https://docs.rs-online.com/25b3/A700000015588125.pdf|Data sheet (RS copy)
+WIKA|https://docs.rs-online.com/6518/A700000015587040.pdf|Data sheet (RS copy)
+WIKA|https://docs.rs-online.com/6127/A700000015605598.pdf|Data sheet (RS copy)
+WIKA|https://docs.rs-online.com/9411/A700000015604881.pdf|Data sheet (RS copy)
+WIKA|https://docs.rs-online.com/a186/A700000015605135.pdf|Data sheet (RS copy)
+WAGO|https://parmley-graham.co.uk/content/wp-content/uploads/2024/08/Heating-Ventilation-and-Air-Conditioning-60514975.pdf|HVAC brochure
+WAGO|https://www.parmley-graham.co.uk/content/wp-content/uploads/2024/08/Building-Automation-60511075.pdf|Building automation brochure
+Sulzer|https://www.sulzer.com/-/media/files/products/lifting-stations/brochure/domesticandcommercialwastewater_e10105.pdf|Domestic and commercial wastewater
+Sulzer|https://www.sulzer.com/-/media/files/products/pumps/submersible-pumps/brochures/xfp_submersiblepumps_e10238.pdf|XFP submersible pumps
+Sulzer|https://www.sulzer.com/-/media/files/products/pumps-accessories/pump-controllers/brochures/wastewatercollection_e10315.pdf|Pump controllers
+Sulzer|https://sulzer.com/-/media/files/products/pumps/submersible-pumps/brochures/submersiblerecirculationpumps_xrcp_e10327.pdf|XRCP pumps
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2025/09/Water-Industry-V6-e-version.pdf|Floway water industry
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2025/11/Floway-Geothermal-Brochure.pdf|Floway geothermal
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2025/09/Floway-Firepump-Brochure-v2-e-version-1.pdf|Floway fire pump
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2021/12/2001299-VTP-IOM-EN-IM-112.pdf|VTP IOM
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2025/09/Floway-Submersible-Pump-v2-e-version.pdf|Floway submersible
+Weir Pump and Valve Solutions|https://pumpfundamentals.com/pumpdatabase2/Floway-turbine-VWPBrochure.pdf|Floway VWP
+Miura|https://www.mmequip.com/wp-content/uploads/2022/07/LX-200SG-07-Specifications.pdf|LX-200SG specifications
+Miura|https://www.dir.ca.gov/dosh/pressure-vessels/documents/Muira-Boiler-Presentation.pdf|Miura boiler presentation
+Miura|https://admincontent.bimobject.com/v1/public/brand/50307115-9107-4241-853c-de1bb2031a3b/pdf/3e391f58-d7d6-4e12-86a7-72b3431e12a4/document|BIMobject document
+Veris Industries|https://literature.neuco.com/h908_i0f2.pdf|H908 install guide
+Veris Industries|https://literature.neuco.com/hx08_h701_d0321.pdf|Hx08 / H701 data sheet
+Veris Industries|https://www.hvacusa.com/media/datasheetfiles/H308.pdf|H308 data sheet
+Veris Industries|https://www.hvacusa.com/media/datasheetfiles/Hx08%20SERIES%20&%20H701.pdf|Hx08 series data sheet
+Veris Industries|https://www.madgetech.com/h608.pdf|H608
+Thermal Care, Inc.|https://www.diecastmachinery.com/UserFiles/InventoryFiles/t/Thermal%20Care%20AccuChiller%20NQ%20Series%20Specification.pdf|AccuChiller NQ specification
+Thermal Care, Inc.|https://www.ballardintl.com/wp-content/uploads/2025/10/NQA04.pdf|NQA04
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/EQVHzp_35JdDoEJJxzh7XioBLOG-ZdVV24ZOfQqZiy-jHw?e=Z3petX&download=1|BIG SHOT Slim Manual
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/ER13oTibyvZOs7OXezt4NKoBj4qQpCryG8dewFYF8tGQwQ?e=q0jggK&download=1|All Products Sales Catalog
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/ERULQzvhQRxMi6Dxt6vFyhgB8hhDl8fBQAPWzB6KTNNIAg?e=Bv4WRi&download=1|Engineer's Brochure
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/EdhJlO2lmehDknqX9gYo07EB0CXS0EMxu-IRDL7s4qg7OQ?e=WIguWv&download=1|BIG SHOT Slim Brochure
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/IQAiGF-aIFnmRpQ6Rb3CunMCASohFTt_e3ML-DrNVxKwHag?e=RmajfH&download=1|ACCU-RATE PRO Submittal
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/IQAtrq9mtfLeSY5BkDdO0BHTAQqbRXClpPYavzia6XLLUg8?e=zzKNU6&download=1|Construction Heater Brochure
+Haakon Industries|https://hcai.ca.gov/wp-content/uploads/2022/11/OSP-0301.pdf|HCAI OSP-0301 seismic preapproval custom AHUs

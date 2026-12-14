@@ -1,0 +1,17 @@
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/GeoComfort-catalog-2023.pdf|GeoComfort catalog 2023
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/Geocomfort-Residential-Product-Catalog-(1).pdf|GeoComfort residential product catalog
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/coils_ref_guide_new-4.pdf|RAE coils reference guide
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/RAE-Coils-Booster-Coil-Flyer.pdf|booster coil flyer
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/Blank-Coil-Drawings.pdf|blank coil drawings
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/evaporator_expansion-1.pdf|evaporator expansion
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/05/schwank_superTube-Guideline_Specification.pdf|superTube guideline specification
+Schwank|https://www.webstaurantstore.com/documents/specsheets/stw-jz-2_general_specifications_01.pdf|STW general specifications
+Schwank|https://www.webstaurantstore.com/documents/specsheets/comfortschwank-p40u.pdf|comfortSchwank P40U
+Schwank|https://argo.webstaurantstore.com/documents/specsheets/submittal_duraschwank_stw_v1.pdf|duraSchwank STW submittal
+Schwank|https://www.webstaurantstore.com/documents/PDF/brochure/s100_and_s100u_builderschwank_specsheet.pdf|builderSchwank S100 spec sheet
+Schwank|https://cdn.shopify.com/s/files/1/0465/8613/4678/files/duraSchwank_Technical_Specifications_-_SPW-STW_Tech_Specs_01.pdf|duraSchwank technical specifications
+Schwank|https://www.specifiedby.com/schwank/ecoschwank-basic/Schwank_Schwank_Other_The-Principle-of-Tube-Heaters.pdf|principle of tube heaters
+Armstrong Ceiling Solutions (radiant ceilings)|https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/data-sheets/metalworks-radiant-airtite-data-sheet.pdf|MetalWorks Radiant Airtite data sheet
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/brochures/metalworks-radiant-ceiling-systems-airtite-brochure.pdf|radiant ceiling systems Airtite brochure
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/brochures/metalworks-airtite-radiant-ceiling-systems-brochure.pdf|Airtite radiant ceiling systems brochure
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-radiant-airtite-ar-b-installation.pdf|Radiant Airtite AR-B installation

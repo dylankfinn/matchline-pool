@@ -1,0 +1,26 @@
+# Downloader A batch 4: odd positions 389-511 (master list website / literature_url)
+DiversiTech|https://diversitech.com
+Doucette Industries|https://www.doucetteindustries.com
+Dri-Eaz (Legend Brands)|https://www.dri-eaz.com
+DuctSox|https://ductsox.com
+DuraVent|https://duravent.com
+Duro Dyne|https://www.durodyne.com
+DwyerOmega|https://www.dwyeromega.com
+E+E Elektronik|https://www.epluse.com
+EasyIO|https://www.easyiocontrols.com
+Eaton|https://www.eaton.com
+EBAC Industrial Products|https://www.ebac.com
+Ebtron|https://ebtron.com
+Echelon|https://www.echelon.com
+Edpac International|https://www.edpac.com
+Elcoma|https://www.elcoma.com
+Electro Industries (Electro Boilers)|https://www.electromn.com
+Enertech Global|https://enertechusa.com
+EnOcean|https://www.enocean.com
+EvapTech|https://www.evaptech.com
+Extech Instruments (Teledyne FLIR)|https://www.extech.com
+Fellowes Brands (AeraMax Professional)|https://www.fellowes.com
+Fiorentini|https://www.fiorentini.com
+Flexmaster USA|https://flexmasterusa.com
+Flow Control Industries|https://www.flowcontrolindustries.com
+Flowserve|https://www.flowserve.com

@@ -1,0 +1,9 @@
+KSB|https://www.ksb.com/blob/3728/8a1d503622a37f6955aebe3a7ece68dc/pumpenprogramm-en-data.pdf|KSB product range overview
+KSB|https://www.puffer.com/website/media/impact-partner/Documents/Etanorm_Leaflet.pdf|Etanorm leaflet (rep copy)
+Spirax Sarco|https://www.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/utd26-ti-p154-04-en|UTD26 steam trap TI sheet
+Spirax Sarco|https://www.spiraxsarco.com/-/media/spiraxsarco/international/documents/en/ti/UBP32-TI-P127-01-EN|UBP32 TI sheet
+Spirax Sarco|https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/us/ti/BTM7-TI-2-0002-US|BTM7 steam trap TI sheet (US)
+Ultravation|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Ultravation-UVMATRIX-4X-233-Brochure.pdf|UVMatrix brochure
+Ultravation|https://blobanarus.blob.core.windows.net/rdbitzercoinc-ultravationproducts/Matrix_Specsheet.pdf|Matrix spec sheet
+Ultravation|https://primebuy.com/product/Ultravation-UVPhotoMAX-GI-tech-sheet.pdf|UVPhotoMAX GI tech sheet
+Iwaki America|https://pumpworld.com/assets/iwaki-mxm-chemical-magnetic-drive-pump-manual-v2.pdf|MXM magnetic drive pump manual (distributor copy)

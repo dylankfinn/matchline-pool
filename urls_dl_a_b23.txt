@@ -1,0 +1,48 @@
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/product_catalog/JI-DWHT-Catalog-Aug2025.pdf|DWHT product catalog Aug 2025
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/install/USA_HT_103_CHIMNEY_Catalog.pdf|HT 103 chimney catalog
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/installation_manuals/Jeremias_US_Install_DWHT.pdf|DWHT installation manual
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/brochure/Jeremias_US_brochure_DW-ECO2.0.pdf|DW-ECO 2.0 brochure
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/brochure/Jeremias_US_Commercial_Chimney_Lining_Systems.pdf|Commercial chimney lining systems
+Jeremias|https://jeremias.de/fileadmin/user_upload/en_data/downloads/broschueren_flyer/Jeremias_ENG_Brochure_Industries.pdf|Industries brochure
+MrPEX Systems|https://res.cloudinary.com/dzhpkjoqj/MrPex/Submittal-MrPEX-F1960-LF-Fittings_wt97dn.pdf|Submittal F1960 LF fittings
+MrPEX Systems|https://res.cloudinary.com/dzhpkjoqj/MrPex/Submittal-MrPEX-F1960-PPSU-Fittings_piv2wq.pdf|Submittal F1960 PPSU fittings
+MrPEX Systems|https://res.cloudinary.com/dzhpkjoqj/MrPex/Submittal-MrPEX-FF2159-Fittings_guurgq.pdf|Submittal F2159 fittings
+MrPEX Systems|https://res.cloudinary.com/dzhpkjoqj/MrPex/Submittal-MrPEX-Pre-Insulated-PEX-a_sep9gz.pdf|Submittal pre-insulated PEX-a
+MrPEX Systems|https://res.cloudinary.com/dzhpkjoqj/MrPex/Submittal-MRPEX-COMPOSITE-MULTIPORT-TEE_zjk5c3.pdf|Submittal composite multiport tee
+MrPEX Systems|https://orders.sidharvey.com/documents/MR-PEX_CATALOG.pdf|MrPEX catalog
+MrPEX Systems|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/MrPEX-3810200-Product-Overview.pdf|Product overview
+MrPEX Systems|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Mr-PEX-2110500-Submittal-Sheet.pdf|Submittal sheet 2110500
+MrPEX Systems|https://cdn.bath1.com/pdf/plumbing/MrPEX-1720050-Install-Instructions.pdf|Install instructions 1720050
+PolyBloc|https://polybloc.odoo.com/document/share/26/ab1d5cf5-5f1b-4ba5-b738-03382dd71afb|Leaflet products overview
+PolyBloc|https://polybloc.odoo.com/document/share/24/4ac7e3ae-68bf-4126-b5f3-df2e9e2a9547|Leaflet Vapobloc
+PolyBloc|https://polybloc.odoo.com/document/share/25/24c3f407-615f-4203-ae21-93e24c6bd8b6|Leaflet Accubloc
+PolyBloc|https://polybloc.odoo.com/document/share/28/61b99d9c-438a-43a7-af12-b1e70ac14184|Accubloc chapter
+PolyBloc|https://polybloc.odoo.com/document/share/27/d9ccc4dd-f8ef-4cfc-a3fe-620341c8230f|Softcool chapter
+PolyBloc|https://polybloc.odoo.com/document/share/35/39ef4390-38b9-4cd5-92ae-2b2c7b23b350|CV-2 key code (nomenclature)
+PolyBloc|https://polybloc.odoo.com/document/share/36/ebc621a0-a266-4ef8-b80c-3efc45efa989|Stainless steel plate heat exchanger
+PolyBloc|https://polybloc.odoo.com/document/share/37/a1c3dd40-8968-43d0-b9e9-ba465c176a26|Plastic plate heat exchanger
+PolyBloc|https://polybloc.odoo.com/document/share/43/f2413798-ac9c-42ec-bd7c-7d60121d4b10|Engineering guide spec Accubloc
+PolyBloc|https://polybloc.odoo.com/document/share/42/d84a3b55-0cf4-4583-97e7-4ce09f047ab9|Engineering guide spec Softcool
+PolyBloc|https://polybloc.odoo.com/document/share/41/c9654abf-0848-4ae4-8c2e-35fd9f9da5a9|Softcool IOM
+Tongdy Control Technology|https://iaqtongdy.com/uploads/Company-Profile.pdf|Company profile
+Tongdy Control Technology|https://www.iaqtongdy.com/uploads/F2000P-TH-Humidity-Controller-datasheet-2402.pdf|F2000P-TH humidity controller datasheet
+Tongdy Control Technology|https://www.iaqtongdy.com/uploads/G01-IAQ-Transmitter-datasheet-2307.pdf|G01 IAQ transmitter datasheet
+Tongdy Control Technology|https://www.iaqtongdy.com/uploads/G01-IAQ-CO2+VOCs-Transmitter-datasheet-2402.pdf|G01 CO2+VOC transmitter datasheet
+Tongdy Control Technology|https://www.iaqtongdy.com/uploads/G03-PM2.5-Monitor-datasheet-2402R.pdf|G03 PM2.5 monitor datasheet
+Tongdy Control Technology|https://www.iaqtongdy.com/uploads/TSP-18-IAQ-Detector-Datasheet-2312.pdf|TSP-18 IAQ detector datasheet
+Tongdy Control Technology|https://www.iaqtongdy.com/uploads/Tongdy-In-Duct-IAQ-Monitor_DataSheet-2108.pdf|In-duct IAQ monitor datasheet
+Tongdy Control Technology|https://www.iaqtongdy.com/uploads/MSD-09-IAQ-monitor-2402.pdf|MSD-09 IAQ monitor datasheet
+Snappy Co|https://econtent.adhq.com/dam/Original/114/Snappy_PDS10_Catalog.pdf|PDS10 catalog
+Snappy Co|https://econtent.adhq.com/dam/Original/114/Snappy_D1004_Manual.pdf|D1004 manual
+SteelCrest|https://hvacquick.com/catalog_files/SteelCrest_Line_Catalog.pdf|Line catalog
+Shorefit HVAC|https://www.shorefithvac.com/images/SL022-commercial-product-line-brochure-shorefit-hvac.pdf|Commercial product line brochure
+Smith Filtration|https://www.filtersales.com/pdf/Smith_Heavy_Duty_Aluminum_Mesh_Filters.pdf|Heavy duty aluminum mesh filters
+Smith Filtration|https://s3.amazonaws.com/totalfiltrationservices/totalfiltrationservices/content/73580_Smith_Mech_8.pdf|Mech 8 filter
+Vent-A-Kiln Corp.|https://www.theceramicshop.com/downloads/VentAKiln.pdf|Vent-A-Kiln instructions
+APV (plate heat exchangers)|https://spxflow.com/assets/pdf/apv-heat-transfer-technology-us.pdf|Heat transfer technology catalog (US)
+APV (plate heat exchangers)|https://www.spxflow.com/assets/original/apv-phe-gasketed-iom-us.pdf|Gasketed PHE IOM
+APV (plate heat exchangers)|https://www.spxflow.com/assets/original/apv-phe-for-hvac-ari-1102-01-08-2008-us.pdf|PHE for HVAC (AHRI) brochure
+APV (plate heat exchangers)|https://www.spxflow.com/assets/original/apv-phe-automated-fastframe-flr-us.pdf|Automated FastFrame PHE flyer
+APV (plate heat exchangers)|https://www.axflow.com/globalassets/catalog/sb/apv-parabrazed-brochure-en.pdf|ParaBrazed brochure
+Climate by Design International|https://www.hts.com/wp-content/uploads/2019/03/Concepts__Designs_MDH_Brochure-1.pdf|MDH dehumidification brochure
+DesignLine (Hydronic)|https://www.literature.mestek.com/dms/DesignLine/DLAP-1.pdf|DLAP-1 literature

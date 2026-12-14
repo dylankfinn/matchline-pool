@@ -1,0 +1,14 @@
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/09/50LC-01PD.pdf|50LC rooftop product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0D/50TC-11SB.pdf|50TC service bulletin / spec
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/01/50TC-C02PD.pdf|50TC product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/04/50HCQ-03PD.pdf|50HCQ heat pump product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/07/50TC-C04PD.1.pdf|50TC product data C04
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/06/38TUA-5PD.pdf|38TUA product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0A/38TUA-1PD.pdf|38TUA product data 1PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0C/40RU-03PD.pdf|40RU air handler product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/02/40RU-02PD.pdf|40RU product data 02
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/00/42-13PD/1/42-13PD.pdf|42 series fan coil product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0C/40RU-C01SB.pdf|40RU spec bulletin
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0E/50H_V-7PD.pdf|50H/V product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0B/40RUQ-01SB.pdf|40RUQ spec bulletin
+Carrier Global|https://www.carrier.com/commercial/en/kw/media/10604_PSD_06_2024_30RB_RQ_R32_040R_160R_tcm477-289073.pdf|30RB/30RQ R-32 product selection data

@@ -1,0 +1,35 @@
+# Downloader A batch 13: odd-position makers without a website in the master list (home page; the crawler follows literature links)
+TMI Climate Solutions|https://www.tmiclimatesolutions.com/
+Tricon Piping Systems|https://www.triconpiping.com/
+Twin City Hose|https://www.twincityhose.com/
+United Metal Products|https://www.unitedmetal.com/
+Vanaire|https://www.vanaire.com/
+Wakefield Acoustics|https://www.wakefieldacoustics.com/
+Warren Technology|https://www.warrentech.com/
+Wayne Combustion Systems|https://www.waynecombustion.com/
+Webstone|https://www.webstonevalves.com/
+Woods Fans|https://www.woodsfans.com/
+Xnrgy Climate Systems|https://www.xnrgy.com/
+Zephyr Fans|https://www.zephyrfans.com/
+ZONEFIRST|https://www.zonefirst.com/
+Chelsea Fan|https://www.chelseafan.com/
+Delta Electronics Ventilation|https://www.deltabreez.com/
+EIC Solutions|https://www.eicsolutions.com/
+Iceotope Technologies|https://www.iceotope.com/
+Green Revolution Cooling (GRC)|https://www.grcooling.com/
+Submer|https://submer.com/
+Laminar Flow Inc.|https://www.laminarflowinc.com/
+Linea ModWerks|https://www.lineamodwerks.com/
+Nimbus Adiabatic Cooling|https://www.nimbusadiabatic.com/
+Thermal Edge|https://www.thermal-edge.com/
+Isolate, Inc.|https://www.isolateinc.com/
+Air Innovations|https://www.airinnovations.com/
+Air Energy Systems|https://www.airenergysystems.com/
+Air2O|https://www.air2o.com/
+Airtechni|https://www.airtechni.com/
+Alliance Air Products|https://www.allianceairproducts.com/
+AspenAir|https://www.aspenaircorp.com/
+Arctic Heat Pumps|https://www.arcticheatpumps.com/
+Barker Metalcraft|https://www.barkermetalcraft.com/
+Bulldog Heat Pumps|https://www.bulldogheatpumps.com/
+Branch Environmental Solutions|https://www.branchenviro.com/

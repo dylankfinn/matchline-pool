@@ -1,0 +1,28 @@
+Regal Rexnord (motors)|https://www.regalrexnord.com/-/media/project/rglb/regalbeloit/files/genteq-technical-files/9171_spec_sheet_fnl_142.pdf|Genteq 9171 spec sheet
+Regal Rexnord (motors)|https://www.regalrexnord.com/-/media/project/rglb/regalbeloit/files/industries/glacair-motor-brochure.pdf|Glacair motor brochure
+Regal Rexnord (motors)|https://rds.mep.ca/Public/pdf/Genteq Evergreen Brochure - G2100E.pdf|Genteq Evergreen brochure
+Regal Rexnord (motors)|https://rds.mep.ca/Public/pdf/HVAC-R Stock Catalogue - MB0097E.pdf|HVAC-R stock catalogue
+Regal Rexnord (motors)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Genteq Motors-6203X-Install-Instructions.pdf|Genteq 6203X install
+Regal Rexnord (motors)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Genteq-Motors-6505VUI-Install-Instructions.pdf|Genteq 6505VUI install
+Regal Rexnord (motors)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Genteq_6205X_Specsheet_Sept2026.pdf|Genteq 6205X spec sheet
+Regal Rexnord (motors)|https://northstock.com/content/product-catalogs/parts/Regal Rexnord - Genteq-5K010V-Product Overview.pdf|Genteq 5K010V overview
+Regal Rexnord (motors)|https://hf-files-oregon.s3.amazonaws.com/hdpjswmi_kb_attachments/2023/05-16/11573520-8b58-4d6e-bc9f-3671faf336d3/G0082E_1.pdf|Genteq G0082E
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/am/resource-center/drawings-and-specifications/382889882eb24bd38d498166aa9db917/15830-spec-05_1_2014|Revolution HVLS fan 15830 spec
+Rite-Hite Engineered Solutions Group|https://ritehite.com/en/am/resource-center/manuals/f8b538e68f61499caffdf270ec1af88c/revolution_fan_rev23,-d-,3web|Revolution fan manual
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/eu/resource-center/literature/2556b09d43b24806af2cab6c3ef8150b/ravespecsheet|Rave fan spec sheet
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/am/resource-center/literature/b1fd654971fc46fabe52062d9f405ed5/fanplanner|Fan planner
+Rite-Hite Engineered Solutions Group|https://www.ritehite.com/en/am/resource-center/Manuals/F565165CC0B74817867BC0D8A154846B/revolution_rogue_manual_0319|Revolution Rogue manual
+Sheet Metal Connectors Inc|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Spin%20In%20Specification%20Sheet.pdf|Spin-in specification sheet (distributor)
+Teikoku USA|https://centennialequipment.com/content/TeikokuPDFs/Teikoku-Canned-Motor-Pumps-Brochure.pdf|Canned motor pumps brochure
+Teikoku USA|https://www.genemco.com/cdn/shop/files/teikoku.pdf|Teikoku brochure (distributor)
+Tsurumi Pump|https://cdn.shopify.com/s/files/1/0707/7822/4929/files/Tsurumi_Pump_Wastewater_Catalog.pdf|Wastewater pump catalog
+Vertiflo Pump|https://pfcestore.com/wp-content/uploads/2022/04/Vertiflo_Series_700_Section.pdf|Series 700 section
+Vertiflo Pump|https://pfcestore.com/wp-content/uploads/2022/04/Vertiflo_Series_1500_Section.pdf|Series 1500 section
+Vertiflo Pump|https://pfcestore.com/wp-content/uploads/2022/04/Vertiflo_Series_1600_Section.pdf|Series 1600 section
+Vertiflo Pump|https://assets.dultmeier.com/assets/pdfs/Vertiflo-Pump-1424-Schematic.pdf|1424 schematic
+Thermax|https://www.thermaxglobal.com/wp-content/uploads/2024/03/Thermax-Corporate-Brochure.pdf|Corporate brochure
+Thermax|https://www.thermaxglobal.com/wp-content/uploads/2021/03/Trigeneration-Poster_Final.pdf|Trigeneration poster
+Thermax|https://thermaxglobal.com/wp-content/uploads/2021/01/Control-Room-Cooling-Poster_4.pdf|Control room cooling
+Thermax|https://thermaxglobal.com/wp-content/uploads/2021/01/Inlet-Air-Cooling-Poster_3.pdf|Inlet air cooling
+Sound Seal|https://www.soundseal.com/files/content/industrial/products/specialty_products/specialty-products-brochure.pdf|Specialty products brochure
+Sound Seal|https://soundreduction.co.uk/content/files/soundseal_datasheet_3.pdf|Sound Seal datasheet (distributor)

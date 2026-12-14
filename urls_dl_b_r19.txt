@@ -1,0 +1,74 @@
+Panel Built|https://www.panelbuilt.com/media/j5gbb1pw/clean-room-details-copy.pdf|Cleanroom Details and Diagram
+Panel Built|https://www.panelbuilt.com/media/01qfhcf4/cleanroom-classifications.pdf|Cleanroom Classifications
+Panel Built|https://www.panelbuilt.com/media/t4vlysjg/cleanroom.pdf|Cleanroom Info Sheet
+Panel Built|https://www.panelbuilt.com/media/smzf1rpw/input-flayer.pdf|Modular Inplant Info Sheet
+Panel Built|https://www.panelbuilt.com/media/hhxhwfmg/soundboard-panels-copy-1.pdf|Sound Rated Panels
+Panel Built|https://www.cisco-eagle.com/uploads/PanelBuilt/Modular-Cleanrooms-Panel-Built.pdf|Modular Cleanrooms brochure
+Ideal-Air|https://www.1000bulbs.com/pdf/ideal-air-700826-owners-manual.pdf|Ideal-Air 700826 dehumidifier owners manual
+Ideal-Air|https://cdn.shopify.com/s/files/1/0075/3975/3045/files/1000463516_700829_Manual.pdf|Ideal-Air 700829 manual
+Innova|https://arbo.it/content/product_assets/f0/99/f099c3a3a1e5ed9c30779898937cc2e9/schede_tecniche/INNOVA2_012_schedatecnica.pdf|Innova 2.0 heat pump technical sheet
+Innova|https://cdn.contentspeed.ro/pimromstal.websales.ro/cs-content/cs-docs/products/81in0002fisatehnicaorig_19032_41_1676694585.pdf|Innova fan coil technical sheet
+Asperitas|https://www.cisco.com/c/dam/en/us/td/docs/engineering_alliances/Asperitas-Cisco_Solution_Brief.pdf|Asperitas immersion cooling solution brief
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/22518/Catalog/MAT__BL-201SeriesRectangularBlastDamper_1123-R4.pdf|BL-201 rectangular blast damper
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28069/Catalog/MAT_CD200HD-CD201HD_Submittal112019.pdf|CD200HD/CD201HD submittal
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5714/19677.0/Catalog/19678_Catalog_CD200-201%20September%202014.pdf|CD200/201 catalog
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5710/19668.0/Catalog/19669_Catalog_CD200AF-CD201AF%20September%202014.pdf|CD200AF/CD201AF catalog
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5708/19665.0/Catalog/19666_Catalog_CD200AFAL-CD201AFAL%20September%202014.pdf|CD200AFAL/CD201AFAL catalog
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5712/19673.0/Catalog/19674_Catalog_CD200AFHD-CD201AFHD%20September%202014.pdf|CD200AFHD/CD201AFHD catalog
+Uponor (radiant)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Uponor%20-%20A5080375%20-%20Install%20Instructions.pdf|A5080375 install instructions
+Uponor (radiant)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Uponor%20-%20A5090313%20-%20Install%20Instructions.pdf|A5090313 install instructions
+Yaskawa (HVAC drives)|https://www.cochranesupply.com/media/assets/product/documents/Yaskawa/HV60U4052CTA_Data%20Sheet.pdf|HV600 HV60U4052CTA data sheet
+Condair Group (Nortec)|https://cdn.shopify.com/s/files/1/0323/9765/6197/files/2583701-c-en-1812-nortec-gs-om.pdf|Nortec GS operation manual (distributor copy)
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-rs-installation-manual-en-pf.pdf|Condair RS installation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-installation-manual-en-pf.pdf|Condair GS installation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-rs-operation-manual-en-pf.pdf|Condair RS operation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-operation-manual-en-pf.pdf|Condair GS operation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-oc-c-series-install-commission-service-manual.pdf|Condair GS OC/C install, commission and service manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-me-installation-manual-en-rt.pdf|Condair ME installation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-me-operation-and-maintenance-manual.pdf|Condair ME operation and maintenance manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-me-planning-manual.pdf|Condair ME planning manual
+Condair Group (Nortec)|https://www.condairgroup.com/m/0/condair-me-operation-and-maintenance-manual.pdf|Condair ME O&M manual (group site)
+Samsung Electronics (HVAC incl. FläktGroup)|https://surpluscityliquidators.com/cdn/shop/files/AC018JNHDCH_AC018JNHDCH-Submittal.pdf|AC018JNHDCH ducted submittal (distributor copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://surpluscityliquidators.com/cdn/shop/files/ac036mnhdch_cnh36hdm__submittal_2020_cac_duct_09152020.pdf|AC036MNHDCH CAC duct submittal (distributor copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://d3nq8rpsskbdh6.cloudfront.net/userfiles/product/documents/su/bm/it/submittal%20data%20sheet%20%28ducted%20concealed%29.pdf|Ducted concealed submittal data sheet (distributor copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://d2cbgue7ya7w0d.cloudfront.net/userfiles/documents/ac/03/6b/ac036bnzdchaa-samdoc.pdf|AC036BNZDCH/AA document (distributor copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://d3nq8rpsskbdh6.cloudfront.net/userfiles/product/documents/d5/b2/fd/ac012knldch%2b%28cnh12ldk%29_submittal_cac%2bslim%2bduct_08042020.pdf|AC012KNLDCH slim duct submittal (distributor copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/assets/it/business/climate/downloadfile/Brochure-DVM-S2_Samsung-Climate-Solutions_2022.pdf|DVM S2 brochure 2022
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5153468.pdf|Grundfos literature 5153468
+Grundfos|https://www.grundfos.com/content/dam/local/en-us/activity-assets/domestic-cold-water/downloads/LMGSL001_Magna3%20leaflet_0221.pdf|MAGNA3 leaflet
+Grundfos|https://www.lenntech.com/uploads/grundfos/97924248/Grundfos_MAGNA3-25-120.pdf|MAGNA3 25-120 product data (distributor copy)
+Grundfos|https://www.lenntech.com/uploads/grundfos/97924261/Grundfos_MAGNA3-32-60.pdf|MAGNA3 32-60 product data (distributor copy)
+Grundfos|https://www.lenntech.com/uploads/grundfos/97924262/Grundfos_MAGNA3-32-80.pdf|MAGNA3 32-80 product data (distributor copy)
+KMC Controls|https://lit.stromquist.com/docs/Library/KMC/ds_can-5901_92503503i.pdf|CAN-5901 data sheet (rep copy)
+Siemens Smart Infrastructure (Buildings)|https://docs.rs-online.com/f7c6/A700000014352643.pdf|Desigo PXC4 data sheet (distributor copy)
+Siemens Smart Infrastructure (Buildings)|https://docs.rs-online.com/c721/A700000014352655.pdf|Desigo PXC data sheet (distributor copy)
+Superior Radiant Products|https://www.powrmatic.co.uk/wp-content/uploads/2019/08/Powrmatic-SRP-Radiant-Trade-Brochure-1.0.pdf|SRP radiant heaters trade brochure (UK distributor Powrmatic)
+Delhi Industries|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/606/463.1/Catalog/17384_Catalog_DELHI-DIST-FEB-13%20February%202013.pdf|Delhi fan catalog (AMCA-hosted, mirror of the z1 link that timed out)
+Air Performance|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/2747/2274.1/Catalog/18844_Approved%20Catalog_AP1002%20Rev.%202_2017_01_19.pdf|AMCA-approved louver catalog AP1002 rev 2 (AMCA mirror)
+Nicotra India Pvt. Ltd.|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/2352/1906.1/Catalog/22126_Approved%20Catalogs_Issue%202.5%20EN,%20August%202013_2016_03_18.pdf|Nicotra Gebhardt AMCA-approved fan catalog issue 2.5 (AMCA mirror)
+Nicotra India Pvt. Ltd.|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5240/17253.0/Catalog/17927_Approved%20Catalogs_TD_CFB-ADY_EN%20Issue%201.1%20EN%20July%202013_2013_07_22.pdf|Nicotra Gebhardt CFB-ADY AMCA-approved catalog (AMCA mirror)
+Paragon Controls|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5235/17209.1/Catalog/17245_Catalog_OAFE15501212%20December%202012.pdf|OAFE-1550 AMCA catalog (AMCA mirror)
+Carnes Company|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/1909/1502.1/Catalog/23868_Approved%20Catalog_900-0115_March%202017_2017_03_28.pdf|AMCA approved catalog 900-0115 (AMCA mirror)
+Carnes Company|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/2636/2169.1/Catalog/14938_Catalog_VCDK0112%20January%202012.pdf|VCDK catalog (AMCA mirror)
+New York Blower|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/1245/1008.1/Catalog/16967_Approved%20Catalogs_131%20March%202012_2012_11_07.pdf|AMCA catalog 131 (AMCA mirror)
+New York Blower|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/1299/1045.1/Catalog/19113_Approved%20Catalogs_171%20December%202009_2012_09_19.pdf|AMCA catalog 171 (AMCA mirror)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/air-filter-product-catalogue-en.pdf|air filter product catalogue en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/product-overview-brochure-en.pdf|product overview brochure en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/molecular-air-filter-product-overview.pdf|molecular air filter product overview (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/nanoclass-terminal-housings-epa-hepa-ulpa-filter-housings-en.pdf|nanoclass terminal housings epa hepa ulpa filter housings en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/hvac-upgrade-brochure-en.pdf|hvac upgrade brochure en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/fire-protection-brochure-en.pdf|fire protection brochure en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/clean-air-in-datacenters.pdf|clean air in datacenters (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/ias-freciouscomfort-brochure-en.pdf|ias freciouscomfort brochure en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/scandvane-brochure-en.pdf|scandvane brochure en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/nanoclass-safe-change-housing-systems-en.pdf|nanoclass safe change housing systems en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/air-filters/nanoclass-ffu-en.pdf|nanoclass ffu en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/further-documents-for-website/energy-efficiency/energy-efficient-air-filtration-for-facility-managers.pdf|energy efficient air filtration for facility managers (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/room-air-purifiers/hepa-make-the-right-choice-en.pdf|hepa make the right choice en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/laminar-flow-systems-en.pdf|laminar flow systems en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/cleanroom-brochure-en.pdf|cleanroom brochure en (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/exhaust-air-systems-for-cleanrooms.pdf|exhaust air systems for cleanrooms (plain DAM URL; the rendition URL gave 406)
+MANN+Hummel|https://airfiltration.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/documents/documents-for-download-center/filter-catalogues/operating-theater/duct-filter-housing-en.pdf|duct filter housing en (plain DAM URL; the rendition URL gave 406)
+Drake Refrigeration, Inc.|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/d/4376508/Drake_ss3.pdf|Drake spec sheet 3 (ACHR directory copy)
+Drake Refrigeration, Inc.|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/d/4376508/Drake_ss4.pdf|Drake spec sheet 4 (ACHR directory copy)
+Proco Products|https://cdn1.shipserv.com/ShipServ/pages/profiles/212088/documents/31Reasons-(1-13).pdf|Proco 31 reasons

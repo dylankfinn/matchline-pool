@@ -1,0 +1,44 @@
+# Downloader B: latest batch only (also in seeds_dl_b.txt); overwritten each batch
+New York Blower|https://www.nyb.com/productbulletins/
+New York Blower|https://www.nyb.com/resources/technical-documentation/
+New York Blower|https://www.nyb.com/maintenance-manuals/
+New York Blower|https://www.nyb.com/resources/technical-documentation/engineering-letters/
+New York Blower|https://www.nyb.com/resources/technical-documentation/brochures/
+ebm-papst|https://www.ebmpapst.com/us/en/support/downloads/brochures-and-catalogs.html
+ebm-papst|https://catalog.ebmpapst.us/CentBlowers.html
+Metal Industries (Metalaire)|https://www.metalaire.com/
+Carnes Company|https://www.carnes.com/
+Whalen Company|https://whalencompany.com/resource/literature-library
+Whalen Company|https://whalencompany.com/products/literature-library
+Islandaire|https://islandaire.com/ptac/
+Islandaire|https://islandaire.com/product/ez42-series/
+Super Radiator Coils|https://www.superradiatorcoils.com/literature
+Super Radiator Coils|https://www.superradiatorcoils.com/infographics-and-guides
+Camus Hydronics|https://camus-hydronics.com/product
+Camus Hydronics|https://camus-hydronics.com/product/dynamax-series
+Camus Hydronics|https://camus-hydronics.com/Product/dynaforce-series
+Camus Hydronics|https://camus-hydronics.com/Product/avenger-series
+Condair Group (Nortec)|https://www.condair.com/downloads-results?did=&s=1&tid=85
+Wilo|https://wilo.com/us/en_us/Service-Support/Downloads/Catalogs-and-Brochures/
+Alfa Laval|https://www.alfalaval.us/industries/hvac/hvac-consultant-portal/documentation/
+Alfa Laval|https://www.alfalaval.us/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/z1000-drive/-/content/_8541e69d-493d-4087-84a3-804dd2e6acf4_Manuals-All
+KMC Controls|https://www.kmccontrols.com/product/bac-5971ac-afms/
+Reliable Controls|https://reliablecontrols.com/sales/papers/
+Uponor (radiant)|https://www.uponor.com/en-us/customer-support/order-manuals
+AB Regin|https://www.regincontrols.com/en/se/products/controllers/room-controllers/room-mounted---regio/regio-mini--pre-programmed-room-controllers-without-communication-p11417/
+Accurate Perforating|https://www.accurateperforating.com/resources/literature
+Accurate Perforating|https://www.accurateperforating.com/resources/technical-information
+Acutherm|https://acutherm.com/products/tf/
+Acutherm|https://acutherm.com/products/tl/
+Acutherm|https://acutherm.com/products/st/
+Advanced Cooling Technologies (ACT)|https://www.1-act.com/industries/hvac-energy-recovery/
+Advanced Cooling Technologies (ACT)|https://www.1-act.com/resources/learning-center/brochures/
+Advanced Cooling Technologies (ACT)|https://www.1-act.com/resources/learning-center/hvac/
+Advanced Thermal Hydronics|https://www.knseries.com/LiteratureLibrary
+Aerofin|https://www.aerofin.com/resources/om-manuals
+Aerofin|https://www.aerofin.com/resources/spec-sheets
+Aerofin|https://www.aerofin.com/resources/literature
+Air Concepts|https://www.airconceptsinc.com/Catalogs.html
+Air Concepts|https://www.airconceptsinc.com/Submittals&PerformanceData.html
+Air Concepts|https://www.airconceptsinc.com/Instructions.html

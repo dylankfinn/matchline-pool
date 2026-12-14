@@ -1,0 +1,604 @@
+# Downloader B: manufacturer|literature page (public pages only)
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48k/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30xv/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/39m/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30rb/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48v/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/50k/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48a/technical-specifications
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42v/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42d/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42c/technical-specifications.html
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42s/technical-specifications.html
+Daikin Industries|https://www.daikinapplied.com/products/rooftop-systems/rebel-applied
+Daikin Industries|https://daikincomfort.com/resource-center?tab=submittal-data
+Mitsubishi Electric (METUS)|https://mitsubishicomfort.com/commercial/products/city-multi-ventilation
+Mitsubishi Electric (METUS)|https://www.mitsubishipro.com/catalog
+AAON|https://www.aaon.com/products/rq-series
+AAON|https://aaon.com/products/rz-series
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/en/residential/technical-documentation/engineering-submittal-sheets/heating-and-cooling-heat-pump-systems/water-to-air-water-source-heat-pumps
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/en/residential/technical-documentation/engineering-submittal-sheets/heating-and-cooling-heat-pump-systems/
+Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/Downloads/DVM
+EVAPCO|https://www.evapco.com/resources/documents
+Paloma Rheem (Rheem, Fujitsu General)|https://www.raypak.com/technical-resources/documents/
+Twin City Fan Companies|https://tcf.com/?p=577
+Nailor Industries|https://nailor.com/catalogs
+Gree Electric Appliances|https://www.greecomfort.com/
+Mitsubishi Heavy Industries Thermal Systems|https://commercial.mhiaa.com.au/products/series/vrf-systems-kxzm/
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/v/u/A6V10590810
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/v/u/A6V10302903
+Belimo|https://belimo.com/us/products/valves/product-documentation/globe-valves
+Belimo|https://belimo.com/us/en_US/products/actuators/product-documentation/damper-actuators-non-fail-safe
+Belimo|https://belimo.com/us/en_US/products/actuators/product-documentation/damper-actuators-linear
+Swegon North America|https://www.swegon.com/na/support/find-documents
+Swegon North America|https://www.swegon.com/na/products/room-units/waterborne-room-units/comfort-modules/paragon/paragon/
+Vertiv (Thermal)|https://www.vertiv.com/en-us/products/thermal-management/
+CaptiveAire|https://www.captiveaire.com/request-handler/search-results?id=-1
+CaptiveAire|https://support.captiveaire.com/portal/en/kb/captiveaire/product-manuals/mechanical-products
+CaptiveAire|https://support.captiveaire.com/portal/en/kb/captiveaire/product-manuals/kitchen-ventilation
+Bard Manufacturing|https://www.bardhvac.com/web-archive/digital-catalog
+Cleaver-Brooks|https://cleaverbrooks.com/cfce-manuals
+Cleaver-Brooks|https://parts.cleaverbrooks.com/resources
+Fulton Companies|https://fulton.com/info-center/
+RenewAire|https://www.renewaire.com/media_category/submittals/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/2/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/3/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/4/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/5/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/6/
+RenewAire|https://renewaire.com/resources/
+New York Blower|https://www.nyb.com/productbulletins/
+New York Blower|https://www.nyb.com/resources/technical-documentation/
+New York Blower|https://www.nyb.com/maintenance-manuals/
+New York Blower|https://www.nyb.com/resources/technical-documentation/engineering-letters/
+New York Blower|https://www.nyb.com/resources/technical-documentation/brochures/
+ebm-papst|https://www.ebmpapst.com/us/en/support/downloads/brochures-and-catalogs.html
+ebm-papst|https://catalog.ebmpapst.us/CentBlowers.html
+Metal Industries (Metalaire)|https://www.metalaire.com/
+Carnes Company|https://www.carnes.com/
+Whalen Company|https://whalencompany.com/resource/literature-library
+Whalen Company|https://whalencompany.com/products/literature-library
+Islandaire|https://islandaire.com/ptac/
+Islandaire|https://islandaire.com/product/ez42-series/
+Super Radiator Coils|https://www.superradiatorcoils.com/literature
+Super Radiator Coils|https://www.superradiatorcoils.com/infographics-and-guides
+Camus Hydronics|https://camus-hydronics.com/product
+Camus Hydronics|https://camus-hydronics.com/product/dynamax-series
+Camus Hydronics|https://camus-hydronics.com/Product/dynaforce-series
+Camus Hydronics|https://camus-hydronics.com/Product/avenger-series
+Condair Group (Nortec)|https://www.condair.com/downloads-results?did=&s=1&tid=85
+Wilo|https://wilo.com/us/en_us/Service-Support/Downloads/Catalogs-and-Brochures/
+Alfa Laval|https://www.alfalaval.us/industries/hvac/hvac-consultant-portal/documentation/
+Alfa Laval|https://www.alfalaval.us/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/z1000-drive/-/content/_8541e69d-493d-4087-84a3-804dd2e6acf4_Manuals-All
+KMC Controls|https://www.kmccontrols.com/product/bac-5971ac-afms/
+Reliable Controls|https://reliablecontrols.com/sales/papers/
+Uponor (radiant)|https://www.uponor.com/en-us/customer-support/order-manuals
+AB Regin|https://www.regincontrols.com/en/se/products/controllers/room-controllers/room-mounted---regio/regio-mini--pre-programmed-room-controllers-without-communication-p11417/
+Accurate Perforating|https://www.accurateperforating.com/resources/literature
+Accurate Perforating|https://www.accurateperforating.com/resources/technical-information
+Acutherm|https://acutherm.com/products/tf/
+Acutherm|https://acutherm.com/products/tl/
+Acutherm|https://acutherm.com/products/st/
+Advanced Cooling Technologies (ACT)|https://www.1-act.com/industries/hvac-energy-recovery/
+Advanced Cooling Technologies (ACT)|https://www.1-act.com/resources/learning-center/brochures/
+Advanced Cooling Technologies (ACT)|https://www.1-act.com/resources/learning-center/hvac/
+Advanced Thermal Hydronics|https://www.knseries.com/LiteratureLibrary
+Aerofin|https://www.aerofin.com/resources/om-manuals
+Aerofin|https://www.aerofin.com/resources/spec-sheets
+Aerofin|https://www.aerofin.com/resources/literature
+Air Concepts|https://www.airconceptsinc.com/Catalogs.html
+Air Concepts|https://www.airconceptsinc.com/Submittals&PerformanceData.html
+Air Concepts|https://www.airconceptsinc.com/Instructions.html
+Agronomic IQ|https://agronomiciq.com/downloads/
+Air Impurities Removal Systems|https://www.airsystems-inc.com/resources/technical-specifications/
+Air-King Limited|https://www.airkinglimited.com/spec-sheets-and-user-manuals/
+Air-King Limited|https://www.airkinglimited.com/catalog/
+Air Performance|https://airperformancellc.com/louvers
+Air Solution Company|https://www.airsolutioncompany.com/product-literature/
+Aire Technologies|https://airetechnologies.com/resourcetype/submittals/
+Aire Technologies|https://airetechnologies.com/resourcetype/engineering-documents/
+Aire Technologies|https://airetechnologies.com/resourcetype/construction-documents/
+Airex Manufacturing|https://airexmfg.com/resources/
+Airia Brands|https://www.lifebreath.com/product/330-erv/
+AlorAir|https://www.alorair.com/product-pdf-download
+AMPCO (Heating)|https://www.ampcostacks.com/resources/
+Annexair|https://www.annexair.com/our-resources/resources-documents
+Annexair|https://www.annexair.com/our-resources/resources-marketing
+Applied Comfort Products|https://www.ptacs.com/manual-downloads/
+Applied Comfort Products|https://www.ptacs.com/product-brochures/
+Applied Comfort Products|https://www.ptacs.com/support-downloads/
+Apreco|https://apreco.com/library/data-sheets/
+Apreco|https://apreco.com/library/drawings/
+Apreco|https://apreco.com/library/installation-guides/
+Apreco|https://apreco.com/library/om-manuals/
+AQC Industries|https://www.aqcind.com/aqc-industries-literature/
+Aquatherm|https://aquatherm.com/literature-library/
+Aquatherm|https://aquatherm.com/technical-bulletins/
+Architectural Grille|https://www.archgrille.com/resources/technical-files
+Architectural Grille|https://www.archgrille.com/resources
+Arid-Ice (CDIMS)|https://www.cdihvac.com/literature
+Arid-Ice (CDIMS)|https://www.cdihvac.com/arid-ice
+ASI Controls|https://www.asicontrols.com/resources/downloads/
+ASI Controls|https://www.asicontrols.com/resources/technical-data/
+AtmosAir Solutions|https://atmosair.com/submittals-and-iom/
+Awair|https://getawair.com/business/resources
+Babcock Wanson|https://www.babcock-wanson.com/resources/brochures/
+Badger Meter|https://www.badgermeter.com/product-documentation/
+Berner International Corp|https://berner.com/tools/specifications-documents/
+BKM|https://reverseflow.com/application-guide.html
+BKM|https://reverseflow.com/packaged-units.html
+Blue Box Group|https://www.swegon.com/na/products-and-services/cooling--heating-products/bluebox-application-guide/
+Bray International|https://www.bray.com/resources/documents
+Bray International|https://www.bray.com/documents?Document%20Type=iom-manual&page=1
+Bray International|https://www.bray.com/documents?Document%20Type=product-brochure&page=1
+Bray International|https://www.bray.com/documents?Document%20Type=technical-bulletin&page=1
+Bray International|https://www.bray.com/documents?Document%20Type=recommended-specifications&page=1
+Breez Ventilation Systems|https://www.deltabreez.com/SalesBinder/DeltaBreez_SaleBinder.aspx
+C&S Air Products|https://www.csairproducts.com/literature
+Calcana Infrared|https://us.calcana.com/pages/resources
+Cambridge Air Solutions|https://www.cambridgeair.com/resources/literature
+Cambridge Air Solutions|https://www.cambridgeair.com/resources/specs-and-techs
+Capital Coil & Air|https://capitalcoil.com/
+Carver Pump Company|https://www.carverpump.com/resources/
+Central Blower Co.|https://www.centralblower.com/central-blower-co-catalogs-and-literature
+Central Blower Co.|https://www.centralblower.com/submittal-forms
+Cleveland Controls|https://www.clevelandcontrols.com/resources/instruction-manuals/
+Cleveland Controls|https://www.clevelandcontrols.com/resources/technical-bulletins/
+Coilmaster Corp|https://coilmastercorp.com/resources/downloads-library/
+Cold Shot Chillers|https://waterchillers.com/?p=1591
+Computrols|https://www.computrols.com/resources/
+Donaldson Torit|https://www.donaldson.com/content/donaldson/en/resources/resources-library.html?pg=donaldson:product-group/industrial-air-filtration
+Ductmate Industries|https://ductmate.com/resources
+Dynasonics Sound Attenuators|https://dynasonicsnoisecontrol.com/resources
+Delta Cooling Towers, Inc.|https://deltacooling.com/resources/data-sheets
+Delta Cooling Towers, Inc.|https://deltacooling.com/resources
+Dent Instruments|https://www.dentinstruments.com/tech-support-landing-page/powerscout/
+Dent Instruments|https://www.dentinstruments.com/tech-support-landing-page/eliteproxc/
+Det-Tronics|https://www.det-tronics.com/resources/
+Diversified Heat Transfer|https://www.dhtnet.com/support/
+EarthLinked Technologies|https://earthlinked.com/support/product-literature/
+Ebara Pumps Americas|https://www.pumpsebara.com/products/
+ECR International (US Boiler)|https://uticaboilers.com/owner-resources/documents/
+Continental Industries|https://continentalindustries.digitalhill.com/aj-resources/
+Coolcentric|https://www.legrand.com/datacenter/au-en/white-space/cooling/rear-door-cooling
+Clean Air Industries|https://clean-air.com/guides-and-support/
+Crete Heat|https://buildblock.com/
+Dayus Register & Grille|https://www.dayus.com/resources
+DBK USA|https://dbk-usa.squarespace.com/downloads
+Devatec|https://www.devatec.com
+EffectiV HVAC|https://effectiv-hvac.com/literature/
+EHG Duct|https://ehgduct.com/literature/
+Engineered Flexible Products|https://www.engineeredflex.com
+Enlighted|https://www.enlightedinc.com
+Envirco|https://www.gotopac.com/cleanpro-energy-saving-fan-filter-units
+FAMCO|https://famcomfg.com/products/hvac-dampers/
+Fisher-Klosterman|https://cecoenviro.com/fisher-klosterman-high-efficiency-cyclones
+FloAire|https://aaispro.com/product-category/industry-leading-air-handling-manufacturers/floaire-fans
+Forbes Marshall|https://www.forbesmarshall.com/downloads
+Fr. Sauter AG|https://www.sauter-controls.com/produktkatalog/
+FRAL S.r.l.|https://pdf.directindustry.com/pdf/fral/rooftop-air-conditioner/38340-1083976.html
+Franklin Electric (Franklin Engineered Pumps & Systems)|https://www.franklinwater.com/fps-surface-pumping-systems/
+Fresh-Aire UV|https://resource.gemaire.com/is/content/Watscocom/Gemaire/blue-tube-xl_ii.pdf
+Frostshield HP|https://www.csemag.com/products/frostsheild/
+Geoclima|https://www.geoclima.com/library/
+GreenSeam Industries|https://datasheets.com/manufacturer/greenseam-industries-64426
+Guntner|https://guntner.com/en-us/knowledge-hub
+Hira Industries|https://rhira.com/resources/corporate-downloads/
+Hollingsworth & Vose|https://www.hollingsworth-vose.com/industries/commercial-hvac/
+Humidifirst|https://humidifirst.com
+Hydromx|https://www.hydromx.com/resources/
+Icestor|http://phasestor.com/products/icestor/
+Innovative Air Technologies|https://www.environmental-expert.com/companies/innovative-air-technologies-77643
+iSMA Controlli|https://manuals.plus/category/isma-controlli
+J.L. Wingert|https://www.jlwingert.com/resources
+JetCool (Flex)|https://jetcool.com/resources/
+Joe Fly Filters|https://www.joeflyco.com
+Johnson Air Rotation|https://johnsonairrotation.com/download/
+Johnston Boiler|https://www.arcat.com/company/johnston-boiler-co-33468
+KCH Engineered Systems|https://ecs-env.com/resources/
+Kiturami|https://www.manualslib.com/brand/kiturami/
+Kontek Ecology Systems|https://www.kontekwater.com/
+Kooltronic|https://www.kooltronic.com/documents?Type=Literature
+Kruger Ventilation Industries|https://www.krugerfan.com/tools/librarys/?lang=en
+L.B. White Company|https://lbwtest.qth.com/customer-care-center/heater-resources
+Lakos Separators|https://www.lakos.com/resources/downloads/
+Lau Industries|https://www.dreisilker.com/literature/
+Legend Valve|https://legendvalve.com/pricing-catalogs/catalogs/
+Liberty Industries|https://www.arcat.com/company/liberty-industries-inc-33805
+Metal-Fab|https://www.metal-fabcommercial.com
+Metropolitan Air Technology|https://metairtech.com/products/fire-smoke-combination-dampers/
+Metropolitan Air Technology|https://metairtech.com/products/volume-control-dampers/
+Micro Air|https://www.microaironline.com/pdf-resource-library
+Midas Green Technologies|https://midasimmersion.com/resources/documents/
+Minco|https://www.minco.com/resource-center/
+Miura|https://miuraboiler.com/resources/brochures/
+Miura|https://miuraboiler.com/technical-resources/
+National Pump Company|https://www.nationalpumpcompany.com/resources?category=32
+National Pump Company|https://www.nationalpumpcompany.com/resources?category=31
+Napoleon (Wolf Steel)|https://www.napoleon.com/en/us/heating-cooling/support/support-search
+ML System|https://www.condair.com/en/products/humidification/in-room-high-pressure-humidifiers/ml-system
+Navien Canada|https://www.navieninc.com/series/npe-a2/downloads
+Netix Global|https://www.netix.nl
+Newmac Manufacturing|https://www.manualslib.com/brand/newmac
+Nicotra India Pvt. Ltd.|https://pdf.directindustry.com/pdf/nicotra-gebhardt/fan-solutions-all-applications/156303-1001518.html
+Niles Steel Tank|https://www.nilesst.com/chilled-water-buffer-tanks/
+Nimbus Advanced Process Cooling|https://nimbus.cool/resources/product-information/
+Noise Barriers|https://www.noisebarriers.com/literature
+Noritz America|https://noritz.com/technical-documents
+Northern Heat Pump|http://www.northernheatpump.com/
+NovelAire Technologies|https://www.novelaire.com/downloads/
+CosaTron|https://cosatron.com/whitepapers
+Crown Products Co|https://www.crownproductsco.com/spec-sheets/
+Cultiva Systems|https://cultivasystems.com/company-resources/
+Dehumidified Air Solutions|https://dectron.com/manuals/
+Dxair|https://dxair.com/pool-room-design-guidelines/design-guideline-bulletins/
+EdgeCool|https://www.densoedgecool.com/downloads/
+enVerid Systems|https://daikinapplied.com/products/sorbent-ventilation-technology
+Environmental Dynamics Group (Dynamic AQS)|https://dynamicaqs.com/resources
+Epic Fans|https://epicfan.com/support/
+ETS-Lindgren|https://www.ets-lindgren.com/product/emi-rfi-shielded-waveguide-air-vents/
+Evaporcool|https://www.peakplus.energy/resources/system-guides
+FloAire|https://www.floaire.com/hvac-unit
+Fluid Cooling Systems|https://www.fluidcoolingsystems.com/resources/brochures/
+OBR Cooling Towers|https://obrcoolingtowers.com/brochures/
+Pep Filters|https://pepfilters.com/resource-library/
+Precision Boilers|https://thermon.com/precision-boilers/
+Qair Environmental Controls|https://qair.com/pleated-air-filters/
+Reversomatic Manufacturing|https://www.reversomatic.com
+Samon|https://samon.com/datasheets/
+SIABS|https://www.siabs.it/download/
+Smoki USA|https://smokiusa.com/downloads/
+SolutionAir|https://solutionair.com
+Spiral Manufacturing Co|https://www.spiralmfg.com
+Staco Energy|https://www.stacoenergy.com
+Stelpro|https://www.stelpro.com/en/tools-and-support/resources-documents/
+Stiebel Eltron|https://www.stiebel-eltron-usa.com/brochures
+Stiebel Eltron|https://www.stiebel-eltron-usa.com/tech-specs
+Streivor|https://www.streivor.com/resource-center/
+Sunvent Industries|https://www.sunventindustries.com/cut-sheet-submittals
+Superior Radiant Products|https://www.superiorradiant.com/resources/
+Swifter Fans|https://swifterfans.com/resources/
+Tox Alert|https://toxalert.com/data-sheets/
+TRUaire|https://rectorseal.com/truaire-catalog
+TSI Incorporated|https://tsi.com/discontinued-products
+Universal Air & Gas Products|https://www.uapc.com/
+US Draft Co|https://usdraft.com/library/
+Ushio America (Care222 far-UVC)|https://www.ushio.com/product/care222-filtered-far-uv-c-excimer-lamp-module/
+Vaughan Company|https://www.chopperpumps.com/resources/brochures-case-studies-inquiry-forms/
+Vaughan Company|https://www.chopperpumps.com/resources/specification-documents/
+Ventaire|https://www.ventaire.com/resources/media
+Veris Industries|https://www.veris.com/application-notes
+WindGate Products|https://windgate.com/windgate-products/
+Winters Instruments|https://www.winters.com
+Xetex|https://xetex.com/warranty
+Yazaki|https://www.yazakienergy.com/literature.php
+Zonex Systems|https://www.zonexproducts.com/us/product-literature-2/
+Zonex Systems|https://www.zonexproducts.com/us/brochures/
+ZutaCore|https://zutacore.com/resources
+Kooltronic|https://www.kooltronic.com/documents?Type=Manuals
+Poolpak|https://poolpak.com/manuals/
+Stiebel Eltron|https://www.stiebel-eltron-usa.com/installation-manuals
+Broan-NuTone Commercial|https://pdf.archiexpo.com/pdf/broan/broan-light-commercial-ventilation-catalog/9843-188467.html
+Climate Craft|https://www.climatecraft.com/downloads.html
+Climate Craft|https://www.climatecraft.com/products.html
+Dectron Internationale|https://dectron.com/designguide/
+Dectron Internationale|https://dectron.com/legacy-manuals/
+Dectron Internationale|https://dectron.com/manuals/
+Durkeesox|https://www.durkduct.com/technology/download/
+Eliwell|https://www.eliwell.com/en/OEM/Family/EWPlus-900.html
+Eliwell|https://www.eliwell.com/en/Support/Bulletins.html
+Evergreen UV|https://www.lumalier.com/in-duct
+Evergreen UV|https://www.lumalier.com/upper-air-uvc
+Filtration Group (HVAC Filtration)|https://www.parker.com/us/en/divisions/hvac-filtration-division
+Functional Devices|https://www.functionaldevices.com
+GEA North America|https://www.gea.com/en/products/chillers/bluastrum-ammonia-chiller-north-america/
+GEA North America|https://www.gea.com/en/products/refrigeration-heating/chillers
+GPS Air|https://gpsair.com/resources
+GPS Air|https://gpsair.com/resources/product-information
+Genesis International|https://www.genesis-international.com/cut-sheets
+Genesis International|https://www.genesis-international.com/manuals
+Glasfloss Industries|https://www.glasfloss.com/products/
+Glasfloss Industries|https://www.glasfloss.com/resources/
+Greystone Energy Systems|https://greystoneenergy.com/document-download-center/
+Greystone Energy Systems|https://greystoneenergy.com/temperature-vs-resistance-charts/
+Greystone Energy Systems|https://greystoneenergy.com/warranty/
+Hager Group|https://hager.com/middle-east/catalogue/information/ek054-bi-metallic-room-thermostat
+Haskris|https://haskris.com/chiller-manuals/
+HeatFab|https://duraventgroup.com/warranties
+Herborner Pumps|https://pdf.directindustry.com/pdf/herborner-pumpentechnik-gmbh-co-kg/herbornerf-english/90411-1039454.html
+Hermetic-Pumps|https://www.environmental-expert.com/downloads/model-cnf-centrifugal-pump-brochure-405438
+Hidrostal North America|https://www.hidrostal.com/downloadseite.php?Lang=en
+Hranec Corporation|https://hranec.com/mfg-ductwork/
+Hranec Corporation|https://hranec.com/roof-submittals/
+Hranec Corporation|https://hranec.com/submittals/
+Hurst Boiler & Welding|https://hurstboiler.com/literature
+Imperial Air Technologies|https://www.arcat.com/company/imperial-air-technologies-inc-47511
+Indeck Power Equipment|https://indeck.com/library/
+Intesis (HMS Networks)|https://www.hms-networks.com/p/inbaceip1k20000-ethernet-ip-bacnet-ip-ms-tp-server-gateway
+Intesis (HMS Networks)|https://www.hms-networks.com/p/inbacrtr0320000-bacnet-ms-tp-to-bacnet-ip-router
+Kadant Johnson|https://fluidhandling.kadant.com/en/products/pressure-powered-pumps/lmx-smart-pump
+Kieback&Peter|https://docs.kieback-peter.com
+Lydall Filtration|https://www.lydallif.com
+Macurco (Aerionic)|https://docs.macurco.com/embed?product=CX-6-CO
+Macurco (Aerionic)|https://macurco.com/downloads/
+Macurco (Aerionic)|https://macurco.com/engineerspecs/
+Mojave HVAC|https://mojavehvac.com/final-arctidry-product-summary-092925/
+Mojave HVAC|https://mojavehvac.com/products/arctidry-dx/
+Mojave HVAC|https://mojavehvac.com/products/arctidry-hydro/
+NAD Klima|http://www.nadklima.com
+OJ Electronics|https://ojelectronics.com/controllers-sensors/products/ahu-controller-ahc-3000-b/
+OJ Electronics|https://ojelectronics.com/hvac/products/fan-io/
+OJ Electronics|https://ojelectronics.com/hvac/products/oj-ec/
+OJ Electronics|https://ojelectronics.com/hvac/products/prh-constant-pressure-controller/
+OJ Electronics|https://ojelectronics.com/support/
+P. Lemmens Company|https://pdf.archiexpo.com/pdf/p-lemmens-company-102078.html
+P. Lemmens Company|https://pdf.archiexpo.com/pdf/p-lemmens-company/lco-series/102078-257771.html
+Permatron|https://permatron.com/resources
+Petra Engineering Industries|https://www.petra-eng.com/product/apx/
+Petra Engineering Industries|https://www.petra-eng.com/product/pah/
+Plasma Air International|https://www.environmental-expert.com/downloads/plasma-air-7000-series-specifications-1014333
+Plasma Air International|https://www.wellairsolutions.com/engineer-resource-center
+Plasma Air International|https://www.wellairsolutions.com/plasma-air
+Plasticair|https://www.plasticair.com/
+Proco Products|https://www.procoproducts.com/installation-instructions/
+Proco Products|https://www.procoproducts.com/proco-tool-box/brochures/
+Proco Products|https://www.procoproducts.com/proco-tool-box/interchange-guide/
+Pure Humidifier|https://www.purehumidifier.com/resources
+Purmo (Purmo USA / QHT)|https://www.purmo.com
+Quilt|https://www.quilt.com/tech-specs
+RAE Corporation|https://rae-coils.com/literature/
+RLE Technologies|https://rle.parameter-tech.com/
+RLE Technologies|https://rle.parameter-tech.com/docs/
+Rensa Filtration|https://www.rensafiltration.com/products
+Roof Products and Systems|https://duraventgroup.com/warranties
+Rovanco Piping Systems|https://www.rovanco.com/engineering-drawings
+Rovanco Piping Systems|https://www.rovanco.com/installation-instructions
+Rovanco Piping Systems|https://www.rovanco.com/master-specs
+Rovanco Piping Systems|https://www.rovanco.com/product-brochures
+Rovanco Piping Systems|https://www.rovanco.com/product-cut-sheets
+Rovanco Piping Systems|https://www.rovanco.com/rovanco-1-year-limited-warranty
+SE-Elektronic|https://www.se-elektronic.com/en/
+SJE Inc.|https://www.sjerhombus.com/5-year-warranty/
+SJE Inc.|https://www.sjerhombus.com/library/brochures/
+SJE Inc.|https://www.sjerhombus.com/library/catalog-without-pricing/
+SJE Inc.|https://www.sjerhombus.com/library/engineered-specifications/
+SJE Inc.|https://www.sjerhombus.com/library/installation-instructions/
+SJE Inc.|https://www.sjerhombus.com/library/operations-manuals/
+SPP Pumps|https://www.spppumps.com/resources/
+Security Chimneys|https://securitychimneys.com/resources?category=11
+Security Chimneys|https://securitychimneys.com/resources?category=12
+Security Chimneys|https://securitychimneys.com/resources?category=13
+Security Chimneys|https://securitychimneys.com/resources?category=6
+Security Chimneys|https://securitychimneys.com/resources?category=8
+Sensidyne|https://sensidyne.com/product/sensair-fixed-point-gas-detector/
+Sensidyne|https://sensidyne.com/product/sensalert-asi-point-gas-detector/
+Sensidyne|https://sensidyne.com/product/sensflex-gas-detectors/
+Sensidyne|https://sensidyne.com/support/library/
+Senville|https://help.senville.com/en/support/solutions/articles/151000217575-aura-series-installation-service-manuals
+Senville|https://help.senville.com/en/support/solutions/articles/151000217577-multi-zone-series-installation-service-manuals
+Senville|https://help.senville.com/en/support/solutions/articles/151000217620-central-series-installation-service-manuals
+Senville|https://help.senville.com/en/support/solutions/articles/151000217622-concealed-duct-series-installation-service-manuals
+Senville|https://help.senville.com/en/support/solutions/articles/151000217623-1-way-cassette-series-installation-service-manuals
+Senville|https://help.senville.com/en/support/solutions/articles/151000217624-4-way-cassette-series-installation-service-manuals
+Senville|https://help.senville.com/en/support/solutions/articles/151000217626-ceiling-floor-series-installation-service-manuals
+Senville|https://help.senville.com/en/support/solutions/articles/151000217628-console-series-installation-service-manuals
+Senville|https://help.senville.com/support/solutions/folders/151000555775
+Sierra Fresh Air Systems|https://www.sierrafreshair.com
+Smart Fog Inc.|https://datasheets.globalspec.com/ds/3806/SmartFog
+Temspec|https://temspec.com/resources/
+Tex-Air Filters|https://www.texairfilters.com/tex-air-filtration-products/
+Thermaduct|https://www.thermaduct.com/literature
+Thermal Care, Inc.|https://www.thermalcare.com/resource-center/brochures
+Thermal Care, Inc.|https://www.thermalcare.com/resource-center/operation-manuals
+Thermal Care, Inc.|https://www.thermalcare.com/resource-center/product-catalogs
+Thermal Care, Inc.|https://www.thermalcare.com/resource-center/specifications
+Thermal Care, Inc.|https://www.thermalcare.com/resource-center/technical-pages,-drawings-and-papers
+Thermokon Sensortechnik|https://www.thermokon.de/en-gb/download
+Thermokon Sensortechnik|https://www.thermokon.de/en-gb/download/data-sheets
+Trerice|https://www.trerice.com/Pressure-Transmitters.asp
+Trerice|https://www.trerice.com/Temperature.asp
+Trerice|https://www.trerice.com/control.asp
+Trerice|https://www.trerice.com/pressure.asp
+Ultraviolet Devices Inc (UVDI)|https://www.environmental-expert.com/downloads/uvdi-model-v-max-air-disinfection-designed-for-in-duct-use-brochure-1045845
+Ultraviolet Devices Inc (UVDI)|https://www.uvdi.com/indoor-air-quality/
+United CoolAir (UCA)|https://www.unitedcoolair.com/literature/commercial-ioms/
+United CoolAir (UCA)|https://www.unitedcoolair.com/literature/control-sequences-soo/
+United CoolAir (UCA)|https://www.unitedcoolair.com/literature/controls-installation-manuals/
+United CoolAir (UCA)|https://www.unitedcoolair.com/literature/sales-brochures/
+Wanner Engineering (Hydra-Cell)|https://wannerpumps.com/catalogs/
+Wanner Engineering (Hydra-Cell)|https://wannerpumps.com/hydra-cell-limited-warranty/
+Wanner Engineering (Hydra-Cell)|https://wannerpumps.com/product-manuals/
+Z&M Sheetmetal|https://zmsheetmetal.com/our-products/
+Fulton Companies|https://fulton.com/products/classic/
+Fulton Companies|https://fulton.com/products/fbe/
+Fulton Companies|https://fulton.com/products/fbl/
+Fulton Companies|https://fulton.com/products/fbs/
+Fulton Companies|https://fulton.com/products/fbx/
+Fulton Companies|https://fulton.com/products/fbz/
+Fulton Companies|https://fulton.com/products/vmp/
+Fulton Companies|https://fulton.com/products/vsrt/
+Fulton Companies|https://fulton.com/products/vsrte/
+Fulton Companies|https://fulton.com/products/endura-lb/
+Fulton Companies|https://fulton.com/products/endura/
+Fulton Companies|https://fulton.com/products/endura-xe/
+Fulton Companies|https://fulton.com/products/endura-ze/
+Fulton Companies|https://fulton.com/products/endura-plus/
+Fulton Companies|https://fulton.com/products/vantage/
+Fulton Companies|https://fulton.com/products/intherm/
+Fulton Companies|https://fulton.com/products/kestava/
+Fulton Companies|https://fulton.com/products/pure-control/
+Fulton Companies|https://fulton.com/products/alliance/
+Fulton Companies|https://fulton.com/products/ft-c/
+Fulton Companies|https://fulton.com/products/ft-n/
+Fulton Companies|https://fulton.com/products/hopkins-hpn/
+Fulton Companies|https://fulton.com/products/engineered/
+Fulton Companies|https://fulton.com/products/feedwater-systems/
+Halton|https://halton.com/products/
+Powrmatic|https://www.powrmatic.co.uk/products/category/heating/
+SHARC Energy Systems|https://www.sharcenergy.com/products/pirahna/
+SHARC Energy Systems|https://www.sharcenergy.com/sharc-wastewater-heat-exchange-system/
+Wessels Company|https://www.wesselsco.com
+WellAir|https://www.wellair.com
+Esme Solutions|https://www.esmesolutions.com
+Precon|https://www.precon-sensors.com
+CoolIT Systems|https://coolitsystems.com/products/cdu
+CoolIT Systems|https://www.coolitsystems.com/cdu-product/chx2000/
+CoolIT Systems|https://www.coolitsystems.com/cdu-product/chx200/
+CoolIT Systems|https://www.coolitsystems.com/cdu-product/chx80/
+Elbi of America|https://www.elbiusa.com
+Conklin Metal Industries|https://conklinmetal.com/product/hs-spring-hanger
+Conklin Metal Industries|https://www.conklinmetal.com
+Blue Box Group|https://int.swegon.com/products/cooling-heating/air-cooled/zeta-sky
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/products
+ECR International (US Boiler)|https://uticaboilers.com
+Nailor Industries|https://nailor.com/catalogs
+RenewAire|https://www.renewaire.com/media_category/submittals/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/2/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/3/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/4/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/5/
+RenewAire|https://www.renewaire.com/media_category/submittals/page/6/
+CaptiveAire|https://captiveaire.com/manuals/hoods/oem/generalinfo.asp
+Bosch Home Comfort|https://www.bosch-homecomfort.com/us/en/residential/technical-documentation/engineering-submittal-sheets/heating-and-cooling-heat-pump-systems/water-to-air-water-source-heat-pumps
+KMC Controls|https://www.kmccontrols.com/documents/1786/
+Super Radiator Coils|https://www.superradiatorcoils.com/products/coils
+Mitsubishi Electric (METUS)|https://www.mitsubishielectric.ca/hvac/professionals/city-multi/tech-docs
+New York Blower|https://www.nyb.com/productbulletins/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48fc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48fe/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48k/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48v/technical-specifications/
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-600
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-800
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-1060
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-1350
+Annexair|https://annexweb.azurewebsites.net/en-us/thecompany/whatwedo.aspx
+Buffalo Pumps (Air & Liquid Systems)|https://www.buffalopumps.com
+Stelpro|https://www.stelpro.com/cat/commercial-architectural-heating-en_ca/
+Guntner|https://guntner.com/en-us/products/dry-coolers/v-shape-compact-dc-nla
+Guntner|https://guntner.com/products/condensers-gas-coolers/ecoss-g3
+Viega|https://www.viega.us/en/products/ProPress/Downloads.html
+Viega|https://www.viega.us/en/products/Valves/Downloads.html
+Legend Valve|https://legendvalve.com/products/radiant-hydronic-systems/mechanical-room-components
+Badger Meter|https://www.badgermeter.com/hydronic-flow-measurement/
+Infinitum Electric|https://goinfinitum.com/document-library-2/
+Franklin Electric (Franklin Engineered Pumps & Systems)|https://www.franklinwater.com/engineered/
+ASI Controls|https://asicontrols.com/var/resources/docs
+ASI Controls|https://asicontrols.com/var/hardware
+Penn Ventilation (Penn Ventilator)|https://aecinfo.com/pennbarry/commercial-centrifugal/product.html
+Cielo (controls)|https://cielowigle.com/products/
+Airtecnics|https://www.airtecnics.com/downloads/pdf
+Industrial Heat Transfer|https://iht-inc.com
+Donaldson Torit|https://www.donaldson.com/en/products/cyclone-dust-collector/
+Donaldson Torit|https://www.donaldson.com/en/products/baghouse-dust-collector/cabinet-series/
+Badger Meter|https://www.badgermeter.com/products/meters/impeller-flow-products/380-series-btu-system-meter
+Badger Meter|https://www.badgermeter.com/products/meter-components-accessories/flow-computers-monitors/fc-5000-btu-monitor/
+Annexair|https://annexweb.azurewebsites.net/en-us/thecompany/whatwedo.aspx
+Reliable Controls|https://reliablecontrols.com/MPC
+Reliable Controls|https://reliablecontrols.com/MPZ
+Reliable Controls|https://www.reliablecontrols.com/MPWS
+Reliable Controls|https://reliablecontrols.com/products/accessories
+Dunham-Bush|https://dbamericas.com/us-products/
+Paloma Rheem (Rheem, Fujitsu General)|https://www.rheem.com/product/rheem-package-dedicated-horizontal-a-c-rsnm-a030jk005/related-documents/465577/
+Paloma Rheem (Rheem, Fujitsu General)|https://www.rheem.com/product/rheem-rlnl-g-resolute-line-classic-series-packaged-a-c-rlnl-c180cl000/related-documents/428317/
+KMC Controls|https://kmccontrols.com/product/BAC-5901C
+RenewAire|https://renewaire.com/product-series/he-series/
+RenewAire|https://www.renewaire.com/media_category/literature/page/2/
+RenewAire|https://www.renewaire.com/erv/he8xrt/
+Swegon North America|https://www.swegon.com/support/find-information/find-documents/?q=parasol
+Aerofin|https://www.aerofin.com/node/52
+EVAPCO|https://www.evapco.com/resources/documents?page=0
+EVAPCO|https://www.evapco.com/resources/documents?page=1
+EVAPCO|https://www.evapco.com/resources/documents?page=2
+EVAPCO|https://www.evapco.com/resources/documents?page=3
+EVAPCO|https://www.evapco.com/resources/documents?page=4
+EVAPCO|https://www.evapco.com/resources/documents?page=5
+EVAPCO|https://www.evapco.com/resources/documents?page=6
+EVAPCO|https://www.evapco.com/resources/documents?page=7
+EVAPCO|https://www.evapco.com/resources/documents?page=8
+EVAPCO|https://www.evapco.com/resources/documents?page=9
+EVAPCO|https://www.evapco.com/resources/documents?page=10
+EVAPCO|https://www.evapco.com/resources/documents?page=11
+EVAPCO|https://www.evapco.com/resources/documents?page=12
+EVAPCO|https://www.evapco.com/resources/documents?page=13
+EVAPCO|https://www.evapco.com/resources/documents?page=14
+EVAPCO|https://www.evapco.com/resources/documents?page=15
+EVAPCO|https://www.evapco.com/resources/documents?page=16
+EVAPCO|https://www.evapco.com/resources/documents?page=17
+EVAPCO|https://www.evapco.com/resources/documents?page=18
+EVAPCO|https://www.evapco.com/resources/documents?page=19
+EVAPCO|https://www.evapco.com/resources/documents?page=20
+Mitsubishi Electric (METUS)|https://www.mitsubishielectric.ca/hvac/professionals/city-multi/tech-docs
+Delta Cooling Towers, Inc.|https://deltacooling.com/products/cooling-towers/tm-series-induced-draft-towers
+Tex-Air Filters|https://www.texairfilters.com/high-efficiency-air-filters/
+Petra Engineering Industries|https://www.petra-eng.com/product/pah/
+Sierra Fresh Air Systems|https://www.sierrafreshair.com
+Sisco Manufacturing|https://www.siscomfg.com
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/50fc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48fc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30rb/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30xv/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/chillers/30rc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42v/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42d/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/airside/42s/technical-specifications/
+Brentwood Industries|https://www.brentwoodindustries.com/products/cooling-tower
+Brentwood Industries|https://brentwoodindustries.com/products/cooling-tower/splash-fills/modular-splash-fills
+Brentwood Industries|https://brentwoodindustries.com/products/cooling-tower/film-fills/herringbone-fills
+US Draft Co|https://www.svl.com/?p=3868
+US Draft Co|https://www.svl.com/?p=3878
+Smith Cast Iron Boilers|https://www.svl.com/?p=3657
+Haakon Industries|https://www.hoffman-hoffman.com/hcs/haakon-industries/
+Haakon Industries|https://www.mmsus.com/manufacturers-mms/haakon-industries
+Petra Engineering Industries|https://www.petra-eng.com/product/pah/
+Petra Engineering Industries|https://www.petra-eng.com/product/pasc-pah/
+Petra Engineering Industries|https://www.petra-eng.com/product/ahu-control-solution/
+Forbes Marshall|https://www.forbesmarshall.com/downloads
+Griswold Controls|https://www.svl.com/?p=2657
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/z1000-drive/-/content/_8541e69d-493d-4087-84a3-804dd2e6acf4_Manuals-All
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/z1000u-matrix-drive/-/content/_001e13a5-4852-46f9-98db-c80277c3a445_CoreManuals
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/z1000-configured/-/content/_1fb02664-ca3e-46aa-a71f-43b1e6c0b93d_Manuals-All
+SHARC Energy Systems|https://www.sharcenergy.com/products/pirahna/
+SHARC Energy Systems|https://www.sharcenergy.com/sharc-wastewater-heat-exchange-system/
+SHARC Energy Systems|https://www.svl.com/manufacturer/sharc-energy/wastewater-source-heat-pump/
+Tandem Chillers|https://www.hts.com/product/tandem-water-cooled-chillers/
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/boilers/benchmark/benchmark-s-1500-and-2000
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/boilers/benchmark/benchmark-s-2500-and-3000
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/boilers/benchmark/benchmark-s-4000-and-5000n
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/boilers/benchmark/benchmark-s-5000-and-6000
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/boilers/benchmark/benchmark-s-750-and-1000
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-600
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-800
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-1060
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-1350
+Watts Water Technologies (AERCO)|https://watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-1400
+Mitsubishi Heavy Industries Thermal Systems|https://mhiae.com/vrf/
+Cleaver-Brooks|https://www.rfmacdonald.com/?p=3039
+Cleaver-Brooks|https://www.rfmacdonald.com/?p=3671
+Cleaver-Brooks|https://www.rfmacdonald.com/?p=1738
+Cleaver-Brooks|https://www.rfmacdonald.com/?p=3048
+Cleaver-Brooks|https://rfmacdonald.com/?p=495
+Cleaver-Brooks|https://www.rfmacdonald.com/products/boiler-types/low-emissions-hydronic-boilers/condensing-boilers/cleaver-brooks-cfc-e/
+Camus Hydronics|https://www.rfmacdonald.com/?p=2852
+Camus Hydronics|https://www.rfmacdonald.com/products/boiler-types/low-emissions-hydronic-boilers/condensing-boilers/camus-dynamax/
+Viega|https://www.viega.us/en/products/ProPress/Downloads.html
+Guntner|https://guntner.com/en-us/products/dry-coolers/v-shape-vario-dc-nla
+Guntner|https://guntner.com/en-us/products/dry-coolers/v-shape-compact-dc-nla
+Guntner|https://guntner.com/products/dry-coolers
+Tempeff North America|https://www.tempeff.com/dcp/
+Hazloc Heaters|https://www.heatingandprocess.com/product/product-category/hazloc-heaters-huh2/
+Conklin Metal Industries|https://www.conklinmetal.com/Resources
+New York Blower|https://www.nyb.com/productbulletins/
+AboveAir Technologies|https://www.environmental-expert.com/companies/aboveair-technologies-149245/downloads
+Aget Manufacturing|https://www.environmental-expert.com/companies/aget-manufacturing-company-2939/downloads
+Air Dynamics Industrial Systems|https://www.environmental-expert.com/companies/air-dynamics-industrial-systems-corporation-77371/downloads
+Air Impurities Removal Systems|https://www.environmental-expert.com/companies/air-impurities-removal-systems-inc-86498/downloads
+Airflow Systems Inc|https://pdf.directindustry.com/pdf/airflow-systems-53075.html
+Fisher-Klosterman|https://cecoenviro.com/fisher-klosterman-high-efficiency-cyclones
+Moffitt|https://www.energy-xprt.com/companies/moffitt-corporation-59758/downloads
+Rasmussen Iron Works|https://rasbox.helpjuice.com/en_US/installation-manuals
+Rasmussen Iron Works|https://rasbox.helpjuice.com/en_US/brochures-literature
+Shoemaker Manufacturing|https://rectorseal.com/shoemaker-brochures
+Shoemaker Manufacturing|https://rectorseal.com/install-instructions
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/about-us/downloads/

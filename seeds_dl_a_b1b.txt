@@ -1,0 +1,33 @@
+# Downloader A batch 1b: batch 1 pages split (batch 1 ran out of time before downloading)
+Price Industries|https://priceindustries.com/product-category/resources/
+Price Industries|https://www.priceindustries.com/
+A. O. Smith (Lochinvar)|https://www.lochinvar.com/en_US/find-documents-and-videos?prefn1=categories&prefv1=Boilers
+A. O. Smith (Lochinvar)|https://www.lochinvar.com/
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/
+Mestek|https://www.anemostat-hvac.com/Tech_Center/iom_manuals.asp
+Mestek|https://www.mestek.com/
+Baltimore Aircoil Company|https://baltimoreaircoil.com/knowledge-center/brochures
+Baltimore Aircoil Company|https://www.baltimoreaircoil.com/
+Taco Comfort Solutions|https://www.tacocomfort.com/knowledge-base/tech-support-documents/
+Taco Comfort Solutions|https://www.tacocomfort.com/
+NIBE (ClimateMaster, WaterFurnace)|https://www.waterfurnace.com/commercial/products/literature
+NIBE (ClimateMaster, WaterFurnace)|https://www.climatemaster.com/
+Loren Cook Company|https://lorencook.com/
+Midea Group|https://www.clivet.com/en/professionals/product-catalogs-brochure
+Midea Group|https://us.midea.com/
+Haier (GE Appliances)|https://www.geappliances.com/ge/zoneline/literature.htm
+Haier (GE Appliances)|https://www.geappliances.com/
+Panasonic (HVAC)|https://na.panasonic.com/us/hvac
+Honeywell Building Automation|https://buildings.honeywell.com/us/en/products
+Danfoss (Climate Solutions)|https://www.danfoss.com/en-us/
+Systemair (incl. Fantech)|https://www.fantech.net/
+Munters|https://www.munters.com/en-us/
+STULZ|https://www.stulz.com/en-us/documentation/
+STULZ|https://www.stulz-usa.com/
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=12&nm=8AA-Wall-Mount-Heat-Pumps
+Marvair|https://www.marvair.com/
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/resources/
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/
+Bradford White (Laars)|https://www.laars.com/document-library?cats=31
+Bradford White (Laars)|https://www.laars.com/
+Multistack|https://www.multistack.com/literature/product-catalogs/

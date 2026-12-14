@@ -1,0 +1,79 @@
+Sussman Electric Boilers|https://www.genemco.com/cdn/shop/files/BR757sussmanelectricboiler.pdf|Sussman electric boiler brochure
+Sussman Electric Boilers|https://www.nyc.gov/assets/buildings/pdf/52-05-e.pdf|NYC MEA approval
+Unilux|https://d28lr5f94gk1xl.cloudfront.net/uploads/boiler_manufacturers_downloads/UNILUX-HIGH-PRESSURE-STEAM-BOILERS.pdf|High pressure steam boilers
+Delhi Industries|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/606/463.1/Catalog/17384_Catalog_DELHI-DIST-FEB-13%20February%202013.pdf|AMCA certified catalog
+Powrmatic|https://democracy.teignbridge.gov.uk/documents/s16986/Powrmatic-Electricb-Quartz-Heaters-1.pdf|Electric quartz heaters
+Powrmatic|https://camdocs.camden.gov.uk/CMWebDrawer/Record/9600191/file/document|Powrmatic document (Camden planning copy)
+SHARC Energy Systems|https://www.mass.gov/doc/sharc-energy-aaron-miller-eastern-regional-manager/download|SHARC Energy presentation (Mass.gov)
+Precon|https://iportal2.schneider-electric.com/Contents/docs/KTM%20SERIES%202010%20CATALOG%20PAGE.PDF|KTM series catalog page
+Precon|https://iportal2.schneider-electric.com/Contents/docs/ST%20R%20ST%20R%20R%20SERIES%202010%20CATALOG.PDF|ST-R series catalog
+Precon|https://iportal2.schneider-electric.com/Contents/docs/ST-B_%20SERIES%20CATALOG%20PAGE.PDF|ST-B series catalog page
+Paragon Controls|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5235/17209.1/Catalog/17245_Catalog_OAFE15501212%20December%202012.pdf|OAFE-1550 AMCA catalog
+Wessels Company|https://img.sigmaequipment.com/equipment-docs/87042/FXA-35-800L-Submittal.pdf|FXA ASME tank submittal
+ECCO Manufacturing|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/ECCO_Manufacturing_400425_Specification_Sheet.pdf|400425 spec sheet
+ECCO Manufacturing|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/ECCO_Manufacturing_411226_Specification_Sheet.pdf|411226 spec sheet
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58997-source/639149083910000000/tag-0019.pdf|Benchmark application guide TAG-0019
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/59007-source/639179326150000000/tag-0048-p-gf-2060-bmk-electrical-power-8-06-20.pdf|Benchmark electrical power guide TAG-0048
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/59004-source/639238902160000000/tag-0047-n-gf-2030-bmk-gas-supply-guide-6-27-19.pdf|Benchmark gas supply guide TAG-0047
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58998-source/639238902160000000/tag-0022-ah-bmk-vent-combustion-air-4-5-23.pdf|Benchmark venting and combustion air TAG-0022
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58427-source/639221736140000000/sd-a-1124-rev-b-bmk-platinum-boiler-dhw-comb-buffer-tank-acs-relay.pdf|SD-A-1124 piping
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58732-source/639221778160000000/sd-a-874-rev-c.pdf|SD-A-874 piping
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58729-source/639238896240000000/sd-a-873-revb-bmk750-1000-anchor-bolt.pdf|SD-A-873 anchor bolt
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58814-source/639238902130000000/sd-a-935-rev-c-bmk750-1000-multi-unit-primary-secondary-installation.pdf|SD-A-935
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58725-source/639238896160000000/sd-a-871-rev-c-bmk750-1000-single-unit-clearance-installation.pdf|SD-A-871
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58807-source/639238902130000000/sd-a-931-rev-b-bmk-750-1000-single-unit-install.pdf|SD-A-931
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58393-source/639238896240000000/sd-a-1091-rev-c-bmk750-1000-space-heating-snowmelt-or-pool-heat-applications.pdf|SD-A-1091
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/74021-source/639241397870000000/benchmark-750-6000-installation-and-startup-manual-omm-0136-gf-210.pdf|Benchmark 750-6000 installation and startup OMM-0136
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/74040-source/639083451470000000/benchmark-750-6000-operation-and-service-manual-omm-0137-gf-211.pdf|Benchmark 750-6000 operation and service OMM-0137
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/74292-source/639124853780000000/benchmark-750-6000-reference-manual-omm-0138-gf-212.pdf|Benchmark 750-6000 reference manual OMM-0138
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/650538-source/638979465490000000/aerco-edge-controller-comms-manual-omm-0140.pdf|Edge controller communications OMM-0140
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/650539-source/638965930520000000/aerco-edge-controller-operation-manual-omm-0139.pdf|Edge controller operation OMM-0139
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57922-source/639244762630000000/aerco-benchmark-technical-data-sheet.pdf|Benchmark technical data sheet
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57687-source/639238884710000000/aertrim-technical-data-sheet.pdf|AERtrim TDS
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57985-source/639238884750000000/bst-edge-tds.pdf|BST TDS
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57911-source/639238884740000000/aerco-benchmark-with-edge-brochure.pdf|Benchmark brochure
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57919-source/639221622160000000/bmk-1000-efficiency-charts.pdf|BMK 1000 efficiency curves
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57935-source/639221628240000000/bmk-750-efficiency-charts.pdf|BMK 750 efficiency curves
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57934-source/639221628240000000/bmk-750-1000-water-side-presure-drop.pdf|BMK 750-1000 pressure drop
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/462654-source/639238992170000000/bmk-outdoor-enclosure-tds.pdf|Outdoor enclosure TDS
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58033-source/639221646200000000/edge-tds.pdf|Edge TDS
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57829-source/639238884700000000/ap-a-891-rev-j-bmk-750-1000-dimensional.pdf|BMK 750-1000 dimensional AP-A-891
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58472-source/639221742230000000/sd-a-1177-rev-a-edge-i-o-board.pdf|Edge wiring SD-A-1177
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/58466-source/639221742140000000/sd-a-1174-rev-f-edge-onboard-boiler-sequencing-tech-bas-field-wiring.pdf|SD-A-1174 field wiring
+Watts Water Technologies (AERCO)|https://www.watts.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/59177-source/639238908210000000/benchmark-warranty.pdf|Benchmark warranty
+Watts Water Technologies (AERCO)|https://www.aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/563894-source/aerco-portfolio-brochure.pdf|AERCO portfolio brochure
+Whalen Company|https://hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Brochure.pdf|Heat pump replacement chassis brochure
+Whalen Company|https://www.hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Catalog.pdf|Heat pump replacement chassis catalog
+Grundfos|https://www.grundfos.com/content/dam/global/page-assets/products-and-services/products/documents/4016341_CBS_TPE3_brochure_MASTER.pdf|TPE3 brochure
+Grundfos|https://product-selection.grundfos.com/content/dam/local/en-in/page-assets/campaign/itruck/catalogue/Brochure_TPE_NKE_NBE_A4_LOW.pdf|TPE NKE NBE brochure
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5840195.pdf|Grundfos literature 5840195
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6511659.pdf|Grundfos literature 6511659
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-1580.pdf|Grundfos literature 1580
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6279054.pdf|Grundfos literature 6279054
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6859960.pdf|Grundfos literature 6859960
+Grundfos|https://portals.grundfos.com/content/dam/portals/extranet-landing/gpk/TP%2060Hz%20Databook_Eng%20(2020.05.19).pdf|TP 60Hz databook
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6253534.pdf|Grundfos literature 6253534
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5271290.pdf|Grundfos literature 5271290
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-3050701.pdf|Grundfos literature 3050701
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-2838836.pdf|Grundfos literature 2838836
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-3828489.pdf|Grundfos literature 3828489
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5768770.pdf|Grundfos literature 5768770
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5768746.pdf|Grundfos literature 5768746
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-1973.pdf|Grundfos literature 1973
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-magna-3d-po.pdf|Magna3 D
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/products/downloads/pdf/kxz_high_latin_2023.pdf|KXZ high Latin 2023
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/products/downloads/pdf/kxz_series_2022.pdf|KXZ series 2022
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/products/downloads/pdf/KXZ2_Leaflet.pdf|KXZ2 leaflet
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/products/downloads/pdf/kxz_high_asia_2023.pdf|KXZ high Asia 2023
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/media/2906/download|MACO download 2906
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/media/3016/download|MACO download 3016
+Mitsubishi Heavy Industries Thermal Systems|https://www.mhi.com/group/maco/media/3081/download|MACO download 3081
+Mitsubishi Heavy Industries Thermal Systems|https://mhi.com/group/maco/media/1096/download|MACO download 1096
+Mitsubishi Heavy Industries Thermal Systems|https://cdn.lunda.ru/catalog/binary/document/naruzhnyj-blok-vrf-sistemy-r410a-kxzrx2-energoeffektivnyj-s-rekuperaciej-tepla-mitsubishi-heavy_d49306.pdf|KXZRX2 outdoor unit
+Bard Manufacturing|https://techdoc.bardhvac.com:8443/digcat/S3364_TechDoc_CD/TechDoc-PDF/F2083%20(2024%2002).pdf|F2083
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F2041.pdf|F2041
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F1959.pdf|F1959
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F1964.pdf|F1964
+Bard Manufacturing|https://s3.amazonaws.com/tropicsupply/tropicsupply/content/48772_Bard_W18HB_A00_Catalog.pdf|W18HB catalog
+Bard Manufacturing|https://www.budgetheating.com/content/files/downloadables/bard%20w18hb%20thru%20w36hb%20technical%20specifications.pdf|W18HB-W36HB specs
+Bard Manufacturing|https://www.budgetheating.com/content/files/downloadables/w36hfc00_technical_specifications.pdf|W36HFC specs

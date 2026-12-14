@@ -1,0 +1,7 @@
+Det-Tronics|https://www.det-tronics.com/content/documents/92-1066-2.3%20(Gas%20Brochure)_A4_View.pdf|Gas detection brochure 92-1066
+Det-Tronics|https://www.det-tronics.com/Content/Documents/Gas-Detection-Solutions.pdf|Gas detection solutions
+Det-Tronics|https://www.det-tronics.com/content/documents/90-1199-10.8%20(GT3000)%20-%20Web.pdf|GT3000 toxic gas detector manual 90-1199
+Det-Tronics|https://www.spartancontrols.com/getattachment/a75f7e32-2707-454f-8276-f7a8ce0d5386/Det-Tronics_GT3000_Specifications.pdf|GT3000 specifications (rep copy)
+Eliwell|https://www.hawco.co.uk/product/attachment/IDPLUS974%20NTC%2012VAC/id974-controller-manual-eliwell-2002.pdf|ID974 controller manual (distributor copy)
+Winters Instruments|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Winters_TTD401_Catalog.pdf|TTD401 thermometer catalog (distributor copy)
+Wessels Company|https://img.sigmaequipment.com/equipment-docs/87042/FXA-35-800L-Submittal.pdf|FXA expansion tank submittal (reseller copy)

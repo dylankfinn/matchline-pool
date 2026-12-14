@@ -1,0 +1,24 @@
+Hitachi|https://temperzone.biz/SiteAssets/Public/7256/Hitachi_VRF_air365_Max_1123LR.pdf|air365 Max VRF brochure (Temperzone)
+Hitachi|https://www.hitachiaircon.com/hk/storage/uploads/Hitachi%20SideSmart%20Series%20VRF_Global%20Flyer_2021031501491418.pdf|SideSmart VRF flyer
+Hitachi|https://new.abb.com/docs/librariesprovider84/gr-files/hvac/vrf-catalog-2022-eng.pdf|VRF catalog 2022 (distributor)
+Hitachi|https://library.e.abb.com/public/f5b161ff9bfd4e21a63af170b70f70b0/HITACHI-General-2015%20LOW.pdf|General catalog 2015 (distributor)
+Hitachi|https://new.abb.com/docs/librariesprovider8/air-conditioning-systems/lflt-hitachi-set-free-mini4e50d1eec1f463c09537ff0000433538.pdf|Set Free Mini leaflet
+Hitachi|https://new.abb.com/docs/librariesprovider8/air-conditioning-systems/ctlg-hitachi-ivx-standard.pdf|IVX standard catalog
+Hitachi|https://www.airconditioning-online.com.au/wp-content/uploads/2024/08/SideSmartVRF_Catalogue_NZ_290322_LR.pdf|SideSmart VRF catalogue NZ
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E591T.pdf|HR-E591T technical data
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2015/08/HR-E620P.pdf|HR-E620P technical data
+Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditioning/2023/hitachi-vrf-series-datasheet.pdf|VRF series datasheet
+Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditioning/2023/hitachi-vrf-centrifugal-series-datasheet.pdf|VRF centrifugal series datasheet
+Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditioning/2023/hitachi-vrf-sigma-standard-and-high-performance-series-datasheet.pdf|Set Free Sigma datasheet
+Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditioning/2023/hitachi_vrf_indoor_units_datasheet.pdf|VRF indoor units datasheet
+Hitachi|https://res.cloudinary.com/swiftleads/image/upload/v1594300259/Hitachi_Ducted_Brochure.pdf|Ducted brochure
+Hitachi|https://documentation.hitachiaircon.com/gb/en/pac/ras-u-t-nes-n-m-h1/download/R0000025266_JCH|PAC RAS document
+Hitachi|https://documentation2.hitachiaircon.com/blbs/files/downloads/Hitachi%20Inverter%20A++%20Ducted%20IOM%20HPM2017009HA%2020190918_2019092003534380.pdf|Inverter ducted IOM
+Engineered Air|https://engineeredair.com/brochures/hospitalapplications.pdf|Hospital applications brochure
+Engineered Air|https://engineeredair.com/brochures/wastewatertreatment-1.pdf|Wastewater treatment brochure
+Engineered Air|https://www.engineeredair.com/brochures/EngArraybrochure.pdf|EngArray fan array brochure
+Engineered Air|https://engineeredair.com/brochures/classroomandinstitutionalfancoils.pdf|Classroom and institutional fan coils brochure
+Kinetics Noise Control|https://sweets.construction.com/swts_content_files/562/562922.pdf|Sweets catalog doc
+Kinetics Noise Control|https://sweets.construction.com/swts_content_files/562/368890.pdf|Sweets catalog doc
+Kinetics Noise Control|https://sweets.construction.com/swts_content_files/562/562133.pdf|Sweets catalog doc
+Kinetics Noise Control|https://www.amca.org/assets/resources/public/pdf/Sofra%20-%20ASET-US-2018%20_%20Kinetics%20Noise%20Control.pdf|AMCA ASET 2018 presentation

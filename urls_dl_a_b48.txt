@@ -1,0 +1,33 @@
+Rotronic|https://www.heatingandprocess.com/wp-content/uploads/2016/05/Rotronic-Hygroflex3-HF3-Humidity-Temperature-Measurement-HVAC-Transmitter-Data-Sheet.pdf|HygroFlex3 HVAC transmitter data sheet
+Rotronic|https://www.heatingandprocess.com/wp-content/uploads/2016/05/Rotronic-Hygroflex5-HF5-Humidity-Temperature-Measurement-Transmitter-Data-Sheet.pdf|HygroFlex5 data sheet
+Rotronic|https://www.itm.com/pdfs/cache/www.itm.com/hf320-wb6xxxxx/datasheet/hf320-wb6xxxxx-datasheet.pdf|HF320 datasheet
+Rotronic|https://www.itm.com/pdfs/cache/www.itm.com/hf420-wb6xdxxx/datasheet/hf420-wb6xdxxx-datasheet.pdf|HF420 datasheet
+Rotronic|https://assets.kele.com/catalog/10 Humidity/PDFs/HF5 Data Sheet.pdf|HF5 data sheet (Kele)
+Rotronic|https://mexico.newark.com/site/binaries/content/assets/common/storefront-pdfs/rotronic/rotronic-catalogue-2025.pdf-3.pdf|Rotronic catalogue 2025
+Rotronic|https://www.transcat.ca/media/pdf//rotronic-hf5a-datasheet.pdf|HF5A datasheet
+RKI Instruments|https://core.instrumart.com/assets/rki-SP220f-Manual.pdf|SP-220F manual
+RKI Instruments|https://core.instrumart.com/assets/RKI_Air_Alert_Manual_1-22.pdf|Air Alert manual
+RKI Instruments|https://core.instrumart.com/assets/rki-SP220fum-sc-Manual.pdf|SP-220 FUM-SC manual
+RKI Instruments|https://www.wm.edu/offices/facilities/archives/safety/industrial/chillgard.pdf|Refrigerant monitor (W&M copy)
+Tasseron Sensors & Controls|https://amy-brooks-mygx.squarespace.com/s/TASSERON-2024-CATALOG.pdf|2024 catalog
+Tasseron Sensors & Controls|https://amy-brooks-mygx.squarespace.com/s/TASSERON-OUTDOOR-EURO-TEMP.pdf|Outdoor Euro temp
+Tasseron Sensors & Controls|https://amy-brooks-mygx.squarespace.com/s/TASSERON-CABLE-TEMP-SENSORS-mhx9.pdf|Cable temp sensors
+Tasseron Sensors & Controls|https://amy-brooks-mygx.squarespace.com/s/TASSERON-IMMERSION-EURO-phrf.pdf|Immersion Euro
+Tasseron Sensors & Controls|https://amy-brooks-mygx.squarespace.com/s/TASSERON-DUCT-EURO.pdf|Duct Euro
+Tasseron Sensors & Controls|https://amy-brooks-mygx.squarespace.com/s/TASSERON-IMMERSION-MINI.pdf|Immersion mini
+Tasseron Sensors & Controls|https://amy-brooks-mygx.squarespace.com/s/Tasseron_Air_Flue_gas_temperature_sensor_TSD2_v32.pdf|Flue gas temperature sensor TSD2
+Tasseron Sensors & Controls|https://arccontrol.ccontrols.com/pdf/ds/TAS-THTRAD01.pdf|THTRAD01 datasheet
+Tasseron Sensors & Controls|https://assets.kele.com/product-assets/tasseron-sensors/skus/thtspa00/related/datasheet_5022_thtspa00.pdf|THTSPA00 datasheet
+Tasseron Sensors & Controls|https://assets.kele.com/product-assets/tasseron-sensors/skus/thtopa00/related/datasheet_5022_thtopa00.pdf|THTOPA00 datasheet
+United Electric Controls|https://aci-controls.com/customer/docs/United%20Electric/United-Electric-Catalog.pdf|United Electric catalog (distributor)
+United Electric Controls|https://www.acomee.com.mx/catalogos/catalogosu/UNITED ELECTRONIC CONTROLS.pdf|UE catalog (distributor)
+United Electric Controls|https://assets.kele.com/Catalog/09%20Hazardous%20Locations/PDFs/J120%20or%20H120%20Xproof%20Series%20Data%20Sheet.pdf|J120/H120 data sheet
+United Electric Controls|https://literature.neuco.com/h100in.pdf|H100 instructions
+United Electric Controls|https://www.industrialstores.com/media/industrialstores/product/attachments/147524149010series_Tech.pdf|10 series tech
+Viking Pump|https://www.michael-smith-engineers.co.uk/mse/uploads/resources/literature/Viking/Viking-Pump-Product-Catalog-0525.pdf|Product catalog 2025
+Viking Pump|https://otcindustrial.com/media/sftp_uploads/documents/brochures/Viking/Motor%20Speed%20Product%20Line.pdf|Motor speed product line
+Viking Pump|https://www.axflow.com/globalassets/catalog/sb/viking-external-gear-sales-brochure-en.pdf|External gear brochure
+Weksler Instruments|https://www.mmcontrol.com/weksler/p/WFL-1-2013-mm.pdf|WFL catalog
+Weksler Instruments|https://www.mmcontrol.com/weksler/p/cps62-68.pdf|Catalog pages 62-68
+Weksler Instruments|https://www.mmcontrol.com/weksler/p/cp47.pdf|Catalog page 47
+Weksler Instruments|https://www.itm.com/pdfs/cache/www.itm.com/bd14ap54lwsh/datasheet/bd14ap54lwsh-datasheet.pdf|BD14 thermometer datasheet

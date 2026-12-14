@@ -1,0 +1,36 @@
+Guntner|https://cms.guntner.com/volumes/files/Guntner_Flyer_Condensers_and_Gas_Coolers_That-Thing_US_RGB.pdf|Condensers and gas coolers flyer (US)
+Guntner|https://www.achrnews.com/ext/resources/images/directories/hvacr_directory/2023/g/619415/Guntner_ss1.pdf|Guntner product sheet 1
+Guntner|https://www.achrnews.com/ext/resources/images/directories/hvacr_directory/2023/g/619415/Guntner_ss2.pdf|Guntner product sheet 2
+Guntner|https://thermalproducts.com/PDF/Guntner/AdiabaticAirCoolers.pdf|Adiabatic air coolers (rep website copy)
+Stelpro|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Stelpro_RUH2C24CHAR_Specification_Sheet.pdf|RUH unit heater specification sheet (distributor copy)
+Stelpro|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Stelpro_SHU1583C24CHAR_Specification_Sheet_CA.pdf|SHU unit heater specification sheet (distributor copy)
+Stelpro|https://cdn.shopify.com/s/files/1/0083/4328/9961/files/FC_RUH_EN.pdf|RUH unit heater product sheet (distributor copy)
+Stelpro|https://www.homelectrical.com/sites/default/files/STP-ASHU0221Spec_0.pdf|ASHU unit heater spec (distributor copy)
+Stelpro|https://www.homelectrical.com/sites/default/files/STP-ACBH0381CWSpec_0.pdf|ACBH convector spec (distributor copy)
+Stelpro|https://www.homelectrical.com/sites/default/files/STP-SWU1223Spec.pdf|SWU wall unit heater spec (distributor copy)
+Stelpro|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Stelpro_FI18126W_Catalog.pdf|Stelpro catalog (distributor copy)
+Carver Pump Company|https://www.hasmak.com.tr/yeni/Corporate-Brochure-Carper-Pump.pdf|Corporate brochure (distributor copy)
+Viega|https://www.viega.us/content/dam/viegadm/download-assets/en_us/tech-marketing/propress/pocket-guides/PG-PP_724604_ProPress_Systems.pdf|ProPress systems pocket guide
+Viega|https://www.viega.us/content/dam/viegadm/download-assets/en_us/tech-marketing/propress/submittal-packages/SM-PP_ProPress_Systems.pdf|ProPress systems submittal package
+Viega|https://www.viega.us/content/dam/viegadm/download-assets/en_us/marketing-downloads/multiple-products/01905-allproducts-twopage-document-web.pdf|All products overview
+Navien Canada|https://navieninc.com/downloads/nfc-product-specifications-en/download|NFC combi boiler product specifications
+Navien Canada|https://navieninc.com/downloads/nfc-series-submittal-sheet-en/download|NFC series submittal sheet
+Navien Canada|https://www.navieninc.com/downloads/nfb-c-technical-data-sheet-en/download|NFB-C commercial boiler technical data sheet
+Navien Canada|https://www.navieninc.com/downloads/nfb-c-engineering-specification-en/download|NFB-C engineering specification
+Navien Canada|https://www.navieninc.com/downloads/nfc-h-engineering-specification-en/download|NFC-H engineering specification
+Navien Canada|https://www.navieninc.com/downloads/nfb700-c-brochure-en/download|NFB700-C brochure
+Navien Canada|https://www.navieninc.com/downloads/nfc-h-installation-operation-manual-en/download|NFC-H installation and operation manual
+Navien Canada|https://navieninc.com/downloads/nfb-product-specifications-en/download|NFB product specifications
+Donaldson Torit|https://afs.donaldson.com/content/dam/donaldson/dust-fume-mist/literature/north-america/f118021/Dust-Fume-and-Mist-Collectors-Filters-and-Replacement-Parts.pdf|Dust, fume and mist collectors, filters and parts catalog
+Donaldson Torit|https://img.sigmaequipment.com/equipment-docs/79072/Downflo-Evolution-Dust-Collector.pdf|Downflo Evolution dust collector (reseller copy)
+Donaldson Torit|https://www.donaldson.com/content/dam/donaldson/dust-fume-mist/literature/north-america/industries-markets/f118029/Food-Market-Filtration.pdf|Food market filtration brochure
+Badger Meter|https://www.kele.com/assets/product/nl8p1hcolbdxw9hhxcxd/series_380_product_data_sheet.pdf|Series 380 flow meter product data sheet (distributor copy)
+Legend Valve|https://www.hvacdiscounters.com/customer/docs/skudocs/legend-catalog-2016.pdf|Legend catalog 2016 (distributor copy)
+Legend Valve|https://legendvalve.com/documents/iom/lzv%20ist.pdf|LZV zone valve installation instructions
+Legend Valve|https://legendvalve.com/documents/iom/LMV-3%20IST.pdf|LMV-3 mixing valve installation instructions
+Legend Valve|https://assets.unilogcorp.com/267/ITEM/DOC/Legend_Valve_303_103_Catalog.pdf|303-103 catalog page (distributor copy)
+Niles Steel Tank|https://bradfordwhitecorp.s3.amazonaws.com/wp-content/uploads/niles_brochure_NST-BRO.pdf|Niles Steel Tank brochure
+Price Pump Company|https://www.andersonprocess.com/wp-content/uploads/2021/11/Centrifugal-Brochure.pdf|Centrifugal pumps brochure (distributor copy)
+Price Pump Company|https://www.johnbrooks.ca/hubfs/JohnBrooks/Resources/Price-Pump-HP-Mag-Drive-Pump-Operating-Manual.pdf|HP mag drive pump operating manual (distributor copy)
+Price Pump Company|https://www.pumpworld.com/assets/HP-Gasket.pdf|HP series (gasket) data (distributor copy)
+Price Pump Company|https://www.pumpworld.com/assets/HP-Oring.pdf|HP series (O-ring) data (distributor copy)

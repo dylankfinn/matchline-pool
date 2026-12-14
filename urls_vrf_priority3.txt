@@ -1,0 +1,23 @@
+Hitachi|https://www.rsd.net/assets/item/2521.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2521)
+Hitachi|https://www.rsd.net/assets/item/2433.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2433)
+Hitachi|https://www.rsd.net/assets/item/2436.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2436)
+Hitachi|https://www.rsd.net/assets/item/2429.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2429)
+Hitachi|https://www.rsd.net/assets/item/2427.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2427)
+Hitachi|https://www.rsd.net/assets/item/2475.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2475)
+Hitachi|https://www.rsd.net/assets/item/2596.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2596)
+Hitachi|https://www.rsd.net/assets/item/2491.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2491)
+Hitachi|https://www.rsd.net/assets/item/2591.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2591)
+Hitachi|https://www.rsd.net/assets/item/2590.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2590)
+Hitachi|https://www.rsd.net/assets/item/2600.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2600)
+Hitachi|https://www.rsd.net/assets/item/2423.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2423)
+Hitachi|https://www.rsd.net/assets/item/2598.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2598)
+Hitachi|https://www.rsd.net/assets/item/2449.pdf|JCI-Hitachi US ductless submittal/manual (RSD item 2449)
+Hitachi|https://edison.yorknow.com/pub/media/documentation/hitachih7009ktech.pdf|H700 single-split 9k technical data (US)
+Hitachi|https://fenton.yorknow.com/pub/media/documentation/hitachifullbrochure.pdf|Hitachi full brochure (US distributor)
+Hitachi|https://madison.yorknow.com/pub/media/documentation/aircore700_brochure.pdf|airCore 700 brochure (US)
+Hitachi|https://detroitmi.gov/sites/detroitmi.localhost/files/hdc-submitted-materials/2026-08/Mini%20Split%20%26%20Condensing%20unit-submittal%20for%20aircore%20700%2012k%20-%20hi%20wall%20rev2.pdf|airCore 700 12k submittal
+Hitachi|https://www.temperzone.biz/SiteAssets/Public/7188/Hitachi_airCore-700_Single-Split-Systems_30pp_0324cLR.pdf|airCore 700 single split systems
+Hitachi|https://temperzone.biz/SiteAssets/Public/7192/Hitachi_airCore700_Ducted_Single_Split_Systems_0424.pdf|airCore 700 ducted single split
+Hitachi|https://www.temperzone.biz/SiteAssets/Public/7093/RPC-FSR_Technical_Data_2021.pdf|RPC-FSR technical data
+Hitachi|https://temperzone.biz/SiteAssets/Public/7298/GetFile/Hitachi_air365_SideSmart_PR_NZ_0323.pdf|air365 SideSmart
+Hitachi|https://library.e.abb.com/public/e777b0e564bee4e7c1257b830039f171/General%20Catalogue%20RAC%20Hitachi%202013.pdf|RAC general catalogue 2013

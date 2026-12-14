@@ -1,0 +1,40 @@
+Donaldson Torit|https://www.donaldson.com/content/dam/donaldson/dust-fume-mist/literature/north-america/equipment/dust-collectors/cyclone/cyclone-dust-collectors/f118130/Cyclone-Dust-Collector.pdf|Cyclone dust collector data sheet
+Donaldson Torit|https://www.donaldson.com/content/dam/donaldson/dust-fume-mist/literature/north-america/equipment/dust-collectors/cyclone/cyclone-dust-collectors/iom-7546201/Cyclone-ENG-IOM.pdf|Cyclone 12-44 IOM
+Donaldson Torit|https://afs.donaldson.com/content/dam/donaldson/dust-fume-mist/literature/north-america/f118021/Dust-Fume-and-Mist-Collectors-Filters-and-Replacement-Parts.pdf|Dust, fume and mist collectors filters and replacement parts catalog
+Heat Timer|https://inspectapedia.com/heat/Heat-Timer-EPU-Manual.pdf|EPU installation and operation manual (archive copy)
+Badger Meter|https://www.kele.com/assets/product/nl8p1hcolbdxw9hhxcxd/series_380_product_data_sheet.pdf|380 Series BTU system meter data sheet (distributor copy)
+Purmo (Purmo USA / QHT)|https://s3.amazonaws.com/media.blueridgecompany.com/documents/PurmoType21CVLiterature.pdf|Purmo Type 21 CV panel radiator literature (distributor copy)
+Purmo (Purmo USA / QHT)|https://www.purmo.com/docs/Purmo-technical-catalogue-panel-radiators-1-2018-EN.pdf|Purmo technical catalogue, panel radiators
+Purmo (Purmo USA / QHT)|https://www.purmo.com/public/uat/bcd2c0f2-6156-46c6-99cd-ddcde7354507/16669/e9eebcb0362f45ca3a871e770ef2cc2c/en-files-technical-datasheet_ulow-e_master_eng-global_240125_web.pdf|Purmo ULOW-E technical datasheet
+Cooper & Hunter|https://cooperanhunter-commercial.s3.us-east-1.amazonaws.com/5135/2026-CHV6-CatalogFINAL.pdf|2026 CHV6 VRF catalog
+Cooper & Hunter|https://cooperanhunter-commercial.s3.us-east-1.amazonaws.com/3394/CHV-12WTU.pdf|CHV-12WTU VRF indoor unit
+Cooper & Hunter|https://theacoutlet.com/cdn/shop/files/Submittals-Cooper-Hunter-Multi.pdf|Multi-zone submittals (distributor copy)
+Carver Pump Company|https://otcindustrial.com/media/sftp_uploads/documents/brochures/CarverPump/G2C-Brochure-3.pdf|G2C brochure (distributor copy)
+Carver Pump Company|https://www.hasmak.com.tr/yeni/Corporate-Brochure-Carper-Pump.pdf|Corporate brochure (distributor copy)
+Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVS%20SERIES%20PUMPS.pdf|GVS series pumps (distributor copy)
+Annexair|https://annexweb.azurewebsites.net/Portals/0/Resources/Literature/corpo.pdf|Annexair corporate brochure
+Annexair|https://annexweb.azurewebsites.net/Portals/0/Resources/Thermo-Composite%20Flyer%20TEC-M-001-05.pdf|Thermo-Composite panel flyer TEC-M-001-05
+Ductmate Industries|https://cdn.bakerdist.com/ductmate_di128ga_article_1484395598371_en_cc1.pdf|Ductmate product literature (distributor copy)
+Hays Fluid Controls|https://anemostat-hvac.com/literature/Valve_Package_MesurFlo.pdf|MesurFlo valve package (rep/OEM copy)
+MTA|https://iacserv.com/iacbootstrap/brochures/mta/TAEevo%20Brochure%20072009.pdf|TAEevo chiller brochure (distributor copy)
+MTA|https://www.klima-therm.com/se/files/page_files/602/taeevo-tech-fly.pdf|TAEevo Tech flyer (distributor copy)
+MTA|https://www.klima-therm.com/se/files/page_files/598/2311301702111-5050ftwet001ef.pdf|MTA chiller data sheet (distributor copy)
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/specification/DHTB530.pdf|DHT brazed plate heat exchanger specification (distributor copy)
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/installation/DHTB520.pdf|DHT brazed plate installation (distributor copy)
+Armstrong Ceiling Solutions (radiant ceilings)|https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/data-sheets/metalworks-radiant-airtite-data-sheet.pdf|MetalWorks Radiant AirTite data sheet
+Armstrong Ceiling Solutions (radiant ceilings)|https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/data-sheets/ultima-templok-data-sheet.pdf|Ultima Templok (thermal) data sheet
+Armstrong Ceiling Solutions (radiant ceilings)|https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/technical-guides/templok-technical-guide.pdf|Templok technical guide
+Austin Air Systems|https://s3-assets.sylvane.com/media/documents/products/austin-air-healthmate-plus-specification-sheet.pdf|HealthMate Plus specification sheet (distributor copy)
+Austin Air Systems|https://www.sylvane.com/cdn/shop/files/spec-sheet-austin-air-healthmate-jr-air-purifier.pdf|HealthMate Jr specification sheet (distributor copy)
+Austin Air Systems|https://www.sylvane.com/cdn/shop/files/owners-manual-austin-air-healthmate-plus-air-purifier.pdf|HealthMate Plus owner's manual (distributor copy)
+Austin Air Systems|https://www.hsta.org/wp-content/uploads/2021/02/HIDOE-Attachment-6-Austin-Air-HealthMate-Owners-Manual.pdf|HealthMate owner's manual (copy)
+Mojave HVAC|https://WWW.AHREXPO.COM/s/Mojave_AHR_ArctiDry_Press-Release-_11924_-FINAL-WIRE.pdf|ArctiDry product release (AHR Expo)
+J.L. Wingert|https://cdn.shopify.com/s/files/1/0428/8515/2917/files/wingert_feeders_brochure.pdf|Wingert feeders brochure (distributor copy)
+J.L. Wingert|https://cdn.shopify.com/s/files/1/0428/8515/2917/files/wingert_flat_bottom_filter_feeders.pdf|Flat bottom filter feeders (distributor copy)
+J.L. Wingert|https://cdn.shopify.com/s/files/1/0428/8515/2917/files/wingert_bypass_filter_and_bromine_feeder_manual.pdf|Bypass filter and bromine feeder manual (distributor copy)
+J.L. Wingert|https://furrowpump.com/wp-content/uploads/2018/05/JLW-Flat%20Bottom%20Pleated%20Filter%20Feeder%20Data%20122016.pdf|Flat bottom pleated filter feeder data (rep copy)
+J.L. Wingert|https://furrowpump.com/wp-content/uploads/2018/05/JLW-Dome%20Bottom%20Bypass%20Feeders%20Data%20102012.pdf|Dome bottom bypass feeders data (rep copy)
+Seiho International|https://hvacquick.com/catalog_files/Seiho_TT_Submittal.pdf|Seiho TT submittal (distributor copy)
+Klimak|https://www.hts.com/wp-content/uploads/2023/11/Klimak-AHU-Catalogue.pdf|Klimak AHU catalogue (rep copy)
+Thermotech (Thermowheel)|https://www.hts.com/wp-content/uploads/2019/03/T-series-Brochurerev17.pdf|Thermowheel T-series brochure rev 17 (rep copy)
+Air Performance|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/2747/2274.1/Catalog/18844_Approved%20Catalog_AP1002%20Rev.%202_2017_01_19.pdf|AMCA-approved louver catalog AP1002 rev 2

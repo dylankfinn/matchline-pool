@@ -1,0 +1,12 @@
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/04/bp848_DIO-spec-sheet-240115.pdf|bp848 DIO spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2025/03/SLC_bacplus-mstp-bp848CAHU-spec-sheet-2400523-1.pdf|bp848 CAHU spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/SLC_bacplus-mstp-bp848_Boiler-spec-sheet-230605.pdf|bp848 boiler spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/02/SLC_bacplus-mstp-b848-spec-sheet-230721V2.pdf|b848 spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2024/01/SLC_bacwall-bw437-RTU-spec-sheet-230428.pdf|bw437 RTU spec sheet
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2026/06/SLC_bacplus-mstp-bp848-spec-sheet-260518.pdf|bp848 spec sheet 2026
+Strato Automation|https://stratoautomation.com/wp-content/uploads/2025/06/OCR-Spec-sheet-June-2025-rev-0.pdf|OCR spec sheet
+Strato Automation|https://bacnetinternational.net/btl/listings/strato automation inc./BTL_Listing_24393_Strato_BACplus-IP.pdf|BTL listing BACplus-IP
+Peterson Equipment Co.|https://trutechtools.com/content/brands/petesplug/documents/petes-plug-catalog-small.pdf|Pete's Plug catalog
+Peterson Equipment Co.|https://cdn.shopify.com/s/files/1/1467/2928/files/petes_plugII_ccl.pdf|Pete's Plug II
+Peterson Equipment Co.|https://www.hvacdiscounters.com/customer/docs/skudocs/petes-plug-catalog-cat.pdf|Pete's Plug catalog (distributor)
+Olmo|https://pdf.lowes.com/productdocuments/f2614448-abc9-4472-b522-9b940da95e5d/67048290.pdf|Olmo product document

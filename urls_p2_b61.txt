@@ -1,0 +1,13 @@
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/GeoComfort-catalog-2023.pdf|GeoComfort catalog 2023
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/Geocomfort-Residential-Product-Catalog-(1).pdf|Residential product catalog
+Marley Engineered Products|https://www.marleymep.com/wp-content/uploads/5200-2473-001.pdf|Marley MEP document 5200-2473-001
+Marley Engineered Products|https://www.marleymep.com/wp-content/uploads/Submittal_MUH-UnitHeat-Q_2026-06_v1-Fillable.pdf|MUH unit heater submittal 2026
+Marley Engineered Products|https://marleymep.com/wp-content/uploads/Submittal_MUH-PRO-UnitHeat-Q_2022-11_v1-Fillable.pdf|MUH PRO unit heater submittal
+Marley Engineered Products|https://marleymep.com/wp-content/uploads/MEP_MUH35-UnitHeat-Q_Submittal_2025-03-web.pdf|MUH35 unit heater submittal
+Marley Engineered Products|https://www.marleymep.com/wp-content/uploads/MEP_CU900-UnitHeat-Q_Submittal_2025-07-web.pdf|CU900 unit heater submittal
+Marley Engineered Products|https://marleymep.com/wp-content/uploads/msphcsi3partformat.pdf|Three-part spec
+Marley Engineered Products|https://www.marleymep.com/wp-content/uploads/MEP-Berko-DigitalCatalog_2026-08-web.pdf|Berko digital catalog 2026-08
+Marley Engineered Products|https://www.marleymep.com/wp-content/uploads/MEP-QMark-DigitalCatalog_2026-08-web.pdf|QMark digital catalog 2026-08
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/coils_ref_guide_new-4.pdf|Coils reference guide (rep copy)
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/insulated-coil-boxes-1.pdf|Insulated coil boxes (rep copy)
+Genesis Air|https://resources.govsci.com/wp-content/uploads/2022/01/RGS-handout-Genesis4S.pdf|Genesis 4S handout

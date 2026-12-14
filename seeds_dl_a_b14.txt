@@ -1,0 +1,71 @@
+# Downloader A batch 14: direct literature for top-ranked odd makers (found by search)
+LG Electronics (HVAC)|https://media.us.lg.com/m/4b919b515ad49258/original/LG-Multi-V-S-air-source.pdf|Multi V S air source
+LG Electronics (HVAC)|https://media.us.lg.com/m/12911aada56be160/original/EM_MultiV5_LGRED_OutdoorUnits-pdf.pdf|Multi V 5 LGRED outdoor units engineering manual
+LG Electronics (HVAC)|https://media.us.lg.com/m/64a70e782c5aa7d5/original/PC_VRF_Systems-pdf.pdf|VRF systems product catalog
+LG Electronics (HVAC)|https://media.us.lg.com/m/b17548ee6d829f4/original/TT_MultiV_5_AirSourceSystem_Install_Tips-pdf.pdf|Multi V 5 install tips
+LG Electronics (HVAC)|https://media.us.lg.com/m/1f2f714e65d5bc43/original/IM_MultiF_ODU_3HV_1HV-pdf.pdf|Multi F outdoor unit installation manual
+LG Electronics (HVAC)|https://media.us.lg.com/m/19be91761143f0b/original/WP_AHU_Conversion_Kit_Application_Guide-pdf.pdf|AHU conversion kit application guide
+LG Electronics (HVAC)|https://media.us.lg.com/asset/c1855233-3775-4051-a497-1da91fdb0240/EM_Multi-V-S-with-LGRED-R32_06_26-pdf.pdf|Multi V S LGRED R32 engineering manual
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-572l_08a_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-576l_08b_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-598l_11a_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-562l_06a_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-6800-vertical-multistage-boosters/100-612_de_including-permanent-magnet_6800g-with-3-pumps_submittal.pdf|6800 booster submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/sales-and-marketing/solution-outlines/100-111_designenvelope_fullconslidated_solutionoutline.pdf|Design Envelope solution outline
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/Panasonic/HVAC/Catalogue/PDF/FSV_VRF_System_Catalog.pdf|FSV VRF system catalog
+Panasonic (HVAC)|https://www.panasonicproclub.com/uploads/LT/catalogues/VRF_GEN_26_LR.pdf|VRF catalog 2026
+Systemair (incl. Fantech)|https://www.fantech.net/support/downloads/
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Product Guide- DryCool HCUi.pdf|DryCool HCUi product guide
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Engineering%20Catalog-%20DryCool%20Standard%20System.pdf|DryCool standard engineering catalog
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Brochure- Industrial Dehumidification.pdf|Industrial dehumidification brochure
+Johnson Controls (YORK)|https://www.york.com/-/media/project/jci-global/york-sites/united-states-york/insights/files/variable-air-volume-for-rooftop-units_application-guide.pdf|VAV for rooftop units application guide
+Johnson Controls (YORK)|https://www.york.com/commercial-equipment/packaged-split-dx/packaged-rooftop-units/27550tselectac_ds/york-sun-select-rooftop-units
+Johnson Controls (YORK)|https://york.com/commercial-equipment/packaged-split-dx/packaged-rooftop-units/3125tcoreachp_ds/york-sun-core-packaged-rooftop-units
+Johnson Controls (YORK)|https://www.york.com/for-your-workplace/packaged-and-split-dx-systems/packaged-rooftop-units/sun-pro-series
+Lennox International|https://www.lennox.com/dA/dcc0990a30/LC_Rooftop_Units_Brochure_LR.pdf|Commercial rooftop units brochure
+Lennox International|https://www.lennox.com/dA/13355b4b5f/76M69_Commercial+Reference_Guide_1123.pdf|Commercial reference guide
+Lennox International|https://www.lennox.com/dA/61ab6d5596/37J98_Commercial+HVAC+Product+Guide.pdf|Commercial HVAC product guide
+Lennox International|https://www.lennox.com/dA/61ab6d5596/37J98_Commercial+Reference_Guide+454B.pdf|Commercial reference guide R-454B
+Lennox International|https://www.lennox.com/dA/8512f31a0f/37J97_Commercial+Wall+Chart+454B.pdf|Commercial wall chart R-454B
+Lennox International|https://www.lennox.com/dA/ad791c6cf8/guidespecs_model-l_a2l_2610.pdf|Model L guide specs
+Lennox International|https://www.lennox.com/dA/f19e5ae993/guidespecs_enlight_a2l_2609.pdf|Enlight guide specs
+Lennox International|https://www.lennox.com/dA/463d287ea8/guidespecs_raider_2609.pdf|Raider guide specs
+Lennox International|https://www.lennox.com/dA/198627d764/guidespecs_Xion_2609.pdf|Xion guide specs
+Lennox International|https://www.lennox.com/dA/afea002b3d/guidespecs_energence_1906.pdf|Energence guide specs
+Lennox International|https://www.lennox.com/dA/618cdd08dc/LC1099_QRG_Enlight.pdf|Enlight quick reference
+Lennox International|https://www.lennox.com/dA/50094c6b19/22J48_Model_L_QRG.pdf|Model L quick reference
+Lennox International|https://www.lennox.com/dA/ef14c0cc20/ehb_lgm_bbox_a2l_2608.pdf|LGM engineering handbook
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10001/AllProducts_catalog.pdf|All products catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10006/catalog_quickdelivery.pdf|Quick delivery catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/GGB_catalog.pdf|G/GB roof exhaust catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/SeriesC_catalog.pdf|Series C catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10021/SeriesC_Performance_catalog.pdf|Series C performance
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10016/CorporateBrochure_catalog_ARL.pdf|Architectural louvers corporate brochure
+Price Industries|https://priceindustries.com/wp-content/uploads/Catalog_PDF-PDN-PDC-PDMC-PDSP.pdf|PDF/PDN/PDC diffuser catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Curved-Linear-Grille-and-Diffuser-Guide.pdf|Curved linear grille guide
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/complete-sections/section%20a/section-c---ceiling-diffusers.pdf|Section C ceiling diffusers
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/specifications/section%20c/ceilingdiffusers-squarerectangulardirectional.pdf|Ceiling diffusers spec
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/performance-data/section%20c/rcd-round-cone-diffuser-performance-data.pdf|RCD performance data
+Price Industries|https://priceindustries.com/wp-content/uploads/Air-Outlet-Selection-Charts.pdf|Air outlet selection charts
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/specifications/section%20a/dfr-displacement-flow-recessed-diffuser-specification-.pdf|DFR spec
+Baltimore Aircoil Company|https://baltimoreaircoil.com/download_api_endpoint/1099/hxv_catalog_20190424_web.pdf|HXV hybrid cooler catalog
+Baltimore Aircoil Company|https://baltimoreaircoil.com/download_api_endpoint/680/bac_linecard%2020170412.pdf|Line card
+Baltimore Aircoil Company|https://baltimoreaircoil.com/download_api_endpoint/1752/series5000_handbook_r3.pdf|Series 5000 handbook
+Baltimore Aircoil Company|https://baltimoreaircoil.com/download_api_endpoint/833/ccctbrochure_20150505.pdf|Closed circuit cooling tower brochure
+Baltimore Aircoil Company|https://baltimoreaircoil.com/download_api_endpoint/3302/HB_volV_ecat_20150914.pdf|Product handbook vol V
+Baltimore Aircoil Company|https://baltimoreaircoil.com/download_api_endpoint/3312/RHB_volIII_ecat_20150914.pdf|Refrigeration handbook vol III
+Baltimore Aircoil Company|https://baltimoreaircoil.com/products?page=1
+A. O. Smith (Lochinvar)|https://assets.lochinvar.com/damroot/Original/10014/OFN-Sub-07.pdf|Knight XL submittal OFN
+A. O. Smith (Lochinvar)|https://assets.lochinvar.com/damroot/Original/10014/FBD-Sub-04.pdf|Crest FBD submittal
+A. O. Smith (Lochinvar)|https://lochinvar.com/lit/FBN-Sub-17.pdf|Crest FBN submittal
+A. O. Smith (Lochinvar)|https://lochinvar.com/lit/LOC_C_FBNT_G_BR_1012_2024.pdf|Crest FBNT brochure
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Small-Packaged-Units/Tranquility/SY/Resources/LC3002-SY-Product-Catalog.pdf|Tranquility SY catalog
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Console-Units/Tranquility/SD/Resources/LC3022-SD-Product-Catalog.pdf|Tranquility SD console catalog
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/LC3016-SM-Product-Catalog.pdf|Tranquility SM catalog
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/LC3000-SC-Product-Catalog.pdf|Tranquility SC catalog
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Residential/Packaged-Systems/Tranquility/SZ/Resources/RP3000-SZ-Product-Catalog.pdf|Tranquility SZ catalog
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Residential/Variable-Capacity-Series/Trilogy/SV/Resources/RP3019-SV-Product-Catalog.pdf|Trilogy SV catalog
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Residential/Resources/Product-Catalogs/RP963-TCW-Product-Catalog.pdf|TCW catalog
+NIBE (ClimateMaster, WaterFurnace)|https://climatemaster.com/download/18.274be999165850ccd5b3bb8/1535543816826/lc377-climatemaster-commercial-tranquility-20-single-stage-ts-series-water-source-heat-pump-submittal-set.pdf|Tranquility 20 TS submittal set
+STULZ|https://www.stulz.com/en-us/products/detail/cyberaircwanddx
+STULZ|https://www.stulz.de/fileadmin/user_upload/products/Brochures_Manuals/CyberAir_Mini/STULZ_CyberAir_Mini_Brochure_2104_EN.pdf|CyberAir Mini brochure

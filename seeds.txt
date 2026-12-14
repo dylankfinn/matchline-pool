@@ -1,0 +1,8 @@
+# manufacturer|literature page (public pages only; one per line)
+Sterling|https://www.sterlingheat.com/LiteratureLibrary
+Vulcan|https://www.vulcanrad.com/LiteratureLibrary
+Slant-Fin|https://www.slantfinbaseboard.com/Literature
+Slant-Fin|https://www.slantfinbaseboard.com/Literature/LiteratureTable
+Sterling HVAC|https://www.sterlinghvac.com/Literature
+Beacon Morris|https://www.beacon-morris.com/LiteratureLibrary
+Airtherm|https://www.airthermhvac.com/LiteratureLibrary

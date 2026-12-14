@@ -1,0 +1,14 @@
+Schaefer Ventilation Equipment|https://cdn.shopify.com/s/files/1/0670/8623/files/VK24_BSpecSheet.pdf|VK24 spec sheet
+Schaefer Ventilation Equipment|https://cdn.shopify.com/s/files/1/0670/8623/files/VK36SpecSheet.pdf|VK36 spec sheet
+Schaefer Ventilation Equipment|https://cdn.shopify.com/s/files/1/0670/8623/files/VK20_B_GASpecSheet.pdf|VK20 spec sheet
+Schaefer Ventilation Equipment|https://www.globalindustrial.com/site/images/SchaeferVent_PDFs/VK12.pdf|VK12
+Schaefer Ventilation Equipment|https://cdn.shopify.com/s/files/1/0566/8585/4880/files/Schaefer_VK42-3_SpecSheet.pdf|VK42-3 spec sheet
+Schaefer Ventilation Equipment|https://cdn.shopify.com/s/files/1/0566/8585/4880/files/Schaefer_VKC36-O_SpecSheet.pdf|VKC36-O spec sheet
+Schaefer Ventilation Equipment|https://cdn.shopify.com/s/files/1/0566/8585/4880/files/Schaefer_VKWO36_SpecSheet.pdf|VKWO36 spec sheet
+Schaefer Ventilation Equipment|https://cdn.shopify.com/s/files/1/0566/8585/4880/files/Schaefer_VK24-CK-BWSC_SpecSheet.pdf|VK24-CK spec sheet
+Minco|https://www.minco.com/wp-content/uploads/Minco-HVAC-Design-Guide-2019.pdf|HVAC design guide 2019
+Minco|https://www.minco.com/wp-content/uploads/Minco-Temperature-Sensors-and-Instruments-Product-Guide-H.pdf|Temperature sensors product guide
+Minco|https://minco.com/wp-content/uploads/Technical-information-for-temperature-sensors.pdf|Technical information for temperature sensors
+Awair|https://atmosair.com/wp-content/uploads/2026/03/Awair_Omni_Solutions_OnePager.pdf|Omni one-pager
+Awair|https://www.sensorlab.arizona.edu/sites/default/files/2023-04/awairOmni_quickStart.pdf|Omni quick start
+Awair|https://realcomm.com/filecabinet/ContactMedia/000000/awair-brochure.pdf|Awair brochure

@@ -1,0 +1,26 @@
+# Downloader A batch 2: odd positions 101-249 (master list website / literature_url)
+4Front Engineered Solutions|https://www.4frontes.com
+Aalberts Hydronic Flow Control|https://www.aalberts-hfc.com
+Abatement Technologies|https://abatement.com
+AbsolutAire|https://www.absolutaire.com
+ACP (Air Conditioning Products)|https://acpshutters.com
+ADEY (Adey Professional Heating Solutions)|https://www.adey.com
+Aermec|https://www.aermec.com
+Aero Tech Manufacturing|https://aerotechmfg.com/
+Aggreko|https://www.aggreko.com/en-us/products/hvac
+Air Monitor Corporation|https://www.airmonitor.com
+AirGradient|https://www.airgradient.com
+Airthings|https://www.airthings.com/business
+American Auto-Matrix|https://www.aamatrix.com
+American Standard Water Heaters (commercial)|https://www.americanstandardwaterheaters.com
+Antec Controls|https://michiganair.com/Manufacturers/anteccontrols
+Aranet|https://aranet.com
+Arzel Zoning Technology|https://www.arzelzoning.com
+Ashcroft|https://www.ashcroft.com
+Atco Rubber Products|https://www.atcoflex.com
+Automation Components Inc (ACI)|https://www.workaci.com
+Azbil Corporation|https://www.azbil.com
+Bacharach|https://www.mybacharach.com
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com
+Beckhoff Automation|https://www.beckhoff.com
+Blackmer|https://www.blackmer.com

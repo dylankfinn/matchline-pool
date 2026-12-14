@@ -1,0 +1,5 @@
+Industrial Heat Transfer|https://iht-inc.com/wp-content/uploads/2021/09/Catalog.pdf|IHT coil catalog
+JetCool (Flex)|https://info.jetcool.com/hubfs/Marketing%20Resources%202026/Intel%20Xeon%206_SmartPlate%20Datasheet.pdf|SmartPlate Intel Xeon 6 data sheet
+JetCool (Flex)|https://info.jetcool.com/hubfs/Marketing%20Resources%202026/AMD%20Turin%20SmartPlate%20Cold%20Plate%20Datasheet.pdf|SmartPlate AMD Turin cold plate data sheet
+JetCool (Flex)|https://info.jetcool.com/hubfs/Marketing%20Resources%202026/NVIDIA%20RTX%20PRO%206000%20SmartPlate%20Cold%20Plate%20Datasheet.pdf|SmartPlate NVIDIA RTX PRO 6000 cold plate data sheet
+JetCool (Flex)|https://info.jetcool.com/hubfs/Marketing%20Resources%202026/SmartPlate%20System%20Datasheet%20-%20Dell%20PowerEdge%20R770.pdf|SmartPlate system data sheet (Dell PowerEdge R770)

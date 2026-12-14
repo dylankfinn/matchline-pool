@@ -1,0 +1,26 @@
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/attachments/data-center-facility/c9b0cd1da40c4250aeb3fac36bc22646.pdf|data center facility doc 1
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/attachments/data-center-facility/b76423a394174ccfaa4d2abd0709b8ca.pdf|data center facility doc 2
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/attachments/data_center_energy_new/73708f65c060416ea8313e56bf1ae9cc.pdf|data center energy doc 1
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/attachments/data_center_energy_new/a9ec9597477c47e982b771b4e3de080d.pdf|data center energy doc 2
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/attachments/data-center-facility/0eaadfaedee44787aaf98a9cc7d770b7.pdf|data center facility doc 3
+Kawasaki Heavy Industries|https://www.jase-w.eccj.or.jp/technologies/pdf/office/O-15.pdf|absorption chiller technology sheet
+Kawasaki Heavy Industries|https://www.jase-w.eccj.or.jp/indonesiaforum/pdf/14-35_kawasaki_theraml_engineering.pdf|Kawasaki Thermal Engineering presentation
+Kawasaki Heavy Industries|https://global.kawasaki.com/en/corp/rd/magazine/173/pdf/n173en17.pdf|Kawasaki technical review
+Seiho International|https://hvacquick.com/catalog_files/Seiho_TT_Submittal.pdf|TT series submittal
+Macon Controls|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/MaconControls-MAC-N10950-Product-Overview.pdf|N10950 product overview
+Macon Controls|https://cdn.shopify.com/s/files/1/0484/9575/5432/files/Macon_STV_Balancing_Valve.pdf|STV balancing valve
+Macon Controls|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Macon-Balancing-MB-LL-STVL-075-Brochure.pdf|STVL brochure
+Macon Controls|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Macon-Balancing-MBP-MB-125S125S-Submittal.pdf|MBP submittal
+Macon Controls|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Macon-Balancing-MBP-AB-050RF050F2.50-Product-Overview.pdf|automatic balancing overview
+Klimak|https://www.hts.com/wp-content/uploads/2023/11/Klimak-AHU-Catalogue.pdf|AHU catalogue
+Paragon Controls|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5235/17209.1/Catalog/17245_Catalog_OAFE15501212%20December%202012.pdf|OAFE-1550 airflow station catalog (AMCA)
+Corintis|https://www.semi.org/sites/semi.org/files/2026-11/15_Thomas%20Wagner%20Corintis.pdf|Corintis SEMI presentation
+Kaori Thermal Technology|https://images.nuernbergmesse.de/files/ab6125ba-8492-bf7d-1fd9-54ea839b8e5d.pdf|Kaori brochure (Chillventa)
+Hazloc Heaters|https://www.heatingandprocess.com/wp-content/uploads/2016/05/Hazloc-Heaters-AEU1-Explosion-Proof-Electric-Heater-Data-Sheet.pdf|AEU1 data sheet
+Hazloc Heaters|https://www.heatingandprocess.com/wp-content/uploads/2016/05/Hazloc_XEU1_Explosion_Proof_Electric_Air_Heater_-_Data_Sheet-min.pdf|XEU1 data sheet
+Hazloc Heaters|https://www.heatingandprocess.com/wp-content/uploads/2016/05/HUH2_Data_Sheet-min.pdf|HUH2 data sheet
+Hazloc Heaters|https://www.heatingandprocess.com/wp-content/uploads/2016/05/HHP2_Data_Sheet-min.pdf|HHP2 data sheet
+Hazloc Heaters|https://www.heatingandprocess.com/wp-content/uploads/2020/05/HHP2-12-inch-Heater-Approval-Drawing-min.pdf|HHP2 approval drawing
+Hazloc Heaters|https://www.heatingandprocess.com/wp-content/uploads/2020/05/AEU1-12-inch-Fan-Size-Heater-Approval-Drawing-min.pdf|AEU1 approval drawing
+Industrial Accessories Company (IAC)|https://news.iac-intl.com/hubfs/sanitary-flyer5.pdf|sanitary flyer
+Gofog|https://www.hts.com/wp-content/uploads/2019/03/GoFog_Catalog-3.pdf|GoFog catalog

@@ -1,0 +1,31 @@
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/ZIEHL-ABEGG-Flyer-ZAplus-english.pdf|ZAplus flyer
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/home/product-range/ventilation-systems/centrifugal-fans/zabluefin/Fachbericht_Website_ZAbluefin_ECblue_A4_en.pdf|ZAbluefin technical article
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/ZIEHL-ABEGG-Flyer-ZAbluefin-english.pdf|ZAbluefin flyer
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/campaigns/ZAplus_Next_Generation/Flyer_ZAplus_NextGen_00712197_EN_SCREEN.pdf|ZAplus NextGen flyer
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/Brochure-System-solutions-Centrifugal-fans-for-air-conditioning-technology-english.pdf|Centrifugal fans for AC system solutions brochure
+Ziehl-Abegg|https://www.motralec.com/public/fichiers/docs/Ziehl-Abegg-ZAbluefin-english-Motralec.pdf|ZAbluefin catalogue (distributor copy)
+AMTROL|https://www.amtrol.com/wp-content/uploads/2025/08/MC10337-07_25-EXTROL-PRO-brochure.pdf|Extrol PRO brochure
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/MC4400_04_24_Submittal_Data_Book.pdf|Submittal data book MC4400
+AMTROL|https://www.webstaurantstore.com/documents/pdf/9015-968-02_22-extrol-pro-io.pdf|Extrol PRO install instructions
+AMTROL|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Amtrol_AX-100V_Catalog.pdf|AX-100V catalog sheet
+AMTROL|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/AMTROL_WX201_Catalog.pdf|WX-201 catalog sheet
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/450375_FSD_SUBMITTAL_SHEET_EN.PDF|Fantech FSD submittal
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/450369_FG_SUBMITTAL_SHEET_EN_20190426_003646240.PDF|Fantech FG submittal
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/5DDD_SUBMITTAL_SHEET_EN.PDF|Fantech 5DDD submittal
+Systemair (incl. Fantech)|https://www.hvacquick.com/catalog_files/Fantech_FKD_EC_Series_Fan_Submittal.pdf|Fantech FKD EC submittal
+Systemair (incl. Fantech)|https://hvacdirect.com/media/hvac/pdf/FRD 12-6-Submittal Sheet.pdf|Fantech FRD submittal
+Systemair (incl. Fantech)|https://www.powerequipmentdirect.com/manuals/fg-ec_submittal_data.pdf|Fantech FG EC submittal data
+Systemair (incl. Fantech)|https://www.sylvane.com/cdn/shop/files/spec-sheet-fantech-re-series-roof-mount-centrifugal-duct-fan.pdf|Fantech RE series spec sheet
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/GEA21083_Zoneline_PTAC_PrdctGde_HR.pdf|Zoneline PTAC product guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0421.pdf|Zoneline 20-S0421
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/vertical_series_data_manual.pdf|Zoneline vertical series data manual
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0221.pdf|Zoneline 20-S0221
+Haier (GE Appliances)|https://www.geappliances.com/content/pro/downloads/apc/2021 APC - PTAC Takeaway Flyer.pdf|PTAC flyer
+Distech Controls|https://www.distech-controls.com/-/media/abl/distechcontrols/files/products/eclypse-downloads/eclypse-connected-controller-platform-open-to-services_us.pdf|ECLYPSE connected controller platform (US)
+Distech Controls|https://www.distech-controls.com/-/media/abl/distechcontrols/files/products/eclypse-downloads/eclypse-connecting-occupants-to-intelligent-buildings_us.pdf|ECLYPSE connecting occupants (US)
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-STAT_SP/raw/resource/enus/ECY-STAT_SP.pdf|ECY-STAT specification
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-CSC_IG/raw/resource/enus/ECY-CSC_IG.pdf|ECY-CSC install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-Equipment-Series_SS/raw/resource/enus/ECY-Equipment-Series_SS.pdf|ECY equipment series spec sheet
+Distech Controls|https://www.cochranesupply.com/media/assets/product/documents/Distech/ECY-303.pdf|ECY-303 datasheet
+Distech Controls|https://cochranesupply.com/media/assets/product/documents/Distech/ECY-600-Series.pdf|ECY-600 series datasheet
+Distech Controls|https://www.cochranesupply.com/media/assets/product/documents/Distech/ECY-PS24 & ECY-S1000-28.pdf|ECY-PS24 / S1000 datasheet

@@ -1,0 +1,11 @@
+Austin Air Systems|https://s3-assets.sylvane.com/media/documents/products/austin-air-healthmate-plus-specification-sheet.pdf|HealthMate Plus spec sheet
+Austin Air Systems|https://cdn.shopify.com/s/files/1/0515/7411/2406/files/Austin_Air_HealthMate_Plus_Jr._Air_Purifier_HM250_Tech_Specs.pdf|HealthMate Plus Jr tech specs
+Austin Air Systems|https://www.sylvane.com/cdn/shop/files/owners-manual-austin-air-healthmate-plus-air-purifier.pdf|HealthMate Plus owners manual
+Austin Air Systems|https://www.sylvane.com/cdn/shop/files/spec-sheet-austin-air-healthmate-jr-air-purifier.pdf|HealthMate Jr spec sheet
+Austin Air Systems|https://cdn.shopify.com/s/files/1/0197/4091/7824/files/HealthPro_Plus_Sell_Sheet_100804.pdf|HealthPro Plus sell sheet
+Epic Fans|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28832/Catalog/EPIC%20Brevis%20Fan%20Spec%20Sheet%20Submittal.pdf|Brevis spec sheet submittal
+Epic Fans|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28831/Catalog/EPIC%20Apex%20Fan%20Spec%20Sheet%20Submittal.pdf|Apex spec sheet submittal
+Cielo (controls)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Cielo-BM101WA-User-Guide.pdf|Breez Max user guide
+Cielo (controls)|https://cielowigle.com/wp-content/uploads/2024/05/Spec-Sheet-Cielo-Breez-Max.pdf|Breez Max spec sheet
+Cielo (controls)|https://support.cielowigle.com/hc/en-us/article_attachments/32574721234071|Cielo support attachment
+Cielo (controls)|https://support.cielowigle.com/hc/en-us/article_attachments/32553052243991|Cielo support attachment

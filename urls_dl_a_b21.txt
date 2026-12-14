@@ -1,0 +1,17 @@
+Panasonic (HVAC)|https://constructioninstruction.com/wp-content/uploads/2019/05/WhisperGreen-Select-Specificatoin-Submittal-Data-Sheets_All-6-Models.pdf|WhisperGreen Select submittal data sheets (6 models)
+Panasonic (HVAC)|https://constructioninstruction.com/wp-content/uploads/2021/04/Value-DC-Specification-Submittal-Data-Sheets.pdf|WhisperValue DC submittal data sheets
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic - FV-11VK3 - Submittal Sheet.pdf|FV-11VK3 submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-05-11VKSL1-Submittal-Sheet.pdf|FV-05-11VKSL1 submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0510VSA1-Submittal.pdf|FV-0510VSA1 submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0709VBL1-Specification-Sheet-4.28.26.pdf|FV-0709VBL1 spec sheet
+Panasonic (HVAC)|https://www.hvacquick.com/catalog_files/Panasonic_FV-1115VKL2_Submittal.pdf|FV-1115VKL2 submittal
+Panasonic (HVAC)|https://www.hvacquick.com/catalog_files/Panasonic_FV-0511VKS2_Submittal.pdf|FV-0511VKS2 submittal
+Panasonic (HVAC)|https://www.stoneway.com/resources/Panasonic---Fans/FV-CSVK1/Specification-Sheet.pdf|FV-CSVK1 spec sheet
+Panasonic (HVAC)|https://www.buildersshow.com/assets/docs/ibs/pressReleases/ExhibitorProductLit_39408_IAQSlimJimJuly2021.pdf|IAQ product literature (Slim Jim)
+Engineered Air|https://www.engineeredair.com/brochures/EngArraybrochure.pdf|EngArray brochure
+Engineered Air|https://engineeredair.com/brochures/hospitalapplications.pdf|Hospital applications brochure
+Engineered Air|https://engineeredair.com/brochures/classroomandinstitutionalfancoils.pdf|Classroom and institutional fan coils brochure
+Engineered Air|https://engineeredair.com/brochures/wastewatertreatment-1.pdf|Wastewater treatment brochure
+Jaga|https://jaga.com/download/46782/17325457099481/Clima_Canal_13_B32_EX.pdf|Clima Canal 13 B32 data sheet
+Jaga|https://jaga.com/dl/7518/17292434763401/Mini_Canal_Hybrid_EX.pdf|Mini Canal Hybrid data sheet
+Jaga|https://www.buildersshow.com/assets/docs/ibs/logos/ExhibitorProductLit_100895_2024JagaBrochurev1.pdf|Jaga 2024 North America brochure

@@ -1,0 +1,10 @@
+LG Electronics (HVAC)|https://media.us.lg.com/m/2bfdebb2dbac7442/original/EM_MultiV_Wall_Mounted_IndoorUnits-pdf.pdf|Multi V wall mounted indoor units engineering manual
+LG Electronics (HVAC)|https://media.us.lg.com/m/5333943aaec84da4/original/EM_MultiV_Ducted_IDU-pdf.pdf|Multi V ducted indoor units engineering manual
+LG Electronics (HVAC)|https://media.us.lg.com/m/4dce4b08b1a6915e/original/EM_MultiV_FloorSuspendConvert_IndoorUnits-pdf.pdf|Multi V floor standing, ceiling suspended and convertible engineering manual
+LG Electronics (HVAC)|https://media.us.lg.com/m/93c155532ee7c49/original/SB_MultiV_Wall_Mounted_ARNU363SVA4-pdf.pdf|ARNU363SVA4 wall mounted submittal
+LG Electronics (HVAC)|https://media.us.lg.com/m/5a85dfd85d55bffe/original/SB_MultiV_Standard_Wall_Mounted_ARNU243SKA4-pdf.pdf|ARNU243SKA4 wall mounted submittal
+LG Electronics (HVAC)|https://www.lg.com/ca_en/business/download/airsolution/LG VRF Indoor Units Catalog 2021[20210817_023801982].pdf|LG VRF indoor units catalog 2021 (Canada)
+Samsung Electronics (HVAC incl. FläktGroup)|https://s3.amazonaws.com/samsung-files/Tech_Files/DVM/DVM+S/Submittals/Indoor+Units/AM0+JNZDCHAA_MPAH/AM018JNZDCH+AA+SUBMITTAL_MPAH_11022018.pdf|AM018JNZDCH/AA multi-position air handler submittal
+Haier (GE Appliances)|https://www.haierappliances.com/content/downloads/ductless/MRV-5-Series/Haier_MRV5_Catalog_11.5.21.pdf|Haier MRV5 catalog
+Haier (GE Appliances)|https://www.haierappliances.com/content/downloads/ductless/MRV-S-Series/Haier-MRV-S-Series-Submittal-04-18.pdf|Haier MRV-S series submittal
+Haier (GE Appliances)|https://www.haierappliances.com/content/downloads/ductless/MRV-S-Series/Haier-MRV-S-brochure-2019.pdf|Haier MRV-S brochure 2019

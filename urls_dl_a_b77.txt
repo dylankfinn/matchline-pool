@@ -1,0 +1,8 @@
+Lennox International|https://www.lennox.com/dA/fca65a9d0b/guidespecs_enlight_a2l_2610.pdf|Enlight guide specs A2L 2610
+Lennox International|https://www.lennox.com/dA/6c3c2764e9/ehb_lht_bbox_2411.pdf|LHT B-box engineering handbook
+Lennox International|https://www.lennox.com/dA/de9fe4cd54/guidespecs_enlight_2212.pdf|Enlight guide specs 2212
+Lennox International|https://www.lennox.com/dA/1c1c3c237c/ehb_ldt_abox_2402.pdf|LDT A-box engineering handbook
+Lennox International|https://www.lennox.com/dA/1f1cd48a97/ehb_ldt_dbox_a2l_2611.pdf|LDT D-box A2L engineering handbook
+Lennox International|https://www.lennox.com/dA/61329b0aa6/ehb_lht_dbox_a2l_2609.pdf|LHT D-box A2L engineering handbook
+Lennox International|https://www.lennox.com/dA/623f13eeaf/ehb_ldt_abox_a2l_2608.pdf|LDT A-box A2L engineering handbook
+Lennox International|https://www.lennox.com/dA/97d2b384ff/guidespecs_model-l_a2l_2609.pdf|Model L guide specs A2L 2609

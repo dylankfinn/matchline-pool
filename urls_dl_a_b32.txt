@@ -1,0 +1,8 @@
+TS Airtech Co., Ltd|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/4813/15793.0/Catalog/15828_Approved%20Catalogs_TSSF%20Series%20February%202012_2012_02_29.pdf|TSSF series catalog (AMCA)
+TS Airtech Co., Ltd|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/30588/Catalog/TSAF-920,%201260_20220831_Approved.pdf|TSAF 920/1260 catalog
+TS Airtech Co., Ltd|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/17814.2/Catalog/CATALOGUE%20-%20TSMF%20Series.pdf|TSMF series catalog
+TS Airtech Co., Ltd|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/30589/Catalog/TSF-240,%20320_20220902_Approved.pdf|TSF 240/320 catalog
+TS Airtech Co., Ltd|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/15793/Catalog/CATALOGUE%20-%20TSSF-SS%20%20Series.pdf|TSSF-SS series catalog
+TS Airtech Co., Ltd|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/15794.3/Catalog/AMCA%20CATALOGUE-TSAF-SS%20(2019)_2019.09.05.pdf|TSAF-SS catalog 2019
+TS Airtech Co., Ltd|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/17759.3/Catalog/CATALOGUE%20-%20TSAF-DS%20%20Series.pdf|TSAF-DS series catalog
+Heatrim|https://www.literature.mestek.com/dms/Sterling%20Residential%20Hydronics/Heatrim/HAC-10.pdf|Heatrim American HAC-10 baseboard

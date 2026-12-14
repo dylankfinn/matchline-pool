@@ -1,0 +1,94 @@
+name: Fetch catalogs
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Only manufacturers whose name contains this (blank = all)"
+        required: false
+        default: ""
+      limit:
+        description: "Max PDFs per manufacturer"
+        required: false
+        default: "400"
+      depth:
+        description: "How many link levels to follow from each page"
+        required: false
+        default: "2"
+      seeds:
+        description: "List to use: seeds*.txt (literature pages) or urls_*.txt (direct file links)"
+        required: false
+        default: "seeds.txt"
+      publish:
+        description: "Keep the documents in the permanent pool (GitHub releases, one per maker) and skip ones already there"
+        required: false
+        default: "true"
+      refresh:
+        description: "Re-crawl makers already in the pool even in a whole-list run (uses more Actions minutes)"
+        required: false
+        default: "false"
+      time_budget:
+        description: "Minutes before the run stops starting new work and publishes what it found (rerun continues)"
+        required: false
+        default: "180"
+# Public repo: GitHub Actions minutes and release storage are free.
+permissions:
+  contents: write
+  actions: read
+env:
+  GH_REPO: ${{ github.repository }}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      # The account runs at most 20 jobs at once, shared with RepLine's PR
+      # checks. Fetch runs once held all 20 slots and left PR checks waiting, so
+      # past 10 at once an extra run stops here (a few seconds) and the
+      # downloader dispatches it again later.
+      - name: Leave room for other jobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # If GitHub's API limit is reached right now, just carry on (n=0).
+          n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=in_progress&per_page=100" -q '[.workflow_runs[] | select(.name == "Fetch catalogs")] | length' 2>/dev/null) || n=0
+          if [ "${n:-0}" -gt 10 ]; then echo "$n fetch runs already going; skipping this one so other jobs can run." ; echo "SKIP=1" >> "$GITHUB_ENV"; fi
+      - uses: actions/checkout@v4
+        if: env.SKIP != '1'
+      - uses: actions/setup-python@v5
+        if: env.SKIP != '1'
+        with:
+          python-version: "3.12"
+      - name: Download public literature
+        if: env.SKIP != '1'
+        env:
+          ONLY: ${{ inputs.only }}
+          LIMIT: ${{ inputs.limit }}
+          SEEDS: ${{ inputs.seeds }}
+          DEPTH: ${{ inputs.depth }}
+          DIRECT: ${{ startsWith(inputs.seeds, 'urls_') && '1' || '0' }}
+          SKIP_KNOWN: ${{ inputs.publish == 'true' && '1' || '0' }}
+          REFRESH: ${{ inputs.refresh == 'true' && '1' || '0' }}
+          TIME_BUDGET_MIN: ${{ inputs.time_budget || '180' }}
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/fetch.py
+      - name: Add to the document pool
+        if: ${{ env.SKIP != '1' && inputs.publish == 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -d out ]; then python scripts/pool.py publish out; fi
+      # The pool keeps the documents, so only runs that skip the pool upload a
+      # copy (saves upload time and Actions storage). The report is always kept.
+      - uses: actions/upload-artifact@v4
+        if: ${{ env.SKIP != '1' && inputs.publish != 'true' }}
+        with:
+          name: documents
+          path: out/
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() && env.SKIP != '1' && inputs.publish == 'true' }}
+        with:
+          name: fetch-report
+          path: out/_report.csv
+          retention-days: 7
+          if-no-files-found: ignore

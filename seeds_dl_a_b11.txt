@@ -1,0 +1,36 @@
+# Downloader A batch 11: odd-position makers without a website in the master list (home page; the crawler follows literature links)
+Dynamic Air Quality Solutions|https://www.dynamicaqs.com/
+ECR Technologies|https://www.ecrtech.com/
+Elgen Manufacturing|https://www.elgenmfg.com/
+Embassy Industries|https://www.embassyind.com/
+Empire Comfort Systems|https://www.empirecomfort.com/
+Enerco Technical Products|https://www.enerco.com/
+Energy Labs|https://www.energylabs.com/
+Enervex|https://www.enervex.com/
+Envira-North Systems|https://www.envira-north.com/
+Exhausto|https://www.exhausto.com/
+Fabric Duct Systems|https://www.fabricductsystems.com/
+Fisair|https://www.fisair.com/
+FTF Chilled Beams|https://www.ftfgroup.com/
+Gaylord Industries|https://www.gaylordventilation.com/
+Glasco UV|https://www.glascouv.com/
+Glen Dimplex Americas|https://www.dimplex.com/
+Gustafson|https://www.gustafsonfab.com/
+Heat Pipe Technology|https://www.heatpipe.com/
+Hercules Industries|https://www.herculesindustries.com/
+Hoffman Specialty|https://www.hoffmanspecialty.com/
+ICM Inc.|https://www.icmcontrols.com/
+Industrial Louvers Inc|https://www.industriallouvers.com/
+Infrared Dynamics|https://www.infrareddynamics.com/
+Intellihot|https://www.intellihot.com/
+J.P. Lamborn|https://www.jplamborn.com/
+Johnson Thermal Systems|https://www.johnsonthermal.com/
+Kathabar Dehumidification Systems|https://www.kathabar.com/
+King Electric|https://www.king-electric.com/
+Klimor|https://www.klimor.com/
+KwiKool Portable Cooling Systems|https://www.kwikool.com/
+Leading Edge Ventilation Products|https://www.leadingedgefans.com/
+Maritime Geothermal|https://www.nordicghp.com/
+MeeFog|https://www.meefog.com/
+MicroMetl|https://www.micrometl.com/
+Monoxivent|https://www.monoxivent.com/

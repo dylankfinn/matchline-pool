@@ -1,0 +1,32 @@
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC377-TS-Submittal-Set.pdf|ClimateMaster TS submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC516-TR-Submittal-Set.pdf|ClimateMaster TR submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC994-TSM-Submittal-Set.pdf|ClimateMaster TSM submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC1007-TSL-Submittal-Set.pdf|ClimateMaster TSL submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC991-TE-Submittal-Set.pdf|ClimateMaster TE submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC386-TRC-Submittal-Set.pdf|ClimateMaster TRC submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC410-TRE-Submittal-Set.pdf|ClimateMaster TRE submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Residential/Resources/Product-Catalogs/RP1002-TS-Product-Catalog.pdf|ClimateMaster TS product catalog
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC984-TZ-Submittal-Set.pdf|ClimateMaster TZ submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/Commercial/Resources/Product-Catalogs/LC992-TY-Submittal-Set.pdf|ClimateMaster TY submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://files.climatemaster.com/lc1020-climatemaster-commercial-tranquility-30-two-stage-tt-series-water-source-heat-pump-submittal-set.pdf|ClimateMaster TT submittal set
+NIBE (ClimateMaster, WaterFurnace)|https://cdn.shopify.com/s/files/1/2255/8401/files/TE_product_catalog.pdf|ClimateMaster TE product catalog
+NIBE (ClimateMaster, WaterFurnace)|https://cdn.shopify.com/s/files/1/2255/8401/files/TZ_product_catalog.pdf|ClimateMaster TZ product catalog
+NIBE (ClimateMaster, WaterFurnace)|https://www.waterfurnace.com/literature/collateral/pc1552ew.pdf|WaterFurnace commercial collateral PC1552
+Marvair|https://resource.gemaire.com/is/content/Watscocom/Gemaire/marvair_compac_avpa_avha_ss.pdf?fmt=pdf|ComPac AVPA/AVHA spec sheet
+Marvair|https://resource.gemaire.com/is/content/Watscocom/Gemaire/marvair_avpa24aca000n-a2-100_article_1371469408155_en_ss.pdf?fmt=pdf|AVPA24 spec sheet
+Marvair|https://resource.gemaire.com/is/content/Watscocom/Gemaire/marvair_avpa12aca036m5-a2-100_article_1371469406794_en_ii.pdf?fmt=pdf|AVPA12 installation instructions
+Marvair|https://resource.gemaire.com/is/content/Watscocom/Gemaire/marvair_avpa24hpa000nu-a2-100_article_1371469408890_en_ii.pdf?fmt=pdf|AVPA24 heat pump installation instructions
+Marvair|https://resource.gemaire.com/is/content/Watscocom/Gemaire/marvair_avpa36hpa100nu-a2-100_article_1371469406540_en_ss.pdf?fmt=pdf|AVPA36 heat pump spec sheet
+Marvair|https://industrialstores.com/media/industrialstores/product/attachments/compacimarvair.pdf|ComPac I product data
+Bradford White (Laars)|https://www.laars.com/images/uploads/9175Q-Product-Selection-Guide-Commercial-Products.pdf|Laars commercial product selection guide
+Bradford White (Laars)|https://www.laars.com/images/uploads/products/1235C-NH.pdf|Laars 1235C
+Bradford White (Laars)|https://www.laars.com/images/uploads/products/1043R-NH1.pdf|Laars 1043R
+Bradford White (Laars)|https://www.laars.com/images/uploads/products/1066F-NH.pdf|Laars 1066F
+Bradford White (Laars)|https://www.laars.com/images/uploads/products/1049E-NH.pdf|Laars 1049E
+Bradford White (Laars)|https://www.laars.com/document-library/file/9158|Laars document 9158
+Bradford White (Laars)|https://www.laars.com/document-library/file/9269|Laars document 9269
+Bradford White (Laars)|https://www.laars.com/document-library/file/1213|Laars document 1213
+Bradford White (Laars)|https://www.laars.com/document-library/file/1211|Laars document 1211
+Midea Group|https://www.midea.com/content/dam/midea-aem/au/au-new/vrf/mv8-252wv2rn1e(ma)/V8-master.pdf|V8 VRF master
+Midea Group|https://www.midea.com/content/dam/midea-aem/mbt/v8-product/PD_Midea_VRF_V8 Master_brochure.pdf|V8 VRF brochure
+Midea Group|https://midea.com/content/dam/midea-aem/de/hvac/vrf/v8-controller/PD-Midea-V8-VRF-Controller-solution-English-2024-02-02-V1.pdf|V8 VRF controller solution

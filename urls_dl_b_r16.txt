@@ -1,0 +1,6 @@
+Yaskawa (HVAC drives)|https://www.hts.com/wp-content/uploads/2023/05/FL.Z1000.01.pdf|Z1000 HVAC drive flyer FL.Z1000.01 (rep copy)
+Yaskawa (HVAC drives)|https://vfds.com/content/manuals/yaskawa/z1000-brochure.pdf|Z1000 brochure (distributor copy)
+Yaskawa (HVAC drives)|https://www.yaskawa.com/pycprd/lookup/bannerDocDownload/query_type=get_document&document_id=BL.Z1000.01&name=BL.Z1000.01.pdf&web_access=Public|Z1000 brochure BL.Z1000.01
+Ductmate Industries|https://www.conklinmetal.com/wp-content/uploads/2023/08/Spiralmate-Spec-Sheet.pdf|Spiralmate spec sheet (distributor copy)
+Ductmate Industries|https://www.conklinmetal.com/wp-content/uploads/2022/02/EconoFlange-Oval-Spec-Sheet.pdf|EconoFlange oval spec sheet (distributor copy)
+Ductmate Industries|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Ductmate_CSM10GA_Specification_Sheet.pdf|CSM10GA specification sheet (distributor copy)

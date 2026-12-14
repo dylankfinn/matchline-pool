@@ -1,0 +1,41 @@
+# Downloader A batch 16: Kees extras + odd makers (home pages)
+Kees|https://kees.sfo2.cdn.digitaloceanspaces.com/products/kitchen-hoods/KEES_Kitchen_Hood_Installation_and_Maintenance_Manual-English.pdf|Kitchen hood installation and maintenance manual
+Kees|https://kees.sfo2.cdn.digitaloceanspaces.com/products/kitchen-hoods/compensating/KEES_Compensating_Kitchen_Hood_Catalog.pdf|Compensating kitchen hood catalog
+Kees|https://www.keesinc.com/
+Accord Ventilation Products|https://www.accordventilation.com/
+Air Distribution Concepts|https://www.adcair.com/
+Air Quality Engineering|https://www.air-quality-eng.com/
+AMP Promatic|https://www.amppromatic.com/
+Atmos-Tech Industries|https://www.atmos-tech.com/
+Bitzer Canada|https://www.bitzer.ca/
+Breidert Air Products|https://www.breidert.com/
+Broad USA / Broad Group|https://www.broad-usa.com/
+Cannatrol|https://www.cannatrol.com/
+Coen Burners Canada|https://www.coen.com/
+Compax Chiller|https://www.compaxchiller.com/
+Cooney Technologies|https://www.cooneytech.com/
+DDR Americas (De Dietrich boilers)|https://www.ddrboilers.com/
+Della|https://www.dellausa.com/
+DeltaP Valves|https://www.deltapvalves.com/
+DN Tanks|https://www.dntanks.com/
+Draabe|https://www.draabe.com/
+DST America|https://www.dst-sg.com/
+Ducon Environmental Systems|https://www.ducon.com/
+DuraFin Tube|https://www.durafintube.com/
+ENEXIO|https://www.enexio.com/
+Engineered Fluids|https://www.engineeredfluids.com/
+Etter Engineering|https://www.etterengineering.com/
+Fabtek Aero|https://www.fabtekaero.com/
+Fraser-Johnston|https://www.fraser-johnston.com/
+Frore Systems|https://www.froresystems.com/
+G&D Chillers|https://www.gdchillers.com/
+Geoflex Systems|https://www.geoflexsystems.com/
+Gradian Thermal Solutions|https://www.gradianthermal.com/
+Groupe ACD / Ouellet|https://www.ouellet.com/
+HaVACo Technologies|https://www.havaco.com/
+HDT Global|https://www.hdtglobal.com/
+Hecoclima|https://www.hecoclima.com/
+Hero Fabric Duct|https://www.herofabricduct.com/
+Hydronic Specialties|https://www.hydronicspecialties.com/
+IMI Flow Design|https://www.flowdesign.com/
+Imperial Manufacturing Group|https://www.imperialgroup.ca/

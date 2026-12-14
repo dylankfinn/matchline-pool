@@ -1,0 +1,6 @@
+EnerWorks|https://cdn.shopify.com/s/files/1/0010/8458/8093/files/Enersol-Collector.pdf|Enersol collector spec (distributor copy)
+EnerWorks|https://cdn.shopify.com/s/files/1/0010/8458/8093/files/SRCC_Certification.pdf|SRCC certification (distributor copy)
+Trimteck|https://www.ramevalve.com/wp-content/uploads/2022/09/Trimteck-Product-Catalog.pdf|Trimteck product catalog (distributor copy)
+ETS-Lindgren|https://media.ets-lindgren.com/wp-content/uploads/2026/01/Datasheet-Shielding-EMIandRFIShieldedWaveguideAirVents-rev1.0.pdf|EMI/RFI shielded waveguide air vents data sheet
+ETS-Lindgren|https://media.ets-lindgren.com/wp-content/uploads/2026/01/Datasheet-Shielding-MedicalEMIRFIShieldedWaveguideAirVents-rev1.0.pdf|Medical EMI/RFI shielded waveguide air vents data sheet
+ETS-Lindgren|https://media.ets-lindgren.com/wp-content/uploads/2026/01/Datasheet-Shielding-Waveguide-Feed-through-rev1.1.pdf|Waveguide feed-through data sheet

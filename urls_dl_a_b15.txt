@@ -1,0 +1,9 @@
+# Downloader A batch 15: direct file links without a .pdf ending
+Bradford White (Laars)|https://www.laars.com/document-library/file/1053|Laars document 1053
+Bradford White (Laars)|https://www.laars.com/document-library/file/1431|Laars document 1431
+Bradford White (Laars)|https://www.laars.com/document-library/file/1446|Laars document 1446
+Bradford White (Laars)|https://www.laars.com/document-library/file/5084-107|Laars document 5084-107
+Bradford White (Laars)|https://www.laars.com/document-library/file/1221|Laars document 1221
+Bradford White (Laars)|https://www.laars.com/document-library/file/1065|Laars document 1065
+Bradford White (Laars)|https://www.laars.com/document-library/file/5084-104|Laars document 5084-104
+Bradford White (Laars)|https://www.laars.com/document-library/file/1049|Laars document 1049

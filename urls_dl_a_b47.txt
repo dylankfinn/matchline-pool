@@ -1,0 +1,42 @@
+KSB|https://www.ksb.com/blob/3728/8a1d503622a37f6955aebe3a7ece68dc/pumpenprogramm-en-data.pdf|Pump program overview
+KSB|https://www.motralec.com/public/fichiers/docs/Ksb_ETANORM_PUMPDRIVE.pdf|Etanorm PumpDrive (distributor)
+Perfect Aire|https://cdn.shopify.com/s/files/1/0704/3399/7116/files/21_M894_PA_2022_mini_split_catalog.pdf|2022 mini split catalog
+Perfect Aire|https://cdn.shopify.com/s/files/1/0704/3399/7116/files/24_M015_PA_2024_Quick_Connect_catalog_updated_LR.pdf|2024 Quick Connect catalog
+Perfect Aire|https://hvacdirect.com/media/pdf/PerfectAire_3PAMSHH18-UVW_SZO_Submittal.pdf|3PAMSHH18 submittal
+Perfect Aire|https://oldm1.hvacdirect.com/hvac/pdf/PA_30-7-7Warranty_Mini-Split.pdf|Mini split warranty
+Perfect Aire|https://wizard.youngsupply.com/files//388-26034.pdf|Product data 388-26034 (distributor)
+Senva|https://www.zotsupply.com/content/PDFs/Senva/Current Sensor/Current_Transducers_Datasheet.pdf|Current transducers datasheet
+Senva|https://www.zotsupply.com/content/PDFs/Senva/Current Sensor/PreSet_Adjustable_Current_Switch_Datasheet.pdf|PreSet adjustable current switch
+Senva|https://www.zotsupply.com/content/PDFs/Senva/Current Sensor/Fixed_GoNo_Current_Switch_Datasheet.pdf|Fixed Go/No current switch
+Senva|https://www.zotsupply.com/content/PDFs/Senva/Current Sensor/c1200HV.pdf|C-1200HV
+Senva|https://www.zotsupply.com/content/PDFs/Senva/Current Sensor/Rogowski High Current Transducers.pdf|Rogowski high current transducers
+Senva|https://www.acomee.com.mx/catalogos/catalogoss/SENVA SENSORS.pdf|Senva sensors catalog (distributor)
+Senva|https://www.zotsupply.com/content/PDFs/Senva/Current Sensor/C-2345 Engineering Specification.pdf|C-2345 engineering spec
+Senva|https://www.zotsupply.com/content/PDFs/Senva/Current Sensor/C-1205 Engineering Specification.pdf|C-1205 engineering spec
+Telaire (Amphenol Advanced Sensors)|https://amphenol-sensors.com/hubfs/Documents/AAS-BR-227B-Telaire-Air-Quality-Sensors-012617-web.pdf|Telaire air quality sensors brochure
+Telaire (Amphenol Advanced Sensors)|https://www.cdiweb.com/datasheets/telaire-amphenol/6613.pdf|T6613 datasheet
+Telaire (Amphenol Advanced Sensors)|https://www.farnell.com/datasheets/2261620.pdf|T6613 datasheet (Farnell)
+NuAire|https://www.nuaire.co.uk/documentstore//catalogue/NuaireInternationalCorporateOverview.pdf|International corporate overview
+NuAire|https://www.nuaire.co.uk/documentstore/catalogue/NuaireInternational50HzCommercial.pdf|International 50Hz commercial catalogue
+NuAire|https://www.nuaire.co.uk/documentstore/catalogue/NuaireIndustrialApplicationsBrochure.pdf|Industrial applications brochure
+NuAire|https://www.nuaire.co.uk/documentstore/catalogue/NuaireInternationalHighTemperatureVentilationSolutions.pdf|High temperature ventilation solutions
+NuAire|https://info.nuaire.co.uk/catalogue/NUAIRE_XBOXER_UNIVERSAL_BROCHURE.pdf|XBOXER universal brochure
+NuAire|https://info.nuaire.co.uk/catalogue/QUIETSCROLL_BROCHURE_2025.pdf|Quietscroll brochure 2025
+NuAire|https://info.nuaire.co.uk/catalogue/NUAIRE_SMALL_FANS_2023.pdf|Small fans 2023
+NuAire|https://www.nuaire.co.uk/documentstore/catalogue/Noxmaster Brochure.pdf|Noxmaster brochure
+NuAire|https://www.nuaire.co.uk/documentstore/catalogue/IAQ-PURGE Brochure.pdf|IAQ-PURGE brochure
+NuAire|https://www.nuaire.co.uk/documentstore/catalogue/TwinFans-Quietscroll.pdf|TwinFans Quietscroll
+NuAire|https://www.nuaire.co.uk/documentstore/IandM/671114.pdf|I&M 671114
+NuAire|https://info.nuaire.co.uk/IandM/671500.pdf|I&M 671500
+Plymovent|https://plymovent.com/en/download/public/436|Plymovent download 436
+Plymovent|https://www.plymovent.com/en/download/public/1255|Plymovent download 1255
+Plymovent|https://www.plymovent.com/en/download/public/7641|Plymovent download 7641
+Plymovent|https://cdn.shopify.com/s/files/1/2778/4524/files/BRO_MobilePro_HEPA_filter_2_draft.pdf|MobilePro HEPA brochure
+Plymovent|https://www.fantech.com.au/images/Brochures/Plymovent Fume Extractor.pdf|Fume extractor brochure (distributor)
+Tutco|https://tutco.com/wp-content/uploads/2021/09/duct_heater_experience.pdf|Duct heater experience
+Tutco|https://gobigchief.com/media/7e/58/2f/1773236152/Tutco-Duct-Heaters.pdf|Tutco duct heaters (distributor)
+UV Resources|https://www.lawa.org/media/12037|UV Resources document (LAWA)
+IQAir|https://www2.iqair.com/sites/default/files/documents/HP_150_TS_INT.pdf|HealthPro 150 tech specs
+IQAir|https://cdn.shopify.com/s/files/1/0197/4091/7824/files/HealthPro_Plus_Sell_Sheet_100804.pdf|HealthPro Plus sell sheet
+IQAir|https://cdn.shopify.com/s/files/1/0515/2532/0892/files/IQAir_Healthpro_100_Tech_Specs.pdf|HealthPro 100 tech specs
+IQAir|https://www.trailappliances.com/media/wysiwyg/PDFs/guides/IQAir_AirPurification_10162015_1AGUA0RGU_1.pdf|Air purification guide

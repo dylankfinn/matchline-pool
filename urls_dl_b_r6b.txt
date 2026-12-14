@@ -1,0 +1,71 @@
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Application-Catalog.pdf|Application catalog
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Refrigeration-Brochure.pdf|Company brochure
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Installation-Manual-Drake-Micro-gse2.pdf|Micro chiller installation manual
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Comfort-Cooling-Chiller-Brochure.pdf|Comfort cooling chiller brochure
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/PAC1000D-S-ref.pdf|PAC1000D-S reference sheet
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Low-Temp-Brochure.pdf|Low temp brochure
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Food-Processing-Brochure.pdf|Food processing brochure
+Drake Refrigeration, Inc.|https://static1.squarespace.com/static/5714cf8340261dc8baec17c2/t/5aea0ca6f950b73608830706/1525288104315/Drake+Industrial+Chiller.pdf|Industrial chiller brochure
+Drake Refrigeration, Inc.|https://www.uri.com/INTERSHOP/static/BOS/URI-URIUS-Site/-/URI/en_US/manuals/TDS-Drake-PAC200S.pdf|PAC200S technical data sheet (distributor copy)
+Drake Refrigeration, Inc.|https://www.uri.com/INTERSHOP/static/BOS/URI-URIUS-Site/-/URI/en_US/manuals/TDS-Drake-PACT24S.pdf|PACT24S technical data sheet (distributor copy)
+Drake Refrigeration, Inc.|https://www.uri.com/INTERSHOP/static/BOS/URI-URIUS-Site/-/URI/en_US/manuals/TDS-Drake-PAC1000D-T.pdf|PAC1000D-T technical data sheet (distributor copy)
+Drake Refrigeration, Inc.|https://www.uri.com/INTERSHOP/static/BOS/URI-URIUS-Site/-/URI/en_US/manuals/II-Drake-package-air-cooled-split-system-air-cooled-packaged-water-cooled-tank-pump.pdf|Installation instructions packaged/split chillers (distributor copy)
+Blue Box Group|https://www.swegon.com/globalassets/digizuite/11408-en-bluebox_product_overview_brochure_en-us.pdf|BlueBox product overview (US)
+Blue Box Group|https://www.swegon.com/globalassets/digizuite/11442-en-bluebox-product-overview.pdf|BlueBox product overview
+Blue Box Group|https://www.swegon.com/globalassets/digizuite/11487-en-tetrisskyr7_brochure_en.pdf|TETRIS Sky R7 brochure
+Blue Box Group|https://www.swegon.com/globalassets/digizuite/14313-en-freecoolingsolutions_brochure_en.pdf|Free cooling solutions brochure
+Blue Box Group|https://www.swegon.com/globalassets/digizuite/15930-en-it-cooling-solutions.pdf|IT cooling solutions brochure
+ECR International (US Boiler)|https://uticaboilers.com/wp-content/uploads/2022/02/3420.pdf|Utica boiler document 3420
+ECR International (US Boiler)|https://uticaboilers.com/wp-content/uploads/2022/02/2678.pdf|Utica boiler document 2678
+ECR International (US Boiler)|https://uticaboilers.com/wp-content/uploads/2022/02/3659.pdf|Utica boiler document 3659
+ECR International (US Boiler)|https://uticaboilers.com/wp-content/uploads/2026/08/240011513-Rev-E.pdf|Utica boiler manual 240011513 Rev E
+ECR International (US Boiler)|https://uticaboilers.com/wp-content/uploads/2023/04/240013087-MGC-IOM-REV-D.pdf|Utica MGC boiler IOM
+ECR International (US Boiler)|https://www.afsupply.com/pub/media/catalog/product/matridtech/utica/install/JE300S.pdf|Utica JE300S installation (distributor copy)
+ALECO (ES Robbins)|https://www.rewonline.com/images/spec/ale/ale-475010.pdf|ALECO product spec 475010 (distributor copy)
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/04/30RAP-17PD.pdf|30RAP AquaSnap product data
+Carrier Global|https://www.carrier.com/commercial/en/kw/media/10604_PSD_06_2024_30RB_RQ_R32_040R_160R_tcm477-289073.pdf|30RB/30RQ R32 product selection data
+Carrier Global|https://waterchillers.com/wp-content/uploads/2023/09/product-data-30rap-010-060.pdf|30RAP 010-060 product data (distributor copy)
+Nailor Industries|https://nailor.com/sites/default/files/2026-03/NailorCatalogUFADCombined.pdf|UFAD catalog
+Nailor Industries|https://nailor.com/sites/default/files/images/product/catalog/NailorCatalog-TerminalUnitsUnitDualDuct3200_3.pdf|Dual duct terminal units 3200 catalog
+Nailor Industries|https://nailor.com/sites/default/files/images/product/catalog/NailorCatalog-TerminalUnitsFPCWTUParallel35N37N_4.pdf|Parallel fan powered terminals 35N/37N catalog
+Nailor Industries|https://nailor.com/sites/default/files/images/product/catalog/NailorCatalog-TerminalUnitsSingleDuctSupply3000-3100_5.pdf|Single duct terminals 3000/3100 catalog
+Nailor Industries|https://nailor.com/sites/default/files/documents/IOM_SDTU.pdf|Single duct terminal unit IOM
+Nailor Industries|https://nailor.com/sites/default/files/images/product/catalog/NailorCatalog-TerminalUnitsFPTUSeriesStndHeight35S_3.pdf|Series fan powered terminals 35S catalog
+Nailor Industries|https://nailor.com/sites/default/files/documents/VAV-SL_B_3.pdf|VAV-SL document
+Nailor Industries|https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-TerminalUnitsSingleDuctSupply3000-3100_9.pdf|Single duct terminals 3000/3100 submittals
+Nailor Industries|https://nailor.com/sites/default/files/documents/VAV-FF_B_3.pdf|VAV-FF document
+Nailor Industries|https://nailor.com/sites/default/files/2024-08/W33SZ.pdf|W33SZ document
+Nailor Industries|https://nailor.com/sites/default/files/images/product/catalog/NailorCatalog-TerminalUnitslUnitBypassBox3400_6.pdf|Bypass box 3400 catalog
+Bard Manufacturing|https://techdoc.bardhvac.com:8443/digcat/S3364_TechDoc_CD/TechDoc-PDF/F2083%20(2024%2002).pdf|Engineering specification guide F2083
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F1959.pdf|I-TEC I36Z-I60Z engineering specification guide F1959
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F2041.pdf|Engineering specification guide F2041
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F1964.pdf|Engineering specification guide F1964
+Bard Manufacturing|https://www.bardwallmount.com/files/S3584-0723.pdf|Bard document S3584
+Bard Manufacturing|https://www.bardwallmount.com/files/S3436_(2022_07).pdf|Bard document S3436
+EVAPCO|https://www.evapco.com/sites/evapco.com/files/2018-06/ATSeries_Catalog_2016.indd_.pdf|AT series cooling tower catalog
+EVAPCO|https://www.evapco.com/sites/evapco.com/files/2018-05/AT-UT-USS-Engineering-Data-2018-4.pdf|AT/UT/USS engineering data
+EVAPCO|https://www.evapco.com/sites/evapco.com/files/2021-04/CT21MKT%20Web_0.pdf|Cooling tower product brochure CT21
+EVAPCO|https://www.evapco.com/sites/evapco.com/files/2024-05/DCB24MRKT.pdf|Dry cooler brochure DCB24
+EVAPCO|https://www.evapco.eu/sites/evapco.eu/files/inline-files/at_catalog_331d.pdf|AT catalog 331D (EU)
+Carrier Global|https://www.carrier.com/commercial/en/my/media/23XRV_tcm177-84439.pdf|23XRV screw chiller product data
+Carrier Global|https://www.carrier.com/commercial/en/th/media/Catalog_19DV_202509_tcm190-218284.pdf|19DV centrifugal chiller catalog
+Carrier Global|https://www.carrier.com/commercial/en/kw/media/01.%2019XR_XRV-CLT-18PD_tcm477-51100.pdf|19XR/XRV product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/01/D5CVRA31-03PD.pdf|D5CVRA product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/04/SS-37MVRA-01.pdf|37MVRA spec sheet
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/07/PDS37MVRA-01.pdf|37MVRA product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0F/SS-D5MVHA-01.pdf|D5MVHA spec sheet
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0F/PDS538KE-01.pdf|538KE product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/01/PDS191VAN-02.pdf|191VAN product data
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/02/DLCURA41-01PD.pdf|DLCURA product data
+AAON|https://www.aaon.com/hubfs/Rep%20Central/IOM%202023%20-%20Today/RN%20Series%20IOM%2020251210.pdf|RN series IOM 2025
+AAON|https://www.aaon.com/hubfs/260619_RN_Brochure.pdf|RN brochure
+AAON|https://www.aaon.com/hubfs/250919_RN_WEB.pdf|RN web brochure
+AAON|https://www.aaon.com/hubfs/Documents/IOM/RN_IOM_231019.pdf|RN IOM 2023
+AAON|https://www.aaon.com/hubfs/IOM-SE%20-%20RN-NextGen%20%20250714_web.pdf|RN NextGen IOM supplement
+AAON|https://aaon.com/hubfs/Documents/IOM/410A/RNE_IOM_240828_410A.pdf|RNE IOM R-410A
+AAON|https://www.aaon.com/hubfs/Product%20Line%20Brochures/240719_Rooftop.pdf|Rooftop product line brochure
+AAON|https://www.aaon.com/hubfs/Documents/IOM/RN_HORZ_IOM_220113.pdf|RN horizontal IOM
+AAON|https://aaon.com/hubfs/Documents/IOM/410A/RN_NextGen_IOM_241217_410A.pdf|RN NextGen IOM R-410A
+AAON|https://www.aaon.com/hubfs/Documents/Sales%20Brochures/AAON_RNRQ_Sales_ONLINE_220216.pdf|RN/RQ sales brochure
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-content/uploads/2009/07/benchmarkiom.pdf|AERCO Benchmark IOM (rep website copy)
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-content/uploads/2009/06/aerco_benchmark_ep2.pdf|AERCO Benchmark document (rep website copy)

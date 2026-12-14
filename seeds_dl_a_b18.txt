@@ -1,0 +1,44 @@
+# Downloader A batch 18: Trane air handlers, Engineered Air brochures
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/CLCH-PRC031D-EN_07012026.pdf|Climate Changer AHU catalog CLCH-PRC031D
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/CLCH-PRC022L-EN_06172023.pdf|Climate Changer AHU catalog CLCH-PRC022L
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/CLCH-PRC032D-EN_12012025.pdf|Climate Changer AHU catalog CLCH-PRC032D
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/CLCA-PRC001A-EN_10062023.pdf|Custom AHU catalog CLCA-PRC001A
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX010D-EN_09302023.pdf|AHU IOM CLCH-SVX010D
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX009L-EN_10212023.pdf|AHU IOM CLCH-SVX009L
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX017C-EN_07132025.pdf|AHU IOM CLCH-SVX017C
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX07R-EN_10212023.pdf|AHU IOM CLCH-SVX07R
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX016D-EN_07012026.pdf|AHU IOM CLCH-SVX016D
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX022A-EN_07242025.pdf|AHU IOM CLCH-SVX022A
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX013E-EN_10212023.pdf|AHU IOM CLCH-SVX013E
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/CLCH-SVX018D-EN_07012026.pdf|AHU IOM CLCH-SVX018D
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/UNT-PRC001AA-EN_02262026.pdf|Fan coil / cabinet heater catalog UNT-PRC001AA
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/UNT-PRC022H-EN_06302025.pdf|Fan coil catalog UNT-PRC022H
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/TF-PRC001C-EN_01122026.pdf|Catalog TF-PRC001C
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/ARTC-PRC002A-EN_06112021.pdf|Catalog ARTC-PRC002A
+Engineered Air|https://engineeredair.com/brochures/classroomandinstitutionalfancoils.pdf|Classroom and institutional fan coils
+Engineered Air|https://www.engineeredair.com/brochures/EngArraybrochure.pdf|EngArray fan array brochure
+Engineered Air|https://engineeredair.com/brochures/hospitalapplications.pdf|Hospital applications
+Engineered Air|https://engineeredair.com/brochures/wastewatertreatment-1.pdf|Wastewater treatment applications
+Engineered Air|https://engineeredair.com/index.php/our_products
+Engineered Air|https://engineeredair.com/index.php/our_products/category/heat-transfer
+Engineered Air|https://www.engineeredair.com/index.php/our_products/category/direct-gas
+Engineered Air|https://engineeredair.com/index.php/our_products/category/air-handling-and-construction
+Engineered Air|https://www.engineeredair.com/airtex-radiant-ceiling-systems/
+Engineered Air|https://www.engineeredair.com/engflo-series/
+DST Seibu Giken|https://www.dst-sg.com/wp-content/uploads/2024/04/RL-61-61L-EN.033-24.01.pdf|RL 61/61L dehumidifier
+DST Seibu Giken|https://www.dst-sg.com/wp-content/uploads/2023/01/Anatomy-of-a-RL-71.pdf|Anatomy of a RL 71
+DST Seibu Giken|https://www.dst-sg.com/wp-content/uploads/2024/04/DC-5-EN-SE-DE-ES-FR.021-22.06.pdf|DC 5 dehumidifier
+Armstrong Ceiling Solutions (radiant ceilings)|https://www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/data-sheets/metalworks-radiant-airtite-data-sheet.pdf|MetalWorks Radiant Airtite data sheet
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/brochures/metalworks-radiant-ceiling-systems-airtite-brochure.pdf|Radiant ceiling systems Airtite brochure
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/brochures/metalworks-airtite-radiant-ceiling-systems-brochure.pdf|Airtite radiant ceiling systems brochure
+Armstrong Ceiling Solutions (radiant ceilings)|https://direct-www.armstrongceilings.com/content/dam/armstrongceilings/commercial/north-america/installation-and-maintenance/metalworks-radiant-airtite-ar-b-installation.pdf|Radiant Airtite AR-B installation
+Airius|https://airiusfans.com/wp-content/uploads/2025/07/AirPear_GuideSpec_7_7_25.pdf|Air Pear guide spec
+Airius|https://airiusfans.com/wp-content/uploads/2025/07/Onyx_GuideSpec_7_7_25.pdf|Onyx guide spec
+Airius|https://airiusfans.com/wp-content/uploads/2025/07/Pearl_GuideSpec_7_7_25.pdf|Pearl guide spec
+Airius|https://airiusfans.com/wp-content/uploads/2024/09/Airius-Engineer-Brochure.pdf|Engineer brochure
+Airius|https://airiusfans.com/wp-content/uploads/2025/01/RS334_A_100_horiz_install_detail.pdf|Horizontal install detail
+Airius|https://store.airiusfans.com/wp-content/uploads/2020/09/Suspended_Series_IOM_V1.3.pdf|Suspended series IOM
+Airius|https://airiusfans.com/designer-series-2/
+Airius|https://airiusfans.com/air-pear/
+Airius|https://airiusfans.com/catalog/Q
+Airius|https://airiusfans.com/catalog/D/

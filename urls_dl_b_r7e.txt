@@ -1,0 +1,9 @@
+Airtecnics|https://www.airtecnics.com/download/file/1952/windbox-mg.pdf|Windbox MG air curtain data sheet
+Airtecnics|https://www.airtecnics.com/download/file/5152/windbox-bb.pdf|Windbox BB air curtain data sheet
+Airtecnics|https://www.airtecnics.com/download/file/1960/windbox-lxl.pdf|Windbox L/XL air curtain data sheet
+Airtecnics|https://airtecnics.com/download/file/12518/windbox-metric-csa-ul.pdf|Windbox CSA/UL data sheet (metric)
+Airtecnics|https://airtecnics.com/download/file/12507/windbox-imperial-csa-ul.pdf|Windbox CSA/UL data sheet (imperial)
+Airtecnics|https://www.airtecnics.com/download/file/5184/recessed-windbox-bb.pdf|Recessed Windbox BB data sheet
+Airtecnics|https://www.airtecnics.com/download/file/13134/brochure-air-curtains-selection.pdf|Air curtains selection brochure
+Aspen Fan Coils|https://rectorseal.bynder.com/m/26f6d84c42c8825/original/Aspen-Manufacturing-Catalog.pdf|Aspen Manufacturing catalog
+Aspen Fan Coils|https://www.theacoutlet.com/documents/Specsheet-Aspen-AEW.pdf|Aspen AEW spec sheet (distributor copy)

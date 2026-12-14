@@ -1,0 +1,54 @@
+Kadant Johnson|https://fluidhandling.kadant.com/files/82/SX-SNX-Rotary-Joint/290/SNX-Rotary-Joints-Brochure.pdf|SNX rotary joints
+Kadant Johnson|https://fluidhandling.kadant.com/files/16/Rotary-Joints-and-Unions/28/ELSJ-Rotary-Joint-2-to-5-Brochure.pdf|ELSJ rotary joint
+Kadant Johnson|https://fluidhandling.kadant.com/files/82/SX-SNX-Rotary-Joint/291/SX-Rotary-Joint-Dual-Flow-Brochure.pdf|SX rotary joint
+Filtration Group (HVAC Filtration)|https://www.parker.com/content/dam/Parker-com/Literature/HVAC/Drawings-Schematics/AIRGUARD/AIRGUARD-DP---Pleated-Filter-Specification.pdf|Airguard DP specification
+Filtration Group (HVAC Filtration)|https://www.parker.com/content/dam/Parker-com/Literature/HVAC/Airguard_All_Products_FG-HVAC-AGAP.pdf|Airguard all products
+Filtration Group (HVAC Filtration)|https://www.parker.com/content/dam/TFS/Home/Airguard-DP-HD_DP-HD-Brochure_A-HD-FA.pdf|Airguard DP-HD brochure
+Filtration Group (HVAC Filtration)|https://promo.parker.com/parkerimages/Parker.com/Literature/HVAC/MICROGUARD_MICROPLEAT_HEPA_ULPA-HEPA_FAM.pdf|Microguard HEPA
+Filtration Group (HVAC Filtration)|https://filtrationworld.com/assets/Airguard_DP_DP_Max_A_DP.pdf|Airguard DP / DP Max
+Filtration Group (HVAC Filtration)|https://industrial.filtrationgroup.com/wp-content/uploads/2020/06/FG_Industrial-Air_EN_Screen.pdf|Industrial air
+Filtration Group (HVAC Filtration)|https://industrial.filtrationgroup.com/wp-content/uploads/2020/06/FGI_Broschuere-Luft_EN_ds.pdf|Air filtration brochure
+ASCO|https://d1-live.emerson.com/documents/automation/catalog-general-service-brass-stainless-steel-bodies-pilot-operated-3-8-to-2-1-2-asco-en-4290854.pdf|8210 general service catalog
+ASCO|https://www.emerson.com/documents/automation/catalog-series-210-gas-shutoff-no-asco-en-584358.pdf|210 gas shutoff
+ASCO|https://www.emerson.com/documents/automation/2-way-2-position-valves-intro-en-7486238.pdf|2-way valves intro
+ASCO|https://d1-auth.emerson.com/documents/automation/-brochure-optional-construction-features-asco-en-6054712.pdf|Optional construction features
+ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Asco_8210G94_Catalog.pdf|8210G94 catalog
+ASCO|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/ASCO-RedHat-EF8210G002-Product-Overview.pdf|EF8210G002 overview
+Smith Cast Iron Boilers|https://parcelsfolder.portlandmaine.gov/Files/327A/327A%20A001/Building%20Permits/2017-00446%20HVAC/2.%20Documents/Product_Data_PD19-2_(LR_9-8-09).pdf|Series 19 product data PD19-2
+Smith Cast Iron Boilers|https://inspectapedia.com/heat/Smith-Boiler-GB300-7.pdf|GB300 manual
+Smith Cast Iron Boilers|https://wizard.youngsupply.com/files/128-%7D240101.pdf|Young Supply copy
+Smith Cast Iron Boilers|https://wizard.youngsupply.com/files/128-%7D240102.pdf|Young Supply copy
+Quilt|https://fcc.report/FCC-ID/2BFSB-DG100/7414841.pdf|FCC user manual
+Quilt|https://fcc.report/FCC-ID/2BFSB-DG100/7414842.pdf|FCC user manual 2
+Eliwell|https://docs.rs-online.com/1326/A700000007612610.pdf|ID 974 (RS copy)
+Eliwell|https://docs.rs-online.com/8612/0900766b811468c2.pdf|IDplus (RS copy)
+Brentwood Industries|https://www.brentwoodindustries.com/mybrentwood/download/458|Brentwood document 458
+Brentwood Industries|https://www.brentwoodindustries.com/mybrentwood/download/529|Brentwood document 529
+Brentwood Industries|https://www.brentwoodindustries.com/mybrentwood/download/530|Brentwood document 530
+Brentwood Industries|https://www.brentwoodindustries.com/mybrentwood/download/531|Brentwood document 531
+Brentwood Industries|https://www.brentwoodindustries.com/mybrentwood/download/673|Brentwood document 673
+Brentwood Industries|https://www.brentwoodindustries.com/mybrentwood/download/878|Brentwood document 878
+Brentwood Industries|https://www.brentwoodindustries.com/mybrentwood/download/906|Brentwood document 906
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMMST63_TIS.pdf|FMMST63_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMBT30_TIS.pdf|FMBT30_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/GTRAP_TIS.pdf|GTRAP_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/CMTOFT_TIS.pdf|CMTOFT_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMBM_TIS.pdf|FMBM_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMCST_TIS.pdf|FMCST_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMTD722-M-F91_TIS.pdf|FMTD722-M-F91_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMTD76-M_TIS.pdf|FMTD76-M_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMTD60-O_TIS.pdf|FMTD60-O_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMBT50_TIS.pdf|FMBT50_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2024/08/FMBM54_TIS.pdf|FMBM54_TIS steam trap TIS
+Forbes Marshall|https://www.forbesmarshall.com/wp-content/uploads/2026/02/CMTD42M-F-FPS_UM.pdf|CMTD42M user manual
+Petra Engineering Industries|https://www.nyc.gov/assets/buildings/pdf/219-07-e.pdf|NYC MEA approval
+Precision Boilers|https://content.thermon.com/pdf/PB_EN_ElectricSteamBoilers_Brochure_PBR0002-1224-ST.pdf|Electric steam boilers brochure
+Precision Boilers|https://content.thermon.com/pdf/PB_EN_CompactElectWaterBoiler_Brochure_PBR0003-1224-PCW.pdf|Compact electric water boiler brochure
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/PB_US_DS_MinkeDataSheetTABLES_10202025v1.pdf|Minke data sheet tables
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/PB_US_DS_MinkeDataSheet_10202025v1.pdf|Minke data sheet
+Precision Boilers|https://content.thermon.com/pdf/Precision-Boilers-STH-IOM-Manual.pdf|STH IOM
+Precision Boilers|https://content.thermon.com/pdf/PB_US_BR_STSeriesMarketingBrochure_0102026v1.pdf|ST series brochure
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_IOMManual_Minke_03272026.pdf|Minke IOM
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_DatasheetTables_Minke_03272026.pdf|Minke datasheet tables 2026
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_Brochure_Minke_03272026.pdf|Minke brochure 2026
+Netix Global|https://static1.squarespace.com/static/5fe9fd2b8dc8ae15a038bc53/t/648db065e1d73916c9693d02/1687007362428/NX3+Series+IoT+Controller+%26+Gateway_compressed.pdf|NX3 series IoT controller

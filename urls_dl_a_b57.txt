@@ -1,0 +1,45 @@
+Aldrich Boiler|https://hvacdiscounters.com/customer/docs/skudocs/ald-d-dg-brochure.PDF|Aldrich D/DG boiler brochure (distributor copy)
+Aldrich Boiler|https://www.hvacdiscounters.com/customer/docs/skudocs/ald-steam-boiler-dg-series.pdf|Aldrich DG series steam boiler (distributor copy)
+Alliance Air Products|https://www.allianceairproducts.com/pdf/lit/AAP_MultizoneRetrofit.pdf|Multizone & Retrofit Units brochure
+Alliance Air Products|https://www.allianceairproducts.com/pdf/lit/AAP_EnergyRecovery.pdf|Energy Recovery Technologies brochure
+Alliance Air Products|https://www.allianceairproducts.com/pdf/lit/AAP_SCL.pdf|SCL Series Unit brochure
+Alliance Air Products|https://www.allianceairproducts.com/pdf/lit/AAP_KnockDown.pdf|Knock Down Units brochure
+Alliance Air Products|https://www.long.com/wp-content/uploads/2026/03/AAP_overview_LONG_DATA_CRAH.pdf|AAP overview - data center CRAH (rep copy)
+Anden|https://cdn.shopify.com/s/files/1/0504/4713/files/k-anden-as35fp-steam-humidifier-installation-guide-B2210099.pdf|AS35FP steam humidifier installation guide
+Anden|https://cdn.shopify.com/s/files/1/0504/4713/files/i-anden-as35-steam-humidifier-quick-start-guide-B2208632.pdf|AS35 steam humidifier quick start guide
+Anden|https://cdn.shopify.com/s/files/1/0504/4713/files/m-anden-a77-dehumidifier-control-installation-guide-B2208531.pdf|A77 dehumidifier control installation guide
+Anden|https://s3.amazonaws.com/hydrofarmpubdocs/dh4as35fp-anden-as35fp-steam-humidifier-quick-start-guide-b2.pdf|AS35FP steam humidifier quick start guide
+Anden|https://hydrobuilder.com/media/pdf/instructions/anden-as150-installation-guide.pdf|AS150 steam humidifier installation guide
+Anden|https://hydrobuilder.com/media/pdf/specs/anden-as150-spec_sheet.pdf|AS150 spec sheet
+Anden|https://hydrobuilder.com/media/pdf/specs/anden-as150-submittal_sheet.pdf|AS150 submittal sheet
+Anden|https://www.sylvane.com/cdn/shop/files/spec-sheet-anden-as150-steam-humidifier.pdf|AS150 steam humidifier spec sheet
+Anden|https://www.sylvane.com/cdn/shop/files/owners-manual-anden-a65-digital-humidistat.pdf|A65 digital humidistat owner's manual
+Anden|https://www.sylvane.com/cdn/shop/files/owners-manual-anden-a321v1-high-capacity-dehumidifier.pdf|A321V1 high capacity dehumidifier owner's manual
+Combustion Research Corporation|https://www.globalindustrial.com/site/images/CombustionResearch/Omega_II_Manual.pdf|Omega II infrared heater manual
+Combustion Research Corporation|https://www.globalindustrial.com/site/images/CombustionResearch/Serengeti-IR_Manual.pdf|Serengeti-IR heater manual
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Omega_II_314_A_Instruction_Installation_Manual.pdf|Omega II 314-A installation manual
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Omega_II_5061_01_Instruction_Installation_Manual.pdf|Omega II 5061-01 installation manual
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Omega_II_5060_07B_Instruction_Installation_Manual.pdf|Omega II 5060-07B installation manual
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Omega_II_5060_07A1_Instruction_Installation_Manual.pdf|Omega II 5060-07A1 installation manual
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Omega_II_0341_00_Instruction_Installation_Manual.pdf|Omega II 0341-00 installation manual
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Omega_II_5541_03_Catalog.pdf|Omega II catalog 5541-03
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Reflect_O_Ray_0441_00_Instruction_Installation_Manual.pdf|Reflect-O-Ray 0441-00 installation manual
+Combustion Research Corporation|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Reflect_O_Ray_0363_EB_Instruction_Installation_Manual.pdf|Reflect-O-Ray 0363-EB installation manual
+Hercules Industries|https://www.herculesindustries.com/ASSETS/DOCUMENTS/CMS/EN/Resources/SpecSheets/Rectangular%20Duct%20Elbows.pdf|Rectangular Duct Elbows spec sheet
+Hercules Industries|https://herculesindustries.com/sites/default/files/pdgs/spec_docs/Gasketed%20Straight%20Takeoff%20With%20Damper%20Submittal.pdf|Gasketed Straight Takeoff with Damper submittal
+Hercules Industries|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Spin%20In%20Specification%20Sheet.pdf|Spin-In Duct Fittings (straight and conical) spec sheet
+Hercules Industries|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/SUBMITTALS%20BDD%20RDRC.pdf|Submittal BDD / RDRC
+Hercules Industries|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Material%20Specification%20Letter%20-%20Hot%20Dipped%20Galvanized%20-%20March%2029th%202015.pdf|Material specification letter - hot dipped galvanized
+Hercules Industries|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Material%20Specification%20Letter%20-%20Hot%20Dipped%20Perforated%20Sheet%20%20Coil%20-%20March%2029th%202015.pdf|Material specification letter - hot dipped perforated sheet and coil
+IMI Flow Design|https://web.pa.msu.edu/people/edmunds/Helium_Liquefier/Flow_Regulator_Process_Water/flow_design_balancing_valve_series_ac.pdf|Flow Design balancing valve Series AC (third-party copy; host returned bot-check on fetch)
+Imperial Manufacturing Group|https://www.buildersshow.com/assets/docs/ibs/logos/ExhibitorProductLit_205950_PP1290-Venting-Catalogue-En-2025-02-27-1246-PM-1.pdf|Venting & Flexible Duct Products catalogue PP1290 (Feb 2025)
+Imperial Manufacturing Group|https://www.buildersshow.com/assets/docs/ibs/logos/ExhibitorProductLit_205950_PP1142-Galvanized-Catalogue-En-2024-12-10-0141-PM.pdf|Galvanized products catalogue PP1142 (Dec 2024)
+Imperial Manufacturing Group|https://images.orgill.com/weblarge/10021/Imperial_VT0517_Catalog.pdf|Imperial VT0517 product sheet (distributor copy)
+Imperial Manufacturing Group|https://images.orgill.com/weblarge/10002/Imperial_DR_06_Catalog.pdf|Imperial DR-06 product sheet (distributor copy)
+Imperial Manufacturing Group|https://images.orgill.com/weblarge/10003/Imperial_MEA_0310_Catalog.pdf|Imperial MEA0310 product sheet (distributor copy)
+Imperial Manufacturing Group|https://images.orgill.com/weblarge/10023/Imperial_RG1277_Catalog.pdf|Imperial RG1277 product sheet (distributor copy)
+Imperial Manufacturing Group|https://images.orgill.com/weblarge/10022/Imperial_RG0140_Catalog.pdf|Imperial RG0140 product sheet (distributor copy)
+Industrial Louvers Inc|https://www.tdi.texas.gov/Wind/prod/lvr/lvr22.pdf|Texas TDI evaluation LVR-22: Model SP537DC impact-resistant aluminum louver
+Nex Flow Air Products|https://www.nexflow.com/wp-content/uploads/pdfs/Per%20Section/Section-J.pdf|Catalog Section J - Frigid-X Vortex Tubes and Spot Coolers
+Nex Flow Air Products|https://www.nexflow.com/wp-content/uploads/pdfs/Per%20Section/ADDENDUM-2.pdf|Catalog Addendum 2
+Nex Flow Air Products|https://cdn.shopify.com/s/files/1/1844/1149/files/Frigid-x_-Vortex-Tubes.pdf|Frigid-X Vortex Tubes (distributor copy)

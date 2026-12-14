@@ -1,0 +1,38 @@
+# Downloader A batch 17: odd makers (home pages)
+Innovair Solutions|https://www.innovairsolutions.com/
+Intec Controls|https://www.inteccontrols.com/
+Jetson|https://www.jetsonhome.com/
+Jordan Valve|https://www.jordanvalve.com/
+Koch Air|https://www.kochair.com/
+Konvekta|https://www.konvekta.com/
+Krack|https://www.krack.com/
+Lairthermal|https://www.lairthermal.com/
+LES Boilers|https://www.lesboilers.com/
+Louvers & Dampers Inc|https://www.louvers-dampers.com/
+Mojave Air Products|https://www.mojaveair.com/
+Nationwide Coils|https://www.nationwidecoils.com/
+Nex Flow Air Products|https://www.nexflow.com/
+North American Kitchen Solutions (NAKS)|https://www.naks.com/
+Novair Heat Pumps|https://www.novairheatpumps.com/
+Panelbloc|https://www.panelbloc.com/
+Plasticade / American Louver|https://www.americanlouver.com/
+Pro Hydronic Specialties|https://www.prohydronicspecialties.com/
+R&J Manufacturing (Air Trac)|https://www.airtrac.com/
+Radiant Hydronics (Thermal Hydronics)|https://www.thermalhydronics.com/
+ReviveAire|https://www.reviveaire.com/
+Robert Soper Limited|https://www.robertsoper.com/
+SecureAire|https://www.secureaire.com/
+Siebring Mfg|https://www.siebring.com/
+Skidmore Pump|https://www.skidmorepump.com/
+Spring Air Systems|https://www.springairsystems.com/
+Sunpentown (SPT Appliance)|https://www.sunpentown.com/
+Tempmaster|https://www.tempmaster.com/
+Thermoplus Air|https://www.thermoplusair.com/
+Turner EnviroLogic|https://www.turnerenvirologic.com/
+Unison Comfort Technologies|https://www.unisoncomfort.com/
+USA Coil & Air|https://www.usacoil.com/
+Ventrol Air Handling Systems|https://www.ventrol.com/
+VMC Group|https://www.vmc-group.com/
+WellStat|https://www.wellstat.com/
+Xenon Corporation|https://www.xenoncorp.com/
+Zoo Fans|https://www.zoofans.com/

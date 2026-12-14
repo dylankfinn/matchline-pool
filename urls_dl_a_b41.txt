@@ -1,0 +1,51 @@
+Canarm|https://www.hvacquick.com/catalog_files/Leader_Full_Catalog.pdf|Leader Fan (Canarm) full catalog
+Detroit Radiant Products|https://www.industrialstores.com/media/industrialstores/product/attachments/DX2-Series-Tube-Heater-Manual.pdf|DX2 series tube heater manual
+Detroit Radiant Products|https://hvacdirect.com/media/pdf/DSRS Install Manual.pdf|DSRS install manual
+Detroit Radiant Products|https://northstock.com/content/product-catalogs/re-verber-ray/re-verber-ray-dsrf-installers-guide.pdf|Re-Verber-Ray DSRF installers guide
+Detroit Radiant Products|https://northstock.com/content/product-catalogs/re-verber-ray/re-verber-ray-dsrf-submittal.pdf|Re-Verber-Ray DSRF submittal
+Detroit Radiant Products|https://northstock.com/content/product-catalogs/detroit-radiant/Universal-Ray-RH-SA-Installers-Guide.pdf|Universal-Ray RH SA installers guide
+Detroit Radiant Products|https://northstock.com/content/product-catalogs/detroit-radiant/Re-Verber-Ray-DX3L-Installers-Guide.pdf|Re-Verber-Ray DX3L installers guide
+Duro Dyne|https://durodyne.com/wp-content/uploads/2023/02/Duro-Dyne-Fire-Damper-Product-Brochure.pdf|Fire damper product brochure
+Duro Dyne|https://dev.nsiindustries.com/wp-content/uploads/2023/02/DuroDyne-ProductReferenceGuide-2022.pdf|Product reference guide 2022
+Duro Dyne|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/DuroDyne_10173_Catalog.pdf|10173 catalog sheet
+Duro Dyne|https://econtent.adhq.com/dam/Original/278/Duro_Dyne_10171_Manual.pdf|10171 manual
+Duro Dyne|https://econtent.adhq.com/dam/Original/760/Duro_Dyne_13215_Catalog.pdf|13215 catalog sheet
+Duro Dyne|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Duro_Dyne_2002_Catalog.pdf|Catalog (Hercules copy)
+BAPI (Building Automation Products Inc.)|https://bapihvac.com/wp-content/uploads/52374_ins_Temp_Humidity_Pendant_Sensor.pdf|Temp/humidity pendant sensor instructions
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com/wp-content/uploads/50388_Wireless_BLE_Remote_Probe.pdf|Wireless BLE remote probe
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com/wp-content/uploads/49799_Wireless_BLE_Duct_Temp.pdf|Wireless BLE duct temp
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com/wp-content/uploads/49733_Wireless_BLE_Immersion.pdf|Wireless BLE immersion
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com/wp-content/uploads/49875_Wireless_BLE_Quantum_Temp_Hum.pdf|Wireless BLE Quantum temp/hum
+BAPI (Building Automation Products Inc.)|https://www.bapihvac.com/wp-content/uploads/49524_Wireless_BLE_Quantum_Slim_Temp_Hum.pdf|Wireless BLE Quantum Slim
+BAPI (Building Automation Products Inc.)|https://assets.kele.com/Catalog/10 Humidity/PDFs/BAPI-COM  Operations Manual.pdf|BAPI-COM operations manual (Kele)
+BAPI (Building Automation Products Inc.)|https://assets.kele.com/Catalog/21 Temperature/PDFs/BAPI Room Surface Temp Sensors Installation.pdf|Room surface temp sensors (Kele)
+Carel|https://cdn.shopify.com/s/files/1/2139/8037/files/030220336.pdf|pCO manual 030220336 (distributor)
+Copeland (Vilter)|https://climate.emerson.com/documents/15468-vilter-co2-industrial-brochure-en-us-10177312.pdf|Vilter CO2 industrial brochure
+Copeland (Vilter)|https://media.copeland.com/84c4d67a-be4e-45ec-bc56-b16b010a8d69/vilter-single-screw-brochure-en-us-5411230.pdf|Vilter single screw brochure
+Copeland (Vilter)|https://media.copeland.com/98b25c68-6998-4991-9eb1-b16b010801ca/VILTER%20VSSG%20VSG%20Brochure.pdf|Vilter VSSG/VSG brochure
+Copeland (Vilter)|https://media.copeland.com/28e888c1-926b-4970-8247-b16d0037b0d8/VILTER%20Hydrocarbon%20Processing%20Brochure.pdf|Vilter hydrocarbon processing brochure
+Copeland (Vilter)|https://climate.emerson.com/documents/lifecycle-services-brochure-en-6274036.pdf|Lifecycle services brochure
+Bacharach|https://www.mybacharach.com/wp-content/uploads/pdf/MGS-400/460/mgs460-qsg-1100-2293-en-1.pdf|MGS-460 quick start guide
+Bacharach|https://www.mybacharach.com/wp-content/uploads/2020/06/3015-4148.pdf|Manual 3015-4148
+Bacharach|https://www.mybacharach.com/wp-content/uploads/2020/06/refrigerant-monitoring-br-MKTG00087-en-1-single.pdf|Refrigerant monitoring brochure
+Bacharach|https://www.mybacharach.com/wp-content/uploads/2021/06/Industrial-Refrigeration-Brochure-c.pdf|Industrial refrigeration brochure
+Bacharach|https://kele.com/catalog/08 Gas_Specialty_Sensors/PDFs/MGS-400 MAN 1100 2294 EN 1 Install Manual.pdf|MGS-400 install manual (Kele)
+Bacharach|https://kele.com/catalog/08 Gas_Specialty_Sensors/PDFs/MGS-400 Data Sheet MKTG00140 EN 0.pdf|MGS-400 data sheet (Kele)
+Bacharach|https://kele.com/catalog/08 Gas_Specialty_Sensors/PDFs/MGS-450 QSG 1100 2291 EN Data Sheet.pdf|MGS-450 data sheet (Kele)
+Bacharach|https://res.cloudinary.com/iwh/image/upload/q_auto,g_center/assets/1/26/Bacharach_Fixed_Gas_Detection_Products_and_System_Design_Guide_Catalog.pdf|Fixed gas detection system design guide
+Bacharach|https://assets.testequity.com/te1/Documents/pdf/bacharach/Bacharach_Natural_Refrigerant_Gas_Detection_Brochure_1024.pdf|Natural refrigerant gas detection brochure
+DwyerOmega|https://assets.dwyeromega.com/spec/PX3005-DIFF.pdf|PX3005-DIFF spec
+DwyerOmega|https://assets.dwyeromega.com/spec/765.pdf|765 spec
+DwyerOmega|https://dwyer-inst.com/media/customuploads/files/IDPT.pdf|IDPT
+DwyerOmega|https://dwyer-inst.com/media/customuploads/files/P-IDPT.pdf|P-IDPT
+DwyerOmega|https://dwyer-inst.com/media/customuploads/files/629C.pdf|629C
+DwyerOmega|https://assets.omega.com/manuals/ISDP_Manual.pdf|ISDP manual
+Dehumidifier Corporation of America|https://www.dehumidifiercorp.com/wp-content/uploads/1400-pdf.pdf|1400 spec
+Dehumidifier Corporation of America|https://www.dehumidifiercorp.com/wp-content/uploads/11000-pdf.pdf|11000 spec
+Dehumidifier Corporation of America|https://www.dehumidifiercorp.com/wp-content/uploads/3300-pdf.pdf|3300 spec
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/11000T-Performance.pdf|11000T performance
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/900T-Performance.pdf|900T performance
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/Dehumidifier_Specification_Data_454B.pdf|Specification data R-454B
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/Commercial_Dehumidifier_Owners_Manual_407C.pdf|Commercial owners manual 407C
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/1500A-Performance.pdf|1500A performance
+Dehumidifier Corporation of America|https://www.dehumidifiercorp.com/wp-content/uploads/Swimming_Pool_Dehumidifier_Owners_Manual_407C.pdf|Pool dehumidifier owners manual

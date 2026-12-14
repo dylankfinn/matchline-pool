@@ -1,0 +1,33 @@
+Accelsius|https://www.equuscs.com/wp-content/uploads/Accelsius-and-ECS-Direct-to-Chip-Liquid-Cooling-Solution.pdf|Accelsius and ECS Direct-to-Chip Liquid Cooling Solution brief (partner-hosted)
+EdgeCool|https://airrefcorp.com/wp-content/uploads/2024/10/EdgeCool-Product-Sheet.pdf|EdgeCool product sheet (rep-hosted)
+Eldon Enclosures|https://www.electricautomationnetwork.com/PDF/GERMAN/ELDON/DOWNLOADS/klima-management-system.pdf|Eldon climate management system (distributor copy)
+Filtrine Manufacturing|https://bakeryequipment.com/genUpload/1545153019_Filtrine%20PCP%2075%20spec.pdf|PCP-75 chiller spec sheet (reseller copy)
+Fisher-Klosterman|https://www.cecoenviro.com/wp-content/uploads/2024/03/Fisher-Klosterman-High-Efficiency-Cyclones.pdf|High efficiency cyclones brochure
+Kiturami|https://www.aircoline.gr/dat/5BBCEB50/[el]file.pdf|Kiturami WORLD 3000 DNS wall-hung gas boiler installation/use manual (distributor copy)
+LiquidCool Solutions|https://staging2.opencompute.org/files/OCP18-LiquidCool-Presentation-Review-final-March-21.pdf|OCP presentation: Directed-Flow Liquid Immersion Cooling (LiquidCool Server System)
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3671808/C7_Instructions_04.10.pdf|C7 gas log installation instructions
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3849011/1708597350606-C3%2B%2BInstructions%2B04.10.pdf|C3 gas log instructions
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3849015/1708597417646-C5%2BInstructions%2B04.10.pdf|C5 gas log instructions
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3849050/1708598066629-DFC7.Instructions.0910.pdf|DF-C7 instructions
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3672022/DF-CF_Instructions.pdf|DF-CF instructions
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3672000/Yellow_Flame_4.10.pdf|Yellow Flame burner instructions
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3672053/RF_LD_Burner_VMV_Controls.pdf|RF LD burner VMV controls manual
+Rasmussen Iron Works|https://static.helpjuice.com/helpjuice_production/uploads/upload/image/17121/3672049/RF_LD_Burner_Match_light.pdf|RF LD burner match-light manual
+Shoemaker Manufacturing|https://rectorseal.bynder.com/m/71b8c01e0cc554b1/original/Shoemaker-Commercial-Catalog.pdf|Shoemaker Commercial Catalog
+Shoemaker Manufacturing|https://rectorseal.bynder.com/m/51d52d2a99f1b456/original/Shoemaker-Residential-Catalog.pdf|Shoemaker Residential Catalog
+Shoemaker Manufacturing|https://rectorseal.com/Literature/Brochures/FocusOnCommercial.pdf|Focus on Commercial brochure
+Shoemaker Manufacturing|https://assets.goblueteam.com/267/ITEM/DOC/Shoemaker_1600_6X10_Catalog.pdf|1600 register 6x10 catalog sheet (distributor copy)
+Shoemaker Manufacturing|https://assets.goblueteam.com/267/ITEM/DOC/Shoemaker_1600_08X24_Catalog.pdf|1600 register 8x24 catalog sheet (distributor copy)
+Turnkey Duct Systems|https://turnkeyduct.com/wp-content/uploads/2015/10/tkds_spiral_catalog.pdf|Spiral Round Duct catalog
+Turnkey Duct Systems|https://turnkeyduct.com/wp-content/uploads/2015/10/tkds_flat_oval_catalog.pdf|Flat Oval Duct catalog
+Turnkey Duct Systems|https://turnkeyduct.com/wp-content/uploads/2015/10/Rectangle_Catalog.pdf|Rectangular Duct catalog
+WellAir|https://portalimages.blob.core.windows.net/products/pdfs/i0kokzsd_NV_General_Brochure_HIRES.pdf|Novaerus (WellAir brand) general brochure
+WellAir|https://res.cloudinary.com/labconsult/image/upload/v1525692104/bodincoNV800Spec.pdf|Novaerus NV-800 spec sheet (distributor-hosted)
+World Energy Absorption Chillers Co., Ltd|https://images.nuernbergmesse.de/files/cb0914e7-304f-f812-088e-25d11fad2cb8.pdf|World Energy absorption chillers and heat pumps brochure
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/wp-content/uploads/2021/10/Product_Data_2ABH.pdf|2ABH hot water driven absorption chiller product data
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/wp-content/uploads/2021/10/Product_Data_2AA.pdf|2AA 2-lift hot water absorption chiller product data
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/wp-content/uploads/2021/10/Product_Data_DWHH.pdf|DWHH direct fired double effect product data
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/wp-content/uploads/2021/10/Product_Data_SWHH.pdf|SWHH double effect steam fired product data
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/wp-content/uploads/2021/10/Product_Data_SHH_SI.pdf|SHH steam fired absorption chiller product data
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/wp-content/uploads/2021/10/Product_Data_CHPHH.pdf|CHPHH exhaust gas driven absorption product data
+World Energy Absorption Chillers Co., Ltd|https://berg-group.com/wp-content/uploads/2021/10/Product_Data_LHH_200316.pdf|LHH hot water absorption chiller product data

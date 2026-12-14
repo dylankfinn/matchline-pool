@@ -1,0 +1,4 @@
+Greentek|https://cdn.shopify.com/s/files/1/0550/7455/3953/files/Greentek-Brochure-HS3.0-HEPA-EN-E6120-HEPA-HS3.0-Spec-Sheet-EN.pdf|HS3.0 HEPA spec sheet
+Greentek|https://cdn.shopify.com/s/files/1/0550/7455/3953/files/Greentek-Specifications-PREMIER-PRS-2.0H-FR-445646-PRS-2.0H-Spec-Sheet-FR.pdf|Premier PRS 2.0H spec sheet (FR)
+Greentek|https://cdn.shopify.com/s/files/1/0550/7455/3953/files/Greentek-Brochure-SOLACE-FR-E2007-Fresh-Air-Appliance-Brochure_FR.pdf|Solace fresh air appliance brochure (FR)
+CityScapes|https://www.arcat.com/spec-doc/cityscapes-international-inc-40042/10_82_13css/docx|Rooftop equipment screens guide specification

@@ -1,0 +1,8 @@
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48fc/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48fe/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48k/technical-specifications/
+Carrier Global|https://www.carrier.com/us/en/commercial/packaged-outdoor/48v/technical-specifications/
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-600
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-800
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-1060
+Watts Water Technologies (AERCO)|https://www.watts.com/products/hvac-hot-water-solutions/water-heaters/innovation/innovation-1350

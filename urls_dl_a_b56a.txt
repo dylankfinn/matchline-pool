@@ -1,0 +1,200 @@
+Data Aire|https://7x24exchange.org/prescall/uploads/contentshare/OEH0_DataAire-gForceUltra_WhitePaperFinal.pdf|gForce Ultra white paper
+Carlisle HVAC Brands|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Hardcast-Carlisle-304142-Submittal-Sheet.pdf|Hardcast 304142 submittal sheet
+Carlisle HVAC Brands|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Hardcast-arlisle-304142-Brochure.pdf|Hardcast 304142 brochure
+Carlisle HVAC Brands|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Hardcast-Carlisle-304132-Submittal-Sheet.pdf|Hardcast 304132 submittal sheet
+Carlisle HVAC Brands|https://www.conklinmetal.com/wp-content/uploads/2020/10/Hardcast-Cold-Seal-Spec-Sheet.pdf|Hardcast Cold Seal spec sheet
+Carlisle HVAC Brands|https://herculesindustries.com/sites/default/files/pdgs/spec_docs/601-25.pdf|Hardcast Iron-Grip 601 spec document
+Carlisle HVAC Brands|https://cdn.bakerdist.com/dynair-carlisle_304639_article_1366804085409_en_cc1.pdf|DynAir 304639 product document
+Carlisle HVAC Brands|https://resource.bakerdist.com/is/content/Watscocom/Gemaire/hardcast-carlisle_304133_article_1366111761766_en_cl.pdf?fmt=pdf|Hardcast 304133 product document
+Carlisle HVAC Brands|https://hvacquick.com/catalog_files/HVACQuick_FG1402_181BFX_Tape.pdf|Hardcast Foil-Grip 1402 181BFX tape data sheet
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_PlatformBrochure_2025.pdf|Aircuity Platform brochure 2025
+Aircuity|https://dyzz9obi78pm5.cloudfront.net/app/image/id/660969ed9df2a422826c3cc3/n/aircuity-overviewbrochure-2024.pdf|Aircuity overview brochure 2024
+Aircuity|https://dyzz9obi78pm5.cloudfront.net/app/image/id/6607235e120d607b9f0637d3/n/aircuity-platformbrochure-2024.pdf|Aircuity platform brochure 2024
+Aircuity|https://dyzz9obi78pm5.cloudfront.net/app/image/id/5f39c3ca6e121c59699dfb49/n/aircuitywhitepaper-facilitymonitoringsystem.pdf|Aircuity white paper - facility monitoring system
+Aircuity|https://www.hts.com/wp-content/uploads/2019/03/Aircuity_OverviewBrochure__2016-1-1.pdf|Aircuity OptiNet overview brochure 2016
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_LabBrochure_2021.pdf|Aircuity lab brochure
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_AdaptiveAirflow_061824.pdf|Adaptive airflow for cleanrooms
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_ExhaustFanApplicationBrochure_2021.pdf|Exhaust fan application brochure
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_HigherEdBrochure_2021.pdf|Higher ed brochure
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_K-12EducationBrochure_2020.pdf|K-12 education brochure
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_CommercialOfficeBrochure_2018.pdf|Commercial office brochure
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_VivariumBrochure_2020.pdf|Vivarium brochure
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/Aircuity_LifeSciencesREITBrochure.pdf|Life sciences REIT brochure
+Aircuity|https://www.thrivebuildings.com/wp-content/uploads/2025/12/10_Airside-Economizer-Applications-Primer_2014_01.pdf|Airside economizer applications primer
+Airzone|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Airzone_AZVAFDAMPER14C_Brochure_10.6.26.pdf|Airzone AZVAFDAMPER14C damper brochure
+Airzone|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Airzone_AZVAFCB2LGE_Safety_Guide_2025.pdf|Airzone AZVAFCB2LGE safety guide
+Airzone|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Airzone_AZVAFCB2DA1_Safety_Guide_2025.pdf|Airzone AZVAFCB2DA1 safety guide
+Airzone|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Airzone_AZVAFCB2MEL_Product_Review.pdf|Airzone AZVAFCB2MEL product overview
+Airzone|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Airzone_AZVAFCB2DA1_Product_Review.pdf|Airzone AZVAFCB2DA1 product overview
+Airzone|https://admincontent.bimobject.com/v1/public/brand/ba0ab51e-5acb-41db-909f-cf0f3828e05e/pdf/339f3d87-898e-4f05-a9bb-1d9b44108489/document|Airzone technical document (BIMobject)
+Airzone|https://admincontent.bimobject.com/v1/public/brand/ba0ab51e-5acb-41db-909f-cf0f3828e05e/pdf/d47217ca-1223-4700-8721-234f1389c8fa/document|Airzone technical document (BIMobject)
+Airzone|https://media.xpair.com/pdf/climatisation/Catalogue-Airzone-2017.pdf|Airzone catalog 2017 (French)
+Ambi-Rad|https://www.specifiedby.com/ambirad/nor-ray-vac/AmbiRad_Nor-Ray-Vac_Operations_Instruction-Manual.pdf|Nor-Ray-Vac operation/instruction manual
+Ambi-Rad|https://www.specifiedby.com/ambirad/vision-industrial-central-heating-systems/AmbiRad_Vision_Technical_Manual.pdf|Vision technical manual
+Ambi-Rad|https://www.specifiedby.com/ambirad/ultra-heaters/AmbiRad_ULTRA_Operations_Installation.pdf|ULTRA heaters operation and installation
+Ambi-Rad|https://www.dhsspares.co.uk/userfiles/boiler_manuals/AMB158.pdf|AmbiRad heater manual (AMB158)
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/General-Company-Overview/E101-3126-BW-Product-Catalog-English-Babcock-Wilcox.pdf|B&W product catalog
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/Steam-Generation/E101-3240-Industrial-Water-Tube-Package-Boilers-Babcock-Wilcox.pdf|Industrial water-tube package boilers brochure
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/Steam-Generation/E101-3188-Towerpak-Boiler-Babcock-Wilcox.pdf|Towerpak boiler brochure
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/Steam-Generation/E101-3193-RB-Boiler-Babcock-Wilcox.pdf|Radiant (RB) boiler brochure
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/Steam-Generation/E101-3203-Stirling-Power-Boiler-Babcock-Wilcox.pdf|Stirling power boiler brochure
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/Steam-Generation/E101-3194-PR-Boilers-Babcock-Wilcox.pdf|Process recovery boilers brochure
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/Steam-Generation/E101-3185-Supercritical-Steam-Generation-Babcock-Wilcox.pdf|Supercritical steam generation brochure
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/SP668-BW-Coen-Steam-Solutions-Babcock-Wilcox.pdf|B&W / Coen steam solutions
+Babcock & Wilcox|https://www.babcock.com/assets/PDF-Downloads/Upgrades-Parts-Services-Controls/E101-3239-BW-Aftermarket-Services-Babcock-Wilcox.pdf|Aftermarket services brochure
+Babcock & Wilcox|https://www.babcock.com:443/assets/PDF-Downloads/General-Company-Overview/PS-482-Product-Line-Card-Babcock-Wilcox.pdf|Product line card
+Biasi|https://parcelsfolder.portlandmaine.gov/Files/352/352%20%20B006/Building%20Permits/2014-02954%20Building%20HVAC/2.%20Documents/Riva-Plus-Sales-Brochure.pdf|Riva Plus sales brochure
+Biasi|https://parcelsfolder.portlandmaine.gov/Files/166/166%20%20B012/Building/Biasi-Riva-Combi-Flat-Plate-M130.30CM-Installation-Manual.pdf|Riva Combi flat plate M130.30CM installation manual
+Bitzer Canada|https://bitzer.de/shared_media/documentation/2024_chillventa_productsheets/kp-261-3_en.pdf|KP-261-3 product sheet (condensing units)
+Bitzer Canada|https://bitzer.de/shared_media/documentation/ba-519-2-au.pdf|BA-519-2 operating instructions
+Bitzer Canada|https://www.bitzer.de/shared_media/documentation/sp-170-10-en.pdf|SP-170-10 product brochure
+Bitzer Canada|https://www.bitzer.de/shared_media/documentation/sp-600-3-en.pdf|SP-600-3 product brochure
+Bitzer Canada|https://s3.amazonaws.com/bitzerpv-uploads/documents%2fdb-255-1+-+ASME+Evaporaor+(STEM_STEH_CTEH)+O%26I.pdf|DB-255-1 ASME evaporator (STEM/STEH/CTEH) operating and installation
+Bromic Heating|https://cdn.shopify.com/s/files/1/1241/8236/files/Web_Bromic_Platinum_Gas_US_1.pdf|Platinum Smart-Heat Gas brochure (US)
+Bromic Heating|https://cdn.shopify.com/s/files/1/1241/8236/files/Web_Bromic_Tungsten_Gas_US.pdf|Tungsten Smart-Heat Gas brochure (US)
+Bromic Heating|https://cdn.shopify.com/s/files/1/1241/8236/files/Web-Bromic-Tungsten-Portable-US.pdf|Tungsten Portable brochure (US)
+Bromic Heating|https://cdn.shopify.com/s/files/1/1241/8236/files/Web-Bromic-Platinum-Electric.pdf|Platinum Electric brochure
+Bromic Heating|https://cdn.shopify.com/s/files/1/1241/8236/files/Bromic-Platinum-Electric-Marine-Product-Brief-US.pdf|Platinum Electric Marine product brief (US)
+Bromic Heating|https://cdn.shopify.com/s/files/1/0562/4974/5597/files/Eclipse_Electric_Brochure.pdf|Eclipse Electric brochure
+Bromic Heating|https://argo.webstaurantstore.com/documents/pdf/tungsten-smart-heat-electric-manual-usa.pdf|Tungsten Smart-Heat Electric manual (USA)
+Bromic Heating|https://cdn.shopify.com/s/files/1/0667/5357/files/Tungsten-Smart-Heat-Portable-Manual-USA.PDF.pdf|Tungsten Smart-Heat Portable manual (USA)
+Bromic Heating|https://cdn.shopify.com/s/files/1/0667/5357/files/Bromic_Platinum_Smart_Heat_Electric_Manual.pdf|Platinum Smart-Heat Electric manual
+Bromic Heating|https://cdn.shopify.com/s/files/1/1861/0291/files/Bromic_Platinum_Smart-Heat_Gas_Heater_Instruction_Manual.pdf|Platinum Smart-Heat Gas instruction manual
+Bromic Heating|https://cdn.shopify.com/s/files/1/0667/5357/files/Ceiling_Recess_Kits_Manuals.pdf|Ceiling recess kits manual
+Buffalo Air Handling|https://img1.wsimg.com/blobby/go/408cd92e-a8fe-49f2-b843-a9820e0cf97d/BAH-BigBuffaloCustomAHUs.pdf|Custom air handling unit brochure
+Buffalo Air Handling|https://img1.wsimg.com/blobby/go/408cd92e-a8fe-49f2-b843-a9820e0cf97d/39628_BuffaloAir-BB6200-2013.pdf|Big Buffalo brochure
+Buffalo Air Handling|https://img1.wsimg.com/blobby/go/408cd92e-a8fe-49f2-b843-a9820e0cf97d/downloads/d8de13d2-84ea-4951-b86d-deba4632264c/BAH-FoamPanelConstruction.pdf?ver=1777908602897|Foam panel construction
+Buffalo Air Handling|https://img1.wsimg.com/blobby/go/408cd92e-a8fe-49f2-b843-a9820e0cf97d/downloads/fe1c71e5-6d9d-46b6-a328-346acbd06657/BAH-KnockDownUnitConstruction.pdf?ver=1777908602897|Knock-down unit construction
+Buffalo Air Handling|https://img1.wsimg.com/blobby/go/408cd92e-a8fe-49f2-b843-a9820e0cf97d/downloads/7de6fb61-c6da-4d9b-a3b0-547fe14a6ca7/BAH-SeismicCertification.pdf?ver=1777908602897|Seismic certification
+Buffalo Air Handling|https://img1.wsimg.com/blobby/go/408cd92e-a8fe-49f2-b843-a9820e0cf97d/downloads/971a5adb-8d95-4daa-9222-61ca40bada3e/BAH-EngineeringAssistance.pdf?ver=1777908602897|Engineering assistance
+DDR Americas (De Dietrich boilers)|https://abclive1.s3.amazonaws.com/2a948e9c-f854-4573-b40a-e6afb7008548/productfile/AMC PRO EVO Product Information (05.2025) NOT-7868634-02.pdf|AMC Pro EVO product information (EN)
+DDR Americas (De Dietrich boilers)|https://abclive1.s3.amazonaws.com/2a948e9c-f854-4573-b40a-e6afb7008548/productfile/AMC PRO EVO Installation & User Manual (05.2025) NOT-7868635-02.pdf|AMC Pro EVO installation and user manual (EN)
+DDR Americas (De Dietrich boilers)|https://www.dedietrich-thermique.fr/content/download/43349/421543/version/2/file/FT_AMC_PRO_EVO_1av25.pdf|AMC Pro EVO technical sheet (FR)
+DDR Americas (De Dietrich boilers)|https://dedietrich-thermique.fr/content/download/13130/110001/version/5/file/Documentation%20commerciale_EVODENS%20PRO_2024.pdf|Evodens Pro commercial brochure 2024 (FR)
+DDR Americas (De Dietrich boilers)|https://www.arenainstalatiilor.ro/fisiere/18435_p_13597_de_dietrich_amc_evodens_pliant_en.pdf|AMC Evodens leaflet (EN)
+DDR Americas (De Dietrich boilers)|https://www.temperzone.biz/SiteAssets/Public/6844/GetFile/De_Dietrich_C330_C630_ECO_1016.pdf|C330/C630 ECO boiler document
+Dust Free|https://dustfree.com/wordpress/wp-content/uploads/2022/07/21862400_sst2_installation_manual_1b.pdf|SST2 installation manual
+Dust Free|http://www.dustfree.com/pdf/21297200EF.pdf|Dust Free document 21297200EF
+Dust Free|http://www.dustfree.com/pdf/21200600EF.pdf|Dust Free document 21200600EF
+Dust Free|https://abrwholesalers.com/assets/product/documents/dustfree/DF_PTAC_MANUAL.pdf|PTAC UV light manual (distributor copy)
+Dust Free|https://trutechtools.com/content/brands/dustfree/documents/dustfree16-manual.pdf|Dust Free 16 manual (distributor copy)
+Enervex|https://enervex.com/assets/public/LibraryItem/59566f4c567a790fb3c1992b?path=library-item/items/9d10d1ba6bf7f87c01e7355265123123.pdf|Residential chimney fans trifold brochure
+Enervex|https://enervex.com/assets/public/LibraryItem/56d22dc915123d031d6958ad?path=library-item/items/bd536cdaf7d455aafb704537d246e637.pdf|The Ultimate Venting Solution brochure
+Enervex|https://enervex.com/assets/public/LibraryItem/65c17179b9113e2366e2cda4?path=library-item/items/d2a1c4d7f27da085351516f03dc2a594.pdf|EPSC+ double wall special gas vent catalog
+Enervex|https://enervex.com/assets/public/LibraryItem/5c390f1e7ab6f224ee8b15e0?path=library-item/items/cc0e9543b24bdc5745fa19ea1e5d23ea.pdf|Powerstack system brochure
+Enervex|https://enervex.com/assets/public/LibraryItem/5c3912827ab6f224ee8b15e1?path=library-item/items/92ac76d86ef6adf9caf1a3b65c8e2ab4.pdf|Mechanical draft system brochure
+Enervex|https://enervex.com/assets/public/LibraryItem/56d22e5c7b4ee70b1dcbc0e0?path=library-item/items/154ce2da2bd13660d5f5763cdc17281c.pdf|Demand-controlled ventilation system brochure
+Enervex|https://enervex.com/assets/public/LibraryItem/570cf5b2c8ec61d510d7a131?path=library-item/items/d672ac6dc7dd569c0e3a38eb2c640564.pdf|Fireplace draft systems brochure
+Enervex|https://enervex.com/assets/public/LibraryItem/56d5b69eef4043ae2b7fea4a?path=library-item%2Fitems%2Fc1839065d1bb65a7e22ea6a8f0a0cfd6.pdf|RSHT 009-016 chimney fan product info
+Enervex|https://enervex.com/assets/public/LibraryItem/5808e5de213278ea2b814f8b?path=library-item%2Fitems%2Fc1584fdd44a33951262d0db6989d3cae.pdf|RSV 009-016 chimney fan spec
+Enervex|https://enervex.com/assets/public/LibraryItem/622b8825e5dc47e473b021d0?path=library-item%2Fitems%2F0c8a7b7b533a32e36f646c57217b5c74.pdf|RSV 400 chimney fan product info
+Enervex|https://enervex.com/assets/public/LibraryItem/653035de80bd764a950ee0a3?path=library-item%2Fitems%2Fdaacc08e0265f827358c037f6c381e60.pdf|RSIF power venter installation & operating manual
+Enervex|https://enervex.com/assets/public/LibraryItem/56d60bea10b529f75a899c1b?path=library-item/items/18882f9d686306c715a4ebdedfba5995.pdf|SFTA supply fan installation & operating manual
+Enervex|https://enervex.com/assets?_id=56d60703565adb125b19e9ed&listname=LibraryItem&path=library-item%2Fitems%2F9de9441392c35d62ccd88a518c65b2f1.pdf|ADC100 draft control installation & operating manual
+Enervex|https://enervex.com/assets/public/LibraryItem/56d608a410b529f75a899c16?path=library-item%2Fitems%2F92238bfc97488c3720b7612aec5b9074.pdf|Installation & operating manual 3903001
+Enervex|https://enervex.com/assets/public/LibraryItem/60cd04244ee6cd071ab66cf0?path=library-item%2Fitems%2Ff9d9ef067d6ede09b154cd5455c54e0f.pdf|TDF 250 power venter product info
+Exhausto|https://cdn.shopify.com/s/files/1/0100/7917/4734/files/RS_Manual_08-17.pdf|RS chimney fan manual (Exhausto/Enervex, distributor copy)
+Exhausto|https://archive.org/download/manualsonline-id-7f33baea-59ff-47c3-b457-a85ecf77a07c/7f33baea-59ff-47c3-b457-a85ecf77a07c.pdf|Exhausto RS installation manual (archive copy)
+Exhausto|https://assets.exhausto.com/assets/productRefDocs/EXP-EXH/EN-Export-Exhausto-VEX240-VEX240.pdf|VEX240 air handling unit datasheet
+Exhausto|https://assets.exhausto.com/assets/productRefDocs/EXP-EXH/EN-Export-Exhausto-VEX370H-VEX370H.pdf|VEX370H air handling unit datasheet
+Exhausto|https://assets.exhausto.com/assets/productRefDocs/EXP-EXH/EN-Export-Exhausto-VEX340T-VEX340T.pdf|VEX340T air handling unit datasheet
+Exhausto|https://assets.exhausto.com/assets/productRefDocs/EXP-EXH/EN-Export-Exhausto-VEX140-horizontal-version-VEX140H.pdf|VEX140H air handling unit datasheet
+Exhausto|https://assets.exhausto.dk/assets/docDK/vex1000-electrical-guide.pdf|VEX1000 EXcon+ electrical installation guide
+Fisair|https://fisair.com/wp-content/uploads/2013/04/DFRA-EN.pdf|DFRA desiccant dehumidifier brochure (electric reactivation)
+Fisair|https://fisair.com/wp-content/uploads/2013/04/csc-en-15-1.pdf|DFRC desiccant dehumidifier brochure
+Fisair|https://fisair.com/wp-content/uploads/2013/04/DFRD-090-E_Fisair-EN.pdf|DFRD-090-E desiccant dehumidifier data sheet
+Fisair|https://fisair.com/wp-content/uploads/2013/04/DFRB-090-E_Fisair-EN.pdf|DFRB-090-E desiccant dehumidifier data sheet
+Fisair|https://fisair.com/wp-content/uploads/2017/06/MUSB-EN-17-1.pdf|DFRB desiccant dehumidifier manual
+Fisair|https://fisair.com/wp-content/uploads/2020/12/MUSC-0400-EN-20-0.pdf|Desiccant dehumidifier IOM manual (0400)
+Fisair|https://fisair.com/wp-content/uploads/2020/12/MUSC-0500-EN-20-0.pdf|Desiccant dehumidifier IOM manual (0500)
+Fisair|https://fisair.com/wp-content/uploads/2017/06/MUSC-1700E-EN-17-1.pdf|Desiccant dehumidifier IOM manual (1700E)
+Fisair|https://fisair.com/wp-content/uploads/2013/04/CBRES-EN-17-1.pdf|Diphusair Resistance resistive steam humidifier brochure
+Fisair|https://fisair.com/wp-content/uploads/2021/07/CBHEFCAD-EN-21-1.pdf|HEF3-CAD adiabatic humidifier/cooler brochure
+Fisair|https://fisair.com/wp-content/uploads/2019/12/CBHEF2E-EN-20-0-1.pdf|HEF2E evaporative humidifier brochure
+Fisair|https://fisair.com/wp-content/uploads/2022/06/MHEF7-EN-22-0-.pdf|HEF7 humidifier manual
+Fisair|https://fisair.com/wp-content/uploads/2019/04/MFSH-EN-18-4.pdf|Humidifier manual MFSH
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/InteractiveBlueBook%204.20.pdf|Gaylord Blue Book (catalog)
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/2024%20catalog.pdf|2024 parts catalog
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/EL%20Technical%20Manual_0.pdf|EL series hood technical manual (IOM)
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/ELX%20&%20ELX%20UV%20Technical%20Manual.pdf|ELX & ELX UV technical manual
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/Eliminator%20ELXC-SPC%20CAN%20Technical%20Manual_0.pdf|Eliminator ELXC-SPC technical manual (Canada)
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/DCA%20Technical%20Manual%20R2%2003%2004%202021.pdf|DCA demand control autostart technical manual
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/RSPC-TPF-PCV-OCU%20Technical%20Manual_1.pdf|RSPC-TPF-PCV-OCU technical manual
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/RSPC%20TPF%20with%20FM-100%20Technical%20Manual.pdf|RSPC TPF with FM-100 technical manual
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/AirVantage%20DCV-AV%20Spec%20Sheet.pdf|AirVantage DCV-AV spec sheet
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/AirVantage_No_Damper__DCV-AVND__Spec_Sheet.pdf|AirVantage DCV-AVND spec sheet
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/VH2_2.pdf|VH2 Type II hood spec sheet
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/EL-BB_0.pdf|EL-BB filter hood spec sheet
+Gaylord Industries|https://www.gaylordventilation.com/sites/default/files/EL-BBC-CL_0.pdf|EL-BBC-CL filter hood spec sheet
+Glen Dimplex Americas|https://dimplexthermal.com/sites/g/files/emiian571/files/2025-07/7-16-2025_UPDATED_Product_Guide5_1.pdf|Dimplex Thermal Solutions cooling products guide
+Glen Dimplex Americas|https://dimplexthermal.com/sites/g/files/emiian571/files/2025-07/6-18-2025_A-Series_SpecSheet_Design.pdf|A-Series chiller spec sheet
+Glen Dimplex Americas|https://dimplexthermal.com/sites/g/files/emiian571/files/2025-07/6-12-2025_D-Series_SpecSheet_Design-Rev1.pdf|D-Series chiller spec sheet
+Glen Dimplex Americas|https://www.dimplexthermal.com/sites/g/files/emiian571/files/2026-11/11-10-2026_UPDATED_J-Series_SpecSheet_Design.pdf|J-Series chiller spec sheet
+Glen Dimplex Americas|https://www.dimplexthermal.com/sites/g/files/emiian571/files/2025-07/6-12-2025_P-Series-2_SpecSheet_Design-Rev2.pdf|P-Series chiller spec sheet
+Glen Dimplex Americas|https://www.dimplexthermal.com/sites/g/files/emiian571/files/2026-11/11-16-2026_S-Series_SpecSheets_NEWLY-RATED.pdf|S-Series chiller spec sheet
+Glen Dimplex Americas|https://dimplexthermal.com/sites/g/files/emiian571/files/2025-07/6-12-2025_W-Series_SpecSheet_Design.pdf|W-Series chiller spec sheet
+Glen Dimplex Americas|https://www.dimplexthermal.com/sites/g/files/emiian571/files/2026-04/F-M011.3%20A2L%20Refrigerant%20Chiller%20Installation%20&%20Pre%20Startup%20Checklist.pdf|A2L chiller installation & pre-startup checklist
+Glen Dimplex Americas|https://www.dimplexthermal.com/sites/g/files/emiian571/files/2025-08/Install%20Guideline%2075kw.pdf|MRI chiller installation guidelines
+Glen Dimplex Americas|https://www.dimplexthermal.com/sites/g/files/emiian571/files/2025-08/8-7-2025_GE_ENG-MAN-0040.pdf|Chiller operating instructions (ENG-MAN-0040)
+Glen Dimplex Americas|https://www.dimplex.com/sites/g/files/emiian436/files/downloads/EUH04B31T_Installation_Manual_1.pdf|EUH-B electric unit heater installation manual
+Glen Dimplex Americas|https://www.dimplex.com/sites/g/files/emiian436/files/2026-09/DGWH-DGWH04831GR-owners-manual-en-fr.pdf|DGWH garage/workshop heater owner's manual
+Glen Dimplex Americas|https://www.dimplex.com/sites/g/files/emiian436/files/2026-09/DGWH04831GR-sell-sheet-en.pdf|DGWH garage/workshop heater sell sheet
+Glen Dimplex Americas|https://www.dimplex.com/sites/g/files/emiian436/files/downloads/DPEG0500W_Installation_Manual_1.pdf|DPEG installation instructions
+Heat Pipe Technology|https://www.heatpipe.com/media/2323/hpt-product-brochure.pdf|HPT product brochure
+Heat Pipe Technology|https://www.heatpipe.com/media/1672/the-dhp-series-2019.pdf|DHP series dehumidifier heat pipes
+Heat Pipe Technology|https://www.heatpipe.com/media/1673/dhp-specs-2019.pdf|DHP specifications
+Heat Pipe Technology|https://heatpipe.com/media/1877/dhp-s-brochure.pdf|DHP-S site-installed wrap-around brochure
+Heat Pipe Technology|https://www.heatpipe.com/media/1675/the-hrm-series-2019.pdf|HRM energy recovery heat pipes
+Heat Pipe Technology|https://www.heatpipe.com/media/1677/the-hrm-split-passive-series-2019.pdf|HRM-V split passive energy recovery
+Heat Pipe Technology|https://www.heatpipe.com/media/2319/smart-water-glycol-brochure.pdf|SMART water/glycol runaround brochure
+Heat Pipe Technology|https://heatpipe.com/media/2229/specification-smart-runaround-glycol-air-to-air-energy-recovery-system.pdf|SMART runaround glycol system specification
+Heat Pipe Technology|https://www.heatpipe.com/media/1254/hrmiom-sc151101.pdf|HRM IOM manual
+Heat Pipe Technology|https://www.heatpipe.com/media/1252/bkpool-800-1100.pdf|Pool unit IOM manual (800-1100)
+Heat Pipe Technology|https://heatpipe.com/media/1663/p-iec.pdf|Indirect evaporative cooling with heat pipes (engineering paper)
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/parts/hoffman-specialty-general-catalog-hs-900.pdf|Hoffman Specialty general catalog HS-900
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/parts/hs-800f-hoffman-specialty-residential-replacement-parts-list-web.pdf|HS-800F service parts catalog
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/tes-181a-hoffman-specialty-steam-heating-systems-manual.pdf|TES-181A steam heating systems technical manual
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/tes-375b-steam-heating-application-manual.pdf|TES-375B steam heating application manual
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/510977_hs-229h.pdf|HS-229H instruction manual
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/hs-251c.pdf|HS-251 instruction manual
+Hoffman Specialty|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/510909_hs-801f.pdf|HS-801F instruction manual
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/hs-207e.pdf|HS-207E submittal
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/hs-202d.pdf|HS-202D submittal
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/hs-622a.pdf|HS-622A submittal
+Hoffman Specialty|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/brochure/s-0692d-hs-pumps-brochure.pdf|S-0692D Hoffman condensate pump products brochure
+Intellihot|https://www.intellihot.com/wp-content/uploads/2022/06/iQ251-Gen-II-V2-Manual-1.622.pdf|iQ251 Gen II manual
+Intellihot|https://www.intellihot.com/wp-content/uploads/2022/12/iQ251D-Series-Gen-II-Manual-1.622.pdf|iQ251D series Gen II manual
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/iQ751-iQ1501-Gen-II-Manual-V2.pdf|iQ751/iQ1501 Gen II manual
+Intellihot|https://intellihot.com/wp-content/uploads/2023/09/iQ751-iQ1501-Installation-Manual.pdf|iQ751/iQ1501 installation manual
+Intellihot|https://intellihot.com/wp-content/uploads/2025/07/iQ2001-iQ3001-Gen-II-IOM-07-09-2025.pdf|iQ2001/iQ3001 Gen II IOM
+Intellihot|https://intellihot.com/wp-content/uploads/2023/09/iQ2001-iQ3001-Operation-Manual.pdf|iQ2001/iQ3001 operation manual
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/Gen-1-iQ1001-Installation-and-Operation-Manual-1-1.pdf|iQ1001 Gen 1 installation & operation manual
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/i201X-and-i251X-Operation-Manual.pdf|i201X/i251X operation manual
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/iQ251-Submittal-8.20.pdf|iQ251 submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/iQ751-Submittal-2.25-Compressed.pdf|iQ751 Gen II submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2022/06/iQ1501-Submittal-9.21.pdf|iQ1501 Gen II submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/iQ1001-Submittal-2.25-Compressed.pdf|iQ1001 submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2022/12/iN199-iN199A-Submittal-2.25.pdf|iN199/iN199A submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2022/12/iN501-Spec.pdf|iN501 spec sheet
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2024/12/Jordan-Condensed.pdf|Jordan Valve condensed catalog / product overview
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2026/02/mk50_51_501_502.pdf|Mark 50/51/501/502 pressure regulators data sheet
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2020/07/501im.pdf|Mark 501/502 I&M
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2020/03/mk60hp.pdf|Mark 60HP data sheet
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2025/09/60lgim.pdf|Mark 60 large I&M
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2020/07/62im.pdf|Mark 62 I&M
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2026/01/mk67.pdf|Mark 67 data sheet
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2025/04/mk67im.pdf|Mark 67 I&M
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2020/03/68GIM.pdf|Mark 68G I&M
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2026/04/mk70_701_702_707_711.pdf|Mark 70 series sliding gate control valves
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2023/03/mk80.pdf|Mark 80 data sheet
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2020/03/601im.pdf|601/602 I&M
+Jordan Valve|https://www.jordanvalve.com/wp-content/uploads/sites/3/2019/10/78im_lg.pdf|Mark 78 I&M
+Kathabar Dehumidification Systems|http://www.kathabar.com/pdfs/Kathabar%20Liquid%20Product%20Guide.pdf|Kathabar liquid desiccant product guide
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/documents/products/heat-transfer/liquid-dehumidification/kathabar-liquid-desiccant-product-guide-digital.pdf|Liquid desiccant dehumidification systems product guide (Alfa Laval)
+Kathabar Dehumidification Systems|https://www.alfalaval.us/globalassets/images/microsites/kathabar/alfa-laval-kathabar-liquid-desiccant-product-guide.pdf|Alfa Laval Kathabar liquid desiccant product guide
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/images/microsites/kathabar-food-campaign/alfa-laval-kathabar-application-solutions-brochure.pdf|Application solutions brochure
+Kathabar Dehumidification Systems|https://www.alfalaval.ca/globalassets/documents/products/heat-transfer/liquid-dehumidification/alfa-laval_kathabar-flyer_v3.pdf|Kathabar flyer
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/documents/local/united-states/kathabar-docs/kathabar---hospital---humidity--air-quality.pdf|Hospital humidity & air quality technical bulletin
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/documents/microsites/kathabar-food-campaign/alfa-laval-kathabar---cold-storage.pdf|Cold storage application sheet
+King Electric|https://www.king-electric.com/wp-content/uploads/2018/09/K_Install_Instructions.pdf|K series IOM instructions
+King Electric|https://king-electric.com/wp-content/uploads/2018/09/PZ_Install_Instructions.pdf|PZ installation instructions

@@ -1,0 +1,40 @@
+# Downloader A batch 15
+Mestek|https://anemostat-hvac.com/literature/RF11_IOM.pdf|Anemostat RF11 IOM
+Mestek|https://anemostat-hvac.com/literature/XAFT_RF-3_RF-1_IOM.pdf|Anemostat XAFT RF-3 RF-1 IOM
+Mestek|https://anemostat-hvac.com/literature/ezt_iom.pdf|Anemostat EZT IOM
+Midea Group|https://www.midea.com/content/dam/midea-aem/mbt/v8-product/PD_Midea_VRF_V8 Master_brochure.pdf|V8 VRF brochure
+Midea Group|https://www.midea.com/content/dam/midea-aem/au/au-new/vrf/mv8-252wv2rn1e(ma)/V8-master.pdf|V8 VRF master
+Midea Group|https://www.midea.com/content/dam/midea-aem/id/PD-Midea-V8S-VRF-Catalogue-2025-06-30-V6.pdf|V8S VRF catalogue
+Midea Group|https://midea.com/content/dam/midea-aem/de/hvac/vrf/v8-controller/PD-Midea-V8-VRF-Controller-solution-English-2024-02-02-V1.pdf|V8 VRF controller solution
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/Mini-MD24IU-100B-EN.pdf|Mini VRF MD24IU
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/vertical_series_data_manual.pdf|Zoneline vertical series data manual
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/GEA21083_Zoneline_PTAC_PrdctGde_HR.pdf|Zoneline PTAC product guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0421.pdf|Zoneline spec 20-S0421
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0221.pdf|Zoneline spec 20-S0221
+Haier (GE Appliances)|https://www.geappliances.com/content/pro/downloads/apc/2021 APC - PTAC Takeaway Flyer.pdf|PTAC flyer
+Bradford White (Laars)|https://www.laars.com/document-library
+Bradford White (Laars)|https://www.laars.com/document-library?cats=37
+Bradford White (Laars)|https://www.laars.com/document-library?cats=84
+Bradford White (Laars)|https://www.laars.com/images/uploads/products/1431-NH.pdf|1431 NH
+Multistack|https://www.multistack.com/literature/product-catalogs/
+Honeywell Building Automation|https://buildings.honeywell.com/content/hbtbt/us/en/products/by-category/building-management/controllers/temperature-controllers.html
+Honeywell Building Automation|https://customer.resideo.com/resources/Techlit/TechLitDocuments/33-00000s/33-00015.pdf|Tech literature 33-00015
+Danfoss (Climate Solutions)|https://www.danfoss.com/en-gb/products/dds/low-voltage-drives/vlt-drives/vlt-hvac-drive-fc-102/
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16Z222.pdf|VLT HVAC drive manual MG16Z222
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16Z102.pdf|VLT HVAC drive manual MG16Z102
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16C302.pdf|VLT HVAC drive manual MG16C302
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/352887/AJ299549559248en-001901.pdf|VLT HVAC drive FC 102 guide
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/277767/AJ361178814187en-US0401.pdf|VLT HVAC drive guide (US)
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/273439/AJ361178969194en-US0201.pdf|VLT HVAC drive guide (US)
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/5B-brochure.pdf|Series 5B brochure
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/pf-5-series-lit-10-94-sm.pdf|PF5 series literature
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/newiomanual.pdf|IOM manual
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/Series-8HE-literature.pdf|Series 8HE literature
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/Series-4FH-Brochure.pdf|Series 4FH brochure
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/8H-8HE_manual.pdf|8H/8HE manual
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/fd-series-literature.pdf|FD series literature
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/series-8b-lit.pdf|Series 8B literature
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/SeriesV11HBrochure.pdf|Series V11H brochure
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/PF5Series_IOManual_52009N-8-94.pdf|PF5 IOM
+Burnham Holdings (Commercial)|https://www.burnhamcommercial.com/wp-content/uploads/2019/08/c-series_brochure.pdf|C series brochure
+Burnham Holdings (Commercial)|https://burnhamcommercial.com/product/c-series-firetube

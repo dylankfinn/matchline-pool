@@ -1,0 +1,25 @@
+EnOcean|https://enocean.com/wp-content/uploads/STM-550-DC-Datasheet.pdf|STM 550 datasheet
+EnOcean|https://www.enocean.com/wp-content/uploads/downloads-produkte/en/products/enocean_modules_928mhz/iot-multisensor-emsij-oem/data-sheet-pdf/STM-550J-KIT-Datasheet.pdf|STM 550J kit datasheet
+EnOcean|https://www.enocean.com/wp-content/uploads/downloads-produkte/en/products/enocean_modules_24ghz_ble/iot-multisensor-emsib/data-sheet-pdf/STM-550B-KIT-Datasheet.pdf|STM 550B kit datasheet
+EnOcean|https://enocean.com/wp-content/uploads/STM-550B-DB-Datasheet.pdf|STM 550B datasheet
+EnOcean|https://www.farnell.com/datasheets/3541712.pdf|EnOcean datasheet (Farnell)
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/specsheet_for_aeramax_pro_iii_iv_wall-mount_air_purifier.pdf|AeraMax Pro III/IV spec sheet
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/specsheet_for_aeramax_pro_ii_wall-mount_air_purifier.pdf|AeraMax Pro II spec sheet
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/ftw_pro_sellsheets_am4_pc_editable.pdf|AM4 PC sell sheet
+Fellowes Brands (AeraMax Professional)|https://argo.webstaurantstore.com/documents/specsheets/am4_pro_flex_sellsheets-052322-v2.pdf|AM4 Pro Flex sell sheet
+Fellowes Brands (AeraMax Professional)|https://www.webstaurantstore.com/documents/specsheets/am3pc_pro_ftw_sellsheets_us_061722_press-ready.pdf|AM3 PC sell sheet
+Fellowes Brands (AeraMax Professional)|https://argo.webstaurantstore.com/documents/specsheets/se_ap_pro_sellsheets_us_0513222.pdf|SE AP Pro sell sheet
+Fellowes Brands (AeraMax Professional)|https://apps.fellowes.com/promos/Resource-Center-Basics-Group/inner_links/air_purifiers/materials/AMP-Brochure-061120 R8-CanadaENG-singles.pdf|AeraMax Professional brochure
+Fellowes Brands (AeraMax Professional)|https://apps.fellowes.com/promos/Resource-Center-Basics-Group/inner_links/air_purifiers/materials/AeraMax Professional - Maximum Virus Protection Flyer.pdf|AeraMax Professional flyer
+Fellowes Brands (AeraMax Professional)|https://cdn.shopify.com/s/files/1/0197/4091/7824/files/AeraMaxPro-PureViewTechnology.pdf|PureView technology
+Extech Instruments (Teledyne FLIR)|https://landings.mexicoindustry.com/extech/extech_catalog.pdf|Extech catalog
+Extech Instruments (Teledyne FLIR)|https://vfds.com/manuals/extech-catalog.pdf|Extech catalog (distributor)
+Blackmer|https://www.acomee.com.mx/catalogos/catalogosb/BLACKMER PRODUCTS OVERVIEW.pdf|Products overview (distributor)
+Blackmer|https://cdn.shopify.com/s/files/1/0017/8749/4463/files/brochure-blackmer-gnx-gnxh-series-101-007.pdf|GNX/GNXH series brochure
+Discflo Pumps|https://www.johnbrooks.ca/hubfs/JohnBrooks/Resources/DISCFLO-Disc-Pumps-Sanitary.pdf|Disc pumps sanitary (distributor)
+Iwaki America|https://pumpworld.com/assets/iwaki-mxm-chemical-magnetic-drive-pump-manual-v2.pdf|MXM magnetic drive pump manual
+Medify Air|https://medifyair.com/cdn/shop/files/MA-112_Sales_Sheet_Resellers_Apr17_25.pdf|MA-112 sales sheet
+Medify Air|https://medifyair.com/cdn/shop/files/MA-112_Pro_SalesSheet_Resellers_Mar2_25_v2.pdf|MA-112 Pro sales sheet
+Medify Air|https://cdn.shopify.com/s/files/1/0093/5378/9487/files/MA-112-US-rev061423.pdf|MA-112 manual
+Medify Air|https://cdn.shopify.com/s/files/1/0093/5378/9487/files/MA-112UV-US-rev061423.pdf|MA-112UV manual
+Medify Air|https://cdn.shopify.com/s/files/1/0093/5378/9487/files/MA-112_PRO-US-rev082423_d1698769-32a9-40e4-9121-955dc9bcfb14.pdf|MA-112 Pro manual

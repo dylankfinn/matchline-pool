@@ -1,0 +1,72 @@
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/BR-120-IEC_FanCoilProductsGuide-I100-90002101.pdf|Fan coil products guide
+IEC|https://files.iecokc.com/Technical%20Catalogs/CA-050-ModHiRise-I100-90002105.pdf|Modular Hi-Rise technical catalog
+IEC|https://files.iecokc.com/IOM/IOM-051_Mod-Hi-Rise_IOM_I100-90001407.pdf|Modular Hi-Rise IOM
+IEC|https://files.iecokc.com/Technical%20Catalogs/CA-053-UnivModHi-RiseTC-I100-90009205.pdf|Universal Mod technical catalog
+IEC|https://files.iecokc.com/Technical%20Catalogs/CA-054-Mega_ModHi-RiseTC-I100-90009992.pdf|Mega Modular technical catalog
+IEC|https://files.iecokc.com/Technical%20Catalogs/CA-057-ReplacementMODTC-I100-90023659.pdf|ReStoraMOD technical catalog
+IEC|https://files.iecokc.com/IOM/IOM-055%20MRY-Mod-Hi-RiseReplacement%20-%20I100-90034490.pdf|ReStoraMOD IOM
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/GU-290-ValvePkg_PipingComponents-I100-90007695.pdf|Valve package and piping components guide
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/FL-052-ModHi-RiseSpecFlyer-I100-90002117.pdf|Modular Hi-Rise spec flyer
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/FL-053-UniversalModSpecFlyer-I100-90002644.pdf|Universal Mod spec flyer
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/FL-057-ReStoraMod-I100-90013982.pdf|ReStoraMOD flyer
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/I100-90051588-Integrated-ERV-System-Cut-Sheet.pdf|Integrated ERV cut sheet
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/FL-080-ConditionedAirFlyer-I100-90013984.pdf|Conditioned outside air flyer
+IEC|https://files.iecokc.com/IOM/IOM-340-DoubleRiserSwage-I100-90009361.pdf|Double riser swage installation
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/FL-050-ModBlock-OutConst-I100-9002110.pdf|Modular block-out construction
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/FL-129-0.025-WallTubingOptionSalesSheet-I100-90034453.pdf|0.025 wall tubing option
+IEC|https://files.iecokc.com/Brochures%20and%20Flyers/FL-122-K-12-SchoolDesignFlyer-I100-90009999.pdf|K-12 school design flyer
+IEC|https://files.iecokc.com/Physical%20Data/MOD/MPY%20Modular%20Hi-Rise%20Concealed%20-%20i100-90047777I.pdf|MPY Modular Hi-Rise Concealed submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/MOD/MAY_MBY%20Modular%20Hi-Rise%20Ditto%20Concealed%20-%20i100-90047812I.pdf|MAY MBY Modular Hi-Rise Ditto Concealed submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/MOD/MMY%20Modular%20Hi-Rise%20Concealed,%20Primary%20-%20i100-90047860I.pdf|MMY Modular Hi-Rise Concealed Primary submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/MOD/MSY%20Modular%20Hi-Rise%20Concealed,%20Secondary%20-%20i100-90047861I.pdf|MSY Modular Hi-Rise Concealed Secondary submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/MOD/MXY%20Modular%20Hi-Rise%20Exposed%20-%20i100-90047804I.pdf|MXY Modular Hi-Rise Exposed submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/MOD/Riser%20Chase,%20Modular%20Hi-Rise%20-%20i100-90047874I.pdf|Modular Hi-Rise Riser Chase submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/MUY/MUY%20UMOD%20Universal%20Modular%20Hi-Rise%20Concealed%20-%20i100-90047809I.pdf|MUY Universal Modular Hi-Rise Concealed submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/MGY/Mega%20Modular%20Hi-Rise%20Concealed%20-%20i100-90047808I.pdf|MGY Mega Modular Hi-Rise Concealed submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/RestoraMod/MRY%20RestoraMod%20Modular%20Concealed,%2066in%20-%20i100-90047923I.pdf|MRY RestoraMOD 66in submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/RestoraMod/MRY%20RestoraMod%20Modular%20Concealed,%2086in%20-%20i100-90047778I.pdf|MRY RestoraMOD 86in submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/FHA/FHA%20Vertical%20Hideaway%20Top%20Supply%20w%20Optional%20Elec%20Ht%20-%20I100-90050477.pdf|FHA Vertical Hideaway Top Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/FHA/FHA%20Vertical%20Hideaway%20Front%20Supply%20w%20Optional%20Elec%20Ht%20-%20I100-90050667.pdf|FHA Vertical Hideaway Front Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/FSA/FSA%20Vertical%20Sloped%20Top%20Supply%20w%20Optional%20Elec%20Ht%20-%20I100-90050638.pdf|FSA Vertical Sloped Top Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/FSA/FSA%20Vertical%20Sloped%20Front%20Supply%20w%20Optional%20Elec%20Ht%20-%20I100-90050669.pdf|FSA Vertical Sloped Front Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/FXA/FXA%20Vertical%20Cabinet%20Top%20Supply%20w%20Optional%20Elec%20Ht%20-%20I100-90050622.pdf|FXA Vertical Cabinet Top Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/FXA/FXA%20Vertical%20Cabinet%20Front%20Supply%20w%20Optional%20Elec%20Ht%20-%20I100-90050668.pdf|FXA Vertical Cabinet Front Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/LHA_LHW_LXA_LXW/LHA_LHW%20Vertical%20Lowboy%20Hideaway%20-%20i100-90044512I.pdf|LHA LHW Vertical Lowboy Hideaway submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/LHA_LHW_LXA_LXW/LXA_LXW%20Vertical%20Lowboy%20Cabinet%20-%20i100-90044514I.pdf|LXA LXW Vertical Lowboy Cabinet submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Vertical%20Series/STW_STY/STY-STW%20Vertical%20Recessed%20Cabinet%20-%20I100-90005632I.pdf|STY STW Vertical Recessed Cabinet submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CBY/CBY%20Horizontal%20Telescoping%20Hideaway%20-%20i100-90041393I.pdf|CBY Horizontal Telescoping Hideaway submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CBY/CBY%20Horizontal%20Telescoping%20Hideaway%20Bottom%20Supply%20-%20i100-90041395I.pdf|CBY Horizontal Telescoping Hideaway Bottom Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CXB/CXB%20Horizontal%20Cabinet%20-%20i100-90041397I.pdf|CXB Horizontal Cabinet submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CXB/CXB%20Horizontal%20Cabinet%20Bottom%20Supply%20-%20i100-90041399I.pdf|CXB Horizontal Cabinet Bottom Supply submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/Valve%20Package%20Supplement%20A%20CB_CX%20-%20i100-90041628I-A.pdf|Valve Package Supplement A CBY CXB submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CHY/CHY%20Horizontal%20Hideaway%20-%20i100-90041389I.pdf|CHY Horizontal Hideaway submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CPY/CPY%20Horizontal%20Hideaway%20w%20Plenum%20-%20i100-90041391I.pdf|CPY Horizontal Hideaway with Plenum submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CPY/CPY%20Horizontal%20Hideaway%20w%20Plenum%20Same%20Side%20Piping%20-%20i100-90041642I.pdf|CPY Same Side Piping submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/CPY/CPY%20Horizontal%20Hideaway%20w%20Plenum%20w%20Valve%20Enclosure%20-%20i100-90041662I.pdf|CPY with Valve Enclosure submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Horizontal%20Ceiling/Valve%20Package%20Supplement%20CP_CH%20-%20i100-90041802.pdf|Valve Package Supplement CPY CHY submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Hi-Performance/HHY/HHY%20Hi-Perf%20Hideaway%20-%20i100-90044297I.pdf|HHY Hi-Performance Hideaway submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Hi-Performance/HLY/HLY%20Hi-Perf%20Cabinet%20-%20i100-90044301I.pdf|HLY Hi-Performance Cabinet submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Hi-Performance/HPY/HPY%20Hi-Perf%20Hideaway%20w%20Plenum%20Bottom%20Return%20-%20i100-90044313I.pdf|HPY Hi-Performance Plenum Bottom Return submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Hi-Performance/HPY/HPY%20Hi-Perf%20Hideaway%20w%20Plenum%20Rear%20Return%20-%20i100-90044299I.pdf|HPY Hi-Performance Plenum Rear Return submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Hi-Performance/HPY/HPY%20Hi-Perf%20Hideaway%20w%20Plenum%20Rear%20Return%20w%20Valve%20Enclosure%20-%20i100-90045583I.pdf|HPY with Valve Enclosure submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Hi-Performance/HXY%20Hi-Perf%20Cased%20-%20i100-90045159.pdf|HXY Hi-Performance Cased submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Hi-Performance/VEY/VEY%20Hi-Perf%20Vertical%20Cased%20-%20i100-90044291I.pdf|VEY Hi-Performance Vertical Cased submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Hi-Performance/HHF%20High%20Performance%20Hideaway%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90054065.pdf|HHF Hideaway SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Hi-Performance/HLF%20High%20Performance%20Cabinet%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053776.pdf|HLF Cabinet SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Hi-Performance/HPF%20High%20Performance%20Hideaway%20w%20Plenum%20Rear%20Return%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053691.pdf|HPF Plenum Rear Return SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Hi-Performance/HXF%20High%20Performance%20Horizontal%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053714.pdf|HXF Horizontal SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Horizontal-Ceiling/CBF%20Horizontal%20Telescoping%20Hideaway%20Sureflow%20with%20Opt%20EHeat%20Shown%20-%20i100-90053570.pdf|CBF Telescoping SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Horizontal-Ceiling/CHF%20Horizontal%20Hideaway%20w%20Elec%20Heat%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053568.pdf|CHF Hideaway SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Horizontal-Ceiling/CPF%20Horizontal%20Hideaway%20w%20Plenum%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053569.pdf|CPF Plenum SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Horizontal-Ceiling/CXF%20Horizontal%20Cabinet%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053571.pdf|CXF Cabinet SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/MOD/MPF,%20MMF,%20MSF%20Mod%20High%20Rise%20Conce%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053790.pdf|MPF MMF MSF Mod Hi-Rise SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/MOD/MXF%20Modular%20High%20Rise%20Exposed%20Unit%20Sureflow%20with%20Opt%20EHeat%20shown%20-%20i100-90053815.pdf|MXF Mod Hi-Rise Exposed SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Vertical-Series/FHF%20Vertical%20Hideaway,%20Front%20Supply%20-%20i100-90053497.pdf|FHF Vertical Hideaway Front SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Vertical-Series/FSF%20Vertical%20Sloped%20Top%20SureFlow,%20Top%20Supply%20-%20i100-90053500.pdf|FSF Vertical Sloped Top SureFlow submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/SureFlow/Vertical-Series/FXF%20Vertical%20SureFlow,%20Top%20Supply%20-%20i100-90053498.pdf|FXF Vertical SureFlow Top submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Series-Fan-Powered-Terminal-Units/HTY-Series-Fan-Powered-Terminal-Unit_i100-90056131.pdf|HTY Series Fan Powered Terminal Unit submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Series-Fan-Powered-Terminal-Units/HTY-Series-Fan-Powered-Terminal-Unit-with-Return-Air-Attenuator_i100-90054913.pdf|HTY with Return Air Attenuator submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Direct%20Drive/HDY/HDY-HorizontalDirectDrive-Opt-Elec-Heat-i100-90032250I.pdf|HDY Horizontal Direct Drive submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Direct%20Drive/HDY/HDY-HorizontalDirectDrive-Mixing-Box-i100-90032251I.pdf|HDY with Mixing Box submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Direct%20Drive/VDY/VDY-VerticalDirectDrive-Opt-Elec-Heat-i100-90035045I.pdf|VDY Vertical Direct Drive submittal drawing
+IEC|https://files.iecokc.com/Physical%20Data/Direct%20Drive/VDY/VDY-VerticalDirectDrive-with-Mixing-Box-i100-90035128I.pdf|VDY with Mixing Box submittal drawing

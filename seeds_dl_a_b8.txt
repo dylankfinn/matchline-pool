@@ -1,0 +1,26 @@
+# Downloader A batch 8: odd positions 925-1037 (master list website / literature_url)
+Selkirk|https://www.selkirkcorp.com
+Sensata Technologies|https://sensata.com
+Sensocon|https://www.sensocon.com
+Senva|https://www.senvainc.com
+Setra Systems|https://www.setra.com
+Sheet Metal Connectors Inc|https://www.smconnectors.com
+Sierra Monitor (FieldServer)|https://www.fieldserver.com
+Smith & Loveless|https://www.smithandloveless.com
+Sontay|https://www.sontay.com
+Sound Seal|https://soundseal.com
+Spirax Sarco|https://www.spiraxsarco.com
+Strato Automation|https://www.stratoautomation.com
+Superior Boiler|https://www.superiorboiler.com
+Surna|https://www.surna.com
+Tasseron Sensors & Controls|https://www.tasseron.com
+Teikoku USA|https://www.teikokuusa.com
+Telaire (Amphenol Advanced Sensors)|https://www.amphenol-sensors.com
+Terra Universal|https://www.terrauniversal.com
+Therma-Stor|https://www.thermastor.com
+Thermax|https://www.thermaxglobal.com
+ThermoTek|https://thermotek.com
+Tjernlund Products|https://www.tjernlund.com
+Tower Tech|https://www.towertechinc.com
+Tranter|https://www.tranter.com
+Triangle Tube|https://www.triangletube.com
