@@ -1,3 +1,43 @@
 Heatrim|https://wh2only.storefront.10xerp.com/media/documents/Heatrim-Brochure-695d2260b495b.pdf/306e0992f643bb3535bcdcc3a904f5d5/Heatrim-Brochure.pdf|Heatrim brochure
 Heatrim|https://www.literature.mestek.com/dms/Sterling%20Residential%20Hydronics/Heatrim/HAC-10.pdf|Heatrim HAC-10
 Heatrim|https://res.cloudinary.com/consolidated-supply/resource/raw/mestek_3536_catalog.pdf|Heatrim baseboard catalog (Mestek 3536)
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/e-1510-6g-submittal--b-880.48c-11-20.pdf|B&G submittal e-1510-6g-submittal--b-880.48c-11-20
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.18b.pdf|B&G submittal b-880.18b
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.16c.pdf|B&G submittal b-880.16c
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-225.9f1.pdf|B&G submittal b-225.9f1
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.34d.pdf|B&G submittal b-880.34d
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-226.2f1.pdf|B&G submittal b-226.2f1
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.26d.pdf|B&G submittal b-880.26d
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-229.1e.pdf|B&G submittal b-229.1e
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.10d.pdf|B&G submittal b-880.10d
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.22c.pdf|B&G submittal b-880.22c
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/e-1510-8g-submittal--b-880.50f-11-20.pdf|B&G submittal e-1510-8g-submittal--b-880.50f-11-20
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-226.1g1.pdf|B&G submittal b-226.1g1
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-226e.pdf|B&G submittal b-226e
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-229.4e.pdf|B&G submittal b-229.4e
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-229.3f1.pdf|B&G submittal b-229.3f1
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.5b.pdf|B&G submittal b-880.5b
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.32b.pdf|B&G submittal b-880.32b
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-880.2b.pdf|B&G submittal b-880.2b
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-229.2e.pdf|B&G submittal b-229.2e
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-1580.pdf|Grundfos literature 1580
+Grundfos|https://portals.grundfos.com/content/dam/portals/extranet-landing/gpk/TP%2060Hz%20Databook_Eng%20(2020.05.19).pdf|TP 60Hz data book
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6511659.pdf|TPE3 data booklet 6511659
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6279054.pdf|Grundfos literature 6279054
+Grundfos|https://www.grundfos.com/content/dam/global/page-assets/products-and-services/products/documents/4016341_CBS_TPE3_brochure_MASTER.pdf|TPE3 commercial building services brochure
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5840195.pdf|Grundfos literature 5840195
+Grundfos|https://product-selection.grundfos.com/content/dam/local/en-in/page-assets/campaign/itruck/catalogue/Brochure_TPE_NKE_NBE_A4_LOW.pdf|TPE NKE NBE brochure
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/technical-brochure/series-e-1510x-smart-pump-technical-brochure-bge-1510xtb-4000014-r3.pdf|Series e-1510X technical brochure
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/submittal/b-139.22b.pdf|B&G submittal b-139.22b
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/brochure/b-319b-series-e-1510-hydrovar.pdf|Series e-1510 Hydrovar brochure
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/series-e-80-quick-start-guide-p2005956-r2.pdf|Series e-80 quick start guide
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/bx-260d.pdf|Curve booklet bx-260d
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-1183.pdf|Grundfos literature 1183
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5271208.pdf|Grundfos literature 5271208
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5269326.pdf|Grundfos literature 5269326
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5271290.pdf|Grundfos literature 5271290
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6512153.pdf|Grundfos literature 6512153
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6511950.pdf|Grundfos literature 6511950
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6859091.pdf|Grundfos literature 6859091
+Grundfos|https://portals.grundfos.com/content/dam/portals/extranet-landing/gpk/CM,%20CME(Data%20booklet)%20201216.pdf|CM CME data booklet
+Grundfos|https://portals.grundfos.com/content/dam/portals/extranet-landing/gpu/documents/2024-pricebooks-and-lists/2024%20CBS%20Standard%20offering%20Catalog%20V1.pdf|2024 CBS standard offering catalog
