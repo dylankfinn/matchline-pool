@@ -15,3 +15,6 @@ Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Ma
 Markel|https://northstock.com/content/product-catalogs/markel/markel-cvx-submittal.pdf|markel-cvx-submittal
 Markel|https://cdn.shopify.com/s/files/1/0972/5538/files/5100_P3P5_HF2_SPEC.pdf|5100 P3P5 HF2 SPEC
 QMark|https://morelectricheating.com/media/assets/product/documents/Qmark_CWH3000_Electric_Wall_Heater_Submittal_Sheet.pdf|CWH3000 electric wall heater submittal
+GeoComfort|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/83df6cfb3cd4e424a6840d2a9dfd0ea4107ad44aca250468ac7ed5a9ba3d773a/20D214-17NN - HP EDSM - Rev B.pdf|HP engineering design specification manual Rev B
+GeoComfort|https://sa3212slp003.blob.core.windows.net/sharepointdocuments/publisher/f4d16b4b022c6c6a26258227416a8a15a7983fc21174fed8a8c4cf1ddebec06f/20D835-26NN%20-%20WS%20EDSM%20-%20Revision%20G%20models.pdf|WS engineering design specification manual Rev G
+GeoComfort|https://wizard.youngsupply.com/files//391-27111.pdf|GeoComfort document (distributor copy)
