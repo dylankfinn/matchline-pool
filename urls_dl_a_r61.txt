@@ -1,0 +1,14 @@
+# Nailor fan coil, FPTU and louver documents
+Nailor Industries|https://nailor.com/sites/default/files/documents/37FH-2_B.pdf|37FH-2_B
+Nailor Industries|https://nailor.com/sites/default/files/documents/37FH-4_B.pdf|37FH-4_B
+Nailor Industries|https://nailor.com/sites/default/files/2026-08/WFCPL.pdf|WFCPL
+Nailor Industries|https://nailor.com/sites/default/files/2025-05/EngineeredComfortCatalogFanCoilUnitSectionBHorizontal35FHand37FHSeries.pdf|Fan Coil Section B 35FH 37FH
+Nailor Industries|https://nailor.com/sites/default/files/2025-11/NailorBrochureLouverAndArchitecturalProduct.pdf|Louver and Architectural brochure
+Nailor Industries|https://nailor.com/sites/default/files/documents/35FH-4_B.pdf|35FH-4_B
+Nailor Industries|https://nailor.com/sites/default/files/documents/35FH-OAI_B_1.pdf|35FH-OAI_B_1
+Nailor Industries|https://nailor.com/sites/default/files/documents/35FH-10_B.pdf|35FH-10_B
+Nailor Industries|https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-TerminalUnitsFPTUSeriesStndHeight35S_8.pdf|NailorSubmittals-TerminalUnitsFPTUSeriesStndHeight35S_8
+Nailor Industries|https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-TerminalUnitsFPTUSeriesStndHeight35S_4.pdf|NailorSubmittals-TerminalUnitsFPTUSeriesStndHeight35S_4
+Nailor Industries|https://nailor.com/sites/default/files/documents/35N-1A_B_3.pdf|35N-1A_B_3
+Nailor Industries|https://nailor.com/sites/default/files/documents/35N-3A_B_3.pdf|35N-3A_B_3
+Nailor Industries|https://nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-TerminalUnitsFPCWTUParallel35N37N_3.pdf|NailorSubmittals-TerminalUnitsFPCWTUParallel35N37N_3
