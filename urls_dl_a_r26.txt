@@ -1,0 +1,3 @@
+# Downloader A r26: small additions (dispatch with refresh=true)
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/RAE-Coils-Booster-Coil-Flyer.pdf|Booster coil flyer
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/Blank-Coil-Drawings.pdf|Coil drawings
