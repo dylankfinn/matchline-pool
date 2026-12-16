@@ -9,3 +9,4 @@ Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pu
 Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/commercial/dvms2
 Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/commercial/dvm-s2-max-heat
 Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/commercial/DVM_S2Plus
+Heatrim|https://www.literature.mestek.com/dms/Sterling%20Residential%20Hydronics/Heatrim/
