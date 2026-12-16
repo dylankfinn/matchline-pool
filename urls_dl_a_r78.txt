@@ -60,3 +60,10 @@ Krueger|https://www.krueger-hvac.com/file/9625/KHF_Series_Engineering_Specificat
 Krueger|https://www.krueger-hvac.com/file/10337/KHF-A-EngineeringSpecification.pdf|KHF-A-EngineeringSpecification
 Krueger|https://www.krueger-hvac.com/file/9627/KHFH_Dimensional_Data.pdf|KHFH Dimensional Data
 Krueger|https://www.krueger-hvac.com/file/9824/KHF_IOM.pdf|KHF IOM
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/GEA21084_Zoneline_PTAC_EngnrMnl_HRspreads.pdf|Zoneline PTAC AZ45 AZ65 architect and engineering manual
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/95451_Zoneline_V10_Prod_Access%20brochure_V2_spreads.pdf|Zoneline AZ95 vertical product and accessories guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/Aug%202022%20Zoneline%20Ultimate%20V12%20Product%20%26%20Accessories%20Guide.pdf|Zoneline AZ9V product and accessories guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/2023-AZ9V-A-E-Manual-Singles.pdf|Zoneline AZ9V architect and engineering manual
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/GEA21057_BuiltInBrochure_Updte_08.pdf|AJ AK built-in and through-the-wall product guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/Hotpoint-H12-R32-Prod%20-Access-Guide.pdf|Hotpoint PTAC product sales guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/Commericial-Air-Thermostat-Product-Guide_0723.pdf|Commercial air thermostat product guide
