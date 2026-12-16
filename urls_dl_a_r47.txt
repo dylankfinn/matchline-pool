@@ -8,3 +8,4 @@ Honeywell Building Automation|https://www.cochranesupply.com/media/assets/produc
 Panasonic (HVAC)|https://www.panasonic.com/content/dam/Panasonic/HVAC/Catalogue/PDF/PH/FSV-VRF-Catalog-2026.pdf|FSV VRF catalog 2026
 Panasonic (HVAC)|https://www.panasonic.com/content/dam/pim/ph/en/VR/VRF-S-/VRF-S-ME2-SPP/VRF_Full_Line-up_Catalog_2023-24.pdf|VRF full line-up catalog 2023-24
 Panasonic (HVAC)|https://aircon.cis.panasonic.com/wp-content/uploads/installation_instruction_technical_data_outdoors_6n_me1_td831159-00.pdf|ECOi 6N outdoor technical data
+Marvair|https://resource.gemaire.com/is/content/Watscocom/Gemaire/marvair_avpa12aca036m5-a2-100_article_1371469406794_en_ss.pdf?fmt=pdf|AVPA12 spec sheet
