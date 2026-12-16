@@ -364,3 +364,10 @@ Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVC%
 Carver Pump Company|https://www.hasmak.com.tr/yeni/eta-series.pdf|eta series (distributor copy)
 Columbia Boiler Company|https://www.questargas.com/ForEmployees/qgcOperationsTraining/Boilers/Columbia%20MPH_20.pdf|MPH 20 manual
 Cleveland Controls|https://iportal2.schneider-electric.com/Contents/docs/AFS%20SERIES%20INSTALLATION%20MANUAL.PDF|AFS series installation manual
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-1847.pdf|CR, CRI, CRN vertical multistage pumps, North America, 60 Hz
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-3652826.pdf|TPE E-circulators product guide
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-4112587.pdf|NB, NBG, NK, NKG data booklet
+Grundfos|https://api-sand.grundfos.com/literature/Grundfosliterature-1584568.pdf|NB, NBE, NK, NKE data booklet
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6911458.pdf|GENIECON panel data booklet
+Grundfos|https://www.lenntech.com/uploads/grundfos/97924257/Grundfos_MAGNA3-32-100.pdf|MAGNA3 32-100 data sheet
+Grundfos|https://www.lenntech.com/uploads/grundfos/97924246/Grundfos_MAGNA3-25-80.pdf|MAGNA3 25-80 data sheet
