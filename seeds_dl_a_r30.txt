@@ -1,0 +1,10 @@
+# Downloader A r30: literature and product category pages
+AMTROL|https://www.amtrol.com/literature/
+AMTROL|https://www.amtrol.com/submittal/
+AMTROL|https://www.amtrol.com/commercial/hydronic-heating-chilled-water-products/
+AMTROL|https://www.amtrol.com/commercial/plumbing-domestic-hot-water-products/
+AMTROL|https://www.amtrol.com/commercial/pump-systems/
+AMTROL|https://www.amtrol.com/heating-systems/
+AMTROL|https://www.amtrol.com/plumbing-hot-water/
+Munters|https://www.munters.com/en-us/products-cms/dehumidifiers/hcd-series
+Camfil|https://www.camfil.com/en-us/products/general-ventilation-filters

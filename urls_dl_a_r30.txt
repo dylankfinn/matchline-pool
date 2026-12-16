@@ -1,0 +1,41 @@
+# Downloader A r30: direct links (expansion tanks, dehumidifiers, filters)
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/12/MC2682-01_24-EXTROL-ASME-Brochure.pdf|MC2682-01_24-EXTROL-ASME-Brochure
+AMTROL|https://www.amtrol.com/wp-content/uploads/2026/02/MC10367-01_26-InSight-Glass-sales-sheet.pdf|MC10367-01_26-InSight-Glass-sales-sheet
+AMTROL|https://www.amtrol.com/wp-content/uploads/2019/06/9003-036-03_19-EXTROL-Sizing.pdf|9003-036-03_19-EXTROL-Sizing
+AMTROL|https://www.amtrol.com/wp-content/uploads/2019/06/9003-040-03_19-MC-1150-2-4-8.pdf|9003-040-03_19-MC-1150-2-4-8
+AMTROL|https://www.amtrol.com/wp-content/uploads/2019/06/9017-100-03_19-MC1140-Tech-Bull-EXTROL.pdf|9017-100-03_19-MC1140-Tech-Bull-EXTROL
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/9017-093-04_24-EXTROL-AX-Series-IO.pdf|9017-093-04_24-EXTROL-AX-Series-IO
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/9017-094-04_24-EXTROL-L-Series-IO.pdf|9017-094-04_24-EXTROL-L-Series-IO
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/9017-099-04_24-EXTROL-L-Replacement-Bladder.pdf|9017-099-04_24-EXTROL-L-Replacement-Bladder
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/9017-095-04_24-EXTROL-LBC-Series-IO.pdf|9017-095-04_24-EXTROL-LBC-Series-IO
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/9017-088-04_24-EXTROL-LBC-Replace-Bladder-IO.pdf|9017-088-04_24-EXTROL-LBC-Replace-Bladder-IO
+AMTROL|https://www.amtrol.com/wp-content/uploads/2026/10/MC10253-10_26-Amtrol_Warranty.pdf|MC10253-10_26-Amtrol_Warranty
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-40.pdf|EXTROL ASME submittal data book page 40
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-41.pdf|EXTROL ASME submittal data book page 41
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-42.pdf|EXTROL ASME submittal data book page 42
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-43.pdf|EXTROL ASME submittal data book page 43
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-44.pdf|EXTROL ASME submittal data book page 44
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-45.pdf|EXTROL ASME submittal data book page 45
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-46.pdf|EXTROL ASME submittal data book page 46
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-47.pdf|EXTROL ASME submittal data book page 47
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-48.pdf|EXTROL ASME submittal data book page 48
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-49.pdf|EXTROL ASME submittal data book page 49
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-50.pdf|EXTROL ASME submittal data book page 50
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-51.pdf|EXTROL ASME submittal data book page 51
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-52.pdf|EXTROL ASME submittal data book page 52
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-53.pdf|EXTROL ASME submittal data book page 53
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-54.pdf|EXTROL ASME submittal data book page 54
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-55.pdf|EXTROL ASME submittal data book page 55
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-56.pdf|EXTROL ASME submittal data book page 56
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-57.pdf|EXTROL ASME submittal data book page 57
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-58.pdf|EXTROL ASME submittal data book page 58
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-59.pdf|EXTROL ASME submittal data book page 59
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Brochure-%20Industrial%20Dehumidification.pdf|Industrial dehumidification brochure
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Product%20Guide-%20HCD4500.pdf|HCD4500 product guide
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Product%20Guide-%20HCD2250.pdf|HCD2250 product guide
+Camfil|https://www.camfil.com/product/documents/dam/30261/Product-Documentation-Durafil-ES.pdf|Durafil ES product documentation
+Camfil|https://www.camfil.com/product/documents/dam/29580/Brochures-Durafil-ES.pdf|Durafil ES brochure
+Camfil|https://www.camfil.com/product/documents/dam/37003/Product-Documentation-Durafil-ESB.pdf|Durafil ESB product documentation
+Camfil|https://www.camfil.com/product/documents/dam/46481/Product-Documentation-Cam-Flo-ES.pdf|Cam Flo ES product documentation
+Camfil|https://www.camfil.com/product/documents/dam/34583/Product-Documentation-Megalam-ES-Fabsafe.pdf|Megalam ES Fabsafe product documentation
+Camfil|https://www.camfil.com/dam/files/9181/1647032/Data-Sheet---International--en----Opakfil-ES.pdf|Opakfil ES data sheet
