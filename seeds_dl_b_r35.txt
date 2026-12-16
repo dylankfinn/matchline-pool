@@ -17,3 +17,20 @@ Viega|https://www.viega.us/en/products/Catalog/Heating-and-Cooling-Systems/Heati
 Thermal Care, Inc.|https://thermalcare.com/4-to-40-ton-portable-chillers/
 Tempeff North America|https://www.tempeff.com/products/
 Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/hv600-drive/-/content/_37db237b-d17e-47e9-9eea-7ae1eee099ce_Manuals-All
+Daikin Industries|https://daikincomfort.com/products/commercial-systems
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/split-systems/air-conditioners
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/split-systems/heat-pumps
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/split-systems/air-handlers
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/packaged-systems
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/packaged-systems/air-conditioners
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/packaged-systems/heat-pumps
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/packaged-systems/gas---electrics
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/packaged-systems/m-series
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/variable-refrigerant-volume
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/variable-refrigerant-volume/vrv-air-cooled-systems
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/variable-refrigerant-volume/vrv-water-cooled-systems
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/variable-refrigerant-volume/vrv-ventilation
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/variable-refrigerant-volume/vrv-indoor-units
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/commercial-controls
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/hot-water-generators
+Daikin Industries|https://daikincomfort.com/products/commercial-systems/hot-water-generators/mega-q
