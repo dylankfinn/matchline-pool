@@ -82,3 +82,29 @@ Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/docume
 Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/O~G83K~kkSY~aLACbmWmKw/content|Siemens damper actuator document O~G83K~kkSY~aLACbmWmKw
 Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/YkzcCW~eaBd08rPL2DuR7A/content|Siemens damper actuator document YkzcCW~eaBd08rPL2DuR7A
 Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/XmVQN1vbYrRy3zyNfD4pmg/content|Siemens damper actuator document XmVQN1vbYrRy3zyNfD4pmg
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-pdx--liebert-pcw-system-design-manual_00.pdf|liebert-pdx--liebert-pcw-system-design-manual_00
+Vertiv (Thermal)|https://prep.vertiv.com/495315/globalassets/products/thermal-management/in-row-cooling/liebert-crv-row-based-cooling-system-design-manual.pdf|liebert-crv-row-based-cooling-system-design-manual
+Vertiv (Thermal)|https://www.vertiv.com/49f38b/globalassets/shared/liebert-crv-guide-specifications-sl-11978gs.pdf|liebert-crv-guide-specifications-sl-11978gs
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/sl-70373_rev0_web.pdf|sl-70373_rev0_web
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-control-system-guide-specifications.pdf|liebert-cw-control-system-guide-specifications
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-pdx-pcw-thermal-management-system-user-manual_01.pdf|liebert-pdx-pcw-thermal-management-system-user-manual_01
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-cw-system-design-manual_00.pdf|liebert-cw-system-design-manual_00
+Vertiv (Thermal)|https://www.vertiv.com/49f3a0/globalassets/shared/liebert-crv-row-based-cooling-system-user-manual-sl-11975.pdf|liebert-crv-row-based-cooling-system-user-manual-sl-11975
+Vertiv (Thermal)|https://www.vertiv.com/49039d/globalassets/shared/sl-80069_reva_08-25-gs-locked.pdf|sl-80069_reva_08-25-gs-locked
+Vertiv (Thermal)|https://www.vertivco.com/49d640/globalassets/products/thermal-management/room-cooling/vertiv-liebert-pcw-nominal-035-170kw-guide-specifications-sl-70836.pdf|vertiv-liebert-pcw-nominal-035-170kw-guide-specifications-sl-70836
+Vertiv (Thermal)|https://www.vertiv.com/491e2b/globalassets/shared/liebert-pcw---user-manual---english---10012648man_eng.pdf|liebert-pcw---user-manual---english---10012648man_eng
+Vertiv (Thermal)|https://www.vertiv.com/4a243c/globalassets/shared/vertiv-coolphase-perimeter-low-gwp-system-design-user-manual-sl-71322.pdf|vertiv-coolphase-perimeter-low-gwp-system-design-user-manual-sl-71322
+Vertiv (Thermal)|https://www.vertiv.com/4a8693/globalassets/products/thermal-management/room-cooling/liebert-pcw-chilled-water-room-cooling-units-installeruser-guide-sl-19831.pdf|liebert-pcw-chilled-water-room-cooling-units-installeruser-guide-sl-19831
+Vertiv (Thermal)|https://www.vertiv.com/4a8493/globalassets/shared/liebert-crv-ds-en-na-sl-71133-web.pdf|liebert-crv-ds-en-na-sl-71133-web
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/shared/liebert-mini-mate2--5-tons-user-manual.pdf|liebert-mini-mate2--5-tons-user-manual
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/shared/liebert-mini-mate2-2--3-tons-user-manual_00.pdf|liebert-mini-mate2-2--3-tons-user-manual_00
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/shared/liebert-mini-mate2-8-tons-user-manual_00.pdf|liebert-mini-mate2-8-tons-user-manual_00
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-mini-mate2-1--1.5-tons-user-manual_00.pdf|liebert-mini-mate2-1--1.5-tons-user-manual_00
+Vertiv (Thermal)|https://www.vertiv.com/4a1f6d/globalassets/products/thermal-management/room-cooling/liebert-mini-mate-ceiling-mounted-variable-capacity-cooling-17.5kw/liebert-mini-mate-variable-capacity-installeruserguide.pdf|liebert-mini-mate-variable-capacity-installeruserguide
+Vertiv (Thermal)|https://vertiv.com/4ab252/globalassets/products/thermal-management/high-density-solutions/vertiv-liebert-xdv-cooling-module-/liebert-xdv-user-manual.pdf|liebert-xdv-user-manual
+Vertiv (Thermal)|https://www.vertiv.com/49f39d/globalassets/products/thermal-management/in-row-cooling/liebert-crv-crd10-user-manual-sl-70637.pdf|liebert-crv-crd10-user-manual-sl-70637
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/high-density-solutions/liebert-xdu-liquid-to-air-heat-exchange-for-chip-cooling-installeruser-guide.pdf|liebert-xdu-liquid-to-air-heat-exchange-for-chip-cooling-installeruser-guide
+Vertiv (Thermal)|https://vertiv.com/4ab228/globalassets/products/thermal-management/high-density-solutions/liebert-xdh-xdc-user-manual.pdf|liebert-xdh-xdc-user-manual
+Vertiv (Thermal)|https://vertiv.com/491045/globalassets/products/thermal-management/high-density-solutions/vertiv-liebert-xdo-cooling-module/liebert-xdo-user-manual.pdf|liebert-xdo-user-manual
+Vertiv (Thermal)|https://www.vertiv.com/48fc0b/globalassets/shared/vertiv-liebert-crv-crd25-and-crd35-row-based-cooling-system-user-manual.pdf|vertiv-liebert-crv-crd25-and-crd35-row-based-cooling-system-user-manual
+Vertiv (Thermal)|https://inte.vertiv.com/48eb69/globalassets/products/thermal-management/in-row-cooling/vertiv-liebert-crv-cw-user-manual-sl-70748.pdf|vertiv-liebert-crv-cw-user-manual-sl-70748
