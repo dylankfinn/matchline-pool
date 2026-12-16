@@ -1,0 +1,12 @@
+Indeeco|https://indeeco.com/products/unit-heaters
+Indeeco|https://indeeco.com/products/wall-ceiling-floor-heaters
+Indeeco|https://indeeco.com/resources/tech-docs/
+Chromalox|https://www.chromalox.com/en/catalog/comfort-heating
+Markel|https://www.tpicorp.com/markel
+Raywall|https://www.tpicorp.com/raywall
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/horizontal-low-profile
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/horizontal-high-performance
+Johnson Controls (YORK)|https://johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/vertical-high-performance
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/floor-mounted-vertical-fan-coil-units
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/HVAC-Equipment/Air-Distribution/Terminal-Units/Fan-Coil-Units/Vertical-High-Rise
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/blower-coil-units/horizontal-and-vertical-blower-coil-units
