@@ -17,3 +17,11 @@ Williams Comfort Products|https://williamsfancoil.com/documents/cv-f-cased-verti
 Williams Comfort Products|https://williamsfancoil.com/documents/lh-b-ceiling-mount-basic-002-012-drawing.pdf|LH-B drawing
 Williams Comfort Products|https://williamsfancoil.com/documents/hh-b-horizontal-basic-006-012-drawing.pdf|HH-B drawing
 Williams Comfort Products|https://williamsfancoil.com/documents/hh-b-horizontal-basic-015-022-drawing.pdf|HH-B drawing 015-022
+Daikin Applied|https://www.hts.com/wp-content/uploads/2019/03/Daikin_CAT_770-17_LR_HiLine_Vert-Stack_Fan_Coil_Catalog-1.pdf|CAT 770-17 HiLine vertical stack fan coil catalog
+Daikin Applied|https://daikinlatam.com/wp-content/uploads/2018/05/CAT_770-15_HiLine_Vert-Stack_Fan_Coil.pdf|CAT 770-15 HiLine vertical stack fan coil catalog
+Daikin Applied|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/OptiLine Vertical Stacked Fan Coil Brochure - Daikin ASP 31-503LR.pdf/|OptiLine vertical stacked fan coil brochure
+Daikin Applied|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT 727-10.pdf/|CAT 727-10
+Daikin Applied|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT 726-8 (Online).pdf|CAT 726-8
+Daikin Applied|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19158.pdf|ED 19158
+Daikin Applied|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19141-1.pdf|ED 19141-1
+Daikin Applied|https://www.hts.com/wp-content/uploads/2019/03/LargeCapacityBrochure-1.pdf|Large capacity fan coil brochure
