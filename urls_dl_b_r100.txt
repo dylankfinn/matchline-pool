@@ -1,0 +1,67 @@
+Superior Radiant Products|https://hvacdirect.com/media/pdf/SRP-Series-S-Spec.pdf|Series S high intensity heater specification
+Diversified Heat Transfer|https://www.dhtnet.com/wp-content/uploads/2025/01/STP-IOM_REV5_09.11.24.pdf|STP series IOM
+Diversified Heat Transfer|https://www.dhtnet.com/wp-content/uploads/2019/03/SP-Series-IOM_REV2_053119_FINAL_2.pdf|SP series IOM
+Diversified Heat Transfer|https://www.dhtnet.com/wp-content/uploads/2019/06/SuperPlate-IOM_REV1_010219.pdf|SuperPlate IOM
+Diversified Heat Transfer|https://www.dhtnet.com/wp-content/uploads/2017/01/DHT-1520-3-SERIES.pdf|1520-3 series
+Diversified Heat Transfer|https://www.dhtnet.com/wp-content/uploads/2026/06/EWx-IOM-5.26.2026-Rev-1.pdf|EWx series IOM
+Vortec|http://www.newmantools.com/vortec/vortec_product_guide3002nt.pdf|Vortec product guide
+Vortec|https://www.newmantools.com/vortec/Vortec_Enclosure_Coolers_nt.pdf|Vortec enclosure coolers
+Klingenburg|http://www.klingenburg.de/fileadmin/user_upload/germany/Downloads/ROTOR/Klingenburg_RRU_ECO_Rev_i-EN_250322.pdf|RRU ECO rotary heat exchanger
+Klingenburg|http://www.klingenburg.de/fileadmin/user_upload/germany/Downloads/PWT/PWT_K01E.pdf|PWT crossflow plate heat exchanger
+Ductmate Industries|https://resource.gemaire.com/is/content/Watscocom/Gemaire/ductmate_d3510ga_article_1420814292569_en_subs.pdf|D3510GA submittal
+Ductmate Industries|https://resource.gemaire.com/is/content/Watscocom/Gemaire/ductmate_440316x58_article_1422491508942_en_subs.pdf|440316X58 submittal
+Ductmate Industries|https://externalassets.unilogcorp.com/ASSETS/DOCUMENTS/ITEMS/EN/Ductmate_CSM10GA_Specification_Sheet.pdf|CSM10GA spec sheet
+Ductmate Industries|https://ductmate.com/wp-content/uploads/2019/01/SpiralmateSpec.pdf|Spiralmate spec
+Ductmate Industries|https://resource.carrierenterprise.com/is/content/Watscocom/ductmate_d3530al_article_1420814292594_en_subs|D3530AL submittal
+Paragon Controls|https://www.kele.com/Catalog/07%20Flow/PDFs/FE-1050%20Data%20Sheet.pdf|FE-1050 fan inlet airflow element
+Paragon Controls|https://paragoncontrols.com/wp-content/uploads/2021/03/FE-1500-Tech-Data-Sheet.pdf|FE-1500 airflow station data sheet
+Paragon Controls|https://paragoncontrols.com/wp-content/uploads/2021/03/OAFE-1550-Tech-Data-Sheet.pdf|OAFE-1550 data sheet
+Paragon Controls|https://paragoncontrols.com/wp-content/uploads/2021/03/OAFE-1550-IOM.pdf|OAFE-1550 IOM
+Paragon Controls|https://paragoncontrols.com/wp-content/uploads/2021/07/OAFE-2000-Tech-Data-Sheet.pdf|OAFE-2000 data sheet
+Paragon Controls|https://paragoncontrols.com/wp-content/uploads/2021/03/MFE-1000-IOM.pdf|MFE-1000 IOM
+Paragon Controls|https://paragoncontrols.com/wp-content/uploads/2021/03/MFE-3000-Tech-Data-Sheet.pdf|MFE-3000 data sheet
+Delhi Industries|https://eccosupply.ca/wp-content/uploads/2020/08/Delhi-Fans.pdf|Delhi fans catalog
+Delhi Industries|https://www.brooklynfan.com/wp-content/uploads/2022/11/Delhi-Fans-200.pdf|200 series inline duct blowers manual
+Delhi Industries|https://www.brooklynfan.com/wp-content/uploads/2022/11/Delhi-Fans.pdf|Delhi fans catalog
+Delhi Industries|https://www.canarm.com/media/assets/product/documents/DPL_DPL_AF_Series_UserGuide.pdf|DPL / DPL-AF series user guide
+Delhi Industries|http://aw.absolutaire.com/docs/component_docs/blowerCatalog.pdf|belt drive forward curved blowers
+Industrial Heat Transfer|https://www.southgateprocess.com/uploadedFiles/File/IHT_General_Brochure.pdf|general brochure
+Unilux|https://www.wareinc.com/uploads/boiler_manufacturers_downloads/UNILUX-LOW-PRESSURE-STEAM-BOILERS.pdf|low pressure steam boilers
+Unilux|https://www.lathroptrotter.com/wp-content/uploads/2019/03/UNILUX-ZF-250W.pdf|ZF250W dimensional drawing
+Unilux|https://www.lathroptrotter.com/wp-content/uploads/2016/07/Unilux-Low-Pressure-Steam-Boilers.pdf|low pressure steam boilers brochure
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-1.pdf|ZF W dimensional drawing 1
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-2.pdf|ZF W dimensional drawing 2
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-3.pdf|ZF W dimensional drawing 3
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-4.pdf|ZF W dimensional drawing 4
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-5.pdf|ZF W dimensional drawing 5
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-6.pdf|ZF W dimensional drawing 6
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-7.pdf|ZF W dimensional drawing 7
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-8.pdf|ZF W dimensional drawing 8
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-9.pdf|ZF W dimensional drawing 9
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-10.pdf|ZF W dimensional drawing 10
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-11.pdf|ZF W dimensional drawing 11
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-12.pdf|ZF W dimensional drawing 12
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-13.pdf|ZF W dimensional drawing 13
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-14.pdf|ZF W dimensional drawing 14
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-15.pdf|ZF W dimensional drawing 15
+Unilux|https://www.uniluxam.com/wp-content/uploads/w_downloads-16.pdf|ZF W dimensional drawing 16
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-1.pdf|ZF LS dimensional drawing 1
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-2.pdf|ZF LS dimensional drawing 2
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-3.pdf|ZF LS dimensional drawing 3
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-4.pdf|ZF LS dimensional drawing 4
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-5.pdf|ZF LS dimensional drawing 5
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-6.pdf|ZF LS dimensional drawing 6
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-7.pdf|ZF LS dimensional drawing 7
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-8.pdf|ZF LS dimensional drawing 8
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-9.pdf|ZF LS dimensional drawing 9
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-10.pdf|ZF LS dimensional drawing 10
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-11.pdf|ZF LS dimensional drawing 11
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-12.pdf|ZF LS dimensional drawing 12
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-13.pdf|ZF LS dimensional drawing 13
+Unilux|https://www.uniluxam.com/wp-content/uploads/ls_downloads-14.pdf|ZF LS dimensional drawing 14
+Trimteck|https://cvcontrol.com.ar/wp-content/uploads/2021/08/OpVEE-V-Notch-Ball-Valve-Technical-Brochure-CVCONTROL.pdf|OpVEE V-notch ball valve brochure
+Trimteck|http://trimteck.com/wp-content/uploads/2014/11/Trimteck-Valve-Training-Module-1-Basic-Control-Valve-Training.pdf|control valve training 1
+Trimteck|http://www.trimteck.com/wp-content/uploads/2014/11/Trimteck-Valve-Training-Module-2-Overview-of-Technical-Differentiators.pdf|control valve training 2
+Trimteck|https://trimteck.com/wp-content/uploads/2024/09/OpGL_Globe-Control-Valve-Brochure.pdf|OpGL globe control valve brochure
+Heatrim|https://www.mesales.ca/wp-content/uploads/2014/04/Heatrim-American-Submittal.pdf|baseboard submittal
+Heatrim|https://www.literature.mestek.com/dms/Sterling%20Residential%20Hydronics/Heatrim/HTP-8.pdf|HTP-8 high capacity baseboard
