@@ -41,3 +41,27 @@ Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6511950.pdf|Grun
 Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6859091.pdf|Grundfos literature 6859091
 Grundfos|https://portals.grundfos.com/content/dam/portals/extranet-landing/gpk/CM,%20CME(Data%20booklet)%20201216.pdf|CM CME data booklet
 Grundfos|https://portals.grundfos.com/content/dam/portals/extranet-landing/gpu/documents/2024-pricebooks-and-lists/2024%20CBS%20Standard%20offering%20Catalog%20V1.pdf|2024 CBS standard offering catalog
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/brochure/a-132.pdf|B&G a-132
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/brochure/d-120d.pdf|B&G d-120d
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/brochure/technoforce-xls-pump-stations-d-604e.pdf|B&G technoforce-xls-pump-stations-d-604e
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/brochure/d-603g-technoforce-pump-stations.pdf|B&G d-603g-technoforce-pump-stations
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/p82561c.pdf|B&G p82561c
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/210667D.pdf|B&G 210667D
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/p15792c.pdf|B&G p15792c
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/b-196-series-e-hsc_curves_50hz.pdf|B&G b-196-series-e-hsc_curves_50hz
+Xylem (Bell & Gossett)|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/series-80-in-line-mounted-centrifugal-pump-p81629g.pdf|B&G series-80-in-line-mounted-centrifugal-pump-p81629g
+Xylem (Bell & Gossett)|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/series-80-es-p200420f.pdf|B&G series-80-es-p200420f
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/p81545c.pdf|B&G p81545c
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/v56888b.pdf|B&G v56888b
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/series-e-80scxl-quick-guide-p2005592-rev-a.pdf|B&G series-e-80scxl-quick-guide-p2005592-rev-a
+Xylem (Bell & Gossett)|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/gmu-iom-im349-en-us.pdf|B&G gmu-iom-im349-en-us
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/g10047e.pdf|B&G g10047e
+Xylem (Bell & Gossett)|https://www.xylem.com/siteassets/brand/bell-amp-gossett/resources/manual/p81547e.pdf|B&G p81547e
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/bx-560g.pdf|B&G bx-560g
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/s-649-s-654c.pdf|B&G s-649-s-654c
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/bx-470g.pdf|B&G bx-470g
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/c900-r4-2021.pdf|B&G c900-r4-2021
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/c1000-r4-2021.pdf|B&G c1000-r4-2021
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/c3000-r4-2021.pdf|B&G c3000-r4-2021
+Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/c750-r4-2021.pdf|B&G c750-r4-2021
+Xylem (Bell & Gossett)|https://amp.xylem.com/asset/d53986c3-c471-46d0-8fbb-8e63bc87534c/CBS-Data-Center-Brochure_Single_LowRes.pdf|CBS data center brochure
