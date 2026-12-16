@@ -178,3 +178,26 @@ Mitsubishi Electric (METUS)|https://s3.amazonaws.com/fam.s3.2/damprod/Original/1
 Mitsubishi Electric (METUS)|https://resource.bakerdist.com/is/content/Watscocom/Gemaire/mitsubishi_mxz-3b24na-1_article_1369225212764_en_subs.pdf?fmt=pdf|mitsubishi_mxz-3b24na-1_article_1369225212764_en_subs
 Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/Submittal_Sheet_MXZ-SM36NL.pdf|Submittal_Sheet_MXZ-SM36NL
 Mitsubishi Electric (METUS)|https://images.greenbuildingadvisor.com/app/uploads/2020/06/16074933/SB_MXZ-3C24NA2-U1_201805_0.pdf|SB_MXZ-3C24NA2-U1_201805_0
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1152-11.pdf|Daikin Applied IM1152-11
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1419.pdf|Daikin Applied IM1419
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM980-11.pdf|Daikin Applied IM980-11
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1152-12.pdf|Daikin Applied IM1152-12
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Daikin Large Capacity Fan Coils Manual IM 390-12 LR.pdf|Daikin Applied Daikin Large Capacity Fan Coils Manual IM 390-12 LR
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1399.pdf|Daikin Applied IM1399
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_817-9.pdf|Daikin Applied IM_817-9
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM 915-16_pub 7 3 25.pdf|Daikin Applied IM 915-16_pub 7 3 25
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1396.pdf|Daikin Applied IM1396
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM 672-22.pdf|Daikin Applied IM 672-22
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_830_UV_AHF-B-V-R_7-20_LR.pdf|Daikin Applied IM_830_UV_AHF-B-V-R_7-20_LR
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/OptiLine Vertical Stack Fan Coils - Daikin IM 1272.pdf|Daikin Applied OptiLine Vertical Stack Fan Coils - Daikin IM 1272
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1386.pdf|Daikin Applied IM1386
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_817_UV-AVS-V-B-R_7-15_LR.pdf|Daikin Applied IM_817_UV-AVS-V-B-R_7-15_LR
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM 672-26_pub 7 3 25.pdf|Daikin Applied IM 672-26_pub 7 3 25
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1392.pdf|Daikin Applied IM1392
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/PreciseLine - CAT 729.pdf|Daikin Applied PreciseLine - CAT 729
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Magnitude WME-C - CAT 641.pdf|Daikin Applied Magnitude WME-C - CAT 641
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT 726-9.pdf|Daikin Applied CAT 726-9
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Pathfinder - CAT 640.pdf|Daikin Applied Pathfinder - CAT 640
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Self-Contained SWP - CAT 861 (pub 3-3-25).pdf|Daikin Applied Self-Contained SWP - CAT 861 (pub 3-3-25)
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT575_pub_7-15-2026.pdf|Daikin Applied CAT575_pub_7-15-2026
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/downloadDocument/media/98923|Daikin Applied document 98923
