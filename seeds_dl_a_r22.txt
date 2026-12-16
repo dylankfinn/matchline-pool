@@ -1,0 +1,254 @@
+# Downloader A r22: deepening thin ranked makers (all earlier literature pages for them, most never run against this pool)
+ABB (HVAC drives)|https://new.abb.com/drives/segments/hvac
+AMTROL|https://www.amtrol.com/
+AMTROL|https://www.amtrol.com/wp-content/uploads/2024/04/MC4400_04_24_Submittal_Data_Book.pdf|Submittal data book MC4400
+AMTROL|https://www.amtrol.com/wp-content/uploads/2019/06/MC10323-06_19-Hydronic-Expansion-Tank-Typical-Spec.pdf|Hydronic expansion tank typical spec
+Air Enterprises|https://www.airenterprises.com/
+Air Enterprises|https://monman.com/air-enterprises-custom-air-handlers
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-572l_08a_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-576l_08b_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-598l_11a_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-4302-dualarm-pumps/100-562l_06a_4_4302-ivs_de_hvac_pumping_submittal.pdf|4302 Design Envelope submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/specifications/submittal-data/design-envelope-6800-vertical-multistage-boosters/100-612_de_including-permanent-magnet_6800g-with-3-pumps_submittal.pdf|6800 booster submittal
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/~/media/documents/sales-and-marketing/solution-outlines/100-111_designenvelope_fullconslidated_solutionoutline.pdf|Design Envelope solution outline
+Armstrong Fluid Technology|https://armstrongfluidtechnology.com/
+Bradford White (Laars)|https://www.laars.com/document-library
+Bradford White (Laars)|https://www.laars.com/document-library?cats=37/
+Bradford White (Laars)|https://laars.com/document-library?cats=31
+Bradford White (Laars)|https://www.laars.com/document-library?cats=31
+Bradford White (Laars)|https://www.laars.com/
+Bradford White (Laars)|https://www.laars.com/document-library?cats=37
+Bradford White (Laars)|https://www.laars.com/document-library?cats=84
+Bradford White (Laars)|https://www.laars.com/images/uploads/products/1431-NH.pdf|1431 NH
+Camfil|https://www.camfil.com/en-us/products/general-ventilation-filters/compact-filters_header-frame/opakfil/durafil-es--_-68947
+Camfil|https://www.camfil.com/en-us
+Camfil|https://camfil.com/damdocuments/38725/91088/camfil-usa-product-catalog.pdf|Camfil USA product catalog
+Camfil|https://www.camfil.com/damdocuments/29582/29415/brochure-general-products.pdf|General products brochure
+Camfil|https://www.camfil.com/dam/files/214856/1672861/Data-Sheet---International--en----Hi-Flo.pdf|Hi-Flo data sheet
+Camfil|https://www.camfil.com/dam/files/14623/1652626/Data-Sheet---International--en----Hi-Flo-M-P-TM.pdf|Hi-Flo M P TM data sheet
+Danfoss (Climate Solutions)|https://www.danfoss.com/en-us/
+Danfoss (Climate Solutions)|https://www.danfoss.com/en-gb/products/dds/low-voltage-drives/vlt-drives/vlt-hvac-drive-fc-102/
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16Z222.pdf|VLT HVAC drive manual MG16Z222
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16Z102.pdf|VLT HVAC drive manual MG16Z102
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16C302.pdf|VLT HVAC drive manual MG16C302
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/352887/AJ299549559248en-001901.pdf|VLT HVAC drive FC 102 guide
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/277767/AJ361178814187en-US0401.pdf|VLT HVAC drive guide (US)
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/273439/AJ361178969194en-US0201.pdf|VLT HVAC drive guide (US)
+Delta Controls|https://deltacontrols.com/es/catalog/
+Delta Controls|https://deltacontrols.com/fr/catalog/
+Delta Controls|https://www.deltacontrols.com/
+Delta Controls|https://deltacontrols.com/?p=23467
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3_Sensor_Hub_2.0_Catalog_Sheet.pdf|O3 Sensor Hub 2.0 catalog sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3-HUB-EnXXX_Catalog_Sheet-1.pdf|O3 HUB EnOcean catalog sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3-Sensor-Hub-2-Rev4.pdf|O3 Sensor Hub 2
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3-HUB-Application-Guide.pdf|O3 HUB application guide
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_O3-Hub.pdf|Product catalog O3 Hub
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_O3-Sense.pdf|Product catalog O3 Sense
+Distech Controls|https://www.distech-controls.com/
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-TU_IG/raw/resource/enus/ECY-TU_IG.pdf|ECY-TU install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-STAT_SP/raw/resource/enus/ECY-STAT_SP.pdf|ECY-STAT spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-Equipment-Series_SS/raw/resource/enus/ECY-Equipment-Series_SS.pdf|ECY equipment series spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-CSC_IG/raw/resource/enus/ECY-CSC_IG.pdf|ECY-CSC install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-S1000_SP/raw/resource/enus/ECY-S1000_SP.pdf|ECY-S1000 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-400-Series_IG/raw/resource/enus/ECY-400-Series_IG.pdf|ECY-400 install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-IO-Modules_SP/raw/resource/enus/ECY%20IO%20Modules_SP.pdf|ECY IO modules spec sheet
+Haier (GE Appliances)|https://www.haierappliances.com/content/downloads/ductless/
+Haier (GE Appliances)|https://www.geappliances.com/ge/zoneline/literature.htm
+Haier (GE Appliances)|https://www.geappliances.com/
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/vertical_series_data_manual.pdf|Zoneline vertical series data manual
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/GEA21083_Zoneline_PTAC_PrdctGde_HR.pdf|Zoneline PTAC product guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0421.pdf|Zoneline spec 20-S0421
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0221.pdf|Zoneline spec 20-S0221
+Haier (GE Appliances)|https://www.geappliances.com/content/pro/downloads/apc/2021 APC - PTAC Takeaway Flyer.pdf|PTAC flyer
+Johnson Controls (YORK)|https://www.york.com/-/media/project/jci-global/york-sites/united-states-york/insights/files/variable-air-volume-for-rooftop-units_application-guide.pdf|VAV for rooftop units application guide
+Johnson Controls (YORK)|https://www.york.com/commercial-equipment/packaged-split-dx/packaged-rooftop-units/27550tselectac_ds/york-sun-select-rooftop-units
+Johnson Controls (YORK)|https://york.com/commercial-equipment/packaged-split-dx/packaged-rooftop-units/3125tcoreachp_ds/york-sun-core-packaged-rooftop-units
+Johnson Controls (YORK)|https://www.york.com/for-your-workplace/packaged-and-split-dx-systems/packaged-rooftop-units/sun-pro-series
+Johnson Controls (YORK)|https://york.com/commercial-equipment/professionals
+Johnson Controls (YORK)|https://www.york.com/
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/horizontal-low-profile
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/horizontal-high-performance
+Johnson Controls (YORK)|https://johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/vertical-high-performance
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/fan-coil-units/floor-mounted-vertical-fan-coil-units
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/HVAC-Equipment/Air-Distribution/Terminal-Units/Fan-Coil-Units/Vertical-High-Rise
+Johnson Controls (YORK)|https://www.johnsoncontrols.com/hvac-equipment/air-distribution/terminal-units/blower-coil-units/horizontal-and-vertical-blower-coil-units
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/Products/FCUproducts.html
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/Products/VAVproducts.html
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/products/CrossReferenceFCU.htm
+Loren Cook Company|https://lorencook.com/
+Loren Cook Company|https://lorencook.com/product/ace/
+Loren Cook Company|https://www.amca.org/certified-listed/products.html?c=1106
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/1/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/2/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/3/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/4/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/5/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/6/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/7/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/8/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/9/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/10/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/11/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/12/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/13/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/14/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/15/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/16/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/17/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/18/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/19/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/20/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/21/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/22/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/23/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/24/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/25/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/26/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/27/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/28/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/29/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/30/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/31/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/32/
+Madison Air Solutions|https://www.nortekair.com/category/product-literature/page/33/
+Madison Air Solutions|https://www.nortekair.com/resources/page/1/
+Madison Air Solutions|https://www.nortekair.com/resources/page/2/
+Madison Air Solutions|https://www.nortekair.com/resources/page/3/
+Madison Air Solutions|https://www.nortekair.com/resources/page/4/
+Madison Air Solutions|https://www.nortekair.com/resources/page/5/
+Madison Air Solutions|https://www.nortekair.com/resources/page/6/
+Madison Air Solutions|https://www.nortekair.com/resources/page/7/
+Madison Air Solutions|https://www.nortekair.com/resources/page/8/
+Madison Air Solutions|https://www.nortekair.com/resources/page/9/
+Madison Air Solutions|https://www.nortekair.com/resources/page/10/
+Madison Air Solutions|https://www.nortekair.com/resources/page/11/
+Madison Air Solutions|https://www.nortekair.com/resources/page/12/
+Madison Air Solutions|https://www.nortekair.com/products/air-handlers/
+Madison Air Solutions|https://assets.reznorhvac.com/products/gas-unit-heaters
+Madison Air Solutions|https://www.nortekair.com/
+Madison Air Solutions|https://www.nortekair.com/resources/page/7
+Madison Air Solutions|https://www.nortekair.com/resources/page/8
+Madison Air Solutions|https://nortekair.com/resources/page/9
+Madison Air Solutions|https://nortekair.com/category/product-literature/page/3
+Madison Air Solutions|https://nortekair.com/category/product-literature/page/4
+Madison Air Solutions|https://assets.reznorhvac.com/products/product-catalogs-and-guides
+Madison Air Solutions|https://assets.reznorhvac.com/products/electric-heat
+Madison Air Solutions|https://assets.reznorhvac.com/products/gas-radiant
+Madison Air Solutions|https://assets.reznorhvac.com/products/docked-trailer-heaters
+Madison Air Solutions|https://assets.reznorhvac.com/products/hydronic-unit-heaters
+Madison Air Solutions|https://assets.reznorhvac.com/products/air-handler
+Madison Air Solutions|https://assets.reznorhvac.com/products/duct-furnaces
+Madison Air Solutions|https://assets.reznorhvac.com/products/air-curtains
+Madison Air Solutions|https://assets.reznorhvac.com/products/destratification-fans
+Madison Air Solutions|https://assets.reznorhvac.com/products/model-dependent-optional-accessories
+Madison Air Solutions|https://assets.reznorhvac.com/products/dedicated-outside-air-systems-doas
+Madison Air Solutions|https://assets.reznorhvac.com/products/packaged-systems
+Madison Air Solutions|https://assets.reznorhvac.com/products/ventilation-and-energy-recovery
+Madison Air Solutions|https://assets.reznorhvac.com/products/direct-fired
+Madison Air Solutions|https://assets.reznorhvac.com/products/condensers
+Madison Air Solutions|https://assets.reznorhvac.com/products/evaporative-cooling
+Madison Air Solutions|https://assets.reznorhvac.com/products/heat-pump-split
+Madison Air Solutions|https://assets.reznorhvac.com/products/waste-oil-heaters
+Madison Air Solutions|https://assets.reznorhvac.com/products/air-conditioner-split
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=8
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=10
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=11
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=12
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=13
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=15
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=18
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=20
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=21
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=22
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=29
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=30
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=31
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=32
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=33
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=37
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=38
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=41
+Marvair|https://marvair.com/service-support/literature-library
+Marvair|https://marvair.com/service-support/literature-library?p=m&id=12&nm=8AA-Wall-Mount-Heat-Pumps
+Marvair|https://www.marvair.com/
+Mestek|https://www.anemostat-hvac.com/Tech_Center/iom_manuals.asp
+Mestek|https://www.mestek.com/
+Mestek|https://anemostat-hvac.com/literature/RF11_IOM.pdf|Anemostat RF11 IOM
+Mestek|https://anemostat-hvac.com/literature/XAFT_RF-3_RF-1_IOM.pdf|Anemostat XAFT RF-3 RF-1 IOM
+Mestek|https://anemostat-hvac.com/literature/ezt_iom.pdf|Anemostat EZT IOM
+Mestek|https://www.amca.org/certified-listed/products.html?c=1249
+Midea Group|https://www.clivet.com/en/professionals/product-catalogs-brochure
+Midea Group|https://us.midea.com/
+Midea Group|https://www.midea.com/content/dam/midea-aem/mbt/v8-product/PD_Midea_VRF_V8 Master_brochure.pdf|V8 VRF brochure
+Midea Group|https://www.midea.com/content/dam/midea-aem/au/au-new/vrf/mv8-252wv2rn1e(ma)/V8-master.pdf|V8 VRF master
+Midea Group|https://www.midea.com/content/dam/midea-aem/id/PD-Midea-V8S-VRF-Catalogue-2025-06-30-V6.pdf|V8S VRF catalogue
+Midea Group|https://midea.com/content/dam/midea-aem/de/hvac/vrf/v8-controller/PD-Midea-V8-VRF-Controller-solution-English-2024-02-02-V1.pdf|V8 VRF controller solution
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/Mini-MD24IU-100B-EN.pdf|Mini VRF MD24IU
+Multistack|https://www.multistack.com/literature/product-catalogs/
+Multistack|https://www.multistack.com/
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Product Guide- DryCool HCUi.pdf|DryCool HCUi product guide
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Engineering%20Catalog-%20DryCool%20Standard%20System.pdf|DryCool standard engineering catalog
+Munters|https://webdh.munters.com/webdh/BrochureUploads/Brochure- Industrial Dehumidification.pdf|Industrial dehumidification brochure
+Munters|https://www.munters.com/en-us/
+NuClimate Air Quality Systems|https://www.nuclimate.com/
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/Panasonic/HVAC/Catalogue/PDF/FSV_VRF_System_Catalog.pdf|FSV VRF system catalog
+Panasonic (HVAC)|https://www.panasonicproclub.com/uploads/LT/catalogues/VRF_GEN_26_LR.pdf|VRF catalog 2026
+Panasonic (HVAC)|https://na.panasonic.com/us/hvac
+Panasonic (HVAC)|https://constructioninstruction.com/wp-content/uploads/2019/05/WhisperGreen-Select-Specificatoin-Submittal-Data-Sheets_All-6-Models.pdf|WhisperGreen Select submittal data sheets (6 models)
+Panasonic (HVAC)|https://constructioninstruction.com/wp-content/uploads/2021/04/Value-DC-Specification-Submittal-Data-Sheets.pdf|WhisperValue DC submittal data sheets
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic - FV-11VK3 - Submittal Sheet.pdf|FV-11VK3 submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-05-11VKSL1-Submittal-Sheet.pdf|FV-05-11VKSL1 submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0510VSA1-Submittal.pdf|FV-0510VSA1 submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0709VBL1-Specification-Sheet-4.28.26.pdf|FV-0709VBL1 spec sheet
+Panasonic (HVAC)|https://www.buildersshow.com/assets/docs/ibs/pressReleases/ExhibitorProductLit_39408_IAQSlimJimJuly2021.pdf|IAQ product literature (Slim Jim)
+Panasonic (HVAC)|https://www.hvacquick.com/catalog_files/Panasonic_FV-0511VKS2_Submittal.pdf|FV-0511VKS2 submittal
+Panasonic (HVAC)|https://www.hvacquick.com/catalog_files/Panasonic_FV-1115VKL2_Submittal.pdf|FV-1115VKL2 submittal
+Panasonic (HVAC)|https://www.stoneway.com/resources/Panasonic---Fans/FV-CSVK1/Specification-Sheet.pdf|FV-CSVK1 spec sheet
+Panasonic (HVAC)|https://na.panasonic.com/us/home-and-building-solutions/ventilation-indoor-air-quality
+Panasonic (HVAC)|https://www.amca.org/certified-listed/products.html?c=2663
+Price Industries|https://priceindustries.com/wp-content/uploads/Catalog_PDF-PDN-PDC-PDMC-PDSP.pdf|PDF/PDN/PDC diffuser catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Curved-Linear-Grille-and-Diffuser-Guide.pdf|Curved linear grille guide
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/complete-sections/section%20a/section-c---ceiling-diffusers.pdf|Section C ceiling diffusers
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/specifications/section%20c/ceilingdiffusers-squarerectangulardirectional.pdf|Ceiling diffusers spec
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/performance-data/section%20c/rcd-round-cone-diffuser-performance-data.pdf|RCD performance data
+Price Industries|https://priceindustries.com/wp-content/uploads/Air-Outlet-Selection-Charts.pdf|Air outlet selection charts
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/specifications/section%20a/dfr-displacement-flow-recessed-diffuser-specification-.pdf|DFR spec
+Price Industries|https://priceindustries.com/product-category/resources/
+Price Industries|https://www.priceindustries.com/
+Price Industries|https://www.amca.org/certified-listed/products.html?c=2399
+Price Industries|https://priceindustries.com/product/vertical-fan-coil/
+Price Industries|https://priceindustries.com/product/fan-coil-horizontal/
+Price Industries|https://priceindustries.com/beams/resources
+STULZ|https://www.stulz.com/en-us/products/detail/cyberaircwanddx
+STULZ|https://www.stulz.de/fileadmin/user_upload/products/Brochures_Manuals/CyberAir_Mini/STULZ_CyberAir_Mini_Brochure_2104_EN.pdf|CyberAir Mini brochure
+STULZ|https://www.stulz.com/en-us/documentation/
+STULZ|https://www.stulz-usa.com/
+STULZ|https://www.stulz.com/products/detail/cyberair-3pro-dx/
+STULZ|https://www.stulz.com/products/detail/cyberair-3pro-cw/
+Schneider Electric (Buildings)|https://www.se.com/us/en/work/products/building-management-system/
+Smardt Chiller Group|https://smardt.com/products/ad-series
+Smardt Chiller Group|https://www.smardt.com/
+Systemair (incl. Fantech)|https://www.fantech.net/support/downloads/
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/inline-fans
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/controls
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/catalogs-and-brand-overview
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/ventilation-solutions
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/commercial
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/radon-mitigation
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/bathroom-fans
+Systemair (incl. Fantech)|https://www.fantech.net/en-us/contact-and-support/downloads/fresh-air-appliances
+Systemair (incl. Fantech)|https://www.fantech.net/
+Systemair (incl. Fantech)|https://www.systemair.com/en-us/products
+Systemair (incl. Fantech)|https://www.amca.org/certified-listed/products.html?c=1009
+Taco Comfort Solutions|https://www.tacocomfort.com/knowledge-base/tech-support-documents/
+Taco Comfort Solutions|https://www.tacocomfort.com/
+Ziehl-Abegg|https://global.ziehl-abegg.com/us/en/product-range/ventilation-systems/axial-fans/fe2owlet/
+Ziehl-Abegg|https://www.ziehl-abegg.com/en-us/products/p-series
+Ziehl-Abegg|https://www.ziehl-abegg.com/us-en/
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/ZIEHL-ABEGG-Flyer-ZAplus-english.pdf|ZAplus flyer
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/campaigns/ZAplus_Next_Generation/Flyer_ZAplus_NextGen_00712197_EN_SCREEN.pdf|ZAplus NextGen flyer
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/Brochure-System-solutions-Centrifugal-fans-for-air-conditioning-technology-english.pdf|Centrifugal fans for air conditioning brochure
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/Flyer-Fans-for-heat-pumps.pdf|Fans for heat pumps flyer
+Ziehl-Abegg|https://www.amca.org/certified-listed/products.html?c=2645
+Bradford White (Laars)|https://www.laars.com/professionals/library
+Taco Comfort Solutions|https://www.tacocomfort.com/products/
