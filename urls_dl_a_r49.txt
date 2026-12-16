@@ -27,3 +27,6 @@ Mestek|https://www.literature.mestek.com/dms/SpacePak/Solstice Heat Pumps Brochu
 Mestek|https://www.literature.mestek.com/dms/SpacePak/BT2-1125.pdf|BT2-1125
 Mestek|https://www.literature.mestek.com/dms/SpacePak/SpacePak/SP-6.pdf|SP-6
 Sterling|https://www.literature.mestek.com/dms/Sterling Gas Products/Engineered Products/GIAC-10.pdf|GIAC-10
+Systemair (incl. Fantech)|https://a.storyblok.com/f/108972/x/65f073d32c/ba-h_catalog.pdf|BA-H catalog
+TROX|https://airfoil.com.au/content/uploads/2016/07/QSG-2015-Edition-5.pdf|Quick selection guide 2015 (distributor copy)
+TROX|https://www.stage2.airfoil.com.au/wp-content/uploads/2024/06/TROX-Airfoil-Catalogue.pdf|TROX catalogue (distributor copy)
