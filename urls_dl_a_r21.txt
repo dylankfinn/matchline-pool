@@ -118,3 +118,10 @@ GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Compact-Bel
 GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Vertical-Combination-Engineering-Cut-Sheet-1.pdf|Vertical combination engineering cut sheet (rep copy)
 GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Console-Water-to-Air-Installation-Operation-Manual-1.pdf|Console water-to-air IOM (rep copy)
 GeoComfort|https://enertechusa.com/wp-content/uploads/products/emel1001-residential-catalog-web.pdf|Residential catalog (Enertech)
+Hitachi|https://www.rsd.net/assets/item/2465.pdf|RAC-GJ24WHAA / RAK-GJ24PHAA 24k wall mount heat pump submittal
+Hitachi|https://www.rsd.net/assets/item/2517.pdf|PAS-09BUFASDQ1 / PPK-B09UFA1DQ 9k wall mount heat pump submittal
+Hitachi|https://www.rsd.net/assets/item/2542.pdf|RAM-G36N4HAA 4-port 36k multi outdoor unit submittal
+Hitachi|https://www.rsd.net/assets/item/2594.pdf|Ductless submittal
+Hitachi|https://www.rsd.net/assets/item/2606.pdf|PPFC-B09..B48UFA1DQ ceiling suspended indoor units IOM P02363Q
+Hitachi|https://www.rsd.net/assets/item/2478.pdf|PPK-B09..B30UFA1DQ high wall indoor units IOM
+Hitachi|https://www.rsd.net/assets/item/2417.pdf|PAS-12..36BLFASDQ1 low ambient outdoor units IOM P02386Q
