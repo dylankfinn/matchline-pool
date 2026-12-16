@@ -246,3 +246,9 @@ Nailor Industries|https://www.nailor.com/sites/default/files/documents/WLFCG_0.p
 Nailor Industries|https://www.nailor.com/sites/default/files/2024-01/WSSFPTU.pdf|Series fan powered terminal unit
 Nailor Industries|https://www.nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-LouverHurricaneFloridaVertical_9.pdf|Hurricane louver Florida vertical submittal
 Nailor Industries|https://www.nailor.com/sites/default/files/images/product/submittal/NailorSubmittals-LouverHurricaneMiamiDadeWindDriven_11.pdf|Miami-Dade wind driven louver submittal
+Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/07/Hisense-catalogo-VRF-2022-accessori.pdf|VRF catalog 2022 accessories
+Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/07/Hisense-catalogo-VRF-2022-sistemi-di-controllo.pdf|VRF catalog 2022 controls
+Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/07/Hisense-catalogo-VRF-2022-unità-interne.pdf|VRF catalog 2022 indoor units
+Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/07/Hisense-catalogo-VRF-2022-unita%CC%80-esterne.pdf|VRF catalog 2022 outdoor units
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688338_HISENSE_AST-24UW3SDN01B-IDU_24MBH_WMNT_Specification_Sheet.pdf|AST-24UW3SDN01B wall mount spec sheet
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688339_HISENSE_AMW2-18U3SFA-ODU_18MBH_HT_PMP_Catalog.pdf|AMW2-18U3SFA outdoor unit catalog

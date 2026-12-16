@@ -15,3 +15,4 @@ Condair Group (Nortec)|https://www.condair.co.uk/
 EVAPCO|https://www.evapco.com/resources/documents
 CaptiveAire|https://www.captiveaire.com/request-handler/search-results?id=-1
 CaptiveAire|https://captiveaire.com/request-handler/search-results?id=17
+Hisense HVAC|https://hisense-usa.com/commercial-air
