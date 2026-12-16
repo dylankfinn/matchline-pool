@@ -151,3 +151,12 @@ Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-brochure-en-rt-1
 Condair Group (Nortec)|https://www.condair.co.uk/downloads/brochures/bro_condair_dehumidifiers_brochure_en_07-25.pdf|Dehumidifiers brochure
 Condair Group (Nortec)|https://cdn.shopify.com/s/files/1/0323/9765/6197/files/2583701-c-en-1812-nortec-gs-om.pdf|Nortec GS operation manual
 Condair Group (Nortec)|https://archive.org/download/manualsonline-id-1227e9f8-a99f-4acc-abb9-268b0e3fae0c/1227e9f8-a99f-4acc-abb9-268b0e3fae0c.pdf|Nortec GS manual (archived)
+Mitsubishi Electric (METUS)|https://resource.gemaire.com/is/content/Watscocom/Gemaire/mitsubishi_puz-ha30nha4_article_1369225212943_en_subs.pdf?fmt=pdf|PUZ-HA30NHA4 submittal
+Mitsubishi Electric (METUS)|https://hvacdirect.com/media/pdf/SB_PEAD-A36AA7_PUZ-HA36NHA5_201712.pdf|PEAD-A36AA7 PUZ-HA36NHA5 submittal
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/PVA-A36AA7_Submittal.pdf|PVA-A36AA7 submittal
+Mitsubishi Electric (METUS)|https://greenbuildingadvisor.com/sites/default/files/PVA-A36AA7___PUZ-HA36NHA5_Product_Data_Sheet-en-2.pdf|PVA-A36AA7 PUZ-HA36NHA5 product data sheet
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_PKA-AK36NL_PUZ-AK36NL.pdf|PKA-AK36NL PUZ-AK36NL submittal
+Mitsubishi Electric (METUS)|https://hvacdirect.com/media/pdf/SB_PVA-A42AA7_PUZ-HA42NKA_201806_0.pdf|PVA-A42AA7 PUZ-HA42NKA submittal
+Mitsubishi Electric (METUS)|https://www.trane.com/content/dam/Trane/Commercial/north-america/products-systems/vrf/Trane-Mitsubishi-Electric-Model-Number-Reference-Guide.pdf|Trane Mitsubishi Electric model number reference guide
+Mitsubishi Electric (METUS)|https://trane.com/content/dam/Trane/Commercial/north-america/products-systems/vrf/VRF-SLC047-EN_06102024.pdf|VRF-SLC047 CITY MULTI sales
+Mitsubishi Electric (METUS)|https://www.trane.com/content/dam/Trane/Commercial/global/products-systems/equipment/ductless/TR_CM_1281_08-20_S-Series_TUMY_Catalog.20200910145047749.pdf|S-Series TUMY catalog
