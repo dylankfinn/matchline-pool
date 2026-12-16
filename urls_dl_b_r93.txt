@@ -150,3 +150,4 @@ Phoenix Mfg|https://resource.gemaire.com/is/content/Watscocom/Gemaire/phoenix_is
 Phoenix Mfg|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Commercial-Aspen-Coolers-Spec-Sheet.pdf|Commercial Aspen coolers spec sheet
 Winters Instruments|https://delvalcontrols.com/wp-content/uploads/WintersFullCatalog2024.pdf|Winters full catalog 2024
 Austin Air Systems|https://s3-assets.sylvane.com/media/documents/products/austin-air-healthmate-plus-specification-sheet.pdf|HealthMate Plus specification sheet
+Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/lt/documents/TDB VRF ODU DVM S2 (R410A, 50Hz, HP) for Baltics_Ver.1.0_240820.pdf|TDB VRF ODU DVM S2 R410A HP
