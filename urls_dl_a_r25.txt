@@ -1,0 +1,31 @@
+# Downloader A r25: electric heat submittals (B = Berko, Q = QMark brand of the same maker), Hitachi
+Berko|https://marleymep.com/wp-content/uploads/MEP_CSL-Convector-B_Submittal_2024-01-web.pdf|CSL convector submittal
+Berko|https://marleymep.com/wp-content/uploads/MEP_CPL-Convector-B_Submittal_2024-01-web.pdf|CPL convector submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_CSL-Convector-B_Submittal_2025-08-web.pdf|CSL convector submittal 2025
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_ASLC-Convector-B_Submittal_2025-08-web.pdf|ASLC convector submittal
+Berko|https://www.marleymep.com/wp-content/uploads/Submittal_BDBSL-Convector-B_2026-05_v1.pdf|BDBSL convector submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_CUHS900-UnitHeat-B_Submittal_2026-07-web.pdf|CUHS900 cabinet unit heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_SSARWH-WallHeat-B_Submittal_2025-07-web.pdf|SSARWH wall heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_HT-Wallheat-B_Submittal_2026-06-web.pdf|HT wall heater submittal
+Berko|https://marleymep.com/wp-content/uploads/Submittal_FRA-WallHeat-B_2025-03_v1-Fillable.pdf|FRA wall heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_FRC-Wallheat-B_Submittal_2024-11-web-1.pdf|FRC wall heater submittal
+Berko|https://marleymep.com/wp-content/uploads/MEP_SED-WallHeat-B_Submittal_2024-01-web.pdf|SED wall heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/Submittal_HUH-UnitHeat-B_2026-06_v2-Fillable.pdf|HUH unit heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_ICST-Convector-B_Submittal_2024-01-web.pdf|ICST convector submittal
+Berko|https://marleymep.com/wp-content/uploads/MEP_CSL-Convector-B_Flyer_2024-01-web.pdf|CSL convector flyer
+Berko|https://marleymep.com/wp-content/uploads/MEP_CPL-Convector-B_Flyer_2024-01-web.pdf|CPL convector flyer
+Berko|https://marleymep.com/wp-content/uploads/MEP_ASL3-ASL5-Convector-B_Flyer_2025-03-web.pdf|ASL3/ASL5 convector flyer
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_BKOC-Baseboard-B_Submittal_2025-03-web-1.pdf|BKOC baseboard submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_HBB-Baseboard-B_Submittal_2025-04-web.pdf|HBB baseboard submittal
+Berko|https://marleymep.com/wp-content/uploads/zss-bvfko_f.pdf|BVFKO spec sheet
+Berko|https://marleymep.com/wp-content/uploads/zss-bswho_f.pdf|BSWHO spec sheet
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_SRA-WallHeat-B_Submittal_2026-01-web.pdf|SRA wall heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/Submittal_FRC-Wallheat-B_2024-04_v2-Fillable.pdf|FRC wall heater submittal (fillable)
+Berko|https://www.marleymep.com/wp-content/uploads/Submittal_MFQ-Wallheat-B_2025-03_v1-Fillable.pdf|MFQ wall heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_CSH-Convector-Q_Submittal_2024-10-web.pdf|CSH convector submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_CU900-UnitHeat-Q_Submittal_2025-07-web.pdf|CU900 cabinet unit heater submittal
+QMark|https://marleymep.com/wp-content/uploads/zss-baslo.pdf|BASLO spec sheet
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_DBSL-Convector-Q_Submittal_2025-03-web.pdf|DBSL convector submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_SLQDB-Convector-Q_Submittal_2025-03-web.pdf|SLQDB convector submittal
+Oxygen8|https://www.zebx.org/wp-content/uploads/2022/12/Oxygen8-Overview-Brochure-003.pdf|Overview brochure
+Oxygen8|https://www.zebx.org/wp-content/uploads/2022/12/Oxygen8-Overview-Presentation_ZebX.pdf|Overview presentation
