@@ -1,0 +1,41 @@
+Aspen Fan Coils|https://assets.unilogcorp.com/267/ITEM/DOC/Aspen_GAS18G_000_HTS05_Catalog.pdf|fan coils and air handlers product catalog
+Aspen Fan Coils|https://www.aspenmfg.com/wp-content/uploads/2024/10/LEW-SS-AH-002.pdf|LEW air handler spec sheet
+Aspen Fan Coils|https://s3-us-west-1.amazonaws.com/demo.pacesupply.com/DAMRoot/Original/99/Aspen_DE36B34_140L_415_Catalog.pdf|product catalog
+Aspen Fan Coils|https://documents.alpinehomeair.com/product/Aspen%20Parts%20List.pdf|parts list
+Aerofin|https://www.thermpro.com/spillover/proto/thermpro/images/literature/Aerofin-General-Products-Catalog.pdf|general products catalog
+Aerofin|https://heatrep.com/wp-content/uploads/2018/11/Aerofin-Industrial-and-Heavy-Duty-Coils.pdf|industrial and heavy duty coils
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-afl-installation-17326.pdf|model AFL installation
+Metal Industries (Metalaire)|https://www.mtncom.net/store-files/spec-sheets/MetalAire/MetalAire%20Catalog/Formations.pdf|Formations catalog
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-9000-submittals-17081.pdf|model 9000 submittals
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-up-upi-submittals-16558.pdf|model up upi submittals
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/download/model-prtb-sprtb-submittals-370.pdf|model prtb sprtb submittals
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-2000-submittals-15552.pdf|model 2000 submittals
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-l-submittals-16961.pdf|model l submittals
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-5500s-submittals-339.pdf|model 5500s submittals
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-6600-submittals-17133.pdf|model 6600 submittals
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/model-2300-submittals-15727.pdf|model 2300 submittals
+Capital Coil & Air|https://www.capitalcoil.com/wp-content/uploads/2022/03/Capital-Coils-Specification.pdf|coil specification
+Capital Coil & Air|https://capitalcoil.com/wp-content/uploads/2026/09/Horizontal-FCU-Performance.pdf|horizontal fan coil performance catalog
+Coilmaster Corp|https://coilmastercorp.com/wp-content/uploads/2025/08/FluidCoils_GuideSpecifications.pdf|fluid coils guide specifications
+Columbia Boiler Company|https://www.boilerdata.com/uploads/7/4/1/4/7414458/boiler-manual-columbia-l.pdf|L series IOM
+Columbia Boiler Company|https://www.seickel.com/steam-systems/wp-content/uploads/web_catalog/downloads/columbia-ct.pdf|CT series brochure
+Columbia Boiler Company|https://boilerdata.com/uploads/7/4/1/4/7414458/boiler-manual-columbia-wl.pdf|WL series IOM
+Columbia Boiler Company|https://www.boilerdata.com/uploads/7/4/1/4/7414458/boiler-manual-columbia-ct.pdf|CT series IOM
+Columbia Boiler Company|https://alliedbeveragetanks.com/wp-content/uploads/2018/03/Columbia-boiler-manual-mph.pdf|MPH series IOM
+Columbia Boiler Company|https://cdn.thomasnet.com/ccp/10008791/80786.pdf|CT high pressure steam boiler
+Columbia Boiler Company|https://www.pepboiler.com/wp-content/uploads/2022/01/boiler-manual-ct.pdf|CT series IOM (PEP copy)
+Crete Heat|https://crete-heat.com/wp-content/uploads/2020/05/CreteHeat_CSI-1.pdf|CSI specification 07 26 13
+Crete Heat|https://crete-heat.com/wp-content/uploads/2020/05/Installation_Training_Book.pdf|installation training book
+Crete Heat|https://www.roth-america.com/app/uploads/2020/10/Flyer-Roth-Crete-Heat.pdf|Crete-Heat flyer
+Crete Heat|https://www.roth-america.com/app/uploads/2021/02/Crete-Heat-Roth-Submittal.pdf|submittal data sheet
+Crete Heat|https://www.hydronicalternatives.com/wp-content/uploads/2023/12/CreteHeat-Install-152.pdf|installation guide
+Carlin Combustion Technology|https://carlincombustion.com/wp-content/uploads/MNEZ3P-080420-r6.pdf|EZ-1/EZ-1HP instruction manual
+Carlin Combustion Technology|https://carlincombustion.com/wp-content/uploads/MNEZ123-072916.pdf|EZ instruction manual 2016
+Carlin Combustion Technology|https://carlincombustion.com/wp-content/uploads/MNRES-071311.pdf|residential oil burner guide
+Carlin Combustion Technology|https://carlincombustion.com/wp-content/uploads/MNEZ123-020420-web.pdf|EZ instruction manual 2020
+Carlin Combustion Technology|https://www.williamson-thermoflo.com/williamson/wp-content/uploads/sites/2/2024/08/Carlin-Burner-Manual-for-WT-OWB-OWT-OSB-Series-23-121720_1.pdf|burner manual for boiler series
+Airmaster Fans|https://s3.amazonaws.com/cesco-content/unilog/Batch8/783429/42371-Catalog_1.pdf|catalog / price book 2008
+Airmaster Fans|https://cdn.dgisupply.ca/img/product-images/Asset_URL/Airmaster_01683_Catalog.pdf|catalog
+Airmaster Fans|https://www.grithappens.com/mediadata/manufpdfs/airmasterfancompany-1_1401822944.pdf|catalog
+Barcol-Air USA|http://www.barcolair.net/file/201237174624291.pdf|Air-Fit FA active chilled beam
+Barcol-Air USA|http://www.barcolair.net/file/20211012171131238.pdf|Klima 2 600 active chilled beams
