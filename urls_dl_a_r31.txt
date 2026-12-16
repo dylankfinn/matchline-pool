@@ -1,0 +1,10 @@
+# Downloader A r31: fin-tube baseboard literature (maker + distributor copies)
+Slant/Fin|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Slant_Fin_101002020_Catalog.pdf|Distributor catalog 101002020
+Slant/Fin|https://www.gtsanders.com/userfiles/ad/documents/Slant_Fin_Corporation_30752_Specification_Sheet.pdf|Specification sheet 30752
+Slant/Fin|https://www.literature.mestek.com/dms/SlantFin/350-10-3.pdf|350-10-3
+Slant/Fin|https://assets.goblueteam.com/267/ITEM/DOC/Slant_Fin_101_411_Catalog.pdf|Distributor catalog 101 411
+Slant/Fin|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Slantfin%20-%20104001050%20-%20Brochure.pdf|Brochure 104001050
+Slant/Fin|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Slantfin%20-%20104001080%20-%20Brochure.pdf|Brochure 104001080
+Slant/Fin|https://www.gtsanders.com/userfiles/ad/documents/Slant_Fin_30-75_2_Warranty.pdf|Warranty
+Slant/Fin|https://pexuniverse.com/uploads/literature/HD-850-br.pdf|HD-850 brochure
+Slant/Fin|https://www.afsupply.com/pub/media/catalog/product/matridtech/burnham/brochure/SFBL758.pdf|SFBL758 brochure
