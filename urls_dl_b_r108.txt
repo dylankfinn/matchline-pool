@@ -1,0 +1,40 @@
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2020/06/AM-Catalog-Trillium-1.pdf|Atwood & Morrill isolation and check valves catalog
+Weir Pump and Valve Solutions|https://cdn.thomasnet.com/ccp/10003547/145633.pdf|control and choke valves
+Weir Pump and Valve Solutions|https://trillium-product-viewer.v-ex.dev/assets/pdf/Atwood%20Morrill/Atwood%20Morrill%20Catalog%20Brochure%20v4%20E%20version.pdf|Atwood & Morrill catalog brochure v4
+Velan|https://velan.com/wp-content/uploads/2024/09/BRO-FLB-11-21.pdf|product range brochure
+Velan|https://img1.wsimg.com/blobby/go/8aad25b8-ce64-4961-8eb2-f49587a2b3f7/downloads/9abe6a13-6f8b-425e-9c40-2d64d98fff46/Velan%20Products%20Overview.pdf?ver=1748442485643|products overview
+Velan|https://www.aivinc.com/Assets/velan-stainless-steel-valves(1).pdf|cast stainless steel valves
+World Energy Absorption Chillers Co., Ltd|https://worldenergy.co.kr/wp-content/uploads/2019/12/Catalogue_EN.pdf|catalogue 2019
+World Energy Absorption Chillers Co., Ltd|http://worldenergy.co.kr/wp-content/uploads/2018/04/WorldEnergy_Catalogue_2017_EN.pdf|catalogue 2017
+Air Distribution Technologies (ADT)|https://pennbarry.com/file/10049/Pennbarry_Zephyr_Catalogue_PG_v12.pdf|PennBarry Zephyr ceiling exhaust fans
+Air Distribution Technologies (ADT)|https://pennbarry.com/file/9566/PennBarry_Catalog_Zephyr_Cabinet.pdf|PennBarry Zephyr cabinet fans
+Air Distribution Technologies (ADT)|https://pennbarry.com/file/10046/Pennbarry_Zephyr_Catalogue_TS_v17_updates_04122024.pdf|PennBarry Zephyr technical
+Air Distribution Technologies (ADT)|https://www.jameselectric.ca/wp-content/uploads/2013/04/Penn-Domex-Brochure1.pdf|Penn Domex brochure
+Air Distribution Technologies (ADT)|http://www.usair-eng.com/pdfs/dmx_catalog.pdf|Domex centrifugal roof exhausters
+WAGO|https://pim.galco.com/Manufacturer/Wago/TechDocument/Data%20Sheet/750-8216_dat.pdf|PFC200 750-8216 data sheet
+WAGO|https://docs.galco.com/techdoc/wago/750-8212_025-001_dat.pdf|PFC200 750-8212/025-001 data sheet
+WAGO|https://asset.conrad.com/media10/add/160267/c1/-/en/001923975DS01/datasheet-1923975-wago-bacnetip-sps-kontroler-750-831-1-ks.pdf|BACnet/IP controller 750-831 data sheet
+WAGO|https://pim.galco.com/Manufacturer/Wago/TechDocument/Data%20Sheet/750-8206_dat.pdf|PFC200 750-8206 data sheet
+WAGO|https://pim.galco.com/Manufacturer/Wago/TechDocument/Data%20Sheet/750-8213_dat.pdf|PFC200 750-8213 data sheet
+WAGO|https://ecsnz.com/perch/resources/downloads/wago/wago-building-automation.pdf|building automation brochure
+JetCool (Flex)|https://info.jetcool.com/hubfs/Marketing%20Resources%202026/Dell%20Liquid%20Cooling%20FAQ%20Sheet.pdf|liquid cooling FAQ sheet
+JetCool (Flex)|https://9360232.fs1.hubspotusercontent-na1.net/hubfs/9360232/Marketing%20Resources%202024/SmartPlate%20System%20Datasheet.pdf|SmartPlate system datasheet
+Phoenix Mfg|https://www.siglers.com/mwdownloads/download/link/id/10718|specification data
+Phoenix Mfg|https://phoenixmanufacturing.com/wp-content/uploads/pdfs/2023/06/AeroCool-Commercial-Rigid-Media-Submittal.pdf|AeroCool commercial rigid media submittal
+Phoenix Mfg|https://cdn.gateway.acpro.com/documents/PHX_MFG_PD6803C-Tech_Specs.pdf|PD6803C tech specs
+Reggio Register Co.|https://s3.amazonaws.com/rb-production/rgo/catalog.pdf|catalog
+Sunvent Industries|https://www.sunventindustries.com/docs/SUBMITTAL-EX-wOBD.pdf|model EX brick vent submittal
+Sunvent Industries|https://www.sunventindustries.com/docs/SUBMITTAL-FL.pdf|model FL brick vent submittal
+Scheuch Canada|https://scheuchna.com/wp-content/uploads/2024/05/Camcorp-Brochure.pdf|Camcorp brochure
+Scheuch Canada|https://scheuchna.com/wp-content/uploads/2020/05/Baghouse-Filter_englisch.pdf|baghouse filter brochure
+Scheuch Canada|https://scheuch-industrial-solutions.com/en/wp-content/uploads/sites/7/2025/04/Jet-Filter-Systeme_englisch.pdf|jet filter systems brochure
+nVent (Hoffman)|https://cdn.shopify.com/s/files/1/0843/1616/0235/files/Hoffman_G572026G150_SpectraCool_Outdoor_Model_SpectraCool_Indoor-Outdoor_G57_Instruction_Manual.pdf|SpectraCool G57 instruction manual
+nVent (Hoffman)|https://cdn.shopify.com/s/files/1/0843/1616/0235/files/Hoffman_G280616G100_SpectraCool_Outdoor_Model_SpectraCool_Indoor-Outdoor_G28_Instruction_Manual.pdf|SpectraCool G28 instruction manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/dam/pzbw8lvypq/89246227_a.pdf|SpectraCool N36 manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/dam//89246228_a.pdf|SpectraCool N43 manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/dam/cdzxvxrsil/89101400.pdf|SpectraCool G52 460V manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/dam//89137885.pdf|SpectraCool N16 manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/dam//89246225_a.pdf|SpectraCool G52 1-phase manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/dam/czgsaapazj/89215756_b.pdf|SpectraCool N28 R513A manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/dam/mkafpvuyvc/89246226_a.pdf|SpectraCool G28 manual
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/acquiadam/assets/89068450.pdf|SpectraCool N36 manual 2021
