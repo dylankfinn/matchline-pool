@@ -702,3 +702,7 @@ Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumen
 Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1304-1_WS_CompactHoriz_GCH-GDH_007-070_LR.pdf|IM 1304-1 compact horizontal WSHP
 Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1171-8.pdf|IM 1171-8 WSHP
 Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1237-3_WS_4-ButtonDigitalAdjstDisplSensor_LR.pdf|IM 1237-3 WSHP digital sensor
+Samsung Electronics (HVAC incl. FläktGroup)|https://partnerhub.samsung.com/sfc/servlet.shepherd/document/download/0692y000009k3r6AAA|DVM S partner document 0692y000009k3r6AAA
+Samsung Electronics (HVAC incl. FläktGroup)|https://manuals.plus/m/c18291bbd03ffde528ccccd80189d24cb62cd12a97138be5c7b8686cf6b2fad1|AM048NXMDCR/AA DVM S Eco heat recovery submittal (copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://manuals.plus/m/1cfbfb04347484490ef90f264a826410e495ed9ab383dfa18622d281cb7a6376|FJM series 3-port condensing unit submittal (copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/lt/documents/TDB%20VRF%20ODU%20DVM%20S2%20(R410A,%2050Hz,%20HP)%20for%20Baltics_Ver.1.0_240820.pdf|DVM S2 heat pump ODU technical data book (EU)
