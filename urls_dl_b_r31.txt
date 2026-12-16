@@ -1,0 +1,56 @@
+Vertiv (Thermal)|https://www.vertiv.com/48eb58/globalassets/products/thermal-management/room-cooling/liebert-dse-80-165kw-23-43-tons-downflow-system-design-manual.pdf|Liebert DSE 80-165 kW system design manual
+Vertiv (Thermal)|https://www.vertiv.com/493d54/globalassets/products/thermal-management/room-cooling/liebert-dse-50-165kw-user-manual_0.pdf|Liebert DSE installer/user guide
+Vertiv (Thermal)|https://www.vertiv.com/4a54c0/globalassets/products/thermal-management/in-row-cooling/liebert-crv-in-row-cooling-system-10-40kw/sl-11978-crv-system-design-manual-rev-17_08-23-final-locked.pdf|Liebert CRV system design catalog
+Vertiv (Thermal)|https://www.vertiv.com/4aab78/globalassets/shared/vertiv-liebert-crv-crd25-and-crd35-row-based-cooling-system-user-manual.pdf|Liebert CRV CRD25/CRD35 user manual
+Vertiv (Thermal)|https://www.vertiv.com/49cea4/globalassets/shared/liebert-crv-row-based-cooling-system-user-manual-sl-11975.pdf|Liebert CRV user manual SL-11975
+Vertiv (Thermal)|https://www.vertiv.com/496678/globalassets/shared/liebert-crv-ds-en-na-sl-71133-web.pdf|Liebert CRV data sheet SL-71133
+Vertiv (Thermal)|https://www.vertiv.com/4965ec/globalassets/products/thermal-management/in-row-cooling/vertiv-liebert-crv-row-based-cooling-unit/vertiv-liebert-crv-ds-en-na-sl-11998-web.pdf|Liebert CRV data sheet SL-11998
+Vertiv (Thermal)|https://www.vertiv.com/4922f9/globalassets/products/thermal-management/room-cooling/liebert-pdx--liebert-pcw-system-design-manual_00.pdf|Liebert PDX/PCW system design catalog
+Vertiv (Thermal)|https://www.vertiv.com/4a5142/globalassets/products/thermal-management/room-cooling/liebert-pdxpcw-guide-specifications.pdf|Liebert PDX/PCW guide specifications
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-challenger-3000challenger-itr-with-liebert-icom-operations-manual.pdf|Liebert Challenger 3000 with iCOM operations manual
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/discontinued----liebert-challenger-3000-perimeter-cooling-system/liebert-challenger-3000-technical-data-manual.pdf|Liebert Challenger 3000 technical data manual
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/discontinued----liebert-challenger-3000-perimeter-cooling-system/liebert-challenger-3000-installation-manual_00.pdf|Liebert Challenger 3000 installation manual
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/discontinued----liebert-challenger-3000-perimeter-cooling-system/liebert-challenger-3000-operation--maintenance-manual.pdf|Liebert Challenger 3000 operation and maintenance manual
+Vertiv (Thermal)|https://www.vertiv.com/49bc50/globalassets/products/thermal-management/room-cooling/new-liebert-mini-mate-ceiling-mounted-variable-capacity-cooling-10.5-14--17.5kw/liebert-mini-mate-variable-capacity-user-guide-sl-10540.pdf|Liebert Mini-Mate variable capacity user guide
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/high-density-solutions/liebert-xdu-coolant-distribution-unit-data-sheet.pdf|Liebert XDU coolant distribution unit data sheet
+Vertiv (Thermal)|https://www.vertiv.com/49f449/globalassets/products/thermal-management/high-density-solutions/liebert-dcd-water-based-cooling-modules-up-to-50-kw-with-liebert-dcp-200-kw-pumping-unit/high-density-chilled-water-product-family-brochure-sl-70934.pdf|High-density chilled water product family brochure
+Vertiv (Thermal)|https://www.vertiv.com/4afa3b/globalassets/products/thermal-management/high-density-solutions/liebert-xdu-coolant-distribution-unit-60kw-brochure.pdf|Liebert XDU 60 kW brochure
+Vertiv (Thermal)|https://www.vertiv.com/4a1ac7/globalassets/products/thermal-management/high-density-solutions/liebert-xdu-coolant-distribution-units/liebert-xdu1350-coolant-distribution-unitcdu-ds-en-na-sl-70799-web.pdf|Liebert XDU1350 CDU data sheet
+Vertiv (Thermal)|https://www.vertiv.com/494484/globalassets/shared/vertiv-liebert-xdu1350-coolant-distribution-unit_application-and-planning-guide_sl-71309.pdf|XDU1350 application and planning guide
+Vertiv (Thermal)|https://www.vertiv.com/494484/globalassets/shared/vertiv-liebert-xdu1350-coolant-distribution-unit-installation-and-commissioning-guide-xdu1350b-sl-713082.pdf|XDU1350 installation and commissioning guide
+Vertiv (Thermal)|https://www.vertiv.com/4901b5/globalassets/shared/vertiv-coolphase-flex-user-guide-sl-71376.pdf|CoolPhase Flex installer/user guide
+Vertiv (Thermal)|https://www.vertiv.com/4adcab/globalassets/shared/vertiv-coolphase-flex-r454b_user-guide_na-english_sl-80316_rev0526.pdf|CoolPhase Flex R-454B installer/user guide
+Vertiv (Thermal)|https://www.vertiv.com/4a0134/globalassets/shared/vertiv-coolphase-flex-icom-user-manual-sl-80004.pdf|CoolPhase Flex iCOM user manual
+Vertiv (Thermal)|https://www.vertiv.com/499f41/globalassets/products/thermal-management/room-cooling/liebert-pdx-pcw-thermal-management-system-user-manual_01.pdf|Liebert PDX/PCW installer/user guide
+Vertiv (Thermal)|https://prod.vertiv.cn/493d37/globalassets/shared/liebert-mc-60hz-user-manual_0.pdf|Liebert MC condenser 60 Hz installer/user guide
+Vertiv (Thermal)|https://www.vertiv.com/48fb3f/globalassets/products/thermal-management/room-cooling/liebert-cw-system-design-manual_00.pdf|Liebert CW system design catalog
+Vertiv (Thermal)|https://www.vertiv.com/4966e2/globalassets/products/thermal-management/room-cooling/liebert-cw-038-181kw--chilled-water-cooling/liebert-cw-38-to-181-kw-system-design-catalog-sl-18061.pdf|Liebert CW 38-181 kW system design catalog SL-18061
+Vertiv (Thermal)|https://www.vertiv.com/4a5c46/globalassets/products/thermal-management/room-cooling/cw038-38kw/sl-70373_rev0_web.pdf|Liebert CW038 system design catalog SL-70373
+Vertiv (Thermal)|https://www.vertiv.com/4a5891/globalassets/shared/liebert-cw-440kw-thermal-management-system-user-guide-sl-18062.pdf|Liebert CW440 user guide and system design
+Vertiv (Thermal)|https://www.vertiv.com/4a6b27/globalassets/products/thermal-management/room-cooling/liebert-cw-038-181kw--chilled-water-cooling/liebert-cw-38-to-181-kw-guide-specification-sl-18061gs.pdf|Liebert CW guide specification
+Vertiv (Thermal)|https://www.vertiv.com/494c97/globalassets/products/thermal-management/free-cooling-chillers/vertiv-liebert-afc---the-inverter-screw-chiller-range-with-low-gwp-refrigerant3/vertiv-liebert-afc-data-sheet-sl-71060.pdf|Liebert AFC free cooling chiller data sheet
+Vertiv (Thermal)|https://www.vertiv.com/4935a5/globalassets/products/thermal-management/free-cooling-chillers/vertiv-liebert-afc-br-en-ka4l0ukafcze-rev3-062023-web.pdf|Liebert AFC inverter screw chiller brochure
+Vertiv (Thermal)|https://www.vertiv.com/49dc0a/globalassets/products/thermal-management/free-cooling-chillers/liebert-afc-adiabatic-freecooling-chillers/liebert-afc-ds-en-emea-rev0---03.2020.pdf|Liebert AFC adiabatic free cooling chiller data sheet
+Vertiv (Thermal)|https://www.vertiv.com/495dea/globalassets/products/thermal-management/room-cooling/liebert-ds-direct-expansion-cooling-system/liebert-ds-35-105kw-10-30-tons-system-design-manual-sl-18827.pdf|Liebert DS system design catalog SL-18827
+Vertiv (Thermal)|https://www.vertiv.com/4999c4/globalassets/products/thermal-management/room-cooling/liebert-ds-28-105kw-8-30-tons-system-design-manual_01.pdf|Liebert DS 28-105 kW system design catalog
+Vertiv (Thermal)|https://www.vertiv.com/48eedd/globalassets/products/thermal-management/room-cooling/liebert-dse-250-265-kw-installer-user-guide.pdf|Liebert DSE 250-265 kW installer/user guide
+Vertiv (Thermal)|https://www.vertiv.com/4b0287/globalassets/products/thermal-management/outdoor-packaged-systems/liebert-dse-packaged-solution-system-design-catalog.pdf|Liebert DSE060 packaged solution system design catalog
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-ds-guide-specifications-sl-18827gs_01.pdf|Liebert DS guide specifications
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/technical-manuals/tm-1050_resilient_08_16_19.pdf|Resilient seated butterfly valves technical sales manual TM-1050
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/en_br_iom_bf_all_8-16-2023.pdf|Resilient seated butterfly valves IOM
+Bray International|https://www.bray.com/docs/default-source/specifications/weights-dimensions/series-30-31-weights-dimensions.pdf|Series 30/31 weights and dimensions
+Bray International|https://www.bray.com/docs/default-source/brochures/product-brochures/en_b-1050_rsb_valves_web_1-11-2024.pdf|Resilient seated butterfly valves brochure B-1050
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/safety-manuals/sm-1002_resilient-safety-manual.pdf|Resilient seated butterfly valves functional safety manual
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/technical-manuals/en-br-tsm-s70-electric-actuator-20240709.pdf|Series 70 electric actuators technical sales manual
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/iom-series-70-24v-on-off.pdf|Series 70 24V on/off actuator IOM
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/electric-actuators-series-70-om-en-us.pdf|Series 70 electric actuators O&M
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/series-92-93-pneumatic-actuators---operations-maintenance-manual.pdf|Series 92/93 pneumatic actuators IOM
+Bray International|https://www.bray.com/docs/default-source/specifications/weights-dimensions/electric-actuators-series-70-wd-en-us.pdf|Series 70 electric actuators sales reference drawings
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/iom-manuals/electric-actuators-series-70td-om-en-us.pdf|Series 70 tunnel damper actuator O&M
+Bray International|https://www.bray.com/docs/default-source/specifications/datasheets/en_sds_ac_70.pdf|Series 70 actuator data sheet
+Bray International|https://www.bray.com/docs/default-source/specifications/weights-dimensions/series-35f-weights-dimensions.pdf|Series 35F weights and dimensions
+Bray International|https://www.bray.com/docs/default-source/specifications/weights-dimensions/series-20-21-weights_dimensions.pdf|Series 20/21 weights and dimensions
+Bray International|https://www.bray.com/docs/default-source/specifications/weights-dimensions/en_srd_s3536.pdf|Series 35/36 sales reference drawings
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/technical-manuals/en-tsm-kgv-943-953.pdf|Series 943/953 technical sales manual
+Bray International|https://www.bray.com/docs/default-source/manuals-guides/technical-sales-guide/en_gbl_tsm_3w-3l.pdf|3-way valves technical sales guide
+Bray International|https://www.bray.com/docs/default-source/specifications/weights-dimensions/series-22-23-weights_dimensions.pdf|Series 22/23 weights and dimensions
