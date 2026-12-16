@@ -1,3 +1,5 @@
 # Downloader A r29: direct links
 Krueger|https://northstock.com/content/product-catalogs/krueger/krueger-all-product-catalog.pdf|All product catalog
 Krueger|https://www.hts.com/wp-content/uploads/2019/03/KLPS_MiniCatalog-3.pdf|KLPS mini catalog
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/UV-SVX006B-EN_06302025.pdf|Unit ventilator IOM UV-SVX006B
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/BCX-SVX002D-EN_03172024.pdf|Blower coil IOM BCX-SVX002D
