@@ -680,3 +680,25 @@ Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/05/38VMH-1P-2SI.
 Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/0B/40VMW-5SI.pdf|40VMW-5SI
 Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/0C/01-VRF-016-01.pdf|01-VRF-016-01
 Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/01/38VMH_9ED.pdf|38VMH_9ED
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED15060-13.pdf|ED 15060-13 controls engineering data
+Daikin Industries|https://surplusgroup.com/wp-content/uploads/McQuay-RPS-RDT-RFS-RCS-Catalog-2017-01.pdf|Catalog 214-15 RoofPak applied rooftop systems (copy)
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Maverick%20II%20-%20CAT%20262.pdf|Maverick II catalog 262
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Maverick%20II%20Quick%20Start%20Guide%20Daikin%20OM%201294.pdf|OM 1294 Maverick II quick start
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/OM%201387-1_pub_090226.pdf|OM 1387-1 MicroTech unit controller
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Maverick%20II%20MTII%20-%20MTIII%20Conversion%20-%20IM%201324-2.pdf|IM 1324-2 Maverick II controller conversion
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_999-1.pdf|IM 999-1 controls
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Daikin_Applied_IM_969-7_MT_Chiller_Modbus_Comm_Manual.pdf|IM 969-7 chiller Modbus communication
+Daikin Industries|https://img1.wsimg.com/blobby/go/fbed36f4-2414-40a4-9f9c-9a7945d4e68c/downloads/Trailblazer%20AGZ-F.pdf|IOM 1359 Trailblazer AGZ-F (rep copy)
+Daikin Industries|https://surplusgroup.com/wp-content/uploads/McQuay-AGZ-IOM-2015-12.pdf|Trailblazer AGZ IOM 2015 (copy)
+Daikin Industries|https://www.stinebaugh.com/wp-content/uploads/DAIKIN-APPLIED-AGZ-E_DA_05062015_LR.pdf|Trailblazer AGZ-E IOM (rep copy)
+Daikin Industries|https://www.ptacsolutions.com/assets/images/IOM1206-16.pdf|IOM 1206-16 Trailblazer (copy)
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1049-13_Enfinity_CCH-CCW_007-070_LR.pdf|IM 1049-13 Enfinity horizontal WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_930-13_WS_EnfinityVert_VFC-VFW_009-070_LR.pdf|IM 930-13 Enfinity vertical WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1059-15_WS_LrgVert_LVC-LVW_072-290_LR.pdf|IM 1059-15 large vertical WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1139-12_WS_SS_SingleStgGSH_TwoStgGTH_007-072_LR.pdf|IM 1139-12 SmartSource horizontal WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/mediaprd/IM_1060-11_WS_LrgHoriz_CCH-CCW_072-120_LR.pdf|IM 1060-11 large horizontal WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1140-10_WS_SS_SingleStgGSV_TwoStgGTV_007-072_LR.pdf|IM 1140-10 SmartSource vertical WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1379-1.pdf|IM 1379-1 SmartSource
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1304-1_WS_CompactHoriz_GCH-GDH_007-070_LR.pdf|IM 1304-1 compact horizontal WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1171-8.pdf|IM 1171-8 WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1237-3_WS_4-ButtonDigitalAdjstDisplSensor_LR.pdf|IM 1237-3 WSHP digital sensor
