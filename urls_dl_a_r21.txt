@@ -108,3 +108,6 @@ Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_fi
 Systemair (incl. Fantech)|https://hvacdirect.com/media/hvac/pdf/FRD 12-6-Submittal Sheet.pdf|FRD 12-6 submittal
 Systemair (incl. Fantech)|https://hvacdirect.com/media/hvac/pdf/FKD 12-Guide Specification.pdf|FKD 12 guide specification
 Systemair (incl. Fantech)|https://hvacquick.com/catalog_files/Fantech_FKD_Sound_Data.pdf|FKD sound data
+Magic Aire|https://www.hvacquick.com/catalog_files/MagicAire_DUC_IOM.pdf|DUC vertical fan coil IOM (distributor copy)
+Magic Aire|https://jascko.com/wp-content/uploads/jascko_uploads/magicaire/Magic-Aire-IOM-Fan-Coil-DUC-DUC-IOM-1.2-10-25-2017.pdf|DUC fan coil IOM 1.2 (rep copy)
+Magic Aire|https://www.valtec.ca/_PDF/FichesTechniques/HBX.pdf|HB horizontal blower coil catalog (distributor copy)
