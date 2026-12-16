@@ -10,6 +10,13 @@ GitHub release assets in dylankfinn/matchline-pool (public: free Actions + stora
   python scripts/pool.py get "<Maker>" DIR download a maker's documents into
                                            DIR/<Maker>/<Doc type>/<name>
 Needs the gh CLI signed in (GH_TOKEN in Actions).
+
+Overflow parts: GitHub caps a release at 1,000 assets, so a maker with more
+documents spills into extra releases pool-<slug>--2, pool-<slug>--3, ...
+(same release name; each part has its own _manifest.json listing only the
+documents stored in that part). publish opens the next part by itself; known,
+list and get read every part and treat them as one set. "--" never appears
+in a slug, so a part tag can't clash with another maker's tag.
 """
 import shutil, datetime, hashlib, json, os, re, subprocess, sys, tempfile, time
 
@@ -53,8 +60,31 @@ def tag_of(maker):
 def asset_name(file):
     return re.sub(r"[^A-Za-z0-9._-]+", "_", file.replace("/", "__"))[:250]
 
+# GitHub allows 1,000 assets per release; one is the part's _manifest.json.
+# Stop a little short so two runs publishing the same maker at once still fit.
+PART_MAX_DOCS = int(os.environ.get("POOL_PART_MAX_DOCS", "990"))
+RELEASE_ASSET_CAP = 1000
+PART_RE = re.compile(r"^(pool-.+?)(?:--(\d+))?$")
+
+def part_tag(tag, n):
+    """Tag of part n (1 = the original release)."""
+    return tag if n <= 1 else f"{tag}--{n}"
+
+def split_part(tag):
+    """'pool-carrier-global--3' -> ('pool-carrier-global', 3)."""
+    m = PART_RE.match(tag)
+    if not m:
+        return tag, 1
+    return m.group(1), int(m.group(2) or 1)
+
+def base_tag(tag):
+    return split_part(tag)[0]
+
 BATCH = int(os.environ.get("POOL_UPLOAD_BATCH", "25"))
-REPO = os.environ.get("POOL_REPO", "dylankfinn/matchline-pool")
+# Reads can merge several repos (POOL_REPOS, comma-separated); writes go to the first.
+REPOS = [r for r in os.environ.get("POOL_REPOS", os.environ.get("POOL_REPO", "dylankfinn/matchline-pool")).split(",") if r]
+REPO = REPOS[0]
+RELEASE_BODY = "Public manufacturer literature for {maker}. Source URLs are in _manifest.json."
 
 def api(path, *extra, check=True):
     return gh("api", f"repos/{REPO}/{path}", *extra, check=check)
@@ -86,11 +116,28 @@ def read_manifest(tag, rel=None):
                 return json.load(open(p))
     return []
 
+def parts(tag, first=None):
+    """Every part of a maker's pool in REPO, in order: [(part tag, release)].
+    Probes pool-<slug>, pool-<slug>--2, ... until one is missing (first: the
+    part-1 release if the caller already has it)."""
+    out = []
+    n = 1
+    while True:
+        rel = first if (n == 1 and first) else release(part_tag(tag, n))
+        if not rel:
+            return out
+        out.append((part_tag(tag, n), rel))
+        n += 1
+
 def ensure_release(tag, maker):
-    if release(tag):
-        return
-    r = api("releases", "-f", f"tag_name={tag}", "-f", f"name={maker}", "-f",
-            f"body=Public manufacturer literature for {maker}. Source URLs are in _manifest.json.",
+    """Create the release if it doesn't exist; return it."""
+    rel = release(tag)
+    if rel:
+        return rel
+    _, n = split_part(tag)
+    name = maker if n <= 1 else f"{maker} (part {n})"
+    r = api("releases", "-f", f"tag_name={tag}", "-f", f"name={name}", "-f",
+            f"body={RELEASE_BODY.format(maker=maker)}",
             check=False)
     if r.returncode != 0 and not release(tag):
         raise RuntimeError(f"create release {tag}: {r.stderr.strip()[:300]}")
@@ -99,7 +146,8 @@ def ensure_release(tag, maker):
     for wait in (2, 4, 8, 15):
         time.sleep(wait)
         if gh("release", "view", tag, "--json", "tagName", check=False).returncode == 0:
-            return
+            break
+    return release(tag) or {"tag_name": tag, "assets": []}
 
 def upload(tag, path, *extra):
     """gh release upload, retrying the new-release race ("release not found")."""
@@ -108,6 +156,16 @@ def upload(tag, path, *extra):
         if r.returncode == 0 or "not found" not in (r.stderr or "").lower() or not wait:
             return r
         time.sleep(wait)
+
+def doc_count(rel):
+    """Documents in a part (assets other than its manifest)."""
+    return sum(1 for a in (rel or {}).get("assets", []) if a["name"] != "_manifest.json")
+
+def write_manifest(tag, entries):
+    with tempfile.TemporaryDirectory() as d:
+        p = os.path.join(d, "_manifest.json")
+        json.dump(entries, open(p, "w"), indent=1)
+        return upload(tag, p, "--clobber")
 
 def publish(out_dir):
     today = datetime.date.today().isoformat()
@@ -132,14 +190,19 @@ def publish(out_dir):
         maker = maker_dir
         tag = tag_of(maker)
         try:
-            ensure_release(tag, maker)
+            first = ensure_release(tag, maker)
         except RuntimeError as ex:
             print(f"  {ex}")
             failed.append(maker)
             continue
-        pool = read_manifest(tag)
-        have_assets = {e["asset"] for e in pool}
-        have_urls = {e["u"] for e in pool}
+        # Every part of this maker: what is already kept, across all parts.
+        plist = parts(tag, first)
+        manifests = {t: read_manifest(t, rel) for t, rel in plist}
+        counts = {t: doc_count(rel) for t, rel in plist}
+        have_assets = {a["name"] for _, rel in plist for a in rel.get("assets", [])}
+        have_assets |= {e["asset"] for m in manifests.values() for e in m}
+        have_urls = {e["u"] for m in manifests.values() for e in m}
+        touched = set()
         added = 0
         # Upload this maker's new documents in groups with one `gh release
         # upload` each (one release lookup per group instead of per file: about
@@ -156,27 +219,50 @@ def publish(out_dir):
                 name = f"{base}_{hashlib.sha1(e['u'].encode()).hexdigest()[:6]}{ext}"
             have_urls.add(e["u"])
             todo.append((e, name, src))
-        for i in range(0, len(todo), BATCH):
-            group = todo[i:i + BATCH]
+
+        def open_part():
+            """The last part, or a new one when the last is full."""
+            last = plist[-1][0]
+            if counts[last] < PART_MAX_DOCS:
+                return last
+            _, n = split_part(last)
+            nxt = part_tag(tag, n + 1)
+            print(f"  {maker}: part {n} is full ({counts[last]} documents); starting {nxt}")
+            rel = ensure_release(nxt, maker)
+            plist.append((nxt, rel))
+            manifests[nxt] = read_manifest(nxt, rel)
+            counts[nxt] = doc_count(rel)
+            return nxt
+
+        i = 0
+        stuck = 0
+        while i < len(todo):
+            try:
+                cur = open_part()
+            except RuntimeError as ex:
+                print(f"  {ex}")
+                break
+            room = PART_MAX_DOCS - counts[cur]
+            group = todo[i:i + max(1, min(BATCH, room))]
+            ok_names = set()
             with tempfile.TemporaryDirectory() as d:
                 paths = []
                 for e, name, src in group:
                     p = os.path.join(d, name)
                     shutil.copyfile(src, p)
                     paths.append(p)
-                ok_names = set()
-                r = upload(tag, *paths) if len(paths) > 1 else None
+                r = upload(cur, *paths) if len(paths) > 1 else None
                 if r is not None and r.returncode == 0:
                     ok_names = {n for _, n, _ in group}
                 else:
                     # Group failed (or single file): see what landed, upload the rest singly.
-                    rel = release(tag) if r is not None else None
+                    rel = release(cur) if r is not None else None
                     landed = {a["name"] for a in (rel or {}).get("assets", [])} - have_assets
                     for (e, name, src), p in zip(group, paths):
                         if name in landed:
                             ok_names.add(name)
                             continue
-                        r1 = upload(tag, p)
+                        r1 = upload(cur, p)
                         if r1.returncode == 0:
                             ok_names.add(name)
                         else:
@@ -185,30 +271,66 @@ def publish(out_dir):
                 if name not in ok_names:
                     continue
                 data = open(src, "rb").read()
-                pool.append({**e, "asset": name, "bytes": len(data),
-                             "sha256": hashlib.sha256(data).hexdigest(), "added": today})
+                manifests[cur].append({**e, "asset": name, "bytes": len(data),
+                                       "sha256": hashlib.sha256(data).hexdigest(), "added": today})
                 have_assets.add(name)
+                counts[cur] += 1
+                touched.add(cur)
                 added += 1
-        with tempfile.TemporaryDirectory() as d:
-            p = os.path.join(d, "_manifest.json")
-            json.dump(pool, open(p, "w"), indent=1)
-            r = upload(tag, p, "--clobber")
-        if r.returncode != 0:
-            # Keep going with the other makers; a rerun re-fetches this one.
-            print(f"  manifest upload failed {maker}: {r.stderr.strip()[:200]}")
+            if len(ok_names) < len(group):
+                # Some files failed. If this part is really full (another run
+                # filled it, or old counts were off), move on to a new part
+                # and retry them there; otherwise leave them for the next run.
+                rel = release(cur) or {}
+                if len(rel.get("assets", [])) >= RELEASE_ASSET_CAP - 1 and stuck < 3:
+                    counts[cur] = PART_MAX_DOCS
+                    todo[i:i + len(group)] = [g for g in group if g[1] not in ok_names]
+                    stuck += 1
+                    continue
+            stuck = 0
+            i += len(group)
+        bad = []
+        for t in plist:
+            t = t[0]
+            if t not in touched:
+                continue
+            r = write_manifest(t, manifests[t])
+            if r.returncode != 0:
+                # Keep going with the other makers; a rerun re-fetches this one.
+                print(f"  manifest upload failed {maker} ({t}): {r.stderr.strip()[:200]}")
+                bad.append(t)
+        if bad:
             failed.append(maker)
             continue
         total += added
-        print(f"{maker}: +{added} (pool {len(pool)})")
+        kept = sum(len(m) for m in manifests.values())
+        where = f", {len(plist)} parts" if len(plist) > 1 else ""
+        print(f"{maker}: +{added} (pool {kept}{where})")
     print(f"published {total} new documents")
     if failed:
         # Not a failed run: what was saved stays saved, and these makers are
         # not in the pool, so the next fetch run downloads them again.
         print(f"::warning::publish skipped {len(failed)} makers (next run retries): {', '.join(failed)}")
 
+def each_repo():
+    """Point REPO at each pool repo in turn (reads); restore after."""
+    global REPO
+    first = REPO
+    try:
+        for r in REPOS:
+            REPO = r
+            yield r
+    finally:
+        REPO = first
+
 def known(maker):
-    for e in read_manifest(tag_of(maker)):
-        print(e["u"])
+    seen = set()
+    for _ in each_repo():
+        for t, rel in parts(tag_of(maker)):
+            for e in read_manifest(t, rel):
+                if e["u"] not in seen:
+                    seen.add(e["u"])
+                    print(e["u"])
 
 def all_releases():
     r = gh("api", "--paginate", f"repos/{REPO}/releases?per_page=100")
@@ -219,29 +341,45 @@ def all_releases():
     return out
 
 def list_pool():
-    for rel in all_releases():
-        if not rel["tag_name"].startswith("pool-"):
-            continue
-        m = read_manifest(rel["tag_name"], rel)
+    """One line per maker; overflow parts are folded into the maker's line."""
+    makers = {}
+    for _ in each_repo():
+        for rel in all_releases():
+            if not rel["tag_name"].startswith("pool-"):
+                continue
+            tag, n = split_part(rel["tag_name"])
+            cur = makers.setdefault(tag, {"maker": None, "files": {}, "parts": set()})
+            if n == 1 or not cur["maker"]:
+                cur["maker"] = re.sub(r" \(part \d+\)$", "", rel["name"] or "")
+            cur["parts"].add(n)
+            for e in read_manifest(rel["tag_name"], rel):
+                cur["files"].setdefault(e["file"], e["file"].split("/")[0])
+    for tag, cur in sorted(makers.items(), key=lambda kv: kv[1]["maker"] or kv[0], reverse=True):
         types = {}
-        for e in m:
-            t = e["file"].split("/")[0]
+        for t in cur["files"].values():
             types[t] = types.get(t, 0) + 1
-        print(json.dumps({"maker": rel["name"], "tag": rel["tag_name"], "files": len(m), "doc_types": types}))
+        line = {"maker": cur["maker"], "tag": tag, "files": len(cur["files"]), "doc_types": types}
+        if len(cur["parts"]) > 1:
+            line["parts"] = len(cur["parts"])
+        print(json.dumps(line))
 
 def get(maker, dest):
     tag = tag_of(maker)
-    rel = release(tag)
-    m = read_manifest(tag, rel)
-    ids = {a["name"]: a["id"] for a in (rel or {}).get("assets", [])}
     n = 0
-    for e in m:
-        dst = os.path.join(dest, maker, e["file"])
-        if os.path.exists(dst) or e["asset"] not in ids:
-            continue
-        os.makedirs(os.path.dirname(dst), exist_ok=True)
-        download_asset(ids[e["asset"]], dst)
-        n += 1
+    merged = {}
+    for _ in each_repo():
+        for t, rel in parts(tag):
+            m = read_manifest(t, rel)
+            ids = {a["name"]: a["id"] for a in rel.get("assets", [])}
+            for e in m:
+                merged.setdefault(e["file"], e)
+                dst = os.path.join(dest, maker, e["file"])
+                if os.path.exists(dst) or e["asset"] not in ids:
+                    continue
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                download_asset(ids[e["asset"]], dst)
+                n += 1
+    m = list(merged.values())
     os.makedirs(os.path.join(dest, maker), exist_ok=True)
     json.dump([{k: e[k] for k in ("file", "u", "text", "bytes") if k in e} for e in m],
               open(os.path.join(dest, maker, "_manifest.json"), "w"), indent=1)
