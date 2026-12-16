@@ -3,3 +3,5 @@ Loytec|https://loytec.com/support/download/lroc-102
 Sentry Air Systems|https://www.sentryair.com/brochures/
 Epic Fans|https://www.arcat.com/company/epic-fans-50199/datasheet
 Hollingsworth & Vose|https://www.hollingsworth-vose.com/nanowave/
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/en/data-center-facility/netcol8000a.html
+Huawei Technologies (cooling)|https://digitalpower.huawei.com/eg/data-center-facility/fusioncol8000c.html
