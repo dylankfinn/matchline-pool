@@ -1,0 +1,40 @@
+Midea Group|https://midea.com/content/dam/midea-aem/mbt/hvac-goods/us-product-2022/PS_MHVP_09-26.pdf|US product specification MHVP
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/us-product-2022/documents/product-specification/PS_MPCP_09-26.pdf|US product specification MPCP
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/us-product-2022/PS_MHVE_09-26.pdf|US product specification MHVE
+Midea Group|https://www.midea.com/content/dam/midea-aem/us/air-conditioners/ptac/reference-guides/Midea-PTAC-Brochure-1-.pdf|PTAC brochure
+Midea Group|https://mdv-global.midea.com/content/dam/midea-aem/mbt/hvac-goods/us-product-2022/documents/product-specification/PS_MPCE_09-26.pdf|US product specification MPCE
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/us-product-2022/documents/brochure/CB_MHVP.pdf|MHVP brochure
+Midea Group|https://www.midea.com/content/dam/midea-aem/global/hvac/vrf/v6r-series-heat-recovery-vrf/Midea V6R Heat Recovery VRF Installation Manual.pdf|V6R heat recovery VRF installation manual
+Haier (GE Appliances)|https://www.haierappliances.com/content/downloads/ductless/Flexfit-Pro-Series/Haier-FlexFit-Single-Specification-Guide.pdf|FlexFit single specification guide
+Haier (GE Appliances)|https://www.geappliances.com/content/ductless/downloads/GE Connect Series/Connect-Installation-Manual-Outdoor.pdf|Connect series outdoor installation manual
+Haier (GE Appliances)|https://www.geappliances.com/content/ductless/downloads/Endure Series Multi/Compact Cassette Install Manual.pdf|Endure multi compact cassette install manual
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--nEC5rz-J--/vdxbwzlq4ivwqk29mij1.pdf|GE ductless document
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--a3qT05On--/ln9yuy9pszf2yzy488vs.pdf|GE ductless document
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--Mf9TjBKx--/dw0n4uyhtx7sspzwnfk6.pdf|GE ductless document
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/523921/AJ299549559248en-002001.pdf|AJ299549559248en-002001
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/273431/AJ361178969194en-000301.pdf|AJ361178969194en-000301
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16C107.pdf|MG16C107
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG80G102.pdf|MG80G102
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16C307.pdf|MG16C307
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG11F402.pdf|MG11F402
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG11AK22.pdf|MG11AK22
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG11F522.pdf|MG11F522
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16D402.pdf|MG16D402
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/MG16I322.pdf|MG16I322
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/239084/AD443749613670en-US0101.pdf|AD443749613670en-US0101
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/82898/AI186586479945en-010702.pdf|AI186586479945en-010702
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/82877/AI186586479945en-010501.pdf|AI186586479945en-010501
+Danfoss (Climate Solutions)|https://files.danfoss.com/download/Drives/M-AP-001-EN%20-%20Applications%20and%20Installations%20Manual%20-%20M-AP-001-EN%20Rev%20S.pdf|M-AP-001-EN%20-%20Applications%20and%20Installations%20Manual%20-%20M-AP-001-EN%20Rev%20S
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/tt-and-tg-spare-parts-manual-rev-d2-m-sp-001-en.pdf|tt-and-tg-spare-parts-manual-rev-d2-m-sp-001-en
+Taco Comfort Solutions|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Taco_Comfort_Solutions_VM2644_HD1_RC2A00_Catalog.pdf|VM2644 mixing valve catalog
+Munters|https://munters.com/globalassets/inriver/resources/desicool_product_brochure.pdf|DesiCool brochure
+Munters|https://munters.com/globalassets/digizuite/16004-en-greendry-ct-en-202401pdf|GreenDry catalogue
+Munters|https://www.munters.com/globalassets/digizuite/6906-en-greendry-ps-en-202411pdf|GreenDry product sheet
+Munters|https://www.munters.com/globalassets/digizuite/29495-en-isa-ps-en-202505pdf|ISA product sheet
+Munters|https://munters.com/globalassets/digizuite/5932-en-br-data-centers-corporate-202208-enpdf|Data centers brochure
+Munters|https://www.munters.com/globalassets/digizuite/32831-en-mx3-plus-ps-en-202602.pdf|MX3 Plus product sheet
+Munters|https://munters.com/globalassets/digizuite/16394-en-brewery-application-guide-br-en-us-201608pdf|Brewery application guide
+Munters|https://munters.com/globalassets/digizuite/7600-en-dehumidification-handbook-third-edition-br-en-2019pdf|Dehumidification handbook 3rd edition
+Munters|https://www.munters.com/globalassets/digizuite/20386-en-comdry-nx-m210x-ps-en-202407pdf|ComDry NX M210X product sheet
+Munters|https://www.munters.com/globalassets/digizuite/20383-en-comdry-nx-m160l-ps-en-202407pdf|ComDry NX M160L product sheet
+Multistack|https://cdn.chipkin.com/files/liz/Comput25%20Master%20Control%20User%20Manual.pdf|Comput25 master control user manual
