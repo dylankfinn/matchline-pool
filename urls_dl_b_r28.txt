@@ -363,3 +363,4 @@ Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVS%
 Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVC%20SERIES%20PUMPS.pdf|GVC series pumps (distributor copy)
 Carver Pump Company|https://www.hasmak.com.tr/yeni/eta-series.pdf|eta series (distributor copy)
 Columbia Boiler Company|https://www.questargas.com/ForEmployees/qgcOperationsTraining/Boilers/Columbia%20MPH_20.pdf|MPH 20 manual
+Cleveland Controls|https://iportal2.schneider-electric.com/Contents/docs/AFS%20SERIES%20INSTALLATION%20MANUAL.PDF|AFS series installation manual
