@@ -1,0 +1,13 @@
+Vertiv (Thermal)|https://www.vertiv.com/490434/globalassets/products/thermal-management/room-cooling/liebert-dm2/liebert-dm-um-eng-asia.pdf|Liebert DM user manual
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/shared/liebert-xd-brochure.pdf|Liebert XD brochure
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/high-density-solutions/liebert-xdu-coolant-distribution-units/70433gs-xdu-rev-2-9-21-final-locked.pdf|Liebert XDU guide specification
+Vertiv (Thermal)|https://prep-energylabs.vertiv.com/499185/globalassets/products/thermal-management/room-cooling/liebert-pdxpcw-guide-specifications.pdf|Liebert PDX/PCW guide specifications
+Vertiv (Thermal)|https://www.vertivco.com/49d640/globalassets/products/thermal-management/room-cooling/vertiv-liebert-pcw-nominal-035-170kw-guide-specifications-sl-70836.pdf|Liebert PCW guide specifications
+Vertiv (Thermal)|https://prep.vertiv.com/4add6a/globalassets/documents/technical-specifications/coolloop-thermal-wall-guide-spec_ca80_nam_10102025.pdf|CoolLoop thermal wall guide spec
+Vertiv (Thermal)|https://www.vertiv.com/49bb23/globalassets/shared/vertiv-coolphase-perimeter-ds035-105-guide-specifications-sl-80245gs.pdf|CoolPhase perimeter DS035-105 guide specifications
+KMC Controls|https://www.KMCControls.com/wp-content/uploads/kmc_documents/KMC-Product-Brochure-May2018.pdf|product brochure 2018
+KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5901_92503501W.pdf|BAC-5901 data sheet
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/89403502.pdf|KMC document 89403502
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/88103502.pdf|KMC document 88103502
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_ConnectLite_91001912L.pdf|Connect Lite installation
+KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/DS_BAC-93x1_92503502W.pdf|BAC-93x1 data sheet
