@@ -182,3 +182,4 @@ Runtal|https://www.arcat.com/datasheets/runtal/FlowForm.pdf|Runtal FlowForm
 Runtal|https://www.arcat.com/datasheets/runtal/Factory_Curve_Work_Sheet.pdf|Runtal Factory Curve Work Sheet
 Runtal|https://www.arcat.com/datasheets/runtal/Baseboard_Pedestal_Install_Sht_8_4_15.pdf|Runtal Baseboard Pedestal Install Sht 8 4 15
 Runtal|https://runtalnorthamerica.com/wp-content/uploads/2022/10/Runtal-Limited-Warranty-10-2022.pdf|Runtal limited warranty 2022
+Schwank|https://www.webstaurantstore.com/documents/specsheets/schwankair-1200-series-specsheet.pdf|schwankAir 1200 series spec sheet
