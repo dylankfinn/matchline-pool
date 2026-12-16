@@ -1,0 +1,7 @@
+WAGO|https://www.wago.com/ca-en/ca-solutions/ca-building/ca-hvac
+L.B. White Company|https://www.lbwhite.com/customer-care-center/heater-resources
+Sunstar Heating Products|https://www.sunstarheaters.com/
+TRUaire|https://rectorseal.com/TRUaire-lp
+Navien Canada|https://www.navieninc.com/commercial/boilers
+Navien Canada|https://navieninc.com/series/nfb-c
+EarthLinked Technologies|https://earthlinked.com/
