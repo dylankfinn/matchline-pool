@@ -252,3 +252,5 @@ Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/07/Hisense-catalogo-
 Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/07/Hisense-catalogo-VRF-2022-unita%CC%80-esterne.pdf|VRF catalog 2022 outdoor units
 Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688338_HISENSE_AST-24UW3SDN01B-IDU_24MBH_WMNT_Specification_Sheet.pdf|AST-24UW3SDN01B wall mount spec sheet
 Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688339_HISENSE_AMW2-18U3SFA-ODU_18MBH_HT_PMP_Catalog.pdf|AMW2-18U3SFA outdoor unit catalog
+Delhi Industries|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/606/463.1/Catalog/17384_Catalog_DELHI-DIST-FEB-13%20February%202013.pdf|AMCA certified fan catalog
+Ductmate Industries|https://cdn.bakerdist.com/ductmate_di128ga_article_1484395598371_en_cc1.pdf|Ductmate product sheet

@@ -16,3 +16,6 @@ EVAPCO|https://www.evapco.com/resources/documents
 CaptiveAire|https://www.captiveaire.com/request-handler/search-results?id=-1
 CaptiveAire|https://captiveaire.com/request-handler/search-results?id=17
 Hisense HVAC|https://hisense-usa.com/commercial-air
+Petra Engineering Industries|https://www.petra-eng.com/product/pah/
+Petra Engineering Industries|https://www.petra-eng.com/product/ahu-control-solution/
+Superior Radiant Products|https://www.superiorradiant.com
