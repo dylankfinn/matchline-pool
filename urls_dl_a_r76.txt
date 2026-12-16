@@ -1,0 +1,5 @@
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/97602/AD264853192440en-000202.pdf|Turbocor data sheet AD264853192440 02
+Midea Group|https://daichi.ru/upload/iblock/aff/3vf4ywrcwybifsb0ztk98j8hyuzrbtio/TM_Midea_V8 IDU_Four-way Cassette_20230522_V3.pdf|V8 IDU four-way cassette technical manual
+Hitachi|https://pompano.yorknow.com/pub/media/documentation/aircore700_brochure.pdf|airCore 700 brochure (US)
+Hitachi|https://pittston.yorknow.com/pub/media/documentation/aircore700lah_techguide.pdf|airCore 700 LAH tech guide
+Hitachi|https://sarasota.yorknow.com/pub/media/documentation/aircore700_techguide.pdf|airCore 700 tech guide
