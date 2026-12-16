@@ -18,3 +18,4 @@ Breidert Air Products|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/1041/840.
 Breidert Air Products|https://www.fjevans.net/fjeec/images/red-c.pdf|RED catalog
 Breidert Air Products|https://www.fjevans.net/fjeec/images/txd-c.pdf|TXD catalog
 Breidert Air Products|https://www.fjevans.net/fjeec/images/ubs-c.pdf|UBS catalog
+Hero Fabric Duct|https://www.conklinmetal.com/wp-content/uploads/2018/10/Hero-Fabriduct-Specs-8.1-Non-Porous-wColorChart.pdf|Hero Fabriduct specs non porous
