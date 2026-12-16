@@ -1,0 +1,13 @@
+# Downloader A r36: literature pages
+Delta Controls|https://deltacontrols.com/catalog/
+Genesis Air|https://www.genesisair.com/eagle
+Genesis Air|https://www.genesisair.com/osprey
+Genesis Air|https://www.genesisair.com/harrier
+Genesis Air|https://www.genesisair.com/condor
+Genesis Air|https://www.genesisair.com/kite
+Genesis Air|https://www.genesisair.com/beast
+Genesis Air|https://www.genesisair.com/raptor
+Genesis Air|https://www.genesisair.com/falcon
+Genesis Air|https://www.genesisair.com/kestrel-portable
+Genesis Air|https://www.genesisair.com/freestandingrack
+Krueger|https://www.krueger-hvac.com/public/learn/literature

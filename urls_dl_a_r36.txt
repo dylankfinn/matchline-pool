@@ -1,0 +1,148 @@
+# Downloader A r36: direct links (Dec 16 13:xx UTC run)
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DS-System-Architecture_V17.pdf|DS System Architecture V17
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Buiding-Canvas_Catalog-Sheet.pdf|Buiding Canvas Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/CP-Series-VFD-Sales-Sheet.pdf|CP Series VFD Sales Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DAC-PoE-Sales-Sheet.pdf|DAC PoE Sales Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DRC-1.pdf|DRC 1
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DVC-Sales-Sheet-2024.pdf|DVC Sales Sheet 2024
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DVC-V304-Catalog-Sheet.pdf|DVC V304 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DCV-PoE-Sales-Sheet.pdf|DCV PoE Sales Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DVS-005.pdf|DVS 005
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliBUS-Sales-Sheet.pdf|enteliBUS Sales Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eBM-800-Catalog-Sheet.pdf|eBM 800 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eBCON-Catalog-Sheet.pdf|eBCON Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eBCON-2_Catalog_Sheet.pdf|eBCON 2 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eBMGR-Catalog-Sheet.pdf|eBMGR Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eBMGR-2_Catalog_Sheet.pdf|eBMGR 2 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_enteliBUS.pdf|DeltaControls – ProductCatalog enteliBUS
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliCLOUD-Catalog-Sheet.pdf|enteliCLOUD Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliPREM500_Catalog_Sheet.pdf|enteliPREM500 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliTOUCH-Sales-Sheet.pdf|enteliTOUCH Sales Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliVAULT_Catalog_Sheet.pdf|enteliVAULT Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliVIEW-Sales-Sheet-2024.pdf|enteliVIEW Sales Sheet 2024
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliVIEW-Catalog-Sheet.pdf|enteliVIEW Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/enteliWEB-Catalog-Sheet.pdf|enteliWEB Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Product-Categories-in-EQUIP-2024.pdf|Product Categories in EQUIP 2024
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_eZNS.pdf|DeltaControls – ProductCatalog eZNS
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZNS_Catalog_Sheet.pdf|eZNS Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZNT-T100_catalog_Sheet.pdf|eZNT T100 catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZNT-T304_Catalog_Sheet.pdf|eZNT T304 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZNT-T331_Catalog_Sheet.pdf|eZNT T331 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_eZNT.pdf|DeltaControls – ProductCatalog eZNT
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZNT-Wi-T331_Catalog_Sheet.pdf|eZNT Wi T331 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_eZNT-Wi.pdf|DeltaControls – ProductCatalog eZNT Wi
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZNTW_Catalog_Sheet.pdf|eZNTW Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZFC-424R4-24-Catalog-Sheet.pdf|eZFC 424R4 24 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_eZV-enteliZONE.pdf|DeltaControls – ProductCatalog eZV enteliZONE
+Delta Controls|https://deltacontrols.com/wp-content/uploads/eZV-enteliZONE-VAV-Controller-Catalog-Sheet-eZVP-440E.pdf|eZV enteliZONE VAV Controller Catalog Sheet eZVP 440E
+Delta Controls|https://deltacontrols.com/wp-content/uploads/JACE-9000-Sales-Sheet-2024.pdf|JACE 9000 Sales Sheet 2024
+Delta Controls|https://deltacontrols.com/wp-content/uploads/N4-DeltaBench-2.0-Catalog-Sheet-1.pdf|N4 DeltaBench 2.0 Catalog Sheet 1
+Delta Controls|https://deltacontrols.com/wp-content/uploads/O3-Sensor-Hub-Catalog-Sheet.pdf|O3 Sensor Hub Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-PLUS-1180_Catalog-Sheet.pdf|Red5 PLUS 1180 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-EDGE-1146_Catalog-Sheet.pdf|Red5 EDGE 1146 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-EDGE_1180_Catalog-Sheet.pdf|Red5 EDGE 1180 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-PLUS-1146_Catalog-Sheet.pdf|Red5 PLUS 1146 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_Red5-Plus.pdf|DeltaControls – ProductCatalog Red5 Plus
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_Red5-Field.pdf|DeltaControls – ProductCatalog Red5 Field
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_Red5-Edge.pdf|DeltaControls – ProductCatalog Red5 Edge
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-EDGE-ROOM_Catalog_Sheet-1.pdf|Red5 EDGE ROOM Catalog Sheet 1
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-PLUS-ROOM_Catalog_Sheet-1.pdf|Red5 PLUS ROOM Catalog Sheet 1
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-FIELD-V100_Catalog-Sheet.pdf|Red5 FIELD V100 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_Red5-Edge-VAV.pdf|DeltaControls – ProductCatalog Red5 Edge VAV
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_Red5-Edge-VAV-T1L.pdf|DeltaControls – ProductCatalog Red5 Edge VAV T1L
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_Red5-Field-VAV.pdf|DeltaControls – ProductCatalog Red5 Field VAV
+Delta Controls|https://deltacontrols.com/wp-content/uploads/Red5-MODULE-PR12_Catalog-Sheet.pdf|Red5 MODULE PR12 Catalog Sheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_Red5-Modules.pdf|DeltaControls – ProductCatalog Red5 Modules
+Delta Controls|https://deltacontrols.com/wp-content/uploads/UNOnext-Datasheet.pdf|UNOnext Datasheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/DeltaControls-–-ProductCatalog_UNO-IAQ-Monitors.pdf|DeltaControls – ProductCatalog UNO IAQ Monitors
+Delta Controls|https://deltacontrols.com/wp-content/uploads/UNOnext-Indoor-Air-Quality-Monitor-Quick-Start-Guide.pdf|UNOnext Indoor Air Quality Monitor Quick Start Guide
+Delta Controls|https://deltacontrols.com/wp-content/uploads/UNOnext-MODBUS-RTU-Protocol.pdf|UNOnext MODBUS RTU Protocol
+Delta Controls|https://deltacontrols.com/wp-content/uploads/LOYTEC-terminal-application_sellsheet.pdf|LOYTEC terminal application sellsheet
+Delta Controls|https://deltacontrols.com/wp-content/uploads/LOYTEC-terminal-application_InstallationSheet.pdf|LOYTEC terminal application InstallationSheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_08295981f3fe43939bc902b7a311a2d1.pdf|Eagle spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d7a516_27f90dad16db4f11865d01438ff28f39.pdf|Osprey installation and usage guide
+Genesis Air|https://www.genesisair.com/_files/ugd/d7a516_f2e6f64ddfe0422cb1b41559b132b2a5.pdf|Osprey spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d7a516_1e430731fe3c434a8828a0134817762e.pdf|Harrier installation and usage guide
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_495d9436f2d14bc0abebe8395b6e86f2.pdf|Harrier spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_654664e7f1e942f89e9669eafa9bc45a.pdf|Condor and Beast installation and usage guide
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_67d9400b04d5468494b6bc64e207475c.pdf|Condor spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_165086b4ee21439aab6fe21b07a622ce.pdf|Kite installation and usage guide
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_36cb9bd0dc454def9c42d21289e9a1df.pdf|Kite spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_318bba45979a48ea9722ad967e6ab19e.pdf|Beast spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d7a516_630f7e5c55074e3ca8f2f1ea7fa7e175.pdf|Raptor installation and usage guide
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_6f755fb022f24f919fbd1e6c38399e1a.pdf|Raptor spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d7a516_d339ccfedde24e64b7c14f689dc3d8e4.pdf|Falcon installation and usage guide
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_12cfc0348b7f4b8aa1cb6b38aedd6e20.pdf|Falcon spec sheet
+Genesis Air|https://www.genesisair.com/_files/ugd/d96810_089c2f454ab441f58e975d7be7bf2551.pdf|Grow facility test report
+Genesis Air|https://www.genesisair.com/_files/ugd/d7a516_6324e0600ccf4bb3924179ddc3f6313c.pdf|SARS-CoV-2 final report Nov 2021
+Genesis Air|https://static.mywebsites360.com/af5d8a8c6fdc43448309963c85f7aaaf/r/b71f2470861640b899ff16f1c17649f8/1/Formaldehyde%20Test%20Report-%20Genesis%20Air%20Populated%20Catalyst%20Panel%20RTI%20Report%20Number-%20A03230901.pdf|Formaldehyde test report populated catalyst panel
+Genesis Air|https://static.mywebsites360.com/af5d8a8c6fdc43448309963c85f7aaaf/r/c362ce77fa134cfd85a3c9be120ddb5e/1/Office%20VOC%20Mixture%20Test%20Report-%20Genesis%20Air%20Populated%20Catalyst%20Panel%20RTI%20Report%20Number-%20A03230902.pdf|Office VOC test report populated catalyst panel
+Genesis Air|https://static.mywebsites360.com/af5d8a8c6fdc43448309963c85f7aaaf/r/cd92f41f22094179a5153e5db5758a2c/1/RTI%20final%20report%20November%202012.pdf|RTI UV-PCO air cleaner final report 2012
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-STAT_IG/raw/resource/enus/ECY-STAT_IG.pdf|ECY-STAT install guide
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECB-103_SP/raw/resource/enus/ECB-103_SP.pdf|ECB-103 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECB-203-Series_SP/raw/resource/enus/ECB-203%20Series_SP.pdf|ECB-203 Series spec sheet
+Distech Controls|https://www.cochranesupply.com/media/assets/product/documents/Distech/EC-Multi-Sensor-BLE.pdf|EC-Multi-Sensor BLE (distributor copy)
+Distech Controls|https://cdn.shopify.com/s/files/1/0229/3052/2190/files/ECY-303_SP.pdf|ECY-303 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-303_SP/raw/resource/enus/ECY-303_SP.pdf|ECY-303 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-PTU-107_SP/raw/resource/enus/ECY-PTU-107_SP.pdf|ECY-PTU-107 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-PTU-207_SP/raw/resource/enus/ECY-PTU-207_SP.pdf|ECY-PTU-207 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-VAV_SP/raw/resource/enus/ECY-VAV_SP.pdf|ECY-VAV spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-VAV-N_SP/raw/resource/enus/ECY-VAV-N_SP.pdf|ECY-VAV-N spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-400-Series_SP/raw/resource/enus/ECY-400-Series_SP.pdf|ECY-400-Series spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-600-Series_SP/raw/resource/enus/ECY-600-Series_SP.pdf|ECY-600-Series spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-TU_SP/raw/resource/enus/ECY-TU_SP.pdf|ECY-TU spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECB-PTU_SP/raw/resource/enus/ECB-PTU_SP.pdf|ECB-PTU spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECB-VAV_SP/raw/resource/enus/ECB-VAV_SP.pdf|ECB-VAV spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECB-300_SP/raw/resource/enus/ECB-300_SP.pdf|ECB-300 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECB-600_SP/raw/resource/enus/ECB-600_SP.pdf|ECB-600 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-APEX_SP/raw/resource/enus/ECY-APEX_SP.pdf|ECY-APEX spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-PS24_SP/raw/resource/enus/ECY-PS24_SP.pdf|ECY-PS24 spec sheet
+Distech Controls|https://docs-be.distech-controls.com/bundle/ECY-Room-Device_SP/raw/resource/enus/ECY-Room-Device_SP.pdf|ECY-Room-Device spec sheet
+Krueger|https://www.krueger-hvac.com/files/catalog/2018_Krueger_QRPC_Linked.pdf|Quick reference product catalog 2018
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_guide.pdf|Product guide
+Krueger|https://www.krueger-hvac.com/file/10350/Krueger-Line-Card.pdf|Product offering line card
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_krueger.pdf|Overview
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_colorchart.pdf|Color chart
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_architectural_grd.pdf|Architectural grilles registers diffusers
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_prism.pdf|Architectural prism diffuser
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_architectural_linears.pdf|Architectural linear products
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_architectural_specialty.pdf|Architectural specialty products
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_displacement_ventilation.pdf|Displacement ventilation
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_chilled_beams.pdf|Chilled beams
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_critical_environments.pdf|Critical environments
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_sterilflo.pdf|Sterilflo system
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_5000_lights.pdf|Lighted laminar flow panels
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_frameworx.pdf|FrameWorx ceiling system
+Krueger|https://www.krueger-hvac.com/files/learn/flyers_snap_doas.pdf|DOAS terminal unit KLPS-D
+Krueger|https://www.krueger-hvac.com/files/learn/fcu_hstandard.pdf|Fan coils horizontal standard
+Krueger|https://www.krueger-hvac.com/files/learn/fcu_hhigh_performance.pdf|Fan coils horizontal high performance
+Krueger|https://www.krueger-hvac.com/files/learn/fcu_vstandard.pdf|Fan coils vertical standard
+Krueger|https://www.krueger-hvac.com/files/learn/fcu_vstack.pdf|Fan coils vertical stack
+Krueger|https://www.krueger-hvac.com/files/learn/bcu_hvstandard.pdf|Blower coils horizontal and vertical belt drive
+Krueger|https://www.krueger-hvac.com/files/learn/bcu_hvdd.pdf|Blower coils horizontal and vertical direct drive
+Krueger|https://www.krueger-hvac.com/files/learn/bcu_vsmall_footprint.pdf|Blower coils vertical small footprint
+Krueger|https://www.krueger-hvac.com/files/learn/bcu_modular.pdf|Blower coils modular
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/UNT-PRC001Y-EN_06302025.pdf|UniTrane fan coil catalog UNT-PRC001Y
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/UV-PRC007B-EN_06302025.pdf|Unit ventilator catalog UV-PRC007B
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/submittals/section%20f1/fan-coil---horizontal-high-performance-submittal.pdf|Fan coil horizontal high performance submittal
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/fan--blower-coil-service-access-clearance.pdf|Fan and blower coil service access clearance
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20f/fdc-doas---options-and-accessories-submittal.pdf|FDC DOAS options and accessories submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20f/fdclp2---options-and-accessories-submittal.pdf|FDCLP2 options and accessories submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/fdc---options-and-accessories-submittal.pdf|FDC options and accessories submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/manuals/section%20a/fhp-horizontal-high-performance-fan-coil-manual.pdf|FHP horizontal high performance fan coil manual
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/brochures/terminal-unit-service-access-clearance.pdf|Terminal unit service access clearance
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/manuals/section%20g/ppm-price-power-module-manual.pdf|PPM power module manual
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/manuals/section%20a/aw-d-direct-fired-make-up-air-unit-manual-english.pdf|AW-D direct fired make-up air unit manual
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/manuals/section%20a/aw-i-gas-fired-make-up-air-unit-manual-english.pdf|AW-I gas fired make-up air unit manual
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/manuals/section%20a/pmi-if-indirect-fired-gas-heater-manual-english.pdf|PMI-IF indirect fired gas heater manual
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/manuals/section%20f/electric-coils-for-vav-terminals-manual.pdf|Electric coils for VAV terminals manual
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/service-installation-manuals/section%20f/servi_watercoils.pdf|Water coils service and installation
+Price Industries|https://holyoake.com/wp-content/uploads/2024/08/pfc-price-fan-column-manual.pdf|PFC fan column manual
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/varitherm-series---thermally-powered-vav-diffusers-catalog.pdf|Varitherm thermally powered VAV diffusers catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/-prodigy-motorized-vav-diffuser-catalog.pdf|Prodigy motorized VAV diffuser catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/performance-data/section%20c/prodigy-motorized-vav-diffuser-performance-data-ip.pdf|Prodigy VAV diffuser performance data IP
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20c/rvd-radial-vane-diffuser-catalog.pdf|RVD radial vane diffuser catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20j/Industrial%20Displacement.pdf|Industrial displacement submittal
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20c/spd-square-plaque-diffuser-catalog.pdf|SPD square plaque diffuser catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/pdf-perforated-face-supply-diffuser-face-mounted-controllers-submittal.pdf|PDF perforated diffuser face-mounted controllers submittal
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20g/piping-package-catalog.pdf|Piping package catalog
