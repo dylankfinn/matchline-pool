@@ -1,0 +1,23 @@
+# Berko submittals, King Electric spec sheets, Williams, AMTROL copies
+Berko|https://www.marleymep.com/wp-content/uploads/zss-bmfqo.pdf|zss-bmfqo
+Berko|https://www.marleymep.com/wp-content/uploads/zss-bjrka.pdf|zss-bjrka
+Berko|https://www.marleymep.com/wp-content/uploads/zss-bkecp.pdf|zss-bkecp
+Berko|https://www.marleymep.com/wp-content/uploads/zss-bprho_0.pdf|zss-bprho_0
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_KFUHxxWEB.pdf|KFUHxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_KBxxWEB.pdf|KBxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_SKB.pdf|SKB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_KFUHxxECO2SxxWEBxx4fb9dd.pdf|KFUHxxECO2SxxWEBxx4fb9dd
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_KBxxPlatinumXxxWEB.pdf|KBxxPlatinumXxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_EKBxxWEB.pdf|EKBxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_PKBSxxWEB.pdf|PKBSxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_PKBxxDTxxWEB.pdf|PKBxxDTxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_KCFxxWEB.pdf|KCFxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_KBxxECO2SPLUSxxWEB.pdf|KBxxECO2SPLUSxxWEB
+King Electric|https://zoro.com/static/cms/enhanced_pdf/King%20Electrical%20Manufacturing%20Co_KBPxxGARAGExx774fde.pdf|KBPxxGARAGExx774fde
+King Electric|https://www.sylvane.com/cdn/shop/files/spec-sheet-king-electric-kpb-series-2-multi-wattage-unit-heater.pdf|KPB series 2 spec sheet
+King Electric|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/PKB-FM_WEB.pdf|PKB-FM
+King Electric|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/King-Electric-KB4810-1-T-B2-Product-Overview_March2026.pdf|KB product overview
+Williams Comfort Products|https://northstock.com/content/product-catalogs/williams/williams-furnace-catalog.pdf|Williams furnace catalog
+Williams Comfort Products|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Williams_9303_Specification_Sheet.pdf|Williams 9303 spec sheet
+AMTROL|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Amtrol%20-%20143-218-%20Submittal%20Sheet.pdf|Amtrol - 143-218- Submittal Sheet
+AMTROL|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Amtrol%20-%20181-53%20-%20Submittal%20Sheet.pdf|Amtrol - 181-53 - Submittal Sheet
