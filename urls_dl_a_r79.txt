@@ -1,0 +1,117 @@
+# Downloader A r79: Hisense HVAC US documents library (hisensecomfort.com/documents)
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/install-manual-h5-odu.pdf|Install manual H5 ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-h5-odu.pdf|Technical service manual H5 ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-r32-indoor-units.pdf|Technical service manual R32 indoor units
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/s5-xtreme-document-2.pdf|Install manual S5 Xtreme outdoor units heat recovery
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/install-manual-hi-comfort-odu.pdf|Install manual Hi-COMFORT ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/install-manual-hi-comfort-dhw-tank.pdf|Install manual Hi-COMFORT DHW tank
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-hi-comfort-odu.pdf|Technical service manual Hi-COMFORT ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-hi-comfort-water-tank.pdf|Technical service manual Hi-COMFORT water tank
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/install-manual-s-series-460v.pdf|Install manual S-Series 460V
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/install-manual-s-series-208-230v.pdf|Install manual S-Series 208-230V
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-s-series-low-ambient-odu.pdf|Technical service manual S-Series low ambient ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-heat-recovery-switch-box.pdf|Technical service manual heat recovery switch box
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-r410-indoor-units.pdf|Technical service manual R410 indoor units
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/install-manual-s-la.pdf|Install manual S-LA
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-s-series-208-230v-odu.pdf|Technical service manual S-Series 208-230V ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-s-series-460v-odu.pdf|Technical service manual S-Series 460V ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/technical-service-manual-s-series-575v-odu.pdf|Technical service manual S-Series 575V ODU
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avw-24h3dh2h1-h5-outdoor-unit-submittal.pdf|AVW 24h3dh2h1 h5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avw-36h3dh2h1-h5-outdoor-unit-submittal.pdf|AVW 36h3dh2h1 h5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avw-48h3dh2h1-h5-outdoor-unit-submittal.pdf|AVW 48h3dh2h1 h5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/sh-sfb1d-h5-air-outlet-guide-submittal.pdf|SH sfb1d h5 air outlet guide submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/sh-sfb1f-h5-wind-guard-submittal.pdf|SH sfb1f h5 wind guard submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avw-36f3dah2-hi-comfort-outdoor-unit-submittal.pdf|AVW 36f3dah2 hi comfort outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avw-48f3dah2-hi-comfort-outdoor-unit-submittal.pdf|AVW 48f3dah2 hi comfort outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avw-60f3dah2-hi-comfort-outdoor-unit-submittal.pdf|AVW 60f3dah2 hi comfort outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-72ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 72ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-96ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 96ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-120ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 120ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-144ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 144ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-168ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 168ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-192ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 192ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-216ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 216ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-240ffds5h-s5-outdoor-unit-submittal.pdf|AVWT 240ffds5h s5 outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-72ffds5hx-s5-xtreme-outdoor-unit-submittal.pdf|AVWT 72ffds5hx s5 xtreme outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-96ffds5hx-s5-xtreme-outdoor-unit-submittal.pdf|AVWT 96ffds5hx s5 xtreme outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avwt-120ffds5hx-s5-xtreme-outdoor-unit-submittal.pdf|AVWT 120ffds5hx s5 xtreme outdoor unit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-09h3dba2-4-way-cassette-submittal.pdf|AVBC 09h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-12h3dba2-4-way-cassette-submittal.pdf|AVBC 12h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-15h3dba2-4-way-cassette-submittal.pdf|AVBC 15h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-19h3dba2-4-way-cassette-submittal.pdf|AVBC 19h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-24h3dba2-4-way-cassette-submittal.pdf|AVBC 24h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-30h3dba2-4-way-cassette-submittal.pdf|AVBC 30h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-38h3dba2-4-way-cassette-submittal.pdf|AVBC 38h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-48h3dba2-4-way-cassette-submittal.pdf|AVBC 48h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avbc-54h3dba2-4-way-cassette-submittal.pdf|AVBC 54h3dba2 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avc-05h3dba2-mini-4-way-cassette-submittal.pdf|AVC 05h3dba2 mini 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avc-07h3dba2-mini-4-way-cassette-submittal.pdf|AVC 07h3dba2 mini 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avc-09h3dba2-mini-4-way-cassette-submittal.pdf|AVC 09h3dba2 mini 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avc-12h3dba2-mini-4-way-cassette-submittal.pdf|AVC 12h3dba2 mini 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avc-15h3dba2-mini-4-way-cassette-submittal.pdf|AVC 15h3dba2 mini 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avc-17h3dba2-mini-4-way-cassette-submittal.pdf|AVC 17h3dba2 mini 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avc-19h3dba2-mini-4-way-cassette-submittal.pdf|AVC 19h3dba2 mini 4 way cassette submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-07h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 07h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-09h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 09h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-12h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 12h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-15h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 15h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-19h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 19h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-24h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 24h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-30h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 30h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-38h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 38h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-48h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 48h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-54h3dh-ceiling-ducted-dynamic-static-submittal.pdf|AVD 54h3dh ceiling ducted dynamic static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-76h3dh-ceiling-ducted-high-static-submittal.pdf|AVD 76h3dh ceiling ducted high static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avd-96h3dh-ceiling-ducted-high-static-submittal.pdf|AVD 96h3dh ceiling ducted high static submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/ave-05h3ddh2-slim-ducted-submittal.pdf|AVE 05h3ddh2 slim ducted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/ave-07h3ddh2-slim-ducted-submittal.pdf|AVE 07h3ddh2 slim ducted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/ave-09h3ddh2-slim-ducted-submittal.pdf|AVE 09h3ddh2 slim ducted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/ave-12h3ddh2-slim-ducted-submittal.pdf|AVE 12h3ddh2 slim ducted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/ave-15h3ddh2-slim-ducted-submittal.pdf|AVE 15h3ddh2 slim ducted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/ave-19h3ddh2-slim-ducted-submittal.pdf|AVE 19h3ddh2 slim ducted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/ave-24h3ddh2-slim-ducted-submittal.pdf|AVE 24h3ddh2 slim ducted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avs-07h3dtd2-wall-mounted-submittal.pdf|AVS 07h3dtd2 wall mounted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avs-09h3dtd2-wall-mounted-submittal.pdf|AVS 09h3dtd2 wall mounted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avs-12h3dtd2-wall-mounted-submittal.pdf|AVS 12h3dtd2 wall mounted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avs-15h3dtd2-wall-mounted-submittal.pdf|AVS 15h3dtd2 wall mounted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avs-19h3dtd2-wall-mounted-submittal.pdf|AVS 19h3dtd2 wall mounted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avs-24h3dtd2-wall-mounted-submittal.pdf|AVS 24h3dtd2 wall mounted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avs-28h3dtd2-wall-mounted-submittal.pdf|AVS 28h3dtd2 wall mounted submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-09h3dkha-multi-position-air-handler-submittal.pdf|AVU 09h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-12h3dkha-multi-position-air-handler-submittal.pdf|AVU 12h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-18h3dkha-multi-position-air-handler-submittal.pdf|AVU 18h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-24h3dkha-multi-position-air-handler-submittal.pdf|AVU 24h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-30h3dkha-multi-position-air-handler-submittal.pdf|AVU 30h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-36h3dkha-multi-position-air-handler-submittal.pdf|AVU 36h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-42h3dkha-multi-position-air-handler-submittal.pdf|AVU 42h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-48h3dkha-multi-position-air-handler-submittal.pdf|AVU 48h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-54h3dkha-multi-position-air-handler-submittal.pdf|AVU 54h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/avu-60h3dkha-multi-position-air-handler-submittal.pdf|AVU 60h3dkha multi position air handler submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hchm-d04xb-switch-box-submittal.pdf|HCHM d04xb switch box submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hchm-d08xb-switch-box-submittal.pdf|HCHM d08xb switch box submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hchs-d10xb-switch-box-submittal.pdf|HCHS d10xb switch box submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hi-dom-iii-hccs-h160h2c2ynm-controller-submittal.pdf|HI dom iii hccs h160h2c2ynm controller submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hi-mit-ii-hccs-h64h2c1m-controller-submittal.pdf|HI mit ii hccs h64h2c1m controller submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hrhwt-40lde5he-dhw-tank-submittal.pdf|HRHWT 40lde5he dhw tank submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hrhwt-60lde5he-dhw-tank-submittal.pdf|HRHWT 60lde5he dhw tank submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hye-vd01-wireless-controller-submittal.pdf|HYE vd01 wireless controller submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hyxm-vg01-wired-controller-submittal.pdf|HYXM vg01 wired controller submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hzx-2be3d-ahu-kit-submittal.pdf|HZX 2be3d ahu kit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hzx-4be3d-ahu-kit-submittal.pdf|HZX 4be3d ahu kit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hzx-6be3d-ahu-kit-submittal.pdf|HZX 6be3d ahu kit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hzx-10be3d-ahu-kit-submittal.pdf|HZX 10be3d ahu kit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hzx-20be3d-ahu-kit-submittal.pdf|HZX 20be3d ahu kit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/hzx-30be3d-ahu-kit-submittal.pdf|HZX 30be3d ahu kit submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/smart-touch-ii-hyjm-ra10d-controller-submittal.pdf|SMART touch ii hyjm ra10d controller submittal
+Hisense HVAC|https://www.hisensecomfort.com/docs/product/vrf/vrf-bacnet-knx-gateway-submittal.pdf|VRF bacnet knx gateway submittal
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1S9I3dzEqQMGGkTEWms_NoAlBPM0Nv_nZ|Technical manual VRF indoor units and accessories
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1n3vuUes3Twj4SZ-iInrjddVvFF6Ol3zp|Technical manual VRF control
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1wT23u5uI9PRXQ1AJ0GYTs30JElCdYM7s|Technical manual MPAHU multi-position air handler R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1T5_kB78jjxb__ZlHlVo9QF5YQJv0am_T|Technical manual water tank R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1F_FKhxBnqna_6i15NAtPxAt2myjoCmBN|Technical manual 4-way cassette R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1un8ku-HxOpLXnSfl4Fkm22VSIJEtG73b|Technical manual mini 4-way cassette R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1I7EUd47e7osIoIapoQNGue2DxfELlVX3|Technical manual slim ducted R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1Xkd5WkWmT-YFeQEAykwYZAsWVBSM8cCh|Technical manual high static ducted 07-54 R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1YZwxF5htyX8Mv32zq5SbfbXYuvz9u8fX|Technical manual high static ducted 76-96 R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1dlW30-TPwOft2un5dsmLdFy-YObmSdu3|Technical manual wall mounted R32
+Hisense HVAC|https://drive.google.com/uc?export=download&id=1ojmIqkUCH3bXTfHL9d0oTIvZ1Wtb3iDR|Technical catalog Hi-FLEXi S5 North America 10.26

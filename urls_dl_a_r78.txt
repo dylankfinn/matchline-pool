@@ -87,3 +87,8 @@ Smardt Chiller Group|https://www.kankyo-solutions.com/th/pdf/02_Smardt.pdf|Smard
 Engineered Air|https://myerscontrols.com/images/uploads/HE_SERIES_MANUAL.pdf|HE series IOM (distributor copy)
 Triangle Tube|https://res.cloudinary.com/consolidated-supply/resource/raw/acv_triangle_psrkit13_user_manual.pdf|PSRKIT13 user manual (distributor copy)
 Triangle Tube|https://www.gtsanders.com/userfiles/ad/documents/ACV_Triangle_Tube_1286442_Specification_Sheet.pdf|1286442 specification sheet (distributor copy)
+Hisense HVAC|https://www.hisensecomfort.com/professionals/upload/accessory/202310/460V%20S%20Series%20Low%20Ambient%2020T%20Submittal.pdf|Hi-FLEXi S 460V low ambient 20T submittal
+Hisense HVAC|https://www.hisensecomfort.com/professionals/upload/accessory/202311/Hi-FLEXI%20S%20208V230V%2016T%20Submittal.pdf|Hi-FLEXi S 208-230V 16T submittal
+Hisense HVAC|https://www.hisensecomfort.com/professionals/upload/accessory/20239/Hi-SMART%20H%20Series%204T%20Submittal.pdf|Hi-SMART H series 4T submittal
+Hisense HVAC|https://www.hisense-vrf.hu/wp-content/uploads/2019/09/HISENSE_VRF_product_catalogue_2019.pdf|VRF product catalogue 2019 (distributor copy)
+Hisense HVAC|https://www.hisense-vrf.hu/wp-content/uploads/2019/09/HISENSE_R_sz%C3%A9ria.pdf|Hi-FLEXi R series (distributor copy)
