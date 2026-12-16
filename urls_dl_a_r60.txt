@@ -1,1 +1,16 @@
 # Greenheck DAM links (submittals, IOMs, louver catalogs)
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10012/AllProductsIndia_catalog.pdf|AllProductsIndia_catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10003/TAUDTAUB-CA_catalog.pdf|TAUDTAUB-CA_catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/LouverProducts_catalog.pdf|LouverProducts_catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/EHH201_submittal.pdf|EHH201_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/EHH601_submittal.pdf|EHH601_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/EHH501_submittal.pdf|EHH501_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/EHH401_submittal.pdf|EHH401_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/EHH701_submittal.pdf|EHH701_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/EHH601DE_submittal.pdf|EHH601DE_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/EHH601D_submittal.pdf|EHH601D_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10021/EHH601D_submittal_December2023.pdf|EHH601D_submittal_December2023
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/esd635_submittal.pdf|esd635_submittal
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10016/SQ_MF_SalesSheet.pdf|SQ_MF_SalesSheet
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10018/486132_KSQ_iom.pdf|486132_KSQ_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10013/SQ_catalog.pdf|SQ_catalog
