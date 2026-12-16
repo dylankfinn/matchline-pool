@@ -59,3 +59,16 @@ Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literatur
 Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/acbl24-active-chilled-beam-linear-24-catalog-metric.pdf|ACBL24 active chilled beam catalog (metric)
 Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/fdv-parallel-flow-fan-powered-terminal-unit-catalog.pdf|FDV parallel fan powered terminal catalog
 Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20f/fdc-series-flow-fan-powered-terminal-unit-catalog-.pdf|FDC series fan powered terminal catalog
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0510VSA1-Submittal.pdf|FV-0510VSA1 ventilation fan submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic - FV-11VK3 - Submittal Sheet.pdf|FV-11VK3 ventilation fan submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-05-11VKSL1-Submittal-Sheet.pdf|FV-05-11VKSL1 ventilation fan submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-12VE1S-Submittal-Sheet.pdf|FV-12VE1S ventilation fan submittal
+Panasonic (HVAC)|https://cdn.shopify.com/s/files/1/0083/4328/9961/files/FV-0511VF1-WhisperFitDC_Submittal_Sheet-EN.pdf|FV-0511VF1 WhisperFit DC submittal
+Panasonic (HVAC)|https://cdn.shopify.com/s/files/1/0083/4328/9961/files/FV-0511VFL1-WhisperFitDC_Submittal_Sheet-EN.pdf|FV-0511VFL1 WhisperFit DC submittal
+Panasonic (HVAC)|https://constructioninstruction.com/wp-content/uploads/2021/06/Panasonic-WhisperFit-DC-Submittal-Sheets_All-Models.pdf|WhisperFit DC submittal sheets, all models
+Panasonic (HVAC)|https://constructioninstruction.com/wp-content/uploads/2021/04/Value-DC-Specification-Submittal-Data-Sheets.pdf|WhisperValue DC submittal sheets
+Panasonic (HVAC)|https://constructioninstruction.com/wp-content/uploads/2020/11/Panasonic_EcoVent_SubmittalSheet.pdf|EcoVent submittal
+Panasonic (HVAC)|https://powerequipmentdirect.com/manuals/panasonic_fv-04ve1_submittal.pdf|FV-04VE1 WhisperComfort ERV submittal
+Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0709VBL1-Specification-Sheet-4.28.26.pdf|FV-0709VBL1 specification sheet
+Panasonic (HVAC)|https://cdn.shopify.com/s/files/1/0355/9043/9052/files/WhisperCeilingDC_sellsheet.pdf|WhisperCeiling DC sell sheet
+Panasonic (HVAC)|https://www.buildersshow.com/assets/docs/ibs/pressReleases/ExhibitorProductLit_39408_IAQSlimJimJuly2021.pdf|Intelli-Balance / IAQ product literature
