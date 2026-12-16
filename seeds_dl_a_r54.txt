@@ -1,0 +1,14 @@
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/strainer|US product category strainer
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/safety-valves|US product category safety-valves
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/pressure-temperature-regulators|US product category pressure-temperature-regulators
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/boiler-controls-and-systems|US product category boiler-controls-and-systems
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/condensate-and-heat-recovery-systems|US product category condensate-and-heat-recovery-systems
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/control-systems|US product category control-systems
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/flowmetering|US product category flowmetering
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/heat-transfer-solutions|US product category heat-transfer-solutions
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/steam-traps|US product category steam-traps
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/compressed-air|US product category compressed-air
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/pipeline-ancillaries|US product category pipeline-ancillaries
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/isolation-valves|US product category isolation-valves
+Spirax Sarco|https://www.spiraxsarco.com/global/en-US/products/clean-steam|US product category clean-steam
+Midea Group|https://mdv-global.midea.com/midea-products-category/unitary/mvme-series-air-handlers|US MVME air handlers

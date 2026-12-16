@@ -1,0 +1,69 @@
+Spirax Sarco|https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/us/ti/TD42-TI-2-502-US|TD42 TI US
+Spirax Sarco|https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/us/im/TD62-IM-2-525-US|TD62 IM US
+Trion|https://www.allfilters.com/files/trion-electronic-air-cleaner-manual.pdf|Trion electronic air cleaner manual
+Exhausto|https://cdn.shopify.com/s/files/1/0100/7917/4734/files/RSHT009-016_Installation_Manual.pdf|RSHT009-016 installation manual
+Exhausto|https://woodstovepro.com/store/pdf/Enervex-RS-009-016-Chimney-Fan-Manual.pdf|RS 009-016 chimney fan manual
+Dantherm Group|https://www.esta-poolshop.de//tpl/download/CDP40_50_70_QSG_DA_UK_DE_FR_RU_IT_PT_094018.pdf|CDP 40/50/70 quick guide
+Perfect Aire|https://assets.unilogcorp.com/187/ITEM/DOC/Perfect_Aire_103333167_Owners_User_Manual.pdf|owner manual 103333167
+Perfect Aire|https://s3-assets.sylvane.com/media/documents/products/mobile-app-owner-manual-perfect-aire-u-shaped-window-ac.pdf|U-shaped window AC app manual
+Perfect Aire|https://s3-assets.sylvane.com/media/documents/products/owner-manual-perfect-aire-u-shaped-window-ac.pdf|U-shaped window AC owner manual
+Perfect Aire|https://oldm1.hvacdirect.com/hvac/pdf/PORT_Manual.pdf|PORT portable AC manual
+Perfect Aire|https://cdn.shopify.com/s/files/1/0704/3399/7116/files/23_M116_PA_2024_RAC_catalog.pdf|2024 room AC catalog
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-matrix-jan-2026.pdf|product matrix 2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-product-catalog2026.pdf|all product catalog 2026
+Multistack|https://www.multistack.com/wp-content/uploads/2023/06/marinestack-brochure2023.pdf|Marinestack brochure
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-ara-salessheet-2021.pdf|ARA sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2022/01/ms-auragreen-v5.pdf|AuraGreen
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-doas-salessheet-2021.pdf|DOAS sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-flexsys-salessheet-2021.pdf|FlexSys sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-msh-m-salessheet-2021.pdf|MSH-M sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-mss-m-salessheet-2021.pdf|MSS-M sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-mss-v-salessheet-2021.pdf|MSS-V sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/11/ms-multiprocore-salessheet-2021.pdf|MultiPro Core sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/07/ms-multipro-salessheet-2021.pdf|MultiPro sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-vmeii-v-salessheet-2021.pdf|VME II sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-afh-sellsheet-2026.pdf|ms-afh-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-hsh-sellsheet-2026.pdf|ms-hsh-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-msh-g-sellsheet-2026.pdf|ms-msh-g-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/msh-ekp-sellsheet-2026.pdf|msh-ekp-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-acf-data-sellsheet-2026.pdf|ms-acf-data-sellsheet-2026
+Midea Group|https://www.midea.com/content/dam/midea-aem/de/hvac/vrf/v8-easyfit/PD-Midea-V8EasyFit-8-22HP-EU-VRF-Catalogue-2023-12-06-V1.pdf|PD-Midea-V8EasyFit-8-22HP-EU-VRF-Catalogue-2023-12-06-V1
+Midea Group|https://midea.com/content/dam/midea-aem/global/hvac/vrf/v6r-series-heat-recovery-vrf/Midea%20V6R%20Heat%20Recovery%20VRF%20Owner%20Manual.pdf|Midea V6R Heat Recovery VRF Owner Manual
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/chiller/%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83chiller%E7%B4%A0%E6%9D%90/PD-Midea-INVERTER-AIR-COOLED-SCREW-CHILLER-HIGH-EFFICIENCY-PRODUCT-SOLUTION-FOR-DATA-CENTER.pdf|PD-Midea-INVERTER-AIR-COOLED-SCREW-CHILLER-HIGH-EFFICIENCY-PRODUCT-SOLUTION-FOR-DATA-CENTER
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/chiller/liquid-chiller-for-energy-storage-system/Midea%20Liquid%20chiller%20for%20energy%20storage%20system%20.pdf|Midea Liquid chiller for energy storage system
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MDV10IU-044KW.pdf|MDV10IU-044KW
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD20U-033C-EN.pdf|MD20U-033C-EN
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD15IU-013IW.pdf|MD15IU-013IW
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD20IU-010BW.pdf|MD20IU-010BW
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/midea-products-category/heat-pumps/4kw-16kw-r32-m-thermal-a-series-mono-split220v/pdf1.pdf|pdf1
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/aqua-thermal-super/WP-MD22IU-107C-EN-DZ50kW-.pdf|WP-MD22IU-107C-EN-DZ50kW-
+Midea Group|https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/aqua-thermal-super/PD-Midea-Aqua-thermal-Super-Series.pdf|PD-Midea-Aqua-thermal-Super-Series
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD22IU-046AB-EN.pdf|MD22IU-046AB-EN
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD18IU-010MW.pdf|MD18IU-010MW
+Midea Group|https://midea.com/content/dam/midea-aem/mbt/hvac-goods/us-product-2022/documents/product-line-card/%E5%8C%97%E7%BE%8EMidea%20Unitary%20Product%20Line%20Card%E5%8D%95%E9%A1%B5%20%EF%BC%883053%EF%BC%89.pdf|北美Midea Unitary Product Line Card单页 （3053）
+Midea Group|https://www.midea.com/content/dam/midea-aem/my/catalogue/CAC%20Catalogue%202022.pdf|CAC Catalogue 2022
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/Midea-iEasyEnergy-solution-Brochure-2024-01.pdf|Midea-iEasyEnergy-solution-Brochure-2024-01
+ABB (HVAC drives)|https://www.hoffman-hoffman.com/wp-content/uploads/2025/09/ACH580_Inst_Op_Maint_Rev-K.pdf|ACH580 IOM rev K
+ABB (HVAC drives)|https://library.e.abb.com/public/b91f151b4d2c4f57a8c467bf68e3f568/EN_ACS580-01_QISG_A_B5.pdf|ACS580-01 quick install
+Taco Comfort Solutions|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Taco_Comfort_Solutions_5000_3_Specification_Sheet.pdf|5000-3 spec sheet
+Taco Comfort Solutions|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Taco_Comfort_Solutions_5000_3_G_Specification_Sheet.pdf|5000-3-G spec sheet
+Taco Comfort Solutions|https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/5000HX-Series_LeadFreeMixingValve_Catalog_100-112|5000HX catalog
+Taco Comfort Solutions|https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/5000HX-Series-LeadFreeMixingValve_Submittal_101-164|5000HX submittal
+Taco Comfort Solutions|https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/Taco_RecircCatalog|recirc catalog
+Taco Comfort Solutions|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Taco-3450-T1-Submittal.pdf|3450-T1 submittal
+Taco Comfort Solutions|https://northstock.com/content/product-catalogs/taco/Taco-5000-Series-Heating-Only-Mixing-Valve-Submittal-Data-Information.pdf|5000 heating mixing valve submittal
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/95451_Zoneline_V10_A_E_manual_spreads.pdf|Zoneline V10 manual
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--yBWLTQci--/786665ce11ea65c79246ad3c44b58258b9feb265.pdf|GE product doc
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--Y2kgoZcX--/436f44f15f6e1415d0c550095a2eb57b780c29f3.pdf|GE product doc
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/580482/AI553440836705en-010102.pdf|AI553440836705en-010102
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/598183/AD334945898859en-010403.pdf|AD334945898859en-010403
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/89852/AB216786428116en-000301.pdf|AB216786428116en-000301
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/89929/AB221086441234en-011102.pdf|AB221086441234en-011102
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/356433/AB395145937071en-000202.pdf|AB395145937071en-000202
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/397261/AN464543903088en-000201.pdf|AN464543903088en-000201
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/588421/AB478735922007en-010302.pdf|AB478735922007en-010302
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/178970/AB288965961751en-001001.pdf|AB288965961751en-001001
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/90016/AB232986440751en-001301.pdf|AB232986440751en-001301
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/588252/AB245486497018en-000802.pdf|AB245486497018en-000802
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/doc_MG11B922.pdf|doc_MG11B922
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/FC102_SG_up_400kW_DKDDPB102A102.pdf|FC102_SG_up_400kW_DKDDPB102A102
