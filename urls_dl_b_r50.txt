@@ -144,3 +144,10 @@ Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/docume
 Siemens Smart Infrastructure (Buildings)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Siemens-B204FC-SA226.530-Submittal-Sheet.pdf|B204FC SA226.530 submittal
 Siemens Smart Infrastructure (Buildings)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/SSD61U.pdf|SSD61U
 Siemens Smart Infrastructure (Buildings)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Siemens-171A-10364-Product-Overview.pdf|171A-10364 product overview
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-oc-c-series-install-commission-service-manual.pdf|GS OC C series install commission service manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-operation-manual-en-pf.pdf|GS operation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-installation-manual-en-pf.pdf|GS installation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-gs-brochure-en-rt-1.pdf|GS brochure
+Condair Group (Nortec)|https://www.condair.co.uk/downloads/brochures/bro_condair_dehumidifiers_brochure_en_07-25.pdf|Dehumidifiers brochure
+Condair Group (Nortec)|https://cdn.shopify.com/s/files/1/0323/9765/6197/files/2583701-c-en-1812-nortec-gs-om.pdf|Nortec GS operation manual
+Condair Group (Nortec)|https://archive.org/download/manualsonline-id-1227e9f8-a99f-4acc-abb9-268b0e3fae0c/1227e9f8-a99f-4acc-abb9-268b0e3fae0c.pdf|Nortec GS manual (archived)
