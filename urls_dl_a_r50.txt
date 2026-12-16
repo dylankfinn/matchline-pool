@@ -8,3 +8,10 @@ Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10014/GRD_
 Greenheck Group|https://northstock.com/content/product-catalogs/greenheck/greenheck-all-product-catalog.pdf|All product catalog (distributor copy)
 Runtal|https://www.afsupply.com/pub/media/catalog/product/matridtech/americh/spec/UF3369010.pdf|UF spec
 Runtal|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Runtal-OPII-12-24-120H-Brochure.pdf|Omnipanel II brochure
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_2900A_Series_Baseboard_Heaters_Submittal_Sheet.pdf|TPI Corp Markel 2900A Series Baseboard Heaters Submittal Sheet
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_2900C_Series_Baseboard_Heaters_Submittal_Sheet.pdf|TPI Corp Markel 2900C Series Baseboard Heaters Submittal Sheet
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_305_Series_Architectural_Fan_Forced_Multiple_Wattage_Electric_Wall_Ceiling_Heaters_Submittal_Sheet.pdf|TPI Corp Markel 305 Series Architectural Fan Forced Multiple Wattage Electric Wall Ceiling Heaters Submittal Sheet
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_2900S_Series_Baseboard_Heaters_Submittal_Sheet.pdf|TPI Corp Markel 2900S Series Baseboard Heaters Submittal Sheet
+Markel|https://northstock.com/content/product-catalogs/markel/markel-cvx-submittal.pdf|markel-cvx-submittal
+Markel|https://cdn.shopify.com/s/files/1/0972/5538/files/5100_P3P5_HF2_SPEC.pdf|5100 P3P5 HF2 SPEC
+QMark|https://morelectricheating.com/media/assets/product/documents/Qmark_CWH3000_Electric_Wall_Heater_Submittal_Sheet.pdf|CWH3000 electric wall heater submittal
