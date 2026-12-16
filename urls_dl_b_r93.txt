@@ -127,3 +127,7 @@ Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureRay_KVW-UV_SS015
 Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureRay_KVL-UV_SS016.pdf|CaptureRay KVL-UV submittal SS016
 Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureJet_KVL-U_SS007.pdf|CaptureJet KVL-U submittal SS007
 Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureJet_KVC-WW_SS012.pdf|CaptureJet KVC-WW submittal SS012
+Filtrine Manufacturing|https://bakeryequipment.com/genUpload/1545153019_Filtrine%20PCP%2075%20spec.pdf|Filtrine PCP 75 spec
+Condair Group (Nortec)|https://www.condair.co.uk/downloads/brochures/bro_condair_dehumidifiers_brochure_en_07-25.pdf|Condair dehumidifiers brochure
+Condair Group (Nortec)|https://www.condair.com/m/0/25-552-dehumidificaiton-planning-guide.pdf|Dehumidification planning guide
+Condair Group (Nortec)|https://www.condair.com/m/0/26-626-condair-dehumidifier-brochure.pdf|Condair dehumidifier brochure
