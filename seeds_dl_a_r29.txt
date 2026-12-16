@@ -1,0 +1,11 @@
+# Downloader A r29: ventilation / ERV product pages (each lists sell sheets, submittals, specs, manuals)
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/fans
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/atmosphere-dryer-exhaust
+Panasonic (HVAC)|https://iaq.na.panasonic.com/erv
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/systems
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/accessories
+Panasonic (HVAC)|https://iaq.na.panasonic.com/purification
+Panasonic (HVAC)|https://iaq.na.panasonic.com/hvac
+Panasonic (HVAC)|https://iaq.na.panasonic.com/smart-controls/ventilation
+Panasonic (HVAC)|https://iaq.na.panasonic.com/support-center/discontinued-models

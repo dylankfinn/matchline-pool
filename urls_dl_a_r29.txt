@@ -1,0 +1,3 @@
+# Downloader A r29: direct links
+Krueger|https://northstock.com/content/product-catalogs/krueger/krueger-all-product-catalog.pdf|All product catalog
+Krueger|https://www.hts.com/wp-content/uploads/2019/03/KLPS_MiniCatalog-3.pdf|KLPS mini catalog
