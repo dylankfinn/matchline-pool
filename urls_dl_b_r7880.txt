@@ -1,0 +1,36 @@
+Precision Boilers|https://content.thermon.com/pdf/PB_EN_ElectricSteamBoilers_Brochure_PBR0002-1224-ST.pdf|electric steam boilers brochure
+Precision Boilers|https://content.thermon.com/pdf/PB_EN_CompactElectWaterBoiler_Brochure_PBR0003-1224-PCW.pdf|compact electric water boiler brochure
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/PB_US_DS_MinkeDataSheet_10202025v1.pdf|Minke data sheet
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/PB_US_DS_MinkeDataSheetTABLES_10202025v1.pdf|Minke data sheet tables
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_Brochure_Minke_03272026.pdf|Minke brochure
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_DatasheetTables_Minke_03272026.pdf|Minke datasheet tables
+Precision Boilers|https://content.thermon.com/pdf/PB_US_BR_STSeriesMarketingBrochure_0102026v1.pdf|ST series brochure
+Precision Boilers|https://content.thermon.com/pdf/Precision-Boilers-STH-IOM-Manual.pdf|STH IOM manual
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_IOMManual_Minke_03272026.pdf|Minke IOM manual
+Kadant Johnson|https://fluidhandling.kadant.com/files/82/SX-SNX-Rotary-Joint/290/SNX-Rotary-Joints-Brochure.pdf|SNX rotary joints brochure
+Kadant Johnson|https://fluidhandling.kadant.com/files/16/Rotary-Joints-and-Unions/53/LJX-Rotary-Joint-and-Syphon-System-Brochure.pdf|LJX rotary joint and syphon system brochure
+Kadant Johnson|https://fluidhandling.kadant.com/files/82/SX-SNX-Rotary-Joint/292/SX-Rotary-Joint-Through-Flow-Brochure.pdf|SX rotary joint brochure
+Netix Global|https://static1.squarespace.com/static/5fe9fd2b8dc8ae15a038bc53/t/648db065e1d73916c9693d02/1687007362428/NX3+Series+IoT+Controller+%26+Gateway_compressed.pdf|NX3 series IoT controller and gateway
+Netix Global|https://www.bacnetinternational.net/btl/listings/netix global b.v./BTL_Listing_30732_NetixGlobal_IoTSmartBuildingNG.pdf|BTL listing IoT Smart Building NG
+AB Regin|https://www.regincontrols.com/globalassets/pimmediafiles/documents/corrigo_ventilation_3.6_prsh_en.pdf|Corrigo ventilation 3.6 product sheet
+AB Regin|https://www.regincontrols.com/globalassets/pimmediafiles/documents/corrigo_heating_3.4_prsh_en.pdf|Corrigo heating 3.4 product sheet
+AB Regin|https://www.regincontrols.com/globalassets/support/download-sales-material/en/catalogue_regin_2021_en_web.pdf|Regin catalogue 2021
+AB Regin|https://www.regincontrols.com/globalassets/pimmediafiles/documents/corrigo_e_3.2_prsh_en.pdf|Corrigo E 3.2 product sheet
+AB Regin|https://www.regincontrols.com/globalassets/support/download-sales-material/en/ventilation_concept_en_2.1.pdf|ventilation concept
+Veris Industries|https://assets.kele.com/Catalog/17 Power Monitoring/PDFs/Hawkeye 722 822 922 Data Sheet.pdf|Hawkeye 722 822 922 data sheet
+Veris Industries|https://assets.kele.com/Catalog/17 Power Monitoring/PDFs/Hawkeye 723 923 Data Sheet.pdf|Hawkeye 723 923 data sheet
+Veris Industries|https://assets.kele.com/Catalog/17 Power Monitoring/PDFs/Hawkeye 721LC 721HC 921 Data Sheet.pdf|Hawkeye 721 921 data sheet
+Veris Industries|https://www.cochranesupply.com/media/assets/product/documents/Veris/H971.pdf|H971 data sheet
+Veris Industries|https://www.veris.com//ASSETS/DOCUMENTS/ITEMS/EN/H932_d0324.pdf|H932 data sheet
+iSMA Controlli|https://manuals.plus/ismacontrolli/isma-b-mac36pro-niagara-controller-manual.pdf|MAC36PRO Niagara controller manual
+iSMA Controlli|https://manuals.plus/isma-controlli/mac36nl-series-master-application-controller-manual.pdf|MAC36NL master application controller manual
+iSMA Controlli|https://downloads.innon.com/hubfs/downloads.innon.com/iSMA/iSMA-B-MAC36/Manuals/iSMA_B_MAC36_NL_Manual.pdf|MAC36 NL manual
+iSMA Controlli|https://manuals.plus/isma-controlli/isma-b-mix18-intelligent-building-controls-manual.pdf|MIX18 manual
+ALECO (ES Robbins)|https://archive.org/download/manualsonline-id-674b985e-a39c-4073-9801-9db969090f03/674b985e-a39c-4073-9801-9db969090f03.pdf|ALECO air curtains user manual
+Schaefer Ventilation Equipment|https://selectumllc.com/attachments/schaefer/scxa-901-greenhousebrochure2018-singlepages.pdf|greenhouse fan brochure
+Schaefer Ventilation Equipment|https://selectumllc.com/attachments/schaefer/Schaefer Fans Pinnacle Climate 2022.pdf|Schaefer fans 2022 catalog
+Schaefer Ventilation Equipment|https://profenuae.com/wp-content/uploads/2017/03/Schaefer-fan-PDF.pdf|Schaefer fan catalog
+Airtecnics|https://www.airtecnics.com/download/file/1534/max-legacy.pdf|Max legacy
+Airtecnics|https://airtecnics.com/download/file/11915/kool-mg.pdf|Kool MG
+Airtecnics|https://www.airtecnics.com/download/file/13134/brochure-air-curtains-selection.pdf|air curtains selection brochure
+Airtecnics|https://www.airtecnics.com/download/file/1952/windbox-mg.pdf|Windbox MG
