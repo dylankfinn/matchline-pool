@@ -315,3 +315,25 @@ Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/ITEMS/EN/Hx00_d0117.pdf|
 Veris Industries|https://lit.stromquist.com/docs/EXCALIBR/CAT_PDF/H800.PDF|H800/H900 catalog page
 Veris Industries|https://controlscentral.com/Portals/0/data_sheets/hx00_d07101.pdf|Hx00 data sheet 2010
 ZutaCore|https://biosit.blob.core.windows.net/downloads/c/6/1/c61a002a-ee08-4e0c-b335-740eb273ba86/HyperCool-6U-Water-Datasheet.pdf|HyperCool 6U water heat rejection unit datasheet
+Hydromx|https://www.hydromx.com/wp-content/uploads/2023/12/HYDROMX_EG-TDS_2023.pdf|EG technical data sheet
+Hydromx|https://www.hydromx.com/wp-content/uploads/2021/11/Hydromx_LCA-Heat-Transfer-Fluids_2019.pdf|LCA heat transfer fluids
+Hydromx|https://pennfieldcg.com/wp-content/uploads/2024/11/Hydromx_EPD.pdf|environmental product declaration
+Niles Steel Tank|https://www.nilesst.com/wp-content/uploads/2018/04/NST-HWG-Specification-Guide-1.pdf|HWG specification guide
+Niles Steel Tank|https://www.nilesst.com/wp-content/uploads/2018/02/EBT-36-078.pdf|EBT-36-078 drawing
+Niles Steel Tank|https://www.nilesst.com/wp-content/uploads/2018/02/EBT-48-141.pdf|EBT-48-141 drawing
+Seiho International|https://www.hvacquick.com/catalog_files/Seiho_CFX_Submittal.pdf|CFX submittal
+Seiho International|https://seiho.com/pdf/submittal/nt.m.pdf|NT submittal
+Seiho International|https://seiho.com/pdf/submittal/jra.m.pdf|JRA submittal
+Seiho International|https://www.seiho.com/pdf/submittal/pkp.pdf|PKP SpotPac submittal
+Sellers Boiler|https://sellersmfg.com/wp-content/uploads/2024/10/Sellers-Brochure-2-1.pdf|brochure
+Sellers Boiler|https://surplusgroup.com/wp-content/uploads/Sellers_X-SeriesHotWater.pdf|X series hot water
+Sellers Boiler|https://sellersmfg.com/wp-content/uploads/2024/11/MSLT-1122-COMP.pdf|rapid-response steam boilers
+SHARC Energy Systems|https://highmark.co/wp-content/uploads/2020/03/SHARC-PIRANHA-Brochure.pdf|PIRANHA brochure
+SHARC Energy Systems|https://riada.ca/wp-content/uploads/2020/12/PIRANHA-Series-product-brochure.pdf|PIRANHA series product brochure
+Thybar|http://sweets.construction.com/swts_content_files/653/706236.pdf|Sweets catalog file 706236
+Thybar|https://sweets.construction.com/swts_content_files/653/706230.pdf|multi-zone curb Retro-Mate
+Thybar|https://sweets.construction.com/swts_content_files/653/706234.pdf|pre-fabricated roof curbs
+Thybar|https://www.thybar.com/assets/1/6/Thybar_Product_Catalog_2025.pdf|product catalog 2025
+Thybar|https://sweets.construction.com/swts_content_files/653/706228.pdf|company overview
+Thybar|https://www.thybar.com/assets/1/6/Retro-Mate.pdf|Retro-Mate curb
+Thybar|https://www.thybar.com/assets/1/6/FilterCurb-BRO.pdf|FilterCurb brochure
