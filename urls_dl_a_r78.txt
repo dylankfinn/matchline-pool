@@ -79,3 +79,9 @@ Hitachi|https://library.e.abb.com/public/e4ce8296c2004101b637eb42bca7c77f/Techni
 Hitachi|https://new.abb.com/docs/librariesprovider8/professional-air-condition-systems/technical-catalog-ivx-premium-ivx-standard.pdf?sfvrsn=2|Utopia IVX Premium Standard technical catalogue
 Hitachi|https://www.hitachiaircon.su/system/docs/Hitachi_RAS-5FSNY2E.pdf|Set Free Mini FSVN2E FSNY2E technical catalogue
 Hitachi|http://www.images-bricolage.com/docs-clim/hitachi-ras-4-hvnce.pdf|Utopia IVX advanced product news
+Engineered Air|https://www.engineeredair.com/brochures/book/brochures.pdf|Product brochures book
+Smardt Chiller Group|https://smardt.com/wp-content/uploads/2019/10/Smardt-T-class-water-cooled-WE_dual_18.10.19.pdf|TW class water cooled chillers
+Smardt Chiller Group|https://eurefa.dk/wp-content/uploads/SMARDT_Catalogue_Tw-ClassWaterCooled-EN_web.pdf|T class water cooled chillers catalogue (distributor copy)
+Smardt Chiller Group|http://m-inergy.com.au/files/SMARDT%20WC%20CATALOGUE%20TD-0080B.pdf|Water cooled catalogue TD-0080B (distributor copy)
+Smardt Chiller Group|https://www.kankyo-solutions.com/th/pdf/02_Smardt.pdf|Smardt chillers overview (distributor copy)
+Engineered Air|https://myerscontrols.com/images/uploads/HE_SERIES_MANUAL.pdf|HE series IOM (distributor copy)
