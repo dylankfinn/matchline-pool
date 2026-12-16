@@ -23,3 +23,4 @@ Yaskawa (HVAC drives)|https://bim.yaskawa.com/Asset/HV600-Catalog.pdf|HV600 cata
 Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/gb/en-gb/pi-sheets/vrf/VRF%20-%20DVM%20S2%20HR.pdf|DVM S2 heat recovery product sheet
 Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/gb/en-gb/pi-sheets/vrf/VRF%20-%20DVM%20S2%20HP%20Standard%20Efficiency.pdf|DVM S2 heat pump standard efficiency product sheet
 Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/p5/common/techinfo/common-techinfo-vrf-odu-dvm-s-2layer-for-europe-50hz-ver-1-3-tdb.pdf|DVM S 2-layer ODU technical data book
+Trimteck|https://www.ramevalve.com/wp-content/uploads/2022/09/Trimteck-Product-Catalog.pdf|Trimteck product catalog
