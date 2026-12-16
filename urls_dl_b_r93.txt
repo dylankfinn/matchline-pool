@@ -120,3 +120,10 @@ KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_Con
 KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5901_92503501W.pdf|DS BAC-5901
 KMC Controls|https://www.kmccontrols.com/images/com_kmcproducts/products_documents/weblite_kmd5270_brochure.pdf|WebLite KMD-5270 brochure
 KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/DS_BAC-93x1_92503502W.pdf|DS BAC-93x1
+Samsung Electronics (HVAC incl. FläktGroup)|https://s3.amazonaws.com/samsung-files/Tech_Files/Marketing_Dept/Literature/80318+Samsung+DVM+S2+Literature_R1.pdf|DVM S2 literature
+Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureJet_KVO_SS009.pdf|CaptureJet KVO submittal SS009
+Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureJet_KVC_SS004.pdf|CaptureJet KVC submittal SS004
+Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureRay_KVW-UV_SS015.pdf|CaptureRay KVW-UV submittal SS015
+Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureRay_KVL-UV_SS016.pdf|CaptureRay KVL-UV submittal SS016
+Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureJet_KVL-U_SS007.pdf|CaptureJet KVL-U submittal SS007
+Halton|https://www.halton.com/app/uploads/2020/08/Halton_CaptureJet_KVC-WW_SS012.pdf|CaptureJet KVC-WW submittal SS012
