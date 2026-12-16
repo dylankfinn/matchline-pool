@@ -1,0 +1,209 @@
+Haskris|https://haskris.com/live/wp-content/uploads/2024/11/26-07-31-rev06-Manual-LX.pdf|LX Series indoor chiller manual
+Haskris|https://haskris.com/live/wp-content/uploads/2025/01/26-08-03-rev07-Manual-R-Series.pdf|R Series chiller manual
+Haskris|https://haskris.com/live/wp-content/uploads/2024/12/26-01-09-rev04-Manual-OPC-1.pdf|OPC Series outdoor process chiller manual
+Haskris|https://haskris.com/live/wp-content/uploads/2025/01/26-08-03-rev04-Manual-WW-Series.pdf|WW Series heat exchanger manual
+Miura|https://miuraboiler.com/wp-content/uploads/2019/04/REVISED-Miura-Corporate-Brochure.pdf|Company brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2019/04/Miura-MIbrochure.pdf|MI brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2019/04/Miura-Hospital.pdf|Hospital brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2026/04/2026-01-Miura-Complete-Solutions.pdf|Complete solutions brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2026/03/2025-05-29-Miura-LX-Series-Steam-Boiler-Brochure_PRINT.pdf|LX steam boiler brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2024/02/2024-02-01-Miura-EX-Series-Steam-Boiler-Brochure_FINAL-PRINT-v1.2.pdf|EX steam boiler brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2020/01/2020-1-9_FINAL_Miura_SteamNet_Cutsheet_v1.2_Digital.pdf|SteamNet cutsheet
+Miura|https://miuraboiler.com/wp-content/uploads/2022/01/2021-10-08-Miura-Connect-Brochure_Final.pdf|Miura Connect brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2026/02/Miura-Connect_Monitoring-Spec-Sheet.pdf|Miura Connect spec sheet
+Miura|https://miuraboiler.com/wp-content/uploads/2026/02/BP-Panel_Control-Spec-Sheet-1.pdf|BP-201 panel cutsheet
+Miura|https://miuraboiler.com/wp-content/uploads/2019/12/2019-12-2-Water-Treatment-Brochure_Single-Page-Version.pdf|Water treatment brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2022/09/2022-09-25-Miura-Boilermate-Brochure_final.pdf|BOILERMATE brochure
+Miura|https://miuraboiler.com/wp-content/uploads/2019/04/Miura-MWbrochure.pdf|MW water softeners
+Miura|https://miuraboiler.com/wp-content/uploads/2020/05/2020-05-14-FINAL_Colormetry-CMU-324HE-Cut-Sheet.pdf|CMU-324HE hardness detector cutsheet
+Miura|https://miuraboiler.com/wp-content/uploads/2026/02/Reverse-Osmosis_Water-Treatment-Spec-Sheet-1.pdf|Reverse osmosis spec sheet
+Miura|https://miuraboiler.com/wp-content/uploads/2019/04/Miura-4-pg-Safety-Brochure-FINAL-single-pg.pdf|Safety brochure
+Cooper & Hunter|https://cooperanhunter-commercial.s3.us-east-1.amazonaws.com/5135/2026-CHV6-CatalogFINAL.pdf|2026 CHV6 VRF catalog
+Cooper & Hunter|https://cooperanhunter-commercial.s3.us-east-1.amazonaws.com/3394/CHV-12WTU.pdf|CHV-12WTU
+Cooper & Hunter|https://theacoutlet.com/cdn/shop/files/Submittals-Cooper-Hunter-Multi.pdf|Multi-zone submittals
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688338_HISENSE_AST-24UW3SDN01B-IDU_24MBH_WMNT_Specification_Sheet.pdf|AST-24UW3SDN01B indoor spec sheet
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688331_HISENSE_AST-09UW3SVG01B-ODU_9MBH_HT_PMP_Specification_Sheet.pdf|AST-09UW3SVG01B outdoor spec sheet
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688439_HISENSE_AO-18U3R25E_ODU_Catalog.pdf|AO-18U3R25E outdoor catalog
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents4/HI_SENSE_LCAC_20Brochure_20Hi-UNI_20Optimized_Brochure_doc.pdf|Hi-UNI light commercial brochure
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688328_HISENSE_AST-09UW3SXE01-IDU_9MBH_WMNT_Specification_Sheet.pdf|AST-09UW3SXE01 indoor spec sheet
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688339_HISENSE_AMW2-18U3SFA-ODU_18MBH_HT_PMP_Catalog.pdf|AMW2-18U3SFA outdoor catalog
+Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/07/Hisense-catalogo-VRF-2022-accessori.pdf|VRF 2022 accessories catalog
+Hisense HVAC|https://d3nq8rpsskbdh6.cloudfront.net/userfiles/product/documents/8c/e3/6b/as-09uw1svddl00-us-his%2520doc.pdf|AS-09UW1SVDDL00 US document
+Guntner|https://cms.guntner.com/volumes/files/Guntner_Flyer_Condensers_and_Gas_Coolers_That-Thing_US_RGB.pdf|Condensers and gas coolers US flyer
+Guntner|https://www.achrnews.com/ext/resources/images/directories/hvacr_directory/2023/g/619415/Guntner_ss1.pdf|Guntner spec sheet 1
+Guntner|https://www.achrnews.com/ext/resources/images/directories/hvacr_directory/2023/g/619415/Guntner_ss2.pdf|Guntner spec sheet 2
+Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVS%20SERIES%20PUMPS.pdf|GVS series pumps
+Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVC%20SERIES%20PUMPS.pdf|GVC series pumps
+Carver Pump Company|https://otcindustrial.com/media/sftp_uploads/documents/brochures/CarverPump/G2C-Brochure-3.pdf|G2C brochure
+Carver Pump Company|https://www.hasmak.com.tr/yeni/Corporate-Brochure-Carper-Pump.pdf|Corporate brochure
+Carver Pump Company|https://www.hasmak.com.tr/yeni/eta-series.pdf|eta series
+Griswold Controls|https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000006202501/384694/1733922312160_1841513716.pdf|Griswold product overview
+Elbi of America|https://assets.goblueteam.com/267/ITEM/DOC/elbi_DTS19_Catalog.pdf|DTS catalog
+Elbi of America|https://cdn11.bigcommerce.com/s-h7xitcpvze/content/products/specifications/ASME%20DTS-DTL%20Series%2012-2009.pdf|ASME DTS-DTL series
+Elbi of America|https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000006202501/380728/1732100026772_4017636858.pdf|Elbi product overview
+Elbi of America|https://s3-eu-west-1.amazonaws.com/usuariswww/elbi/www/catalogos/23f83fab-700a-42bf-aa97-fdc7d397f20c.pdf|Elbi catalog
+Elbi of America|https://s3-eu-west-1.amazonaws.com/usuariswww/elbi/www/catalogos/68eb71fc-7e5f-48ad-aeb4-3c70790272bf.pdf|Elbi catalog 2
+Buffalo Pumps (Air & Liquid Systems)|https://buffalopumps.com/index.php/download_file/view/1381/86|Buffalo Pumps document 1381
+Buffalo Pumps (Air & Liquid Systems)|https://buffalopumps.com/index.php/download_file/view/1379/86|Buffalo Pumps document 1379
+nVent (Hoffman)|https://go.nvent.com/rs/760-EGW-100/images/h85295-resource-industrial-cooling.pdf|Industrial cooling resource guide
+nVent (Hoffman)|https://res.cloudinary.com/wernerelectric/image/upload/f_pdf/commerce/brand/hoffman/Hoffman-Climate-Control-Solutions.pdf|Climate control solutions catalog
+nVent (Hoffman)|https://ese-co.com/hubfs/PDF/Hoffman%20Cooling%20Solutions.pdf|Hoffman cooling solutions
+nVent (Hoffman)|https://www.farnell.com/datasheets/3812702.pdf|Hoffman enclosure cooling datasheet
+nVent (Hoffman)|https://www.farnell.com/datasheets/3708320.pdf|Hoffman enclosure cooling datasheet 2
+nVent (Hoffman)|https://origin-nvent.nvent.com/en-my/hoffman/products/vertical-mount-outdoor-air-conditioner-e-nox-0/pdf|E-NOX vertical outdoor air conditioner
+nVent (Hoffman)|https://origin-nvent.nvent.com/en-mk/hoffman/products/vertical-mount-indoor-air-conditioner-e-next-0/pdf|E-NEXT vertical indoor air conditioner
+nVent (Hoffman)|https://origin-nvent.nvent.com/en-qa/hoffman/products/spectracool-indooroutdoor-0/pdf|SpectraCool indoor/outdoor
+Klingenburg|https://marketdirectory.messefrankfurt.com/images/original/document_downloads/10000006202501/431300/1741076862070_4012799654.pdf|Klingenburg product overview
+Sussman Electric Boilers|https://www.genemco.com/cdn/shop/files/BR757sussmanelectricboiler.pdf|Sussman electric boiler brochure BR757
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/IQCI9HuO8zCbToJFYADkBXxjASgyUYfxz7pS_ZJk3vpxu7U?e=6Fabii&download=1|ACCU-RATE digital panel
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/IQBI5pY0ijS1Qbt1KbPjQkR1AWporyMFgrudZAoH2Ys-JTg?e=KzEIBn&download=1|ACCU-RATE PRO panel
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/IQAiGF-aIFnmRpQ6Rb3CunMCASohFTt_e3ML-DrNVxKwHag?e=RmajfH&download=1|ACCU-RATE PRO submittal
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/ER13oTibyvZOs7OXezt4NKoBj4qQpCryG8dewFYF8tGQwQ?e=q0jggK&download=1|All products sales catalog
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/EdhJlO2lmehDknqX9gYo07EB0CXS0EMxu-IRDL7s4qg7OQ?e=WIguWv&download=1|BIG SHOT Slim brochure
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/EQVHzp_35JdDoEJJxzh7XioBLOG-ZdVV24ZOfQqZiy-jHw?e=Z3petX&download=1|BIG SHOT Slim manual
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/IQAtrq9mtfLeSY5BkDdO0BHTAQqbRXClpPYavzia6XLLUg8?e=zzKNU6&download=1|Construction heater brochure
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/ERULQzvhQRxMi6Dxt6vFyhgB8hhDl8fBQAPWzB6KTNNIAg?e=Bv4WRi&download=1|Engineer's brochure
+Superior Radiant Products|https://superrad.sharepoint.com/:b:/g/SRPNA/ETQ6gUwAkvxIjJOz39pgbMABqmiXA5u_KMUCAOZpc4fPSg?e=bHrj1a&download=1|Agricultural all products brochure
+Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/CMS/EN/Static_Documents/Technical%20Drawings/H600_asm-housing_mst.PDF|H600 technical drawing
+Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/CMS/EN/Static_Documents/Technical%20Drawings/GWN_asm-housing_mst.PDF|GWN technical drawing
+Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/CMS/EN/Static_Documents/Technical%20Drawings/PXU_tech-dwg_mst.PDF|PXU technical drawing
+Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/CMS/EN/Static_Documents/Technical%20Drawings/wrp_E3xE-Housing_mst.PDF|E3xE technical drawing
+Sellers Boiler|https://www.distillerytrail.com/wp-content/uploads/2016/10/Sellers-Manufacturing-S-Series-Immersion-Fired-Steam-Boiler-08-2016.pdf|S Series immersion fired steam boiler
+Sellers Boiler|https://www.distillerytrail.com/wp-content/uploads/2016/10/Sellers-Manufacturing-Immersion-Fired-Boilers-08-2016.pdf|Immersion fired boilers
+Unilux|https://d28lr5f94gk1xl.cloudfront.net/uploads/boiler_manufacturers_downloads/UNILUX-HIGH-PRESSURE-STEAM-BOILERS.pdf|High pressure steam boilers
+Polaris Heat Exchangers|https://nashvilledistrictenergy.com/wp-content/uploads/2022/04/Polaris-PHE-OM-Brochure.pdf|Plate heat exchanger O&M brochure
+Thermotech (Thermowheel)|https://www.hts.com/wp-content/uploads/2019/03/T-series-Brochurerev17.pdf|T series energy recovery wheel brochure
+ASCO|https://d1-live.emerson.com/documents/automation/catalog-general-service-brass-stainless-steel-bodies-pilot-operated-3-8-to-2-1-2-asco-en-4290854.pdf|General service pilot operated valves 3/8 to 2-1/2 catalog
+ASCO|https://www.emerson.com/documents/automation/catalog-series-210-gas-shutoff-no-asco-en-584358.pdf|Series 210 gas shutoff catalog
+ASCO|https://www.cochranesupply.com/media/assets/product/documents/ASCO/8210G%20Data%20Catalog%20Page.pdf|8210G data catalog page
+ASCO|https://www.emerson.com/documents/automation/catalog-selecting-ordering-right-valve-asco-en-7486766.pdf|Selecting and ordering the right valve
+ASCO|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/ASCO-RedHat-EF8210G002-Product-Overview.pdf|EF8210G002 product overview
+ASCO|https://www.emerson.com/documents/automation/2-way-2-position-valves-intro-en-7486238.pdf|2-way 2-position valves intro
+ASCO|https://d1-auth.emerson.com/documents/automation/catalog-hot-water-steam-valves-asco-en-584326.pdf|Hot water and steam valves catalog
+ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Asco_8210G94_Catalog.pdf|8210G94 catalog
+Eliwell|https://arbo.it/content/product_assets/f4/77/f47727ab713f1866c08303a0e0a2e552/schede_tecniche/IDN974PED303000.pdf|IDPlus 974 technical sheet
+Filtration Group (HVAC Filtration)|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Filtration_Group_16432_Specification_Sheet.pdf|16432 specification sheet
+Filtration Group (HVAC Filtration)|https://gbdmagazine.com/wp-content/uploads/2019/04/GBD56_FiltrationGroup.pdf|Filtration Group overview
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/specification/DHTB530.pdf|DHTB530 specification
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/installation/DHTB520.pdf|DHTB520 installation
+Ductmate Industries|https://cdn.bakerdist.com/ductmate_di128ga_article_1484395598371_en_cc1.pdf|DI128GA product sheet
+Shoemaker Manufacturing|https://rectorseal.bynder.com/m/71b8c01e0cc554b1/original/Shoemaker-Commercial-Catalog.pdf|Commercial catalog
+Shoemaker Manufacturing|https://rectorseal.bynder.com/m/51d52d2a99f1b456/original/Shoemaker-Residential-Catalog.pdf|Residential catalog
+Shoemaker Manufacturing|https://rectorseal.com/Literature/Brochures/FocusOnCommercial.pdf|Focus on commercial brochure
+Shoemaker Manufacturing|https://assets.goblueteam.com/267/ITEM/DOC/Shoemaker_1600_6X10_Catalog.pdf|1600 register catalog page
+Lau Industries|https://www.dreisilker.com/literature/Lau%20ECatalog.pdf|Lau e-catalog
+Lau Industries|https://www.sidharvey.com/documents/LAU.pdf|Lau product catalog
+Lau Industries|https://www.hvacdepot.ca/media/industrialstores/product/attachments/Lau-Universal-Replacement-Parts-List.pdf|Universal replacement parts list
+MTA|https://iacserv.com/iacbootstrap/brochures/mta/TAEevo%20Brochure%20072009.pdf|TAEevo brochure
+MTA|https://www.klima-therm.com/se/files/page_files/602/taeevo-tech-fly.pdf|TAEevo Tech flyer
+Price Pump Company|https://www.pumpworld.com/assets/HP-Gasket.pdf|HP gasket pump bulletin
+Price Pump Company|https://www.pumpworld.com/assets/HP-Oring.pdf|HP O-ring pump bulletin
+Price Pump Company|https://www.andersonprocess.com/wp-content/uploads/2021/11/Centrifugal-Brochure.pdf|Centrifugal pumps brochure
+Price Pump Company|https://www.johnbrooks.ca/hubfs/JohnBrooks/Resources/Price-Pump-HP-Mag-Drive-Pump-Operating-Manual.pdf|HP mag drive operating manual
+Price Pump Company|https://www.johnbrooks.ca/hubfs/JohnBrooks/Resources/Price-Pump-HP-Mag-Drive-Pump-Performance-Curves.pdf|HP mag drive performance curves
+Price Pump Company|https://www.johnbrooks.ca/hubfs/JohnBrooks/Resources/Price-Pump-2MS75MD-IO-Manual.pdf|2MS75MD IO manual
+Weir Pump and Valve Solutions|https://www.acomee.com.mx/catalogos/catalogosf/FLOWAY%20PUMPS.pdf|Floway pumps
+Weir Pump and Valve Solutions|https://pumpfundamentals.com/pumpdatabase2/Floway-turbine-VWPBrochure.pdf|Floway vertical turbine brochure
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2021/12/2001299-VTP-IOM-EN-IM-112.pdf|Vertical turbine pump IOM
+Weir Pump and Valve Solutions|https://www.trilliumflow.com/wp-content/uploads/2020/03/Floway-Water-Brochure-v4_Trillium_August-2019.pdf|Floway water brochure
+Velan|https://www.axflow.com/globalassets/catalog/ca/velan-sales-brochure-en.pdf|Velan sales brochure
+Velan|https://velan.com/wp-content/uploads/2025/02/BRO-FLB-05-25.pdf|BRO-FLB brochure
+Velan|https://pdhonline.com/courses/m176/Forged%20Gate%20Globe%20and%20Check%20Valves.pdf|Forged gate globe check valves catalog
+Velan|https://pdhonline.com/courses/m174/Cast%20Gate,%20Globe%20Check.pdf|Cast gate globe check valves catalog
+Velan|https://velan.com/en/resources/literature/download?id=31|Velan literature 31
+WellAir|https://www.zajadacz.de/documents/AZ_DB_NO_Novaerus_NV800_-_Boe-Tec.pdf|Novaerus NV800 data sheet
+WellAir|https://www.zajadacz.de/documents/AZ_DB_NO_Novaerus_NV1050_-_Boe-Tec.pdf|Novaerus NV1050 data sheet
+WellAir|https://res.cloudinary.com/labconsult/image/upload/v1525692104/bodincoNV800Spec.pdf|NV800 spec
+WellAir|https://portalimages.blob.core.windows.net/products/pdfs/i0kokzsd_NV_General_Brochure_HIRES.pdf|Novaerus general brochure
+Proco Products|https://www.acomee.com.mx/catalogos/catalogosp/PROCO-PRODUCTS%20EXPANSION%20JOINTS%20CATALOG.pdf|Expansion joints catalog
+Proco Products|https://www.acomee.com.mx/catalogos/catalogosp/PROCO-PRODUCTS%20SERIES%20231.pdf|Series 231
+Proco Products|https://cdn1.shipserv.com/ShipServ/pages/profiles/212088/documents/261R.pdf|Series 261
+Proco Products|https://cdn1.shipserv.com/ShipServ/pages/profiles/212088/brochures/260R%20(MR)%209-14.pdf|Series 260
+Proco Products|https://ontariohose.com/wp-content/uploads/2018/12/271-HR-9-14-2.pdf|Series 271
+Proco Products|https://www.pdblowers.com/wp-content/uploads/2019/07/Proco-Style-240-242-2013-IOM-Sphere-Type.pdf|Style 240/242 IOM sphere type
+Reggio Register Co.|https://s3.amazonaws.com/rb-production/rgo/2022_RR_Digital_Catalog_No_Pricing.pdf|2022 digital catalog
+Reggio Register Co.|https://rb-production.s3.amazonaws.com/rgo/Reggio-Register-Buyers-Guide-Residential.pdf|Made to order buyer's guide
+Hays Fluid Controls|https://anemostat-hvac.com/literature/Valve_Package_MesurFlo.pdf|MesurFlo valve package
+Infinitum Electric|https://goinfinitum.com/wp-content/uploads/2023/08/AE18-10-3600-Gen4-Datasheet-20230807.pdf|AE18-10-3600 Gen4 datasheet
+Infinitum Electric|https://goinfinitum.com/wp-content/uploads/2026/01/Infinitum-FanSystem-Datasheet-013026.pdf|FanSystem datasheet
+Infinitum Electric|https://goinfinitum.com/wp-content/uploads/2026/06/Infinitum-DatacenterApplications-6-2026-1.pdf|Data center applications
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/52595931616915|Aircore support document 52595931616915
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/54377216263059|Aircore support document 54377216263059
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/53493495731987|Aircore support document 53493495731987
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/43614182747283|Aircore support document 43614182747283
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/28380240268563|Aircore support document 28380240268563
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/45476379356435|Aircore support document 45476379356435
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/32312408398995|Aircore support document 32312408398995
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/32312009012755|Aircore support document 32312009012755
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/52595609551379|Aircore support document 52595609551379
+Infinitum Electric|https://support.goinfinitum.com/hc/en-us/article_attachments/52605858370835|Aircore support document 52605858370835
+Columbia Boiler Company|https://inspectapedia.com/heat/Columbia-CT-Series-Boiler-Manual.pdf|CT series boiler manual
+Columbia Boiler Company|https://inspectapedia.com/heat/Columbia-L-WL-CWH-BOILER-MANUAL.pdf|L / WL / CWH boiler manual
+Columbia Boiler Company|https://cdn.bakerdist.com/columbia_780111_article_1585516906664843_en_cl.pdf|780111 product sheet
+Heat Timer|https://inspectapedia.com/heat/Heat-Timer-EPU-Manual.pdf|EPU manual
+Kawasaki Heavy Industries|https://media.yellowpages.co.th/yellowpages/olc/2665836/2665836_2_Catalogue_Efficio_Nov-2015.pdf|Efficio absorption chiller catalogue
+Kawasaki Heavy Industries|https://global.kawasaki.com/en/corp/rd/magazine/173/pdf/n173en17.pdf|Absorption chiller technical review
+Kawasaki Heavy Industries|https://www.jase-w.eccj.or.jp/technologies/pdf/office/O-15.pdf|Absorption chiller technology sheet
+Kawasaki Heavy Industries|https://www.jase-w.eccj.or.jp/indonesiaforum/pdf/14-35_kawasaki_theraml_engineering.pdf|Kawasaki Thermal Engineering absorption chillers
+Industrial Heat Transfer|https://iht-inc.com/wp-content/uploads/2021/09/Catalog.pdf|IHT coils catalog
+Winters Instruments|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Winters_TTD401_Catalog.pdf|TTD401 thermometer
+Winters Instruments|https://assets.unilogcorp.com/267/ITEM/DOC/Winter_PEM214_Catalog.pdf|PEM214 pressure gauge
+Winters Instruments|https://assets.unilogcorp.com/267/ITEM/DOC/WINTERS_DPG212_Catalog.pdf|DPG212 pressure gauge
+Annexair|https://cdn.prod.website-files.com/64833220a3dab124efb4cb8d/6a4e4f5e0fd534f2c721d5ab_Annexair%20Standard%20Warranty.pdf|Standard warranty
+Annexair|https://cdn.prod.website-files.com/64833220a3dab124efb4cb8d/6a4e4f89ec55e4c31a9775a6_DOC-M-002-01-Unloading%26storage%20June%202026.pdf|Unloading and storage
+Calcana Infrared|https://cdn.shopify.com/s/files/1/0667/5357/files/Calcana_Heater_Manual_USA_Jan_1_2019.pdf|Heater manual USA
+Calcana Infrared|https://cdn.shopify.com/s/files/1/0671/5765/5731/files/SR_Series_Manual_Canada.pdf|SR series manual
+Calcana Infrared|https://cdn.shopify.com/s/files/1/0671/5765/5731/files/Engineering_Design.pdf|Engineering design guide
+Calcana Infrared|https://www.gasoutdoorpatioheaters.com/wp-content/uploads/2025/11/aug-2025-ph-manual-adv-systems.pdf|PH series manual 2025
+Calcana Infrared|https://cdn.shopify.com/s/files/1/0667/5357/files/Calcana_Warranty.pdf|Warranty
+ATH / HydroTherm|https://parcelsfolder.portlandmaine.gov/Files/026/026%20%20P004/2013-02174%20HVAC/2.%20Documents/KN%20Series%20Catalog%20(KNAP-3)1.pdf|KN series catalog KNAP-3
+ATH / HydroTherm|https://inspectapedia.com/heat/Hydrotherm-KN-Condensing-Boiler-Manual.pdf|KN condensing boiler manual
+ATH / HydroTherm|https://inspectapedia.com/heat/Hydrotherm-KN-Series-Gas-Boiler-Control-Manual.pdf|KN series control manual
+ATH / HydroTherm|https://inspectapedia.com/heat/ATH-KN2-KN4-BOILER-IO-Manual.pdf|KN-2 / KN-4 IO manual
+Annexair|https://cdn.prod.website-files.com/64833220a3dab124efb4cb8d/697242d1dce63165b4cbbe2e_FLY-M-003-05-Thermo-composite.pdf|Thermo-composite flyer
+Annexair|https://cdn.prod.website-files.com/64833220a3dab124efb4cb8d/697255465433732e673f27b1_FLY-M-006-05-Biocomposite_22_janv_2026.pdf|Biocomposite flyer
+Annexair|https://cdn.prod.website-files.com/64833220a3dab124efb4cb8d/6af23de181b8233a3dc9c127_DEP-M-004-06-EC-Spider%20Plus.pdf|EC-Spider Plus flyer
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5901ACE_92503508E.pdf|BAC-5901ACE data sheet
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5901_92503501W.pdf|BAC-5901 data sheet
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_BAC-5900A_92501907A.pdf|BAC-5900A installation
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_BAC-5900_92501901J.pdf|BAC-5900 installation
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/DS_CAN-590x_92503503O.pdf|CAN-590x data sheet
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_ConnectLite_91001912L.pdf|Connect Lite installation
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5801_90203540K.pdf|BAC-5801 data sheet
+KMC Controls|https://www.stromquist.com/customer/docs/KMC/Conquest_Selection_Guide_AG150102O.pdf|Conquest selection guide
+Cold Shot Chillers|https://www.waterchillers.com/media/pdf/acportable/ACWC-018-Q-0520.pdf|ACWC-018-Q spec sheet
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acportable/ACWC-036-Q-0520.pdf|ACWC-036-Q spec sheet
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acstationary/ACWC-036-Q-ST-0520.pdf|ACWC-036-Q-ST spec sheet
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acportable/ACWC-24-Q-RF_(0620).pdf|ACWC-24-Q-RF spec sheet
+Cold Shot Chillers|https://waterchillers.com/wp-content/uploads/2023/11/ACWC-300-GC-DP-_-_-_.pdf|ACWC-300-GC-DP spec sheet
+Cold Shot Chillers|https://waterchillers.com/wp-content/uploads/2025/11/ACWC-018-Q-ST-_-_-2.pdf|ACWC-018-Q-ST spec sheet
+Cold Shot Chillers|https://waterchillers.com/wp-content/uploads/2023/11/ACWC-120-Q-RF-_-_-_.pdf|ACWC-120-Q-RF spec sheet
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acstationary/ACWC-120-Q-ST-0520.pdf|ACWC-120-Q-ST spec sheet
+Cold Shot Chillers|https://waterchillers.com/wp-content/uploads/2023/11/ACWC-150-E-ST-_-_-_.pdf|ACWC-150-E-ST spec sheet
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acportable/ACWC-240-E_0520.pdf|ACWC-240-E spec sheet
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acstationary/ACWC-90-Q-ST-0520.pdf|ACWC-90-Q-ST spec sheet
+Cold Shot Chillers|https://waterchillers.com/wp-content/uploads/2023/11/ACWC-480-GC-DP-_-_-_.pdf|ACWC-480-GC-DP spec sheet
+Cold Shot Chillers|https://morebeer.com/cdn/shop/files/ACWC-180-E-DR.pdf|ACWC-180-E-DR spec sheet
+Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/p5/common/techinfo/common-techinfo-vrf-odu-dvm-s-water-for-europe-r410a-50hz-ver-1-1-tdb.pdf|DVM S Water technical data book
+Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/gb/en-gb/pi-sheets/vrf/VRF%20-%20DVM%20S%20Eco%20HP.pdf|DVM S Eco HP product sheet
+Evaporcool|https://wcec.ucdavis.edu/wp-content/uploads/2013/11/Case-Study-EvaporCoolBeale_090613.pdf|Condenser air pre-cooler retrofit case study
+BoilerMag|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/BoilerMag_BM_R_Specification_Sheet.pdf|BM-R specification sheet
+BoilerMag|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/BoilerMag_BM_1_0_Specification_Sheet.pdf|BM 1.0 specification sheet
+BoilerMag|https://archipro.com.au/assets/MemberUploads/SJ-BoilerMag-XL--XT-literature.pdf|XL / XT literature
+BoilerMag|https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000006202501/401451/1733743050869_2046138833.pdf|BoilerMag product overview
+Macon Controls|https://northstock.com/content/product-catalogs/macon-controls/macon-controls-catalog.pdf|Macon Controls catalog
+Metropolitan Air Technology|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5714/19677.0/Catalog/19678_Catalog_CD200-201%20September%202014.pdf|CD200/CD201 control damper catalog
+Metropolitan Air Technology|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5712/19673.0/Catalog/19674_Catalog_CD200AFHD-CD201AFHD%20September%202014.pdf|CD200AFHD/CD201AFHD catalog
+Metropolitan Air Technology|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5710/19668.0/Catalog/19669_Catalog_CD200AF-CD201AF%20September%202014.pdf|CD200AF/CD201AF catalog
+Metropolitan Air Technology|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5708/19665.0/Catalog/19666_Catalog_CD200AFAL-CD201AFAL%20September%202014.pdf|CD200AFAL/CD201AFAL catalog
+Crete Heat|https://buildblock.com/wp-content/uploads/CreteHeat-Brochure.pdf|CreteHeat brochure
+Crete Heat|https://buildblock.com/wp-content/uploads/CreteHeat-Installation-Guide.pdf|CreteHeat installation guide
+Crete Heat|https://buildblock.com/wp-content/uploads/CreteHeat-Installation-Training-Book.pdf|CreteHeat installation training book
+Devatec|https://irp.cdn-website.com/9496b1ee/files/uploaded/DEV_C_ELMC_C_EN.pdf|ElectroVap MC brochure
+Devatec|https://irp.cdn-website.com/9496b1ee/files/uploaded/DT_EHU-750-V3-EN_REV+B.1_C.pdf|EHU-750 technical sheet
+Devatec|https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000006202501/422147/1734613824785_3056684805.pdf|Devatec product overview
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/22518/Catalog/MAT__BL-201SeriesRectangularBlastDamper_1123-R4.pdf|BL-201 rectangular blast damper
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28068/Catalog/MAT_CD200HD-CD201HD_Submittal112019.pdf|CD200HD/CD201HD submittal
+Metropolitan Air Technology|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/5716/19680.0/Catalog/19690_Catalog_TB200AL-TB201ALSeptember%202014.pdf|TB200AL/TB201AL catalog
+Asperitas|https://download.boston.co.uk/downloads/d/c/5/dc517f15-a3d6-414e-952b-0fca282b4a5f/FenwayAIC24-DSi2-Datasheet.pdf|AIC24 immersion cooling datasheet (Boston Fenway)
+Asperitas|https://www.cisco.com/c/dam/en/us/td/docs/engineering_alliances/Asperitas-Cisco_Solution_Brief.pdf|Asperitas solution brief
