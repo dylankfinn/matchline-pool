@@ -1,0 +1,58 @@
+Hitachi|https://temperzone.biz/SiteAssets/Public/7291/GetFile/Hitachi_Wall_Mounted_Splits_NZ_1124.pdf|wall mounted splits
+Hitachi|https://new.abb.com/docs/librariesprovider84/gr-files/hvac/primairy-r32-leaflet.pdf|Primairy R32 leaflet
+American Wheatley|https://www.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/4-10-00-tass-2024-11-26-24.pdf|TASS air separator datasheet
+American Wheatley|https://pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/4-00-00-tas-2024-11-26-24.pdf|TAS air separator datasheet
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionA.pdf|Caloritech catalog section A elements
+CCI Thermal Technologies|https://www.acomee.com.mx/catalogos/catalogosc/CCI%20THERMAL%20TECHNOLOGIES%20CALORITECH%20ENGINEERED%20ELECTRIC%20HEAT.pdf|Caloritech engineered electric heat
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-29.pdf|6601-29
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-U.pdf|6601-22-U
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-H-EC.pdf|6601-22-H-EC
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-HR.pdf|6601-22-HR
+American Wheatley|https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/3-05-32-wfa-asme-bladder-expansion-tank-large-2024-11-26-24.pdf|WFA ASME bladder expansion tank large
+American Wheatley|https://pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/2-15-00-american-wheatley-fabricated-flow-diverter-2024-bleeds-11-26-24.pdf|fabricated flow diverter
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-23-HR.pdf|6601-23-HR
+American Wheatley|https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/1-30-00-globe-style-triple-duty-valve-2024-11-26-24.pdf|globe style triple duty valve
+American Wheatley|https://pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/2-00-00-wheatley-hvac-suction-diffuser-2024-bleeds-11-26-24.pdf|HVAC suction diffuser
+American Wheatley|https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/1-20-00-tdv-n-tsv-n-valve-2024-11-26-24.pdf|TDV-N TSV-N valve
+LG Electronics (HVAC)|https://media.us.lg.com/m/407e37d55ade25dd/original/SB_SZ_FourWayCassette2x2_LC188HV-pdf.pdf|SB_SZ_FourWayCassette2x2_LC188HV-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/b39b6a0e0255ccc/original/LG-Multi-Position-Air-Handler-Unit-and-A-Coil-Brochure.pdf|LG-Multi-Position-Air-Handler-Unit-and-A-Coil-Brochure
+LG Electronics (HVAC)|https://media.us.lg.com/m/2a56652ae62bd71b/original/Multi-F-Indoor-Unit-Engineering-Manual.pdf|Multi-F-Indoor-Unit-Engineering-Manual
+LG Electronics (HVAC)|https://media.us.lg.com/m/3352c14e233e27b4/original/IM_MultiV_Wall_Mounted-pdf.pdf|IM_MultiV_Wall_Mounted-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/633cb82e600a24ee/original/EM_MultiV_Ducted_IDU_R32_04_25.pdf|EM_MultiV_Ducted_IDU_R32_04_25
+LG Electronics (HVAC)|https://media.us.lg.com/m/37313acd37d8d139/original/IM_SZ_ArtCoolPremier_HYV3-pdf.pdf|IM_SZ_ArtCoolPremier_HYV3-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/2409432c89b2295d/original/Multi-V_Indoor_Installation-Manual_Wall-Mounted_MFL71421924.pdf|Multi-V_Indoor_Installation-Manual_Wall-Mounted_MFL71421924
+LG Electronics (HVAC)|https://media.us.lg.com/m/5d0380b4b18a6d87/original/OM_Multi_V_Mid_Static_Ducted_IDU-pdf.pdf|OM_Multi_V_Mid_Static_Ducted_IDU-pdf
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/2025%20LG%20Multi%20V%20Catalogue%5B20250728_175554450%5D.pdf|2025 LG Multi V Catalogue[20250728_175554450]
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/0415_2026%20LG%20MULTI%20V%20Catalogue_low%5B20260820_110537434%5D.pdf|0415_2026 LG MULTI V Catalogue_low[20260820_110537434]
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/Multi_V_S_Leaflet%5B20230321_183142126%5D.pdf|Multi_V_S_Leaflet[20230321_183142126]
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/Commercial%20Catalogue%202022%5B20220621_224243730%5D.pdf|Commercial Catalogue 2022[20220621_224243730]
+LG Electronics (HVAC)|https://lg.com/gr/business/download/airsolution/Air%20Conditioner%20Catalogue%202024%5B20240918_193930480%5D.pdf|Air Conditioner Catalogue 2024[20240918_193930480]
+LG Electronics (HVAC)|https://www.lg.com/ph/business/download/airsolution/LG_AIR%20SOLUTION%20SAC%20HANDBOOK%5B20221223_110036653%5D.pdf|LG_AIR SOLUTION SAC HANDBOOK[20221223_110036653]
+LG Electronics (HVAC)|https://gp1prod.lg.com/content/dam/channel/wcms/sg/business/download/airsolution/lg-multi-v-catalogue_20240521_160525_.pdf|lg-multi-v-catalogue_20240521_160525_
+LG Electronics (HVAC)|https://media.us.lg.com/m/1181c14bbce05b2e/original/EM_MultiV_Water5-pdf.pdf|EM_MultiV_Water5-pdf
+LG Electronics (HVAC)|https://lg.com/content/dam/channel/wcms/br/business/download/airsolution/Multi%20V%205%20Trouble%20Shooting%20Guide_20240208_214108274_.pdf|Multi V 5 Trouble Shooting Guide_20240208_214108274_
+LG Electronics (HVAC)|https://media.us.lg.com/m/1ceb9a246dc4890c/original/EM_Multi_F-MAX_LGRED_ODU_R32_01_26.pdf|EM_Multi_F-MAX_LGRED_ODU_R32_01_26
+LG Electronics (HVAC)|https://media.us.lg.com/m/59bf47246a1e2d52/original/EM_Multi_F-MAX_ODU_R32_05_25.pdf|EM_Multi_F-MAX_ODU_R32_05_25
+LG Electronics (HVAC)|https://media.us.lg.com/asset/d91c5b18-9e95-4c9f-8d25-b66e0a5a7fcc/EM_Multi_F-MAX_ODU_R32_06_26-pdf.pdf|EM_Multi_F-MAX_ODU_R32_06_26-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/5019c35d7ada1074/original/IM_Multi_F_CeilingCassette-pdf.pdf|IM_Multi_F_CeilingCassette-pdf
+LG Electronics (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/LG-LSN120HSV4-Engineering-Bulletin.pdf|LG-LSN120HSV4-Engineering-Bulletin
+LG Electronics (HVAC)|https://media.us.lg.com/m/74362fdbbeb4b613/original/SB-PI485ERV-PSNFP14A0-pdf.pdf|SB-PI485ERV-PSNFP14A0-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/56d2eb89cdb24570/original/IM_AC_Smart5_PACS5A000_MFL70206503_2024-pdf.pdf|IM_AC_Smart5_PACS5A000_MFL70206503_2024-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/5c81a352ab8651c5/original/PC_MultiV_Controls_Accessories-pdf.pdf|PC_MultiV_Controls_Accessories-pdf
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/Control_Solutions%202022_Catalogue%5B20220621_225359463%5D.pdf|Control_Solutions 2022_Catalogue[20220621_225359463]
+LG Electronics (HVAC)|https://media.us.lg.com/m/2432b66b72035905/original/EM_SZ_VAHU-pdf.pdf|EM_SZ_VAHU-pdf
+LG Electronics (HVAC)|https://www.lg.com/content/dam/channelbtb/lgcom/global/es/data-center/LG-Data-Center-Thermal-Management-Solutions-Catalogue.pdf|LG-Data-Center-Thermal-Management-Solutions-Catalogue
+LG Electronics (HVAC)|https://www.lg.com/global/business/download/airsolution/2019%20Heating%20Product%20Catalogue_EU%5B20200713_185859565%5D.pdf|2019 Heating Product Catalogue_EU[20200713_185859565]
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-463404-Submittal-Sheet.pdf|Fantech-463404-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-463401-Submittal-Sheet.pdf|Fantech-463401-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-463411-Submittal.pdf|Fantech-463411-Submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-ATMO150E-Submittal-Sheet.pdf|Fantech-ATMO150E-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER700-Install-Instructions.pdf|Fantech-SER700-Install-Instructions
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-ATMO200E-Submittal-Sheet.pdf|Fantech-ATMO200E-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-FIT-80E-D-M-Install-Instructions.pdf|Fantech-FIT-80E-D-M-Install-Instructions
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-FIT-80E-D-M-Product-Overview.pdf|Fantech-FIT-80E-D-M-Product-Overview
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-FIT-80E-M-Product-Overview.pdf|Fantech-FIT-80E-M-Product-Overview
+Systemair (incl. Fantech)|https://www.sylvane.com/cdn/shop/files/owners-manual-fantech-hero-120e-ec-140e-160e-ec-energy-recovery-ventilator.pdf|owners-manual-fantech-hero-120e-ec-140e-160e-ec-energy-recovery-ventilator
+Loren Cook Company|https://assets.unilogcorp.com/267/ITEM/DOC/COOK_90C15_Manual.pdf|COOK_90C15_Manual
+Loren Cook Company|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/1181/962.0/Catalog/19657_Approved%20Catalog_Gemini%20February%202015_2015_03_16.pdf|19657_Approved Catalog_Gemini February 2015_2015_03_16
+STULZ|https://www.hts.com/wp-content/uploads/2019/03/STULZ-CyberHandler-Engineering-Manual-QENA003A-1.pdf|STULZ-CyberHandler-Engineering-Manual-QENA003A-1
