@@ -4,3 +4,8 @@ Grundfos|https://libertysupply.com/cdn/shop/files/kp-kpv-series-booklet.pdf|PACO
 Grundfos|https://d1pkofokfruj4.cloudfront.net/media/upload/resource/v/Grundfos-PACO-KP-Series-Pumps-Datasheet-6511954.pdf|PACO KP series datasheet
 Grundfos|https://acomee.com.mx/catalogos/catalogosp/PEERLESS-PUMP FIRE PUMP UNITS.pdf|Peerless Pump fire pump units
 Grundfos|https://acomee.com.mx/catalogos/catalogosp/PEERLESS-PUMP HORIZONTAL CENTRIFUGAL PUMPS.pdf|Peerless Pump horizontal centrifugal pumps
+Tekmar Controls|https://www.cochranesupply.com/media/assets/product/documents/Tekmar/279datasheet.pdf|tekmar 279 data sheet
+Tekmar Controls|https://powerequipmentdirect.com/manuals/tekmar_hvac_system_solutions_brochure.pdf|tekmar HVAC system solutions brochure
+Tekmar Controls|https://www.sidharvey.com/documents/TEKMAR1.pdf|tekmar product document
+Tekmar Controls|https://www.cochranesupply.com/media/assets/product/documents/Tekmar/152install.pdf|tekmar 152 installation
+Tekmar Controls|https://res.cloudinary.com/consolidated-supply/resource/raw/tekmar_150_manual.pdf|tekmar 150 manual
