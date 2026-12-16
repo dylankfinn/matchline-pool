@@ -1,0 +1,36 @@
+Humidifirst|https://www.condair.nl/m/0/ultrasoon-luchtbevochtiger-mist-pac-handleiding.pdf|Mist-Pac ultrasonic humidifier owners manual
+Humidifirst|https://www.h2otek.com/tienda/pdf/controlhumedad/MANUAL%20DE%20INSTALACION%20Y%20OPERACION%20HUMIDIFICADORES%20LINEA%20MP.pdf|MP line installation manual (ES)
+GeneralAire|https://documents.alpinehomeair.com/product/1042LH-29_-__REV_B_-_GFI_5144_-_1042LH_Installation_&_Owners_Manual.pdf|1042LH installation manual
+GeneralAire|https://assets.unilogcorp.com/2/ITEM/DOC/General_5144_Manual.pdf|1042LH manual 5144
+GeneralAire|https://www.generalfilters.com/wp-content/uploads/2011/12/1042LH-29_-__REV_B_-_GFI_5144_-_1042LH_Installation__Owners_Manual.pdf|1042LH manual (own site)
+GeneralAire|https://generalaireparts.ca/wp-content/uploads/2023/11/CGFGF1042DMM_Install.pdf|GF-1042DMM installation
+Griswold Controls|https://griswoldcontrols.com/wp-content/uploads/2018/11/F-2094.pdf|automatic flow control F-2094
+Griswold Controls|https://griswoldcontrols.com/wp-content/uploads/2018/10/F-2995.pdf|automatic flow control threaded flange combo F-2995
+Griswold Controls|https://griswoldcontrols.com/wp-content/uploads/2018/10/f2979.pdf|coil piping packages F-2979C
+Griswold Controls|https://griswoldcontrols.com/wp-content/uploads/F-2852.pdf|K valve F-2852
+Griswold Controls|http://lit.stromquist.com/docs/GRISWOLD%20CONTROLS/K%20VALVE%203802FL.PDF|K valve 3802FL
+Griswold Controls|https://griswoldcontrols.com/wp-content/uploads/2018/10/F-4394.pdf|company brochure F-4394
+Griswold Controls|https://www.lincolnaquatics.com/Documents/3936.PDF|wafer automatic flow control F-3023C
+Griswold Controls|https://www.imperialco.net/automatic/k-valve.pdf|K valve stainless
+Thermal Care, Inc.|https://www.thermalcare.com/assets/files/NQ%20Series%20Product%20Catalog%2014.pdf?r=false|NQ series product catalog
+Thermal Care, Inc.|https://www.diecastmachinery.com/UserFiles/InventoryFiles/t/Thermal%20Care%20AccuChiller%20NQ%20Series%20Catalog.pdf|Accuchiller NQ catalog (copy)
+Thermal Care, Inc.|https://www.adamsengineers.com/uploads/catalog/6679860dae763.pdf|Accuchiller NQ 10-ton spec
+Thermal Care, Inc.|https://www.hirateinc.com/wp-content/uploads/2018/11/Thermal-Care-Portable-Chiller-NQ-Specifications-1.pdf|Accuchiller NQ 5-ton spec
+Thermal Care, Inc.|https://www.ameritempgroup.com/uploads/5/7/5/9/5759721/nq_specification_04.pdf|NQ specification
+Nu-Air Ventilation Systems|https://d3nq8rpsskbdh6.cloudfront.net/userfiles/documents/nu/16/00/nu1600hrv_specsheet.pdf|NU1600 HRV spec sheet
+Nu-Air Ventilation Systems|https://d3nq8rpsskbdh6.cloudfront.net/userfiles/documents/nu/12/00/nu1200erv_specsheet.pdf|NU1200 ERV spec sheet
+Nu-Air Ventilation Systems|https://nu-airventilation.com/wp-content/uploads/2026/06/Compliant-Spec-Sheet-NU0820-12.pdf|NU0820 spec sheet
+Nu-Air Ventilation Systems|https://nu-airventilation.com/wp-content/uploads/2026/06/Compliant-Spec-Sheet-NU1030-12.pdf|NU1030 spec sheet
+Nu-Air Ventilation Systems|https://nu-airventilation.com/wp-content/uploads/2026/06/Compliant-Spec-Sheet-NU2540-12.pdf|NU2540 spec sheet
+Nu-Air Ventilation Systems|https://nu-airventilation.com/wp-content/uploads/2026/04/Compliant-Spec-Sheet-ECM1000-15.pdf|ECM1000-15 spec sheet
+Nu-Air Ventilation Systems|https://nu-airventilation.com/wp-content/uploads/2025/07/Compliant-Spec-Sheet-ECM1000-12_07.25.pdf|ECM1000-12 spec sheet
+Nu-Air Ventilation Systems|https://nu-airventilation.com/wp-content/uploads/2023/01/Light-Comm-Spec-Sheet-NU1200HRV.pdf|NU1200HRV light commercial spec
+Haskris|https://bpb-us-w2.wpmucdn.com/muse.union.edu/dist/c/690/files/2021/07/Haskris_user_guide.pdf|chiller user guide
+Haskris|https://acmerevival.com/wp-content/uploads/2021/04/Haskris-R050-Recirculating-ChillerUserManual.pdf|R050 recirculating chiller manual
+Portafab|https://www.controlledair.com/wp-content/uploads/2014/11/Cleanroom-Brochure.pdf|modular cleanroom systems brochure
+Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/ITEMS/EN/Hx00_d0521.pdf|Hx00 current switch data sheet 2021
+Veris Industries|https://iportal2.schneider-electric.com/Contents/docs/H600_800_D.PDF|H600/H800 current monitoring
+Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/ITEMS/EN/Hx00_d0117.pdf|Hx00 current switch data sheet 2017
+Veris Industries|https://lit.stromquist.com/docs/EXCALIBR/CAT_PDF/H800.PDF|H800/H900 catalog page
+Veris Industries|https://controlscentral.com/Portals/0/data_sheets/hx00_d07101.pdf|Hx00 data sheet 2010
+ZutaCore|https://biosit.blob.core.windows.net/downloads/c/6/1/c61a002a-ee08-4e0c-b335-740eb273ba86/HyperCool-6U-Water-Datasheet.pdf|HyperCool 6U water heat rejection unit datasheet
