@@ -264,3 +264,6 @@ Purmo (Purmo USA / QHT)|https://purmo.com/-/media/project/publicwebsites/purmo-b
 Purmo (Purmo USA / QHT)|https://www.purmo.com/public/uat/bcd2c0f2-6156-46c6-99cd-ddcde7354507/16669/e9eebcb0362f45ca3a871e770ef2cc2c/en-files-technical-datasheet_ulow-e_master_eng-global_240125_web.pdf|Ulow-E technical datasheet
 Purmo (Purmo USA / QHT)|https://www.purmo.com/docs/purmo-technical-catalogue-decorative-bathroom-radiators-fan-convectors-2019-EE.pdf|Decorative radiators and fan convectors catalogue
 Winters Instruments|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Winters_TTD401_Catalog.pdf|TTD401 thermometer catalog
+Velan|https://www.axflow.com/globalassets/catalog/ca/velan-sales-brochure-en.pdf|Velan sales brochure
+Velan|https://velan.com/wp-content/uploads/2025/02/BRO-FLB-05-25.pdf|Velan brochure FLB 2025
+Tex-Air Filters|https://www.texairfilters.com/articles/wp-content/uploads/Report-merv-11-chart.pdf|MERV 11 chart
