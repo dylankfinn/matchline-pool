@@ -43,3 +43,9 @@ Tutco|https://tutco.com/commercial-duct/custom-duct-heaters
 Tutco|https://tutco.com/commercial-duct/rmc-remote-panels
 Tutco|https://tutco.com/commercial-duct/duct-accessories
 Tutco|https://tutco.com/commercial-duct/open-coil-heaters
+EvapTech|https://www.evaptechinc.com/literature
+EvapTech|https://www.evaptechinc.com/new-towers/meridian
+EvapTech|https://www.evaptechinc.com/products/ec-cooling-tower
+EvapTech|https://www.evaptechinc.com/new-towers/es
+EvapTech|https://www.evaptechinc.com/new-towers/ex
+EvapTech|https://www.evaptechinc.com/series-esx-cooling-tower
