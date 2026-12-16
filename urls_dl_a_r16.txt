@@ -350,3 +350,4 @@ SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/SWEP-B16-en.p
 SWEP|https://www.swepgroup.com/bin/pdfpreview?pdfPath=%2Fcontent%2Fdam%2Fswep%2Fsupport%2Finstruction-manuals%2FTTZ-SWEP_EN_Operation+Manual.pdf&operation=download|BPHE Operating Instructions (EN)
 SWEP|https://www.swepgroup.com/content/dam/swep/swepweb/product/accessories/Compac%20counter%20flanges%20EN.pdf|Compac counter flanges
 SWEP|https://www.swepgroup.com/content/dam/swep/data-center/brochures/Data%20center%20brochure%20EN.pdf|Data center brochure
+Hitachi|https://www.rsd.net/assets/item/2458.pdf|RAC-GJ12WHAA / RAK-GJ12PHAA 12k wall mount heat pump submittal
