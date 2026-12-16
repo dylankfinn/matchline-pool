@@ -1,0 +1,20 @@
+# Downloader A r32: r29-r30 pages in one list
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/fans
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/atmosphere-inline-fans
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/atmosphere-dryer-exhaust
+Panasonic (HVAC)|https://iaq.na.panasonic.com/erv
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/systems
+Panasonic (HVAC)|https://iaq.na.panasonic.com/ventilation/accessories
+Panasonic (HVAC)|https://iaq.na.panasonic.com/purification
+Panasonic (HVAC)|https://iaq.na.panasonic.com/hvac
+Panasonic (HVAC)|https://iaq.na.panasonic.com/smart-controls/ventilation
+Panasonic (HVAC)|https://iaq.na.panasonic.com/support-center/discontinued-models
+AMTROL|https://www.amtrol.com/literature/
+AMTROL|https://www.amtrol.com/submittal/
+AMTROL|https://www.amtrol.com/commercial/hydronic-heating-chilled-water-products/
+AMTROL|https://www.amtrol.com/commercial/plumbing-domestic-hot-water-products/
+AMTROL|https://www.amtrol.com/commercial/pump-systems/
+AMTROL|https://www.amtrol.com/heating-systems/
+AMTROL|https://www.amtrol.com/plumbing-hot-water/
+Munters|https://www.munters.com/en-us/products-cms/dehumidifiers/hcd-series
+Camfil|https://www.camfil.com/en-us/products/general-ventilation-filters
