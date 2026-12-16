@@ -239,7 +239,8 @@ def download(maker, urls, report):
             base = name.rsplit(".", 1)[0] if "." in name else name
             # Handlers like files?p_Doc_Ref=X or showpin.do?pinCode=Y give
             # every document the same name; keep them apart with a short tag.
-            if urllib.parse.urlparse(u).query:
+            # khub-style links (docs.johnsoncontrols.com/.../documents/<id>/content) all end in 'content'
+            if urllib.parse.urlparse(u).query or base.lower() in ("content", "download", "file", "view", "document"):
                 base += "_" + format(zlib.crc32(u.encode()), "08x")
             name = base + ".pdf"
         folder = doc_type(name, t)
