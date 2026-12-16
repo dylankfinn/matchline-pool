@@ -9,3 +9,14 @@ MTA|https://images.nuernbergmesse.de/files/aeabb962-3324-0756-ef71-7a806c5d6e50.
 MTA|https://www.c-o-k.ru/library/instructions/mta/kondicionery-promyshlennye/32012/114642.pdf|MTA industrial unit instructions
 Hammond Manufacturing|https://www.mouser.com/datasheet/2/177/08-EPG-Climate_Control-736922.pdf|Climate control catalog section
 Hammond Manufacturing|https://acomee.com.mx/catalogos/catalogosh/HAMMOND-MANUFACTURING CATALOG.pdf|Hammond catalog (distributor copy)
+Giles Enterprises|https://icc-es.org/wp-content/uploads/report-directory/PMG-1004.pdf|ICC-ES PMG-1004 ventless hood listing
+Giles Enterprises|https://www.webstaurantstore.com/documents/specsheets/65878ct_o_spec_sheet_gvh-c_20251103-rev.pdf|GVH-C ventless hood spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/wp-content/uploads/2016/04/Giles-FSH-3.5-Spec-Sheet.pdf|FSH-3.5 spec sheet
+Giles Enterprises|https://icc-es.org/wp-content/uploads/2018/08/Giles.pdf|ICC-ES Giles report
+Giles Enterprises|https://www.webstaurantstore.com/documents/specsheets/fsh-2a-99_spec_072023_rev.pdf|FSH-2A spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/cdn/shop/files/Giles-FSH-5-Spec-Sheet.pdf|FSH-5 spec sheet
+Giles Enterprises|https://d3ld6frh4bdurh.cloudfront.net/pdf/110-OVH10.pdf|OVH10
+Giles Enterprises|https://img.sigmaequipment.com/equipment-docs/87234/110-FSH6.pdf|FSH6
+Scheuch Canada|https://www.snackandbakery.com/ext/resources/images/directories/buyer_s_guide/2023/s/3714606/Scheuch_ss2.pdf|Scheuch sell sheet 2
+Scheuch Canada|https://www.snackandbakery.com/ext/resources/images/directories/buyer_s_guide/2023/s/3714606/Scheuch_ss3.pdf|Scheuch sell sheet 3
+Scheuch Canada|https://images.nuernbergmesse.de/files/5aab5d3c-c00a-00ee-d1dc-d36a9477644e.pdf|Scheuch brochure (trade fair copy)
