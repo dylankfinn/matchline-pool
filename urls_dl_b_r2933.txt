@@ -646,3 +646,37 @@ KMC Controls|https://lit.stromquist.com/docs/Library/KMC/ds_can-5901_92503503i.p
 KMC Controls|https://www.anemostat-hvac.com/literature/SELECTION_Guide_Conquest_Controllers_Sensors_Accessories.pdf|Conquest controllers, sensors and accessories selection guide (copy)
 KMC Controls|https://manuals.plus/kmc-controls/bac-5900-series-bacnet-purpose-controller-manual.pdf|BAC-5900 series controller manual (copy)
 Yaskawa (HVAC drives)|https://www.cochranesupply.com/media/assets/product/documents/Yaskawa/HV60U4052CTA_Data%20Sheet.pdf|HV600 HV60U4052CTA data sheet (distributor copy)
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0C/48-50A-21PD.pdf|48-50A-21PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/01/48_50-83SI.pdf|48_50-83SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0D/48LC-14-26-05PD.pdf|48LC-14-26-05PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/05/48_50A-14T.pdf|48_50A-14T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/07/48-50A-15T.pdf|48-50A-15T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/09/48_50A-19PD.pdf|48_50A-19PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/08/48LC-7-12-07PD.pdf|48LC-7-12-07PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0A/48-50-RTU-02T.pdf|48-50-RTU-02T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0A/50LCH-7-12-01SI.pdf|50LCH-7-12-01SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/00/30-29SI.pdf|30-29SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0C/30XA-100T.pdf|30XA-100T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/09/30-2ASI.pdf|30-2ASI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0C/30XA-25SI.pdf|30XA-25SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/05/30RB-8T.pdf|30RB-8T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0B/30RB-7T.pdf|30RB-7T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/05/30-15SI.pdf|30-15SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/07/30RB-10SI.pdf|30RB-10SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/09/50GCQ-4-6-05PD.pdf|50GCQ-4-6-05PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/02/50FCQ-GCQ-02T.pdf|50FCQ-GCQ-02T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/08/50FCQ-4-7-02PD.pdf|50FCQ-4-7-02PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0B/50FCQ-GCQ-01T.pdf|50FCQ-GCQ-01T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/02/50GCQ-4-6-04PD.pdf|50GCQ-4-6-04PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/04/50GCQ-4-6-02PD.pdf|50GCQ-4-6-02PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/02/50FCQ-GCQ-04T.pdf|50FCQ-GCQ-04T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/01/50HCQ-4-12-07PD.pdf|50HCQ-4-12-07PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/05/40VMI-3SI.pdf|40VMI-3SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/05/40VM-5SIR2.pdf|40VM-5SIR2
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/06/38VMH-6SI.pdf|38VMH-6SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0D/SS-38MURA-02.pdf|SS-38MURA-02
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/07/SS-38MURA-01.pdf|SS-38MURA-01
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/05/38VMH-1P-2SI.pdf|38VMH-1P-2SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/0B/40VMW-5SI.pdf|40VMW-5SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/0C/01-VRF-016-01.pdf|01-VRF-016-01
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/01/38VMH_9ED.pdf|38VMH_9ED
