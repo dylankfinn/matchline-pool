@@ -1,0 +1,14 @@
+# IEC product series pages: each model has a /literature page with catalogs, IOMs and drawings; depth 3
+IEC|https://iec-okc.com/products/vertical-stack|vertical-stack series page
+IEC|https://iec-okc.com/products/envirokit|envirokit series page
+IEC|https://iec-okc.com/products/ahy-air-handler-unit|ahy-air-handler-unit series page
+IEC|https://iec-okc.com/products/vertical-floor-series|vertical-floor-series series page
+IEC|https://iec-okc.com/products/horizontal-series|horizontal-series series page
+IEC|https://iec-okc.com/products/hi-performance-series|hi-performance-series series page
+IEC|https://iec-okc.com/products/sureflow-systems|sureflow-systems series page
+IEC|https://iec-okc.com/products/series-fan-powered-terminal-units|series-fan-powered-terminal-units series page
+IEC|https://iec-okc.com/products/direct-drive|direct-drive series page
+IEC|https://iec-okc.com/products/belt-drive-blower-coil-series|belt-drive-blower-coil-series series page
+IEC|https://iec-okc.com/products/cabinet-heater-series|cabinet-heater-series series page
+IEC|https://iec-okc.com/products/controls--accessories|controls--accessories series page
+IEC|https://iec-okc.com/products/horizontal-series/cpy-horizontal-hideaway/literature|CPY horizontal hideaway literature
