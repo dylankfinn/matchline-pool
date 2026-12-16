@@ -2,3 +2,4 @@ Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.co
 Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/p5/lv/business/climate/hvm/HVM_brochure_2019.pdf|HVM brochure 2019
 Filtrine Manufacturing|https://bakeryequipment.com/genUpload/1545153019_Filtrine%20PCP%2075%20spec.pdf|Filtrine PCP-75 chiller spec
 LiquidCool Solutions|https://staging2.opencompute.org/files/OCP18-LiquidCool-Presentation-Review-final-March-21.pdf|LiquidCool OCP presentation
+Siemens Smart Infrastructure (Buildings)|Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/ZwAdwxBVN0d4MZJ9l1zpJw/content|Siemens damper actuator document
