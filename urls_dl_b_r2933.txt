@@ -619,3 +619,26 @@ Tempeff North America|https://www.hts.com/wp-content/uploads/2019/03/Tempeff-Cat
 Tempeff North America|https://www.tempeff.com/wp-content/uploads/2023/11/14094-Tempeff_RGSP-K_Sellsheet.pdf|RGSP-K sell sheet
 Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/07/DualCore-Tempeff-Benefits.pdf|DualCore benefits
 Tempeff North America|https://images.greenbuildingadvisor.com/app/uploads/2022/10/24134243/48443_1666633362_Tempeff_Submittal_Sheet_RGSP-K_100ECM_Proof5.pdf|RGSP-K 100ECM submittal sheet (copy)
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230511_002043_666/Assets/45064_Flowrite%20VF%20599%20Series%20Two-Way%20Valves%202-1_2%20to%206-i_en.pdf|Flowrite VF 599 two-way valves 2-1/2 to 6 in
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230511_002043_666/Assets/45121_599%20Series%20Zone%20Valve%20Bodies_%20%20Two-Way%20and%20Three-W_en.pdf|599 series zone valve bodies
+Siemens Smart Infrastructure (Buildings)|https://cdn.shopify.com/s/files/1/1467/2928/files/Flowrite-599-Series-2-way-Valves-1-2-to-2-Inch.pdf|Flowrite 599 2-way valves 1/2 to 2 in (copy)
+Siemens Smart Infrastructure (Buildings)|https://cache.industry.siemens.com/dl/files/145/109787145/att_1043899/v2/44956.pdf|Technical instructions 44956
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230511_002043_666/Assets/45140_599%20Series%202-Way%20Ball%20Valves%20Technical%20Instruction_en.pdf|599 series 2-way ball valves technical instructions
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230505_205831_049/Assets/44961_Powermite%20MT%20Series%20Terminal%20Unit%202-Way%20Valves%20Sub_en.pdf|Powermite MT terminal unit 2-way valves submittal
+Siemens Smart Infrastructure (Buildings)|https://cdn.shopify.com/s/files/1/1467/2928/files/Flowrite-599-Series-2-way-Valves-2-1-2-to-6-Inch.pdf|Flowrite 599 2-way valves 2-1/2 to 6 in (copy)
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230505_205831_049/Assets/44966_3-Way%201_2-2-Inch%20Valve%20ANSI%20Class%20Bronze%20Body%20Subm_en.pdf|3-way 1/2-2 in bronze valve submittal
+Siemens Smart Infrastructure (Buildings)|https://www.cochranesupply.com/media/assets/product/documents/Siemens/599-03372.pdf|599-03372 (distributor copy)
+Siemens Smart Infrastructure (Buildings)|https://www.cochranesupply.com/media/assets/product/documents/Siemens/599-02006.pdf|599-02006 (distributor copy)
+Siemens Smart Infrastructure (Buildings)|https://www.cochranesupply.com/media/assets/product/documents/Siemens/599-02064.pdf|599-02064 (distributor copy)
+Siemens Smart Infrastructure (Buildings)|https://assets.kele.com/images/Product-Assets/1056_siemens/pdfs/datasheets/45093.pdf|Datasheet 45093 (distributor copy)
+Siemens Smart Infrastructure (Buildings)|https://www.cochranesupply.com/media/assets/product/documents/Siemens/268-03000.pdf|268-03000 (distributor copy)
+Siemens Smart Infrastructure (Buildings)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Siemens-171A-10364-Product-Overview.pdf|171A-10364 product overview
+Siemens Smart Infrastructure (Buildings)|https://kele.com/Catalog/04%20Control%20Valves/PDFs/599%20Series%20Ball%20Valve-%202-way%20Technical%20Instructions-2010.pdf|599 ball valve 2-way technical instructions 2010
+Siemens Smart Infrastructure (Buildings)|https://assets.kele.com/images/Product-Assets/1056_siemens/pdfs/datasheets/45091.pdf|Datasheet 45091 (distributor copy)
+Siemens Smart Infrastructure (Buildings)|https://apexcontrols.com/wp-content/uploads/2020/03/277-03000-tech-2.pdf|277-03000 technical instructions
+Siemens Smart Infrastructure (Buildings)|https://kele.com/Catalog/02%20Actuators_Dampers/PDFs/GMA%20Technical%20Instructions.pdf|GMA damper actuator technical instructions
+Siemens Smart Infrastructure (Buildings)|https://kele.com/Catalog/02%20Actuators_Dampers/PDFs/GCA%20Technical%20Instructions.pdf|GCA damper actuator technical instructions
+Siemens Smart Infrastructure (Buildings)|https://kele.com/Catalog/02%20Actuators_Dampers/PDFs/GMA%20Installation%20Instructions.pdf|GMA installation instructions
+Siemens Smart Infrastructure (Buildings)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/GQD121.1P-siemens-product.pdf|GQD121.1P product sheet
+Siemens Smart Infrastructure (Buildings)|https://assets.kele.com/Catalog/02%20Actuators_Dampers/PDFs/GCA%20Installation%20Instructions.pdf|GCA installation instructions
+Siemens Smart Infrastructure (Buildings)|https://kele.com/Catalog/02%20Actuators_Dampers/PDFs/GEB%20Technical%20Instructions.pdf|GEB technical instructions
