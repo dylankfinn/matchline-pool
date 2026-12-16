@@ -1,0 +1,117 @@
+# Downloader A r77: makers whose earlier downloads were lost to the API limit (no documents kept yet)
+Air Enterprises|https://www.airenterprises.com/
+NuClimate Air Quality Systems|https://www.nuclimate.com/
+Aalberts Hydronic Flow Control|https://www.aalberts-hfc.com
+Aero Tech Manufacturing|https://aerotechmfg.com/
+BRD Noise & Vibration Control|https://www.brdnoise.com
+Cascade Pump Company|https://www.cascadepump.com
+Cemline Corporation|https://www.cemline.com
+Commercial Acoustics|https://www.metalform.com/commercial-acoustics
+Contemporary Controls|https://www.ccontrols.com
+Control Solutions Inc|https://www.controlsolutions.com
+Echelon|https://www.echelon.com
+Edpac International|https://www.edpac.com
+Flow Control Industries|https://www.flowcontrolindustries.com
+Franklin Control Systems|https://www.franklincontrolsystems.com
+KE Fibertec|https://www.kefibertec.com
+Neurologic Research|https://www.neurologic.com
+Oxygen8|https://www.oxygen8.com
+Pegasus Automation International|https://www.pegasusautomation.com
+REHAU|https://www.rehau.com
+Seasons 4|https://www.seasons4.com
+Sheet Metal Connectors Inc|https://www.smconnectors.com
+Terra Universal|https://www.terrauniversal.com
+VAWSystems|https://www.vawsystems.com
+Winsen|https://www.winsen-sensor.com
+Airflow Products|https://www.airflowproducts.com/
+Alton Mfg. Co.|https://www.altonmfg.com/
+Applied Companies|https://www.appliedcompanies.com/
+Canadian General Filters (CGF)|https://www.cgfilters.com/
+CCI Thermal Technologies|https://www.ccithermal.com/
+ClimateWorx|https://www.climateworx.com/
+Critical Room Control (CRC)|https://www.criticalroomcontrol.com/
+Dry Solutions|https://www.drysolutions.com/
+Dynamic Air Quality Solutions|https://www.dynamicaqs.com/
+Empire Comfort Systems|https://www.empirecomfort.com/
+Envira-North Systems|https://www.envira-north.com/
+Fabric Duct Systems|https://www.fabricductsystems.com/
+FTF Chilled Beams|https://www.ftfgroup.com/
+Gustafson|https://www.gustafsonfab.com/
+Infrared Dynamics|https://www.infrareddynamics.com/
+Johnson Thermal Systems|https://www.johnsonthermal.com/
+Maritime Geothermal|https://www.nordicghp.com/
+NanoSox|https://www.nanosox.com/
+Preferred Utilities Manufacturing|https://www.preferred-mfg.com/
+Roy Manufacturing|https://www.roymfg.com/
+RuppAir|https://www.ruppair.com/
+Schebler|https://www.schebler.com/
+Solaronics|https://www.solaronicsusa.com/
+Tricon Piping Systems|https://www.triconpiping.com/
+Vanaire|https://www.vanaire.com/
+Wakefield Acoustics|https://www.wakefieldacoustics.com/
+Chelsea Fan|https://www.chelseafan.com/
+Green Revolution Cooling (GRC)|https://www.grcooling.com/
+Laminar Flow Inc.|https://www.laminarflowinc.com/
+Thermal Edge|https://www.thermal-edge.com/
+Isolate, Inc.|https://www.isolateinc.com/
+Air Energy Systems|https://www.airenergysystems.com/
+AspenAir|https://www.aspenaircorp.com/
+Barker Metalcraft|https://www.barkermetalcraft.com/
+Bulldog Heat Pumps|https://www.bulldogheatpumps.com/
+Branch Environmental Solutions|https://www.branchenviro.com/
+Air Distribution Concepts|https://www.adcair.com/
+AMP Promatic|https://www.amppromatic.com/
+Atmos-Tech Industries|https://www.atmos-tech.com/
+Cannatrol|https://www.cannatrol.com/
+Coen Burners Canada|https://www.coen.com/
+Compax Chiller|https://www.compaxchiller.com/
+DeltaP Valves|https://www.deltapvalves.com/
+DN Tanks|https://www.dntanks.com/
+Draabe|https://www.draabe.com/
+Ducon Environmental Systems|https://www.ducon.com/
+DuraFin Tube|https://www.durafintube.com/
+ENEXIO|https://www.enexio.com/
+Gradian Thermal Solutions|https://www.gradianthermal.com/
+Hero Fabric Duct|https://www.herofabricduct.com/
+Hydronic Specialties|https://www.hydronicspecialties.com/
+Innovair Solutions|https://www.innovairsolutions.com/
+Konvekta|https://www.konvekta.com/
+Lairthermal|https://www.lairthermal.com/
+Mojave Air Products|https://www.mojaveair.com/
+Nationwide Coils|https://www.nationwidecoils.com/
+Novair Heat Pumps|https://www.novairheatpumps.com/
+Panelbloc|https://www.panelbloc.com/
+R&J Manufacturing (Air Trac)|https://www.airtrac.com/
+Radiant Hydronics (Thermal Hydronics)|https://www.thermalhydronics.com/
+Robert Soper Limited|https://www.robertsoper.com/
+Siebring Mfg|https://www.siebring.com/
+Thermoplus Air|https://www.thermoplusair.com/
+Turner EnviroLogic|https://www.turnerenvirologic.com/
+Unison Comfort Technologies|https://www.unisoncomfort.com/
+VMC Group|https://www.vmc-group.com/
+WellStat|https://www.wellstat.com/
+ChillMaster|https://www.svl.com/manufacturer/chillmaster/chillmaster-chillers/
+Fab-Tex Filtration|https://www.thomasnet.com/company/fab-tex-filtration-30215593/catalog
+Wakefield Acoustics|https://cecoenviro.com/resources/wakefield-attenuator-flyer-2024
+DCX Liquid Cooling Systems|https://www.directindustry.com/prod/dcx/product-212469-2636609.html
+Stamped Fittings LLC|https://www.arcat.com/arcatcos/cos50/arc50119.html
+Thermal Edge|https://datasheets.globalspec.com/ds/3401/ThermalEdge
+Air Enterprises|https://monman.com/air-enterprises-custom-air-handlers
+Solaronics|https://solaronicsusa.com/product-manuals/
+Cannatrol|https://www.cannatrols.com/faqs
+Green Revolution Cooling (GRC)|https://www.grcooling.com/asset-document-type/data-sheets/
+Fab-Tex Filtration|https://www.environmental-expert.com/downloads/cartridge-filters-brochure-218488
+Fab-Tex Filtration|https://www.environmental-expert.com/downloads/filter-bags-cages-brochure-218498
+RuppAir|https://www.amca.org/certified-listed/products.html?c=2161
+Air Distribution Concepts|https://www.arcat.com/company/air-distribution-concepts-inc-47312/datasheet
+Terra Universal|https://www.arcat.com/company/terra-universal-inc-43448/datasheet
+Fabric Duct Systems|https://www.arcat.com/company/fabric-duct-systems-inc-53326/datasheet
+Hero Fabric Duct|https://conklinmetal.com/product/hero-fabric-duct
+Commercial Acoustics|https://www.arcat.com/company/commercial-acoustics-51717/datasheet
+Wakefield Acoustics|https://cecoenviro.com/?p=3224
+Nationwide Coils|https://nationwidecoils.com/brochure|brochure page
+Nationwide Coils|https://nationwidecoils.com/resources|toolbox
+Preferred Utilities Manufacturing|https://www.preferred-mfg.com/products.html|products
+Vanaire|https://vanaire.com/literature/|literature page
+Terra Universal|https://www.terrauniversal.com/data-centers/fan-filter-units.php|fan filter units
+Terra Universal|https://www.terrauniversal.com/fan-filter-unit-comparison-chart.php|fan filter unit comparison
