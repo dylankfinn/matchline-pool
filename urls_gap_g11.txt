@@ -1,0 +1,9 @@
+Reznor|https://northstock.com/content/product-catalogs/reznor/reznor-all-product-catalog.pdf|Reznor all product catalog
+Reznor|https://sidharvey.com/documents/WS-Series-Spec.pdf|WS hydronic unit heater spec
+Reznor|https://www.sidharvey.com/documents/WS-Reznor_Broc.pdf|WS hydronic unit heater brochure
+Reznor|https://res.cloudinary.com/dzhpkjoqj/image/upload/v1731427980/Reznor/UWS-Spec|UWS hydronic spec
+Reznor|https://res.cloudinary.com/dzhpkjoqj/image/upload/v1731427980/Reznor/UWS-Brochure|UWS hydronic brochure
+Reznor|https://res.cloudinary.com/dzhpkjoqj/image/upload/v1731427980/Reznor/UDXC-TSL_Spec|UDXC technical sales literature
+Reznor|https://www.sidharvey.com/documents/UDX-200.pdf|UDX 200
+Reznor|https://abrwholesalers.com/media/assets/product/documents/reznor/udx/brochure.pdf|UDX brochure
+Reznor|https://www.powerequipmentdirect.com/manuals/ws-series_options_and_accessories.pdf|WS options and accessories
