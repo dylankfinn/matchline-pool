@@ -83,3 +83,4 @@ Halton|https://www.halton.com/downloads/page/82
 Halton|https://www.halton.com/downloads/page/83
 Halton|https://www.halton.com/downloads/page/84
 Halton|https://www.halton.com/downloads/page/85
+Whalen Company|https://whalencompany.com/products/literature-library
