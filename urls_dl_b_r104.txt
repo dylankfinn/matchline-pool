@@ -1,0 +1,39 @@
+Carver Pump Company|https://www.carverpump.com/wp-content/uploads/2017/06/I-401-API-Maxum-OH2-610-11th-Edition-2017.pdf|API Maxum OH2 IOM
+Carver Pump Company|https://www.carverpump.com/wp-content/uploads/2016/11/855-Tech-pages.pdf|855 filtrate pump tech pages
+Carver Pump Company|https://www.carverpump.com/wp-content/uploads/2016/11/I-401-API-Maxum-610-11th-Edition-R0.pdf|API Maxum 610 IOM
+Carver Pump Company|https://www.carverpump.com/wp-content/uploads/2017/06/I-402-ATEX-Maxum-OH1-06-2017.pdf|Maxum OH1 ATEX manual
+Carver Pump Company|https://www.carverpump.com/wp-content/uploads/2016/10/I-420-ATEX-Maxum.pdf|Maxum ATEX manual
+Carver Pump Company|https://www.carverpump.com/wp-content/uploads/2016/11/I-400_ATEX_Maxum-610-10th-edition_R0.pdf|Maxum 610 10th ed ATEX manual
+Carver Pump Company|https://www.carverpump.com/wp-content/uploads/2016/10/process-maxum-techbook.pdf|Process Maxum techbook
+Buffalo Pumps (Air & Liquid Systems)|https://www.buffalopumps.com/files/6015/3255/0101/Navy_and_Marine_Duty_Pumps.pdf|navy and marine duty pumps
+Air Filters Inc|https://www.airfilterusa.com/pub/media/pdf/afi-line-card.MERV.Combined.pdf|line card MERV combined
+EnerWorks|https://enerworks.com/downloads/Module-12-Value-Pre-Heat-Appliance-Installation-Manual.pdf|module 12 pre-heat appliance installation
+EnerWorks|https://enerworks.com/downloads/Module-13-Value-Single-Tank-Appliance-Installation-Manual.pdf|module 13 single tank appliance installation
+EnerWorks|https://www.enerworks.com/downloads/Module-4-Solar-Collector-Installation-Manual.pdf|module 4 solar collector installation
+EnerWorks|https://enerworks.com/downloads/Module-9-Owner-Manual-Pre-Heat-and-Single-Tank-Appliances.pdf|module 9 owner manual
+CosaTron|https://cosatron.com/wp-content/uploads/2024/04/Cosatron_Ionizers_041521.pdf|ionizers comparison
+CosaTron|https://cheqpoint.com/pdf/cosatron_overview-rev2-may2014.pdf|overview
+CosaTron|https://cosatron.com/wp-content/uploads/2024/04/Cosaclean-brochure-.pdf|CosaClean brochure
+Cleveland Controls|https://pim.galco.com/Manufacturer/Cleveland%20Controls/TechDocument/Data%20Sheet/lt-afs-222-137_dat.pdf|AFS-222 data sheet 137
+Cleveland Controls|https://pim.galco.com/Manufacturer/Cleveland%20Controls/TechDocument/Data%20Sheet/lt-afs-222-136_dat.pdf|AFS-222 data sheet 136
+Cleveland Controls|https://www.clevelandcontrols.com/wp-content/uploads/2025/06/AFS-222.pdf|AFS-222 bulletin 2025
+Cleveland Controls|https://www.clevelandcontrols.com/wp-content/uploads/2024/05/AFS-222.pdf|AFS-222 bulletin 2024
+Amiad Water Systems|https://irrigationdesign.co.uk/wp-content/uploads/2014/01/AMIAD-FILTOMAT-LP-Brochure-drawings.pdf|Filtomat LP brochure and drawings
+Amiad Water Systems|http://ecologiayreuso.com.mx/descargas/AMIAD/Amiads-Industrial-Cooling-Solutions-(003).pdf|industrial cooling solutions
+Evaporcool|https://www.evaporcool.com/e-books/Evaporcool-Brochure/files/res/downloads/download_0003.pdf|system overview brochure
+Evaporcool|https://www.evaporcool.com/e-books/Evaporcool-Brochure/files/res/downloads/download_0001.pdf|brochure download 1
+Evaporcool|https://www.evaporcool.com/e-books/Evaporcool-Brochure/files/res/downloads/download_0002.pdf|brochure download 2
+Evaporcool|https://www.evaporcool.com/e-books/Evaporcool-Brochure/files/res/downloads/download_0004.pdf|brochure download 4
+Evaporcool|https://www.evaporcool.com/e-books/Evaporcool-Brochure/files/res/downloads/download_0005.pdf|brochure download 5
+Evaporcool|https://www.evaporcool.com/e-books/Evaporcool-Brochure/files/res/downloads/download_0006.pdf|brochure download 6
+Broan-NuTone Commercial|https://broan-nutone.com/getmedia/7b04efc2-a48c-4417-a6c0-2bf1c7a86fbc/Spec-Sheet-QTXE150.pdf?ext=.pdf|QTXE150 spec sheet
+Broan-NuTone Commercial|https://broan-nutone.com/getmedia/c3e216ea-5974-4499-851c-156ce7298644/Spec-Sheet-LP80.pdf?ext=.pdf|LP80 spec sheet
+Broan-NuTone Commercial|https://broan-nutone.com/getmedia/285770d2-54ba-4e6e-8657-fa5bbedea264/Spec-Sheet-SPK80L.pdf?ext=.pdf|SPK80L spec sheet
+Broan-NuTone Commercial|https://broan-nutone.com/getmedia/885696e9-5d76-4b09-88d3-7813a496d4fa/Spec_Sheet_688E_En_Fr_C.pdf?ext=.pdf|688E spec sheet
+Broan-NuTone Commercial|https://broan-nutone.com/getmedia/2c2c80e8-2306-48da-b0b0-11e33fd6ddfe/Spec-Sheet-AE50-AE80-AE110.pdf?ext=.pdf|AE50/80/110 spec sheet
+Devatec|https://www.devatec.com/wp-content/uploads/2022/01/DT_KIT-MC-V3-EN_REV-A.5_L.pdf|ElectroVap KIT MC manual
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-content/uploads/GS_tech_data.pdf|GS technical data
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-content/uploads/GS_tech_specs.pdf|GSU technical specification
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-content/uploads/GSDU_tech_data.pdf|GSDU technical data
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-content/uploads/GS_iom.pdf|GS series IOM
+Ebara Pumps Americas|https://pumpsupplyinc.com/file/435/GSDU%20Tech%20Specs.pdf|GSDU technical specification
