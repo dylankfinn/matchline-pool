@@ -19,3 +19,12 @@ Austin Air Systems|https://www.sylvane.com/cdn/shop/files/spec-sheet-austin-air-
 Austin Air Systems|https://cdn.shopify.com/s/files/1/0515/7411/2406/files/Austin_Air_HealthMate_Plus_Jr._Air_Purifier_HM250_Tech_Specs.pdf|HealthMate Plus Jr HM250 tech specs
 Austin Air Systems|https://www.hsta.org/wp-content/uploads/2021/02/HIDOE-Attachment-6-Austin-Air-HealthMate-Owners-Manual.pdf|HealthMate owners manual
 Austin Air Systems|https://www.sylvane.com/cdn/shop/files/owners-manual-austin-air-healthmate-plus-air-purifier.pdf|HealthMate Plus owners manual
+Epic Fans|https://www.arcat.com/datasheets/epic_fans/EPIC_Apex_Fan_Spec_Sheet_Submittal.pdf|Apex fan spec sheet submittal
+Epic Fans|https://www.arcat.com/datasheets/epic_fans/EPIC_Brevis_Fan_Spec_Sheet_Submittal_0925.pdf|Brevis fan spec sheet submittal
+Epic Fans|https://www.arcat.com/datasheets/epic_fans/EPIC_Colossus_Fan_Spec_Sheet_Submittal.pdf|Colossus fan spec sheet submittal
+Epic Fans|https://www.arcat.com/datasheets/epic_fans/EPIC_Summit_Fan_Spec_Sheet_Submittal.pdf|Summit fan spec sheet submittal
+Epic Fans|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28831/Catalog/EPIC%20Apex%20Fan%20Spec%20Sheet%20Submittal.pdf|Apex spec sheet (AMCA)
+Portafab|https://www.cisco-eagle.com/uploads/PortaFab-Docs/Cleanroom-Brochure.pdf|Modular architectural cleanroom systems brochure
+Portafab|https://www.cisco-eagle.com/uploads/PortaFab-Docs/In-Plant-Office-Catalog-English.pdf|In-plant office catalog
+Portafab|https://www.filtersales.com/pdf/Portafab FabLine Cleanroom Walls.pdf|FabLine cleanroom walls
+EnerWorks|https://cdn.shopify.com/s/files/1/0010/8458/8093/files/Enersol-Collector.pdf|Enersol collector
