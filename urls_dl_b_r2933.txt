@@ -757,3 +757,7 @@ Ebara Pumps Americas|https://cdn.shopify.com/s/files/1/0822/0771/files/CDU-CDX-2
 Ebara Pumps Americas|https://cdn.shopify.com/s/files/1/0822/0771/files/EPD-Opt_tech.pdf|EPD technical (distributor copy)
 Ebara Pumps Americas|https://cdn.shopify.com/s/files/1/0822/0771/files/CDU-CDX_Tech.pdf|CDU/CDX technical (distributor copy)
 Ebara Pumps Americas|https://otcindustrial.com/media/sftp_uploads/documents/brochures/EBARA/EVMSU-Series-Brochure.pdf|EVMSU series brochure (distributor copy)
+Accelsius|https://www.equuscs.com/wp-content/uploads/Accelsius-and-ECS-Direct-to-Chip-Liquid-Cooling-Solution.pdf|Accelsius and ECS Direct to Chip Liquid Cooling Solution
+ALECO (ES Robbins)|https://www.rewonline.com/images/spec/ale/ale-475010.pdf|ALECO 475010 spec sheet
+Condair Group (Nortec)|https://cdn.shopify.com/s/files/1/0323/9765/6197/files/2583701-c-en-1812-nortec-gs-om.pdf|Nortec GS operation manual
+Yaskawa (HVAC drives)|https://www.cochranesupply.com/media/assets/product/documents/Yaskawa/HV60U4052CTA_Data Sheet.pdf|HV600 HV60U4052CTA data sheet
