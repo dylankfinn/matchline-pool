@@ -1,0 +1,25 @@
+# Downloader A r20: maker literature / product category pages
+Madison Air Solutions|https://assets.reznorhvac.com/products/product-catalogs-and-guides
+Madison Air Solutions|https://assets.reznorhvac.com/products/gas-unit-heaters
+Madison Air Solutions|https://assets.reznorhvac.com/products/electric-heat
+Madison Air Solutions|https://assets.reznorhvac.com/products/gas-radiant
+Madison Air Solutions|https://assets.reznorhvac.com/products/docked-trailer-heaters
+Madison Air Solutions|https://assets.reznorhvac.com/products/hydronic-unit-heaters
+Madison Air Solutions|https://assets.reznorhvac.com/products/air-handler
+Madison Air Solutions|https://assets.reznorhvac.com/products/duct-furnaces
+Madison Air Solutions|https://assets.reznorhvac.com/products/air-curtains
+Madison Air Solutions|https://assets.reznorhvac.com/products/destratification-fans
+Madison Air Solutions|https://assets.reznorhvac.com/products/model-dependent-optional-accessories
+Madison Air Solutions|https://assets.reznorhvac.com/products/dedicated-outside-air-systems-doas
+Madison Air Solutions|https://assets.reznorhvac.com/products/packaged-systems
+Madison Air Solutions|https://assets.reznorhvac.com/products/ventilation-and-energy-recovery
+Madison Air Solutions|https://assets.reznorhvac.com/products/direct-fired
+Madison Air Solutions|https://assets.reznorhvac.com/products/condensers
+Madison Air Solutions|https://assets.reznorhvac.com/products/evaporative-cooling
+Madison Air Solutions|https://assets.reznorhvac.com/products/heat-pump-split
+Madison Air Solutions|https://assets.reznorhvac.com/products/waste-oil-heaters
+Madison Air Solutions|https://assets.reznorhvac.com/products/air-conditioner-split
+Multi-Aqua|https://multiaqua.com/multiaqua-submittals-and-installation-manuals/
+Multi-Aqua|https://multiaqua.com/
+Van-Packer|https://vpstack.com/breechings-chimneys-stacks/
+Van-Packer|https://vpstack.com/grease-duct/
