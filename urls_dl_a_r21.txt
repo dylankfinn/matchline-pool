@@ -111,3 +111,10 @@ Systemair (incl. Fantech)|https://hvacquick.com/catalog_files/Fantech_FKD_Sound_
 Magic Aire|https://www.hvacquick.com/catalog_files/MagicAire_DUC_IOM.pdf|DUC vertical fan coil IOM (distributor copy)
 Magic Aire|https://jascko.com/wp-content/uploads/jascko_uploads/magicaire/Magic-Aire-IOM-Fan-Coil-DUC-DUC-IOM-1.2-10-25-2017.pdf|DUC fan coil IOM 1.2 (rep copy)
 Magic Aire|https://www.valtec.ca/_PDF/FichesTechniques/HBX.pdf|HB horizontal blower coil catalog (distributor copy)
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/GeoComfort-catalog-2023.pdf|GeoComfort catalog 2023
+GeoComfort|https://storage.googleapis.com/sos-websvc/uploads/core/files/brochures/GeoComfort/Geocomfort-Residential-Product-Catalog-(1).pdf|GeoComfort residential product catalog
+GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Large-Vertical-Water-to-Air-Installation-Operation-Manual-1.pdf|Large vertical water-to-air IOM (rep copy)
+GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Compact-Belt-Drive-Water-to-Air-Installation-Operation-Manual-1.pdf|Compact belt drive water-to-air IOM (rep copy)
+GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Vertical-Combination-Engineering-Cut-Sheet-1.pdf|Vertical combination engineering cut sheet (rep copy)
+GeoComfort|https://www.hts.com/wp-content/uploads/2019/03/GeoComfort-Console-Water-to-Air-Installation-Operation-Manual-1.pdf|Console water-to-air IOM (rep copy)
+GeoComfort|https://enertechusa.com/wp-content/uploads/products/emel1001-residential-catalog-web.pdf|Residential catalog (Enertech)
