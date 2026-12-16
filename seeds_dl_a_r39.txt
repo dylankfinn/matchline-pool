@@ -1,0 +1,4 @@
+# Sitecore product pages whose literature links end in .ashx (depth 2)
+Chromalox|https://www.chromalox.com/en/products-and-technologies/industrial-heaters-and-systems/air-and-radiant-heaters|air and radiant heaters
+Chromalox|https://www.chromalox.com/en/products-and-technologies/industrial-heaters-and-systems/air-and-radiant-heaters/industrial-unit-and-convection-heaters/industrial-unit-heaters|industrial unit heaters
+Chromalox|https://www.chromalox.com/en/products-and-technologies|products and technologies
