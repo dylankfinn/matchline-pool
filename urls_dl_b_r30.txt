@@ -1,0 +1,120 @@
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFX24-MFT.pdf|AFX24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/GM24.1A.pdf|GM24.1A technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LMB24-MFT.pdf|LMB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NFB24.pdf|NFB24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/GMB24-SR.pdf|GMB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/TFX24-S.pdf|TFX24-S technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LMB24-SR.pdf|LMB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NFB24-SR-S.pdf|NFB24-SR-S technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFBUP-S.pdf|AFBUP-S technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/TFB120-S.pdf|TFB120-S technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AF24.pdf|AF24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AF24-SR.pdf|AF24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AF24-MFT.pdf|AF24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AF120.pdf|AF120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AF230.pdf|AF230 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFB24.pdf|AFB24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFB24-SR.pdf|AFB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFB24-MFT.pdf|AFB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFB120.pdf|AFB120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFX24.pdf|AFX24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFX24-SR.pdf|AFX24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFX120.pdf|AFX120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LF24.pdf|LF24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LF24-SR.pdf|LF24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LF120.pdf|LF120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NF24.pdf|NF24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NFB24-SR.pdf|NFB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NFB24-MFT.pdf|NFB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NFB120.pdf|NFB120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/GMB24-3.pdf|GMB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/GMB24-MFT.pdf|GMB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/GKB24-3.pdf|GKB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/GKB24-SR.pdf|GKB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/GKB24-MFT.pdf|GKB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LMB24-3.pdf|LMB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LMB120-3.pdf|LMB120-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NMB24-3.pdf|NMB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NMB24-SR.pdf|NMB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NMB24-MFT.pdf|NMB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/SMB24-3.pdf|SMB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/SMB24-SR.pdf|SMB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/SMB24-MFT.pdf|SMB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AMB24-3.pdf|AMB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AMB24-SR.pdf|AMB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AMB24-MFT.pdf|AMB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/TFB24.pdf|TFB24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/TFB24-SR.pdf|TFB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/TFX24.pdf|TFX24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSLF24.pdf|FSLF24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSLF120.pdf|FSLF120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSNF24.pdf|FSNF24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSNF120.pdf|FSNF120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSAF24.pdf|FSAF24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSAF120.pdf|FSAF120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSTF24.pdf|FSTF24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/FSTF120.pdf|FSTF120 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/CQB24.pdf|CQB24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/CQB24-SR.pdf|CQB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/CQKB24.pdf|CQKB24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LRB24-3.pdf|LRB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LRB24-SR.pdf|LRB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/LRB24-MFT.pdf|LRB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/ARB24-3.pdf|ARB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/ARB24-SR.pdf|ARB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NRB24-3.pdf|NRB24-3 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NRB24-SR.pdf|NRB24-SR technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/NRB24-MFT.pdf|NRB24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/ARX24-MFT.pdf|ARX24-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFRB24.pdf|AFRB24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/AFRX24.pdf|AFRX24 technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/PRBUP-MFT.pdf|PRBUP-MFT technical data sheet (distributor copy)
+Belimo|https://assets.kele.com/images/Product-Assets/284_belimo/pdfs/datasheets/PKRB24-MFT.pdf|PKRB24-MFT technical data sheet (distributor copy)
+Belimo|https://www.kele.com/Catalog/04%20Control%20Valves/PDFs/Belimo-Retrofit%20Technical%20Brochure.pdf|Retrofit solutions technical brochure
+Belimo|https://www.kele.com/Catalog/02%20Actuators_Dampers/PDFs/FSAF%20Actuator%20Data%20Sheet.pdf|FSAF fire and smoke actuator data sheet
+Belimo|https://www.kele.com/Catalog/04%20Control%20Valves/PDFs/B2,%20B3%20Series%20Datasheet.pdf|B2/B3 series valves datasheet
+Belimo|https://www.kele.com/Catalog/02%20Actuators_Dampers/PDFs/NKQ_Actuators[1].pdf|NKQ actuators
+Belimo|https://www.kele.com/Catalog/02%20Actuators_Dampers/PDFs/TF,%20LF,%20NF,%20AF,%20EF%20Series%20Catalog%20Page.pdf|TF/LF/NF/AF/EF series catalog page
+Belimo|https://www.kele.com/Catalog/02%20Actuators_Dampers/PDFs/LU%20Actuators%20Technical%20manual.pdf|LU actuators technical manual
+Belimo|https://www.kele.com/Catalog/04%20Control%20Valves/PDFs/ePIV_Series_Complete_Tech_Doc.pdf|ePIV series technical documentation
+Belimo|https://www.kele.com/Catalog/04%20Control%20Valves/PDFs/Belimo-Globe%20Valve%20Actuator%20Selection%20Guide.pdf|Globe valve actuator selection guide
+Belimo|https://www.kele.com/Catalog/04%20Control%20Valves/PDFs/ZoneTight_Tech_Doc.pdf|ZoneTight technical documentation (Kele copy)
+Belimo|https://www.supplyhouse.com/product_files/NMB24_3.pdf|NMB24-3 data sheet (distributor copy)
+Belimo|https://www.rawsonicd.com/wp-content/uploads/2020/08/Belimo-ZoneTight-Zone-Valves-Technical-Documentation.pdf|ZoneTight zone valves technical documentation 2020
+Belimo|https://inspectapedia.com/heat/Belimo-ZoneTight-Zone-Valves-Technincal-Data.pdf|ZoneTight zone valves technical data 2020
+Wilo|https://cms.media.wilo.com/cdndoc/wilo282183/3684536/wilo282183.pdf|Stratos MAXO submittal data sheet (high-efficiency smart circulators)
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo534999/6603860/wilo534999.pdf|Smart circulators submittal data sheet 534999
+Wilo|https://cms.media.wilo.com/cdndoc/wilo283785/3685759/wilo283785.pdf|Stratos MAXO/-D/-Z commercial circulators brochure
+Wilo|https://cms.media.wilo.com/cdndoc/wilo282184/3684540/wilo282184.pdf|Stratos MAXO-D twin-head submittal data sheet
+Wilo|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Wilo-2164609-Submittal.pdf|Stratos MAXO 2164609 submittal (distributor copy)
+Wilo|https://www.pumpproducts.com/media/amasty/amfile/attach/15aHvU9zIivLngGLY6SFeZUtzn6SlUcC.pdf|Smart circulators submittal (distributor copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://manuals.plus/m/04695c875928a7399a09cc8c146342e156193248dcecd0d4b1d591f54e1f0b1d_optim.pdf|DVM S2 WindFree user manual (copy)
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5247293.pdf|CRN, CRNE high pressure 60 Hz North America data booklet
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-2838929.pdf|CM, CME North America 60 Hz data booklet
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-3081234.pdf|CM, CME 50/60 Hz data booklet
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5235655.pdf|COMFORT recirculation circulators data booklet
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6279054.pdf|TPE E-circulators data booklet
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-3602787.pdf|Hydro MPC BoosterpaQ 60 Hz product guide
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6512130.pdf|Hydro MPC CME
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6511950.pdf|Grundfos industry catalog 6511950
+Grundfos|https://www.gogrundfos.com/hubfs/GRUNDFOS%20PRODUCT%20GUIDES/Hydro%20MPCE.pdf|Hydro MPC-E data booklet
+Grundfos|https://www.gogrundfos.com/hubfs/GRUNDFOS%20SUBMITTAL%20SHEETS/Grundfos%20-%20UPS/96402765-Sub.pdf|UPS 96402765 submittal
+Grundfos|https://www.gogrundfos.com/hubfs/GRUNDFOS%20SUBMITTAL%20SHEETS/GRUNDFOS%20MAGNA3/98126832_.pdf|MAGNA3 98126832 submittal
+Grundfos|https://www.statesupply.com/media/filemanager/5/2/5273.pdf|MAGNA3 60 Hz data booklet (distributor copy)
+Grundfos|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Grundfos-99833473-Submittal-Sheet.pdf|MAGNA3 model D data booklet (distributor copy)
+Grundfos|https://www.plumbingsupply.com/pdf/grundfos-magna3-data-book.pdf|MAGNA3 50/60 Hz data booklet (distributor copy)
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-98126808-data.pdf|MAGNA3 98126808 submittal
+Grundfos|https://docs.mrosupply.com/product_documents/50/27/5027046/Grundfos_98124696_Specification_Sheet_jeBCsGT.pdf|98124696 submittal
+Grundfos|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Grundfos-98819631-Submittal-Sheet.pdf|98819631 submittal
+Grundfos|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Grundfos-98126822-Submittal-Sheet.pdf|98126822 submittal
+Grundfos|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Grundfos_96402797_Specification_Sheet.pdf|96402797 specification sheet
+Grundfos|https://dcngli4g50fhp.cloudfront.net/userfiles/ad/grundfos/documents/grundfos_97568551_specification_sheet.pdf|97568551 specification sheet
+Grundfos|https://dcngli4g50fhp.cloudfront.net/userfiles/ad/grundfos/documents/grundfos_97568449_specification_sheet.pdf|97568449 specification sheet
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-98126819-data.pdf|98126819 submittal
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-98126864-data.pdf|98126864 submittal
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-98126821-data.pdf|98126821 submittal
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-98126860-data.pdf|98126860 submittal
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-92603115-data.pdf|92603115 submittal
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-98126865-data.pdf|98126865 submittal
+Grundfos|https://pexuniverse.com/uploads/literature/gfs-99490917-data.pdf|99490917 submittal
+Grundfos|https://www.hurleyengineering.com/hubfs/HurleyEngineering_March2018/Images/grudfos_hydro_mpc_bdatabook.pdf|BoosterpaQ Hydro MPC product guide (rep copy)
