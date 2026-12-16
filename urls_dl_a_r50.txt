@@ -6,3 +6,5 @@ Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10014/GRD_
 Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10014/GRD_Displacement_Ventilation.pdf|GRD_Displacement_Ventilation
 Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10014/GRD_Linear_Diffusers_Grilles.pdf|GRD_Linear_Diffusers_Grilles
 Greenheck Group|https://northstock.com/content/product-catalogs/greenheck/greenheck-all-product-catalog.pdf|All product catalog (distributor copy)
+Runtal|https://www.afsupply.com/pub/media/catalog/product/matridtech/americh/spec/UF3369010.pdf|UF spec
+Runtal|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Runtal-OPII-12-24-120H-Brochure.pdf|Omnipanel II brochure
