@@ -1,0 +1,45 @@
+Galletti|https://www.sosclima.pt/wp-content/uploads/2015/02/Galletti_catalogo_geral_vc.pdf|hydronic indoor units general catalog
+Galletti|https://www.columbus-klima.hu/write/upload/termekek/GL_ESTRO2006_tervezesi.pdf|ESTRO design manual
+Granby Furnaces|https://www.granbyindustries.com/wp-content/uploads/2017/05/DVS-Manual-05-11-2017-E4-Rev-K.pdf|DVS direct vent manual
+Granby Furnaces|https://www.granbyindustries.com/wp-content/uploads/2017/05/econoplus-series-100-and-200-electric-furnaces-installation-manual-rev-4....pdf|Econoplus electric furnaces manual
+Granby Furnaces|https://www.granbyindustries.com/wp-content/uploads/2018/08/KLE-Electric-Manual-G2018-Rev.-B.pdf|KLE electric furnace manual
+Granby Furnaces|https://www.granbyindustries.com/wp-content/uploads/2018/02/KHE-Electric-Manual_En_G2018-A1-Rev.-A.pdf|KHE electric furnace manual
+Granby Furnaces|https://www.granbyindustries.com/wp-content/uploads/2021/08/Granby_Conforto_Brochure_EN_FINAL_numerique.pdf|Conforto brochure
+Granby Furnaces|https://confortohvac.com/wp-content/uploads/2024/03/KLE-Electric-Furnace-Installation-Operation-and-Service-Manual-04-07-2015-e10-rev-b.pdf|KLE electric furnace manual 2015
+Granby Furnaces|https://www.granbyindustries.com/wp-content/uploads/2017/04/KLC-Oil-Manual-09-19-2018-E3-Rev-K.pdf|KLC oil furnace manual
+Guntner|https://archive.ammonia21.com/files/595_guentner_products_condensers_dry_coolers_v4_en.pdf|condensers and dry coolers overview
+Guntner|https://hosbv.com/data/specifications/18787_Guntner%20GFD%20Specifications.pdf|GFD dry cooler specifications
+Guntner|https://treimax.ua/wp-content/uploads/2023/08/guentner-manual-v-shape-compact-en-12-2021.pdf|V-shape compact installation manual
+Guntner|https://acc-guntner.ru/wp-content/uploads/sites/2/2021/12/guentner_gvd_ggd_gfd_info_en.pdf|V-shape Vario GVD/GGD/GFD info
+Olimpia Splendid|https://olimpiasplendidusa.com/wp-content/uploads/2024/08/Maestro-Series-TECHNICAL-GUIDE-110923.pdf|Maestro series technical guide
+Parker Boiler Co.|https://www.parkerboiler.com/wp-content/uploads/2017/07/CAP-1A8.pdf|capacity sheet 1A8
+Parker Boiler Co.|https://www.cpinc.com/Parker/201-5%20SeriesHotWaterBoilers/D-201-I.pdf|direct fired hot water boiler spec D-201-I
+Parker Boiler Co.|https://www.cpinc.com/Parker/201-5%20SeriesHotWaterBoilers/TD201-I.PDF|trim description 201-I
+Parker Boiler Co.|http://www.allyequipment.com/pdf/ancillary/horizontal-drum-steam-broiler-advantage-sheet.pdf|horizontal drum steam boiler advantage sheet
+Sussman Electric Boilers|https://cookeindustries.co.nz/assets/products/brochures/sussman_mba-3-20kw-steam-boiler_12-2024-2.pdf|MBA 3-20 kW steam boiler brochure
+Sussman Electric Boilers|https://web1.eng.famu.fsu.edu/~schreiber/LM08_lab_library/vendors/Sussman%20Steam%20Generator%20MBA20%20IOM%20Rev606.pdf|MBA steam generator IOM
+Sussman Electric Boilers|https://www.dhtnet.com/wp-content/uploads/2024/12/MBA-3-20-kW-15-100-PSIG-2.pdf|MBA 3-20 kW tech spec (DHT)
+Sussman Electric Boilers|http://www.sussmanboilers.com/Media/Default/Downloads/Tech%20Specs/MBA%203%2020%20kW%2015%20100%20PSIG.pdf|MBA 3-20 kW tech spec
+Sussman Electric Boilers|https://www.boilerdata.com/uploads/7/4/1/4/7414458/boiler-manual-sussman-mba.pdf|MBA IOM (boilerdata copy)
+Kiturami|https://www.aircoline.gr/dat/5BBCEB50/%5Bel%5Dfile.pdf|boiler manual (distributor copy)
+Purmo (Purmo USA / QHT)|https://www.purmo.com/docs/Purmo-technical-catalogue-full-panel-radiators-10_2021_EN.pdf|panel radiators technical catalogue 2021
+Purmo (Purmo USA / QHT)|https://purmousa.com/wp-content/uploads/2026/01/26-QHT-Purmo-Guide.pdf|2026 radiator guide
+Purmo (Purmo USA / QHT)|https://purmousa.com/wp-content/uploads/2019/08/2019-ECO-PURMO-BOOK-071719.pdf|2019 radiator guide
+Purmo (Purmo USA / QHT)|https://purmousa.com/wp-content/uploads/2021/05/Submittal_Kontec_Type-23-091620.pdf|Kontec type 23 submittal
+Purmo (Purmo USA / QHT)|https://www.purmogroup.com/wp-content/uploads/2025/12/SELECT-SUBMITTAL_SPEC-2015.pdf|Select submittal spec
+Purmo (Purmo USA / QHT)|https://purmousa.com/wp-content/uploads/2021/05/Submittal_cv_rcv_pcv-04202020.pdf|Ecostyle type 21/22 submittal
+Purmo (Purmo USA / QHT)|https://www.purmousa.com/wp-content/uploads/2019/09/ECOSTYLE-CV-LIT-091119.pdf|Ecostyle CV literature
+Purmo (Purmo USA / QHT)|https://purmousa.com/wp-content/uploads/2020/01/2020-Fitting-Guide.pdf|2020 fitting guide
+Price Pump Company|https://www.pricepump.com/wp-content/uploads/2020/02/IN167_RC.pdf|type RC centrifugal pumps IOM
+Price Pump Company|https://www.pricepump.com/wp-content/uploads/2020/02/IN167_CD-2.pdf|type CD centrifugal pumps IOM
+Price Pump Company|https://www.pricepump.com/download/3380/|centrifugal pumps brochure
+Proco Products|https://www.procoproducts.com/wp-content/uploads/2016/05/Series-260R.pdf|series 260R
+Proco Products|https://www.goodyearrubberproducts.com/files/Proco/ProcoProductsCatalog/ProcoProductsCatalog.pdf|products catalog
+Proco Products|https://www.bayportvalve.com/pdffiles/Proco/Proco%20230-220%20231-221%20232-222%20233-223.pdf|series 230-233 expansion joints
+Proco Products|https://goodyearrubberproducts.com/2019pdfs/Proco_Products_2019/pdf/Proco_Products_2019.pdf|products catalog 2019
+Proco Products|https://procoproductsgov.com/ProcoProducts.pdf|products overview
+Proco Products|https://portalimages.blob.core.windows.net/products/pdfs/uwua4zs5_FLO-DS-0075-Proco-Series-230-Expansion-Joints.pdf|series 230 data sheet
+Proco Products|https://portalimages.blob.core.windows.net/products/pdfs/jyd3ursd_FLO-DS-0074-Proco-PTFE-Pipe-Expansion-Joints.pdf|PTFE expansion joints data sheet
+Suncourt Inc|https://www.hvacquick.com/catalog_files/Suncourt_Duct_Fan_IOM.pdf|in-line duct fan instructions
+Suncourt Inc|http://www.ntsupply.com/files/products/SCductfaninstll.pdf|Inductor duct fan installation
+Suncourt Inc|https://ductanddampers.com/images/product_files/711.pdf|Inductor in-line duct fan instructions
