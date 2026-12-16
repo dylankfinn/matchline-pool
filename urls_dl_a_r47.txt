@@ -1,0 +1,10 @@
+LG Electronics (HVAC)|https://media.us.lg.com/asset/fd3de252-9c59-4f52-92a7-59d9d5822cc1/EM_Multi_V_i_ODU_R32_05_2026-pdf.pdf|Engineering manual Multi V i outdoor units R32 05-2026
+LG Electronics (HVAC)|https://media.us.lg.com/m/385f36844a336ba3/original/HQ_MV_Wall-mount_SJSK_MFL71421922_EN_00_240913_04_REVIEW.pdf|Multi V wall mount SJ/SK installation
+LG Electronics (HVAC)|https://lg.com/global/business/download/airsolution/2024_LG Multi V Catalogue[20240903_153039745].pdf|2024 Multi V catalogue
+Honeywell Building Automation|https://prod-edam.honeywell.com/content/dam/honeywell-edam/hbt/en-us/documents/literature-and-specs/datasheets/hon-ba-en0b0794-ie67r0325-cpo-vav-controller-datasheet.pdf|CPO VAV controller datasheet
+Honeywell Building Automation|https://www.cochranesupply.com/media/assets/product/documents/Honeywell/CVB Series_DataSheet.pdf|CVB series datasheet
+Honeywell Building Automation|https://www.cochranesupply.com/media/assets/product/documents/Honeywell/Spyder BACnet Programmable Controllers.pdf|Spyder BACnet programmable controllers
+Honeywell Building Automation|https://www.cochranesupply.com/media/assets/product/documents/Honeywell/WEB-VA423B24N Data Sheet.pdf|WEB-VA423B24N data sheet
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/Panasonic/HVAC/Catalogue/PDF/PH/FSV-VRF-Catalog-2026.pdf|FSV VRF catalog 2026
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/pim/ph/en/VR/VRF-S-/VRF-S-ME2-SPP/VRF_Full_Line-up_Catalog_2023-24.pdf|VRF full line-up catalog 2023-24
+Panasonic (HVAC)|https://aircon.cis.panasonic.com/wp-content/uploads/installation_instruction_technical_data_outdoors_6n_me1_td831159-00.pdf|ECOi 6N outdoor technical data
