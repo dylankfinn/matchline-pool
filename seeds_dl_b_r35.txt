@@ -12,3 +12,5 @@ Guntner|https://guntner.com/products
 Guntner|https://guntner.com/en-us/products/dry-coolers
 Guntner|https://guntner.com/products/condensers-gas-coolers
 Guntner|https://guntner.com/products/dry-coolers/vertical-compact-dc
+Viega|https://www.viega.us/en/products/Heating-and-Cooling-Solutions/Downloads.html
+Viega|https://www.viega.us/en/products/Catalog/Heating-and-Cooling-Systems/Heating-and-Cooling-Solutions.html

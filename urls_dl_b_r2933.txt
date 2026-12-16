@@ -601,3 +601,11 @@ Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Or
 Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_MXZ_Series_Multi-zone_Indoor_Outdoor_Combination_Table-en.pdf|MXZ multi-zone combination table
 Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10003/P-Series_Engineering_Manual.pdf|P-Series engineering manual 2016
 Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_SUBMITTAL_PEFY-P24NMAU-E4_en.pdf|PEFY-P24NMAU-E4 submittal
+Viega|https://www.viega.us/content/dam/viegadm/download-assets/en_us/tech-marketing/heating-and-cooling/installation-manuals/IM-HC_530662_Climate_Panel_EN.pdf|Climate Panel installation manual
+Viega|https://www.viega.us/content/dam/viegadm/download-assets/en_us/marketing-downloads/verticals-topics/01926-commercial-heating-cooling-fourpagedocument-web.pdf|Commercial heating and cooling overview
+Viega|https://res.cloudinary.com/consolidated-supply/resource/raw/viega_15170_catalog.pdf|Viega catalog 15170 (distributor copy)
+nVent (Hoffman)|https://go.nvent.com/rs/760-EGW-100/images/h85295-resource-industrial-cooling.pdf|Industrial cooling resource guide H85295
+nVent (Hoffman)|https://www.nvent.com/sites/default/files/acquiadam_assets/2022-02/89209670.pdf|Hoffman cooling document 89209670
+nVent (Hoffman)|https://res.cloudinary.com/wernerelectric/image/upload/f_pdf/commerce/brand/hoffman/Hoffman-Climate-Control-Solutions.pdf|Hoffman climate control solutions (distributor copy)
+nVent (Hoffman)|https://ese-co.com/hubfs/PDF/Hoffman%20Cooling%20Solutions.pdf|Hoffman cooling solutions (distributor copy)
+nVent (Hoffman)|https://onlinecomponents.com/productfiles/mf-hfp/89115550.pdf|Hoffman cooling document 89115550 (distributor copy)
