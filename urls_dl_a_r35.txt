@@ -1,0 +1,38 @@
+# Downloader A r35: r33 + r34 direct links in one list
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/02/premierSchwank_STS-JZ_Guideline_Specification_02.pdf|premierSchwank_STS-JZ_Guideline_Specification_02
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/02/builderSchwank-Custom-English-v2.1.pdf|builderSchwank-Custom-English-v2.1
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/P40U_Manual_APR2019_RL09C.pdf|P40U_Manual_APR2019_RL09C
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/SET_ITT_Manual_APR2019_RL13C.pdf|SET_ITT_Manual_APR2019_RL13C
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/WhisperJet-2-Stage_Product-Profile_01.pdf|WhisperJet-2-Stage_Product-Profile_01
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/STW-JZ_General_Specifications_01.pdf|STW-JZ_General_Specifications_01
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/STW-JZ-2_General_Specifications_01.pdf|STW-JZ-2_General_Specifications_01
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/SPW-JZ_General_Specifications_01.pdf|SPW-JZ_General_Specifications_01
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/SPW-STW_Tech_Specs_01.pdf|SPW-STW_Tech_Specs_01
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/02/supraSchwank_Guideline_Specification-03B.pdf|supraSchwank_Guideline_Specification-03B
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/primoSchwank-Guideline-Specifications.pdf|primoSchwank-Guideline-Specifications
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/eco-X-36-52_SD090915-FORM_1C.pdf|eco-X-36-52_SD090915-FORM_1C
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/Stadium_Book-NEW.pdf|Stadium_Book-NEW
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/sportSchwank-30_Tech-Specs.pdf|sportSchwank-30_Tech-Specs
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/supremeSchwank-English-v1.5.pdf|supremeSchwank-English-v1.5
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/Schwank-2300-Series_Guideline_Specifications.pdf|Schwank-2300-Series_Guideline_Specifications
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/2300_Tech_Specs-TS090825-RL-05.pdf|2300_Tech_Specs-TS090825-RL-05
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/06/electricSchwank_color-options.pdf|electricSchwank_color-options
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/ElectricSchwank-Flush-Mount-Installation.pdf|ElectricSchwank-Flush-Mount-Installation
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/04/monsterfans_standard-web-truss-mount_install_instructions.pdf|monsterfans_standard-web-truss-mount_install_instructions
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/04/monsterfans_purlin-mount_manual.pdf|monsterfans_purlin-mount_manual
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/04/monsterfans-geared-drive-series_3-part-spec_section-23-34-00.pdf|monsterfans-geared-drive-series_3-part-spec_section-23-34-00
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/04/monsterfans-style-series_3-part-spec_section-23-34-00.pdf|monsterfans-style-series_3-part-spec_section-23-34-00
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/ThermoControl-Plus-1_24V_2010_02.pdf|ThermoControl-Plus-1_24V_2010_02
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/ThermoControl-Plus-2_Manual_2010_02.pdf|ThermoControl-Plus-2_Manual_2010_02
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/ThermoControl-Plus-4_Manual_2010_03.pdf|ThermoControl-Plus-4_Manual_2010_03
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/TC-Plus_SD_FORM_01B.pdf|TC-Plus_SD_FORM_01B
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/TruTemp-IOManual-IM080326-RL-03.pdf|TruTemp-IOManual-IM080326-RL-03
+Schwank|https://www.schwankgroup.com/wp-content/uploads/2021/03/TruTemp_General_Specificatons.pdf|TruTemp_General_Specificatons
+Ziehl-Abegg|https://www.ziehl-abegg.com/fileadmin/Downloadcenter_NEW/00_englisch%28EN%29_MASTER/X01_Brochures_Flyers/ZIEHL-ABEGG-Flyer-ZAbluefin-ZAmid-englisch.pdf|ZAbluefin ZAmid flyer
+Midea Group|https://daichi.ru/upload/iblock/51d/eusx04r0y4c0mr8c2pyj91nfzez4a491/SM_Midea_VRF_V8S%20Service%20Manual_20240314_V1.pdf|V8S service manual
+Groupe ACD / Ouellet|https://ouellet.com/getattachment/Produits/OAS/OAS_InstructionUS.PDF.aspx?lang=en-US|OAS unit heater instructions (US)
+Groupe ACD / Ouellet|https://www.ouellet.com/getattachment/Produits/OAS/OAS_instruction_A.pdf.aspx?lang=en-CA|OAS unit heater instructions
+Groupe ACD / Ouellet|https://www.ouellet.com/getattachment/1c7b5fb0-75f3-47aa-be31-6f01f2492870/attachment.aspx?lang=en-CA|OAS product sheet
+Groupe ACD / Ouellet|https://www.ouellet.com/getattachment/Produits/OAS/OAS-MD_CatalogE.pdf.aspx?lang=en-CA|OAS-MD product sheet
+Groupe ACD / Ouellet|https://www.ouellet.com/CMSLibraries/Catalogues/products_catalog/files/assets/common/downloads/publication.pdf|Products catalog
+Groupe ACD / Ouellet|https://www.stoneway.com/resources/Ouellet/OASU10000.388184/Catalog.pdf|OAS distributor catalog page
