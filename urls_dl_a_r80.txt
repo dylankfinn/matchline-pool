@@ -1,0 +1,48 @@
+# Downloader A r80: radiator literature (product downloads library)
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r_index-1.pdf|Type R overview
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/03/Model-Type-R-Detailed-Specifications.pdf|Type R product specifications
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/correction_factors-1.pdf|Type R correction factors
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_main-2.pdf|Type R piping options
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_a-1.pdf|Type R piping options type A
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_b-2.pdf|Type R piping options type B
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_cd-2.pdf|Type R piping options type C and D
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r-_pressuredrop_opposite-1.pdf|Type R pressure drop opposite end
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r_wall-mounting-1.pdf|Type R wall mounting
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/03/RNA_Limited_Warranty_042613.pdf|Limited warranty 2013
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/opperation_maintenance-3.pdf|Type R operation and maintenance
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r_floor-mounting-1.pdf|Type R floor mounting
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/installation_horizontal-1.pdf|Type R radiator installation instructions
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_rf_index.pdf|Type RF overview
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/03/Model-Type-RF-Detailed-Specifications.pdf|Type RF product specifications
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_rf_heating-capacity.pdf|Type RF heating capacity
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/correction_factors.pdf|Type RF correction factors
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_main.pdf|Type RF piping options
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_a.pdf|Type RF piping options type A
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_b.pdf|Type RF piping options type B
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r_rf_cd.pdf|Type RF piping options type C and D
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_rf_pressuredrop_opposite.pdf|Type RF pressure drop opposite end
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_rf_pressuredrop_same.pdf|Type RF pressure drop same end
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_rf_wall_mount.pdf|Type RF wall mounting
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_rf_floor_mount.pdf|Type RF floor mounting
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/installation_horizontal.pdf|Horizontal radiator installation instructions
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/opperation_maintenance.pdf|Type RF operation and maintenance
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r_index.pdf|Type R2F overview
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/03/Model-Type-R2F-Detailed-Specifications.pdf|Type R2F product specifications
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r_heat_cap.pdf|Type R2F heating capacity
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/correction_factors-3.pdf|Type R2F correction factors
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r2f_r3f_main-2.pdf|Type R2F R3F piping options
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r2f_r3f_a-1.pdf|Type R2F R3F piping options type A
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r2f_r3f_b-1.pdf|Type R2F R3F piping options type B
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/piping_options_r2f_r3f_c_d-2.pdf|Type R2F R3F piping options type C and D
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r2f_pressuredrop_opposite.pdf|Type R2F pressure drop opposite end
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r2f_pressuredrop_same.pdf|Type R2F pressure drop same end
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r2f_wall-mounting.pdf|Type R2F wall mounting
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/type_r2f_floor-mounting2-1.pdf|Type R2F floor mounting
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/opperation_maintenance-12.pdf|Type R2F operation and maintenance
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/Baseboard_Install_Sht.6-15-16.pdf|Electric baseboard installation sheet
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2023/04/UHX-specifications-and-installation-tips.pdf|UHX specifications and installation tips
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/Baseboard_Pedestal_Install_Sht.8.4.15.pdf|Baseboard pedestal installation sheet
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/Contractor-Series.pdf|Contractor series sheet
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/baseboard_trim.pdf|Baseboard radiator trims
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2026/07/Radia-instructions-Landscape_07.01.26.pdf|Radia operation and maintenance
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2020/02/Neptune-Installation-Sheet.pdf|Neptune installation sheet
