@@ -12,3 +12,4 @@ Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/commerc
 Heatrim|https://www.literature.mestek.com/dms/Sterling%20Residential%20Hydronics/Heatrim/
 Vertiv (Thermal)|https://www.vertiv.com/en-in/support/parts-documentation/thermal-parts-manuals/room-cooling/liebert-dse
 Condair Group (Nortec)|https://www.condair.co.uk/
+EVAPCO|https://www.evapco.com/resources/documents
