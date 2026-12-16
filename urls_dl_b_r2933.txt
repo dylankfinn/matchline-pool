@@ -761,3 +761,5 @@ Accelsius|https://www.equuscs.com/wp-content/uploads/Accelsius-and-ECS-Direct-to
 ALECO (ES Robbins)|https://www.rewonline.com/images/spec/ale/ale-475010.pdf|ALECO 475010 spec sheet
 Condair Group (Nortec)|https://cdn.shopify.com/s/files/1/0323/9765/6197/files/2583701-c-en-1812-nortec-gs-om.pdf|Nortec GS operation manual
 Yaskawa (HVAC drives)|https://www.cochranesupply.com/media/assets/product/documents/Yaskawa/HV60U4052CTA_Data Sheet.pdf|HV600 HV60U4052CTA data sheet
+Filtrine Manufacturing|https://bakeryequipment.com/genUpload/1545153019_Filtrine%20PCP%2075%20spec.pdf|Filtrine PCP-75 chiller spec
+LiquidCool Solutions|https://staging2.opencompute.org/files/OCP18-LiquidCool-Presentation-Review-final-March-21.pdf|LiquidCool OCP presentation
