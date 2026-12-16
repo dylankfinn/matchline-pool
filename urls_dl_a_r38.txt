@@ -1,0 +1,10 @@
+# Downloader A r38: distributor copies for makers whose own site refuses runners
+Schwank|https://argo.webstaurantstore.com/documents/specsheets/submittaltemplate_dura_stw2_v1.pdf|duraSchwank STW2 submittal
+Schwank|https://www.webstaurantstore.com/documents/specsheets/stw-jz_general_specifications_01.pdf|STW-JZ general specifications
+Schwank|https://northstock.com/content/product-catalogs/schwank/schwank-duraschwank-spw2-submittal.pdf|duraSchwank SPW2 submittal
+Schwank|https://northstock.com/content/product-catalogs/schwank/schwank-builderschwank-s100-s100u-submittal.pdf|builderSchwank S100 S100U submittal
+AMTROL|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Amtrol-149-165-Install-Instructions.pdf|149-165 install instructions
+AMTROL|https://www.gtsanders.com/userfiles/ad/documents/AMTROL_EX-30_Catalog.pdf|EX-30 catalog sheet
+AMTROL|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Amtrol_AX_80V_Specification_Sheet.pdf|AX-80V specification sheet
+AMTROL|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Amtrol-416070-Install.pdf|416070 install
+AMTROL|https://inspectapedia.com/heat/Extrol-EX-Tank-Instructions.pdf|EXTROL EX tank instructions
