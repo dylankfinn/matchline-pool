@@ -1,0 +1,3 @@
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/hv600-drive/-/content/_37db237b-d17e-47e9-9eea-7ae1eee099ce_Manuals-All
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/hv600-drive-product-instructions

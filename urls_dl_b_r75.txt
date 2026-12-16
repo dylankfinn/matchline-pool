@@ -1,0 +1,14 @@
+Grundfos|https://www.grundfos.com/content/dam/global/page-assets/products-and-services/products/documents/cbs-aftermarket-brochure-2026-master-v2.pdf|CBS aftermarket brochure 2026
+Grundfos|https://www.grundfos.com/content/dam/local/en-us/catalogues/_jcr_content1/CBS%20Plumbing%20Systems%20Brochure-0822-LGPSL001-singlepg.pdf|CBS plumbing systems brochure
+Grundfos|https://www.grundfos.com/content/dam/local/en-us/page-assets/products-and-services/industries/documents/cbs-datacentres-brochure-gpu-2025.pdf|CBS data centres brochure
+Grundfos|https://www.grundfos.com/content/dam/global/activity-assets/cbs/cbs-light-and-building-campaign/documents/CBS-LightandBulding-Brochure-2026-EN.pdf|CBS light and building brochure 2026
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-5271290.pdf|Grundfos literature 5271290
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6859489.pdf|Grundfos literature 6859489
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6859762.pdf|Grundfos literature 6859762
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6128484.pdf|Grundfos literature 6128484
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-970962.pdf|Grundfos literature 970962
+Grundfos|https://www.grundfos.com/content/dam/local/en-us/activity-assets/domestic-cold-water/downloads/LMGSL001_Magna3%20leaflet_0221.pdf|MAGNA3 leaflet
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6511704.pdf|Grundfos literature 6511704
+Siemens Smart Infrastructure (Buildings)|https://assets.new.siemens.com/siemens/assets/api/uuid:414aa9cc-eecb-461b-8368-5ca3a123fd36/acvatix.pdf|Acvatix valves and actuators
+Siemens Smart Infrastructure (Buildings)|https://www.hqs.sbt.siemens.com/cps_product_data/data/en/tpi/TPI_SSA118.09HKN_A6V11858280_en_b.pdf|SSA118 actuator data
+Siemens Smart Infrastructure (Buildings)|https://assets.new.siemens.com/siemens/assets/api/uuid:acf85312-ff4d-43aa-8fb2-2b916a74cbc3/gdb--9e--6p-a6v12986395-en.pdf|GDB damper actuator data sheet
