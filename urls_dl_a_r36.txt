@@ -307,3 +307,13 @@ SG America|https://www.sgamerica.com/_files/ugd/bd6271_e2f4107887eb4848b373378f4
 SG America|https://www.sgamerica.com/_files/ugd/bd6271_0b7b445471164ecc97ecae99801b65fa.pdf|DRY-SAVE SGP units
 SG America|https://www.sgamerica.com/_files/ugd/bd6271_82ca8f3ff9334a6b95dbf4d2ce5171d5.pdf|D-MAX desiccant rotor
 SG America|https://www.sgamerica.com/_files/ugd/bd6271_23cef89fd2004a0e91f3a27b400e3041.pdf|Desiccant cassettes standard drawings
+Berko|https://www.marleymep.com/wp-content/uploads/zda-bcvtr.pdf|BCVTR submittal
+Chromalox|https://morelectricheating.com/media/assets/product/documents/Chromalox_HD3D_Series_Corrosion_Resistant_Electric_Unit_Heater_Installation_Instructions.pdf|HD3D corrosion resistant electric unit heater installation
+Chromalox|https://content.chromalox.com/-/media/chromalox/documents/product-pdfs/im/im-pf490.ashx|PF490 installation manual
+Chromalox|https://gobigchief.com/media/4a/43/6c/1773236165/LUH-install-guide.pdf|LUH unit heater install guide
+Chromalox|https://acomee.com.mx/catalogos/catalogosc/CHROMALOX.pdf|Chromalox catalog (distributor copy)
+BAPI (Building Automation Products Inc.)|https://bapihvac.com/wp-content/uploads/Concave_Remote_ColoredCables_NoPrice-v17.pdf|Concave remote sensors
+BAPI (Building Automation Products Inc.)|https://acomee.com.mx/catalogos/catalogosb/BAPI%20SENSORS%20FOR%20HVACR.pdf|Sensors for HVACR catalog
+BAPI (Building Automation Products Inc.)|https://www.industrialstores.com/media/industrialstores/product/attachments/Thermobuffer-Transmitter-Data-Sheet.pdf|Thermobuffer transmitter data sheet
+BAPI (Building Automation Products Inc.)|https://www.industrialstores.com/media/industrialstores/product/attachments/BAPI-Surface-Temperature-Sensor-Data-Sheet.pdf|Surface temperature sensor data sheet
+BAPI (Building Automation Products Inc.)|https://zotsupply.com/content/PDFs/BAPI/Temperature/20907_ins_Immersion_Passive.pdf|Immersion passive sensor instructions
