@@ -1,0 +1,14 @@
+AB Regin|https://www.regincontrols.com/globalassets/pimmediafiles/documents/corrigo_ventilation_3.6_prsh_en.pdf|Corrigo ventilation 3.6 product sheet
+AB Regin|https://www.regincontrols.com/globalassets/pimmediafiles/documents/corrigo_heating_3.4_prsh_en.pdf|Corrigo heating 3.4 product sheet
+AB Regin|https://www.regincontrols.com/globalassets/support/download-sales-material/en/catalogue_regin_2021_en_web.pdf|Regin catalogue 2021
+AB Regin|https://www.regincontrols.com/globalassets/pimmediafiles/documents/corrigo_e_3.2_prsh_en.pdf|Corrigo E 3.2 product sheet
+AB Regin|https://www.regincontrols.com/globalassets/support/download-sales-material/en/ventilation_concept_en_2.1.pdf|ventilation concept
+Veris Industries|https://assets.kele.com/Catalog/17 Power Monitoring/PDFs/Hawkeye 722 822 922 Data Sheet.pdf|Hawkeye 722 822 922 data sheet
+Veris Industries|https://assets.kele.com/Catalog/17 Power Monitoring/PDFs/Hawkeye 723 923 Data Sheet.pdf|Hawkeye 723 923 data sheet
+Veris Industries|https://assets.kele.com/Catalog/17 Power Monitoring/PDFs/Hawkeye 721LC 721HC 921 Data Sheet.pdf|Hawkeye 721 921 data sheet
+Veris Industries|https://www.cochranesupply.com/media/assets/product/documents/Veris/H971.pdf|H971 data sheet
+Veris Industries|https://www.veris.com//ASSETS/DOCUMENTS/ITEMS/EN/H932_d0324.pdf|H932 data sheet
+iSMA Controlli|https://manuals.plus/ismacontrolli/isma-b-mac36pro-niagara-controller-manual.pdf|MAC36PRO Niagara controller manual
+iSMA Controlli|https://manuals.plus/isma-controlli/mac36nl-series-master-application-controller-manual.pdf|MAC36NL master application controller manual
+iSMA Controlli|https://downloads.innon.com/hubfs/downloads.innon.com/iSMA/iSMA-B-MAC36/Manuals/iSMA_B_MAC36_NL_Manual.pdf|MAC36 NL manual
+iSMA Controlli|https://manuals.plus/isma-controlli/isma-b-mix18-intelligent-building-controls-manual.pdf|MIX18 manual
