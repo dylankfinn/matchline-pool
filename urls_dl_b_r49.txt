@@ -1,0 +1,14 @@
+KMC Controls|https://www.anemostat-hvac.com/literature/KMC_Connect_Lite_Data_Sheet.pdf|KMC Connect Lite data sheet
+KMC Controls|https://www.stromquist.com/customer/docs/KMC/Conquest_Selection_Guide_AG150102O.pdf|Conquest selection guide
+KMC Controls|https://manuals.plus/kmc-controls/bac-5900-series-bacnet-purpose-controller-manual.pdf|BAC-5900 series controller manual
+Condair Group (Nortec)|https://cdn.shopify.com/s/files/1/0323/9765/6197/files/2582419-a-rs-series-installation-manual.pdf|RS series installation manual
+Reliable Controls|https://www.acomee.com.mx/catalogos/catalogosr/RELIABLE CONTROLS.pdf|Reliable Controls catalog (distributor copy)
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecification_RadiCal_133-630_EN.pdf|RadiCal 133-630 tender specification
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecifcation_EC_Radialventilator_RadiCal_133-225_in_scroll_housing_EN.pdf|RadiCal 133-225 in scroll housing tender specification
+ebm-papst|https://www.mouser.lt/pdfdocs/RadiCal_Brochure.pdf|RadiCal brochure
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tender_specifications_RadiCal_DC_centrifugal_fans_190-280_EN.pdf|RadiCal DC 190-280 tender specifications
+ebm-papst|https://www.mouser.com/datasheet/2/120/ec_centrifugalfans_radipac_en-471449.pdf|RadiPac EC centrifugal fans
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tender-specification_RadiPac_310-630_EN.pdf|RadiPac 310-630 tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/brochures/products/Brochure_RadiCal_dc_centrifugal_fans_en.pdf|RadiCal DC centrifugal fans brochure
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecifcation_RadiPac_250-1000_EN.pdf|RadiPac 250-1000 tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/loc/americas/us/local-assets/residential-ventilation/Brochure%20RadiCal-2%20US.pdf|RadiCal US brochure
