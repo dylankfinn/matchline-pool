@@ -1,0 +1,61 @@
+# Downloader A r21: fan coil / blower coil / VAV catalogs and IOMs
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG1.pdf|H&V blower-coil units catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG3-SeriesC.pdf|HP high-performance horizontal fan-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG4.pdf|VB/VR reduced-footprint vertical blower-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG5.pdf|VH hi-rise vertical fan-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG6.pdf|VF floor-mounted vertical fan-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG7.pdf|HL low-profile horizontal fan-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG9.pdf|VF and VL floor-mounted vertical fan-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG11.pdf|HDD and VDD direct-drive blower-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG2.pdf|fan-coil / blower-coil catalog EG2
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG3.pdf|HP fan-coil catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG8.pdf|fan-coil catalog EG8
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG10.pdf|fan-coil catalog EG10
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET115.26-EG12.pdf|fan-coil catalog EG12
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/ET130.13-EG4.pdf|CFR series fan-powered VAV terminals catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/etvtCatalog.pdf|VAV terminals catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/airvalvess.pdf|air valves catalog
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM1.pdf|fan-coil / blower-coil IOM ET115.24-NOM1
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM2.pdf|fan-coil / blower-coil IOM ET115.24-NOM2
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM3.pdf|fan-coil / blower-coil IOM ET115.24-NOM3
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM4.pdf|fan-coil / blower-coil IOM ET115.24-NOM4
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM5.pdf|fan-coil / blower-coil IOM ET115.24-NOM5
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM6.pdf|fan-coil / blower-coil IOM ET115.24-NOM6
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM7.pdf|fan-coil / blower-coil IOM ET115.24-NOM7
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM8.pdf|fan-coil / blower-coil IOM ET115.24-NOM8
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM9.pdf|fan-coil / blower-coil IOM ET115.24-NOM9
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM10.pdf|fan-coil / blower-coil IOM ET115.24-NOM10
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM11.pdf|fan-coil / blower-coil IOM ET115.24-NOM11
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM12.pdf|fan-coil / blower-coil IOM ET115.24-NOM12
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM13.pdf|fan-coil / blower-coil IOM ET115.24-NOM13
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/ET115.24-NOM14.pdf|fan-coil / blower-coil IOM ET115.24-NOM14
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/iom/145.29-IOM1.pdf|IOM 145.29-IOM1
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/salesguide/PUBL-7990.pdf|sales guide PUBL-7990
+Johnson Controls (YORK)|https://techcommft.blob.core.windows.net/fluidtopics/verasys/13013EG10521TSSSeriesEngineeringGuideSingleDuctVAV.pdf|TSS single duct VAV engineering guide
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/install/USA_HT_103_CHIMNEY_Catalog.pdf|HT 103 chimney catalog (US)
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/product_catalog/JI-DWHT-Catalog-Aug2025.pdf|DW-HT double wall catalog Aug 2025
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/brochure/Jeremias_US_Image_brochure.pdf|US image brochure
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/brochure/Jeremias_US_Commercial_Chimney_Lining_Systems.pdf|US commercial chimney lining systems
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/brochure/Jeremias_US_brochure_DW-ECO2.0.pdf|DW-ECO 2.0 brochure (US)
+Jeremias|https://us-relaunch.jeremias.de/fileadmin/user_upload/us_data/download/brochure/Jeremias_US_Brochure_CHP_ENG.pdf|CHP exhaust brochure (US)
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20f1/fch-horizontal-low-profile-fan-coil-catalog.pdf|FCH horizontal low-profile fan coil catalog
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/fcv-vertical-fan-coil-catalog.pdf|FCV vertical fan coil catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Catalog_FCV_100_v007.pdf|FCV vertical fan coil catalog v007
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/brochures/fan--blower-coils-application-guide.pdf|Fan and blower coils application guide
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/fcvs-vertical-exposed-fan-coil-sloped-top-submittal.pdf|FCVS vertical exposed fan coil sloped top submittal
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/fcvc-vertical-concealed-fan-coil-top-discharge-submittal.pdf|FCVC vertical concealed fan coil submittal
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/complete-sections/section%20a/section-f1---fan-coils-and-blower-coils.pdf|Section F1 fan coils and blower coils (complete)
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/brochures/fch-horizontal-fan-coil-university-solutions-brochure.pdf|FCH horizontal fan coil brochure
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/brochures/electric-coil-one-pager.pdf|Electric coils one pager
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/engineering-guides/terminal-units-engineering-guide.pdf|Terminal units engineering guide
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/manuals/section%20f/electric-coils-for-vav-terminals-manual.pdf|Electric coils for VAV terminals manual
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/engineering-guides/fan-blower-coils-engineering-guide.pdf|Fan and blower coils engineering guide
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20a/bch-catalog-page.pdf|BCH horizontal blower coil catalog
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20f1/fancoils_overview.pdf|Fan coils overview
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20f/fpv--fdv-catalog-page.pdf|FPV / FDV parallel fan powered terminals
+Price Industries|https://legacy.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20f/fpc--fdc--catalog-page.pdf|FPC / FDC series fan powered terminals
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/brochures/chilled-beams-design-guide.pdf|Chilled beams design guide
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/brochures/controls-product-catalog.pdf|Controls product catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/acbl24-active-chilled-beam-linear-24-catalog-metric.pdf|ACBL24 active chilled beam catalog (metric)
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/fdv-parallel-flow-fan-powered-terminal-unit-catalog.pdf|FDV parallel fan powered terminal catalog
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20f/fdc-series-flow-fan-powered-terminal-unit-catalog-.pdf|FDC series fan powered terminal catalog

@@ -1,0 +1,8 @@
+# Downloader A r21: product listing pages
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/Products/FCUproducts.html
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/Products/VAVproducts.html
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/products/CrossReferenceFCU.htm
+Price Industries|https://priceindustries.com/product/vertical-fan-coil/
+Price Industries|https://priceindustries.com/product/fan-coil-horizontal/
+Price Industries|https://priceindustries.com/beams/resources
+Price Industries|https://priceindustries.com/product-category/resources/
