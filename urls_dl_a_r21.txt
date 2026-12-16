@@ -93,3 +93,18 @@ Midea Group|https://www.midea.com/content/dam/midea-aem/de/hvac/vrf/vr8-mini/PD-
 Midea Group|https://www.midea.com/content/dam/midea-aem/id/PD-Midea-V8-EasyFit-VRF-380V-Catalogue-2025-06-30-V5.pdf|V8 EasyFit VRF catalogue
 Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/Easyfit%E2%85%A1-MD26IU-023A-EN.pdf|EasyFit II manual MD26IU-023A
 Midea Group|https://midea.com/content/dam/midea-aem/de/hvac/vrf/v8-controller/PD-Midea-V8-VRF-Controller-solution-English-2024-02-02-V1.pdf|V8 VRF controller solution
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/450369_FG_SUBMITTAL_SHEET_EN_20190426_003646240.PDF|FG inline centrifugal fan submittal
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/450375_FSD_SUBMITTAL_SHEET_EN.PDF|FSD inline fan submittal
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/E400043_SHR1200_SUBMITTAL_SHEET_EN_20190426_002629675.PDF|SHR1200 HRV submittal
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/E400033_SER_1100_SUBMITTAL_SHEET_EN_20190426_002612956.PDF|SER1100 ERV submittal
+Systemair (incl. Fantech)|https://shop.fantech.net/upload/assets/450379_DBF110_SUBMITTAL_SHEET_EN.PDF|DBF110 submittal
+Systemair (incl. Fantech)|https://hvacdirect.com/media/pdf/E400035_SER1300_SUBMITTAL_SHEET_EN.pdf|SER1300 ERV submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SHR1400-Submittal-Sheet.pdf|SHR1400 HRV submittal
+Systemair (incl. Fantech)|https://hvacdirect.com/media/hvac/pdf/FG 12XL-Submittal Sheet.pdf|FG 12XL submittal
+Systemair (incl. Fantech)|https://hvacdirect.com/media/hvac/pdf/FKD 12-230-Submittal Sheet.pdf|FKD 12 submittal
+Systemair (incl. Fantech)|https://www.hvacquick.com/catalog_files/Fantech_FKD_EC_Series_Fan_Submittal.pdf|FKD EC series submittal
+Systemair (incl. Fantech)|https://www.powerequipmentdirect.com/manuals/fg-ec_submittal_data.pdf|FG EC submittal data
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-5DDU18EB-Submittal-Sheet.pdf|5DDU18EB dryer booster submittal
+Systemair (incl. Fantech)|https://hvacdirect.com/media/hvac/pdf/FRD 12-6-Submittal Sheet.pdf|FRD 12-6 submittal
+Systemair (incl. Fantech)|https://hvacdirect.com/media/hvac/pdf/FKD 12-Guide Specification.pdf|FKD 12 guide specification
+Systemair (incl. Fantech)|https://hvacquick.com/catalog_files/Fantech_FKD_Sound_Data.pdf|FKD sound data
