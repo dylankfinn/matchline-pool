@@ -583,3 +583,21 @@ Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumen
 Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/MicroTech%20Unit%20Controller%20LonWorks-BACnet%20Tech%20Sheet%20-%20ED%2015120-11.pdf|ED 15120-11 MicroTech chiller unit controller
 Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED%2019131-1.pdf|ED 19131 MicroTech unit controller AGZ-F/WMT
 Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19111-3.pdf|ED 19111-3
+Miura|https://miuraboiler.com/wp-content/uploads/2025/06/2025-05-29-Miura-LX-Series-Steam-Boiler-Brochure_PRINT.pdf|LX series steam boiler brochure 2025
+Guntner|https://cms.guntner.com/volumes/files/Guntner_Flyer_Condensers_and_Gas_Coolers_That-Thing_US_RGB.pdf|Condensers and gas coolers flyer (US)
+Guntner|https://cms.guntner.com/volumes/files/Guntner-V-shape-VARIO.pdf|V-shape VARIO
+Guntner|https://thermalproducts.com/PDF/Guntner/AdiabaticAirCoolers.pdf|Adiabatic air coolers (rep copy)
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_EW-50_Installation_and_Instructions_Manual_WT07936X08.pdf|EW-50A/E centralized controller installation and instructions
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/M_Submittal_LIC-PWeb.pdf|LIC-PWeb submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_AE-200_AE-50_EW-50_Instruction%20Book_Update%20Tool_WT08302X01.pdf|AE-200/AE-50/EW-50 instruction book update tool
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/M_Submittal_AE-200A.pdf|AE-200A submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10004/Eng_Manual_Sect_AE200A_AE-50A.pdf|AE-200A/AE-50A engineering manual section
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_AE-200_AE-50_EW-50_Instruction+Book_BACnet+Setting+Tool_WT07921X05.pdf|AE-200/AE-50/EW-50 BACnet setting tool instruction book
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_SUBMITTAL_PCA-A36KA8_PUY-A36NKA7_en_M1.pdf|PCA-A36KA8 / PUY-A36NKA7 submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_SUBMITTAL_PCA-A42KA7_PUY-A42NKA7-BS_en.pdf|PCA-A42KA7 / PUY-A42NKA7-BS submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/A_SUBMITTAL_PCA-A36KA7_PUY-A36NKA7-BS_en.pdf|PCA-A36KA7 / PUY-A36NKA7-BS submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/IB_WT09033X01_PAR-40MAAU_ML.pdf|PAR-40MAAU instruction book
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10005/M_P-SERIES_ENGINEERING_OCS14_2009-03.pdf|P-Series technical data book OCS14
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_MXZ_Series_Multi-zone_Indoor_Outdoor_Combination_Table-en.pdf|MXZ multi-zone combination table
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10003/P-Series_Engineering_Manual.pdf|P-Series engineering manual 2016
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_SUBMITTAL_PEFY-P24NMAU-E4_en.pdf|PEFY-P24NMAU-E4 submittal
