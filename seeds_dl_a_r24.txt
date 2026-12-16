@@ -1,0 +1,15 @@
+# Downloader A r24: brand literature tables (server-side table endpoint) and product pages
+Mestek|https://www.appliedair.com/Literature/LiteratureTable
+Mestek|https://www.appliedair.com/Literature
+Mestek|https://www.ljwing.com/Literature/LiteratureTable
+Mestek|https://www.ljwing.com/Literature
+Mestek|https://www.koldwave.com/Literature/LiteratureTable
+Mestek|https://www.koldwave.com/Literature
+Mestek|https://www.arrowunited.com/Literature/LiteratureTable
+Mestek|https://www.arrowunited.com/Literature
+Mestek|https://www.appliedair.com/Products
+Mestek|https://www.appliedair.com/Products/Details/mato
+Mestek|https://www.appliedair.com/Products/Details/dfc
+Mestek|https://www.appliedair.com/Products/Details/dfl
+Mestek|https://www.appliedair.com/Products/Details/dfm
+Mestek|https://www.appliedair.com/Products/Details/ifa
