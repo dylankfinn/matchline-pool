@@ -136,3 +136,15 @@ Fresh-Aire UV|https://powerequipmentdirect.com/manuals/fresh-aire-7400108a3b2dcd
 Fresh-Aire UV|https://resource.bakerdist.com/is/content/Watscocom/Gemaire/fresh-aire-uv_tuv-100d-i_article_1367841289979_en_ii.pdf?fmt=pdf|TUV-100D-I
 Ebara Pumps Americas|https://otcindustrial.com/media/sftp_uploads/documents/brochures/EBARA/EVMSU-Series-IOM.pdf|EVMSU series IOM
 Ebara Pumps Americas|https://ebara.com/global/emi/pdf/Industry/Catalogue_GS Series Pump.pdf|GS series catalogue
+Macurco (Aerionic)|https://pksafety.com/content/manuals/Commercial-Series-Data-Sheet-.pdf|Commercial series data sheet
+Macurco (Aerionic)|https://www.kele.com/Catalog/08%20Gas_Specialty_Sensors/PDFs/NEW%20CM6%20INSTALLATION%20MANUAL.pdf|CM-6 installation manual
+Macurco (Aerionic)|https://www.kele.com/assets/product/syvnkfldky4onme4eg2l/macurco_cm-xx_manual_eng_fr-ca_spa_rev-1.2.pdf|CM-xx manual
+Macurco (Aerionic)|https://pksafety.com/content/manuals/tx-6-hs-usermannual.pdf|TX-6-HS user manual
+Cleveland Controls|https://www.kele.com/Catalog/19%20Pressure/PDFs/AFS-222-data-sheet.pdf|AFS-222 data sheet
+Cleveland Controls|https://www.zoro.com/static/cms/enhanced_pdf/Metropac Industries Inc_DFSxx221xx112xxfe8baf.pdf|DFS-221-112
+Cleveland Controls|https://www.zoro.com/static/cms/enhanced_pdf/Metropac Industries Inc_AFSxx228xx2bcfd6.pdf|AFS-228
+Cleveland Controls|https://www.zoro.com/static/cms/enhanced_pdf/Metropac Industries Inc_AFSxx227xx84b29b.pdf|AFS-227
+Phoenix Mfg|https://resource.gemaire.com/is/content/Watscocom/Gemaire/phoenix_h8801_article_1379329960429_en_uci.pdf?fmt=pdf|H8801
+Phoenix Mfg|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Commercial%20Aero%20Cool.pdf|Commercial Aero Cool
+Phoenix Mfg|https://resource.gemaire.com/is/content/Watscocom/Gemaire/phoenix_is500_article_1379329960387_en_ccs.pdf?fmt=pdf|IS500
+Phoenix Mfg|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Commercial-Aspen-Coolers-Spec-Sheet.pdf|Commercial Aspen coolers spec sheet
