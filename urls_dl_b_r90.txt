@@ -1,0 +1,45 @@
+Thermal Care, Inc.|https://www.thermalcare.com/assets/pdf/files/NQ%20Series%20Brochure.pdf|NQ Series Brochure
+Cleaver-Brooks|https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2025/362-2025/362-2025_Appendix F - CLEAVER-BROOKS MODEL CB, CB LE PACKAGED BOILER (750-184).pdf|Model CB CB-LE packaged boiler manual 750-184
+Cleaver-Brooks|https://inspectapedia.com/heat/Cleavr-Brooks-CBR0-boiler-manual-cb-cbr.pdf|CB CBR boiler manual
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748525/10431062/wilo748525.pdf|Stratos GIGA2.0 document wilo748525
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748523/10431056/wilo748523.pdf|Stratos GIGA2.0 document wilo748523
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748513/10431008/wilo748513.pdf|Stratos GIGA2.0 document wilo748513
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748520/10431092/wilo748520.pdf|Stratos GIGA2.0 document wilo748520
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748527/10431122/wilo748527.pdf|Stratos GIGA2.0 document wilo748527
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748534/10431146/wilo748534.pdf|Stratos GIGA2.0 document wilo748534
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748529/10431116/wilo748529.pdf|Stratos GIGA2.0 document wilo748529
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748504/10431074/wilo748504.pdf|Stratos GIGA2.0 document wilo748504
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo744053/10293392/wilo744053.pdf|Stratos GIGA2.0 document wilo744053
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748503/10430984/wilo748503.pdf|Stratos GIGA2.0 document wilo748503
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748514/10431002/wilo748514.pdf|Stratos GIGA2.0 document wilo748514
+Wilo|https://cms.media.wilo.com/cdndoc/wilo744054/10485350/wilo744054.pdf|Wilo document wilo744054
+Alfa Laval|https://pre-assets.alfalaval.com/documents/p3048b75c/alfa-laval-cb30aq-product-leaflet-en.pdf|CB30AQ product leaflet
+Alfa Laval|https://www.zoro.com/static/cms/enhanced_pdf/Alfa Laval Inc_alfaxxlavalxxcb18dwaqxxproductxxleafletxxenxx9638db.pdf|CB18DWAQ product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/aq1l-ahri-certified-plate-heat-exchanger.pdf|AQ1L AHRI certified plate heat exchanger
+Alfa Laval|https://www.alfalaval.dk/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/productleaflet_aq2a_en.pdf|AlfaQ AQ2A product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/productleaflet_aq18_en.pdf|AlfaQ AQ18 product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/aq4-ahri-certified-plate-heat-exchanger.pdf|AQ4 AHRI certified plate heat exchanger
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/brazed-plate-heat-exchangers/cb/cb24_product-leaflet_en.pdf|CB24 product leaflet
+Alfa Laval|https://www.zoro.com/static/cms/enhanced_pdf/Alfa Laval Inc_alfaxxlavalxxcb16xxproductxxleafletxxenxx3b665a.pdf|CB16 product leaflet
+Alfa Laval|https://www.zoro.com/static/cms/enhanced_pdf/Alfa Laval Inc_alfaxxlavalxxcb110xxproductxxleafletxxenxx5ef72f.pdf|CB110 product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/microsites/heating-and-cooling-hub/pd-leaflets/cb60.pdf|CB60 leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/microsites/heating-and-cooling-hub/pd-leaflets/cb30.pdf|CB30 leaflet
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/368369/319629/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0Xpress%20Trak%20Radiant%20Panel,%206-%20o_c_,%204%20runs|Submittal Xpress Trak radiant panel
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/20072/15321/Uponor%C2%A0Submittal%C2%A0%7C%C2%A01-%20Wirsbo%20hePEX,%20300-ft_%20coil|Submittal Wirsbo hePEX 1in 300ft
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/383996/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Xpress%20Trak|Submittal Xpress Trak
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/20081/15322/Uponor%C2%A0Submittal%C2%A0%7C%C2%A01-%20Wirsbo%20hePEX|Submittal Wirsbo hePEX 1in
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22261/0/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0PEX%20rails|Submittal PEX rails
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22215/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0Ecoflex%20thermal%20twin%20coils|Submittal Ecoflex thermal twin
+Uponor (radiant)|https://www.uponor.com/en-ca/getsubmittalpdf/22536/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Uponor%20helioPEX%20X2|Submittal helioPEX X2
+Uponor (radiant)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Uponor-A2740802-Submittal-Sheet.pdf|A2740802 submittal sheet
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22198/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20(type%20L)%20valveless%20manifolds|Submittal Copper type L valveless manifolds
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22207/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20R20-R25%20threaded%20ball%20valves|Submittal Copper valved manifolds R20-R25 ball valves
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22242/standard/Uponor%C2%A0Submittal%C2%A0%7C%20HDPE%20valveless%20manifolds|Submittal HDPE valveless manifolds
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22205/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20ProPEX%20ball%20valves|Submittal Copper valved manifolds ProPEX ball valves
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22204/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20ProPEX%20ball%20and%20balancing%20valves|Submittal Copper valved manifolds ProPEX ball and balancing
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/290865/0/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0Commercial%20stainless-steel%20manifold%20assembly|Submittal Commercial stainless steel manifold assembly
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22398/standard/Uponor%C2%A0Submittal%C2%A0%7C%20TruFLOW%20Classic%20assemblies%20with%20balancing%20and%20isolation%20valves|Submittal TruFLOW Classic assemblies
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22208/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valveless%20manifolds%20with%20ProPEX%20connections|Submittal Copper valveless manifolds ProPEX
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22406/standard/Uponor%C2%A0Submittal%C2%A0%7C%20TruFLOW%20Jr_%20return%20manifolds%20with%20isolation%20valves|Submittal TruFLOW Jr return manifolds
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22206/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20R20-R25%20threaded%20ball%20and%20balancing%20valves|Submittal Copper valved manifolds R20-R25 ball and balancing
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22340/standard/Uponor%C2%A0Submittal%C2%A0%7C%20ProPEX%20(type%20L)%20lead-free%20(LF)%20copper%20manifolds|Submittal ProPEX type L lead-free copper manifolds
