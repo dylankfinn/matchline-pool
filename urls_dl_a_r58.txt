@@ -1,0 +1,21 @@
+Unico|https://www.unicosystem.com/wp-content/uploads/literatures/bulletin-30-005.004-2018-11.pdf|bulletin-30-005.004-2018-11
+Unico|https://www.unicosystem.com/wp-content/uploads/literatures/bulletin-30-054.pdf|bulletin-30-054
+Unico|https://unicosystem.com/wp-content/uploads/2026/02/Bulletin-30-020.pdf|Bulletin-30-020
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-ultra-aire-70-dehumidifier-2024-a2l-3.pdf|owners-manual-ultra-aire-70-dehumidifier-2024-a2l-3
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-santa-fe-ultra-v205-ventilating-dehumidifier.pdf|owners-manual-santa-fe-ultra-v205-ventilating-dehumidifier
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-santa-fe-ultra120-dehumidifier-2024.pdf|owners-manual-santa-fe-ultra120-dehumidifier-2024
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-santa-fe-advance-dry110-dehumidifier.pdf|owners-manual-santa-fe-advance-dry110-dehumidifier
+Therma-Stor|https://www.domyown.com/msds/SF-Impact155-Manual.pdf|SF-Impact155-Manual
+Therma-Stor|https://www.natlallergy.com/images/art/Santa_Fe_Max_Dry_Dual_XT_Manual.pdf|Santa_Fe_Max_Dry_Dual_XT_Manual
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/officepro12_specs.pdf|officepro12_specs
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/OfficePro60_spec_sheet.pdf|OfficePro60_spec_sheet
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/OfficePro18_spec_sheet.pdf|OfficePro18_spec_sheet
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/officeprow20_catalog.pdf|officeprow20_catalog
+MovinCool|https://theacoutlet.com/cdn/shop/files/Specsheet-Movincool-R-32.pdf|Specsheet-Movincool-R-32
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/OfficePro36_spec_cheet.pdf|OfficePro36_spec_cheet
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/CPK24-spec_sheet.pdf|CPK24-spec_sheet
+MovinCool|https://www.acomee.com.mx/catalogos/catalogosm/MOVINCOOL%20CATALOG.pdf|MOVINCOOL CATALOG
+Klimaire Products|https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Klimaire/KIWP-KMIP-DIY-MULTIZONE/KIWP-KMIP%20User%C2%B4s%20and%20Installation%20Manual.pdf|KIWP-KMIP User´s and Installation Manual
+Klimaire Products|https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Klimaire/KSIH/KSIH%20SERIES%20-%20BROCHURE.pdf|KSIH SERIES - BROCHURE
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/images/microsites/kathabar/alfa-laval-kathabar---reduced-refrigerant-charge-flyer.pdf|alfa-laval-kathabar---reduced-refrigerant-charge-flyer
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/images/microsites/kathabar/alfa-laval-kathabar-twin-cel---total-energy-recovery.pdf|alfa-laval-kathabar-twin-cel---total-energy-recovery
