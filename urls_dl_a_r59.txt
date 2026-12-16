@@ -1,0 +1,392 @@
+# Combined: every new link of urls_dl_a_r53..r58 (dispatch this one instead of the six)
+Mestek|https://www.literature.mestek.com/dms/Applied%20Air/Air%20Handlers/IMAH-3.pdf|Applied Air IMAH
+Mestek|https://www.literature.mestek.com/dms/Applied%20Air/DOAS%20Units/TGIFL-5.pdf|Applied Air TGIFL
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/TGMV-5.pdf|LJ Wing TGMV
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/TGIFB-7.pdf|LJ Wing TGIFB
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/Unit%20Heaters/Technical%20Guide%20TGUH-2.pdf|LJ Wing TGUH-2
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/Make-Up%20Air/IOMWDF-4.pdf|LJ Wing IOMWDF
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/IOMVIFB-8.pdf|LJ Wing IOMVIFB
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/TGVIFB-6.pdf|LJ Wing TGVIFB
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/IOMIFB-7.pdf|LJ Wing IOMIFB
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/Coils/SBMV-1.pdf|LJ Wing SBMV
+Mestek|https://www.literature.mestek.com/dms/LJ%20Wing/Fresh%20Air%20Supply/COBB-1%20a.pdf|LJ Wing COBB
+Mestek|https://anemostat-hvac.com/literature/Controls_Manual_CM1.pdf|Anemostat controls manual
+Mestek|https://www.anemostat-hvac.com/literature/controls_desc.pdf|Anemostat controls
+Mestek|https://www.anemostat-hvac.com/literature/IOM-020.pdf|Anemostat IOM-020
+Mestek|https://www.anemostat-hvac.com/literature/spcd_iom.pdf|Anemostat SPCD IOM
+Smith Cast Iron Boilers|https://www.literature.mestek.com/dms/SmithCastIronBoilers/GBXIOM-4.pdf|GBX IOM
+Mestek|https://www.literature.mestek.com/dms/Applied%20Air/IOMIF-4.pdf|Applied Air IOMIF
+Mestek|https://www.literature.mestek.com/dms/Applied%20Air/DOAS%20Units/IOMIFL-2.pdf|Applied Air IOMIFL
+Mestek|https://www.literature.mestek.com/dms/Temprite/All%20Products/IOMTAH-3.pdf|Temprite IOMTAH
+Mestek|https://www.literature.mestek.com/dms/Temprite/Direct-Fired%20Units/IOMCMA-6.pdf|Temprite IOMCMA
+Mestek|https://www.literature.mestek.com/dms/Temprite/All%20Products/IOMTIF-5.pdf|Temprite IOMTIF
+Mestek|https://www.literature.mestek.com/dms/SpacePak/SpacePak%20All%20Products%20Brochure.pdf|SpacePak brochure
+Mestek|https://www.literature.mestek.com/dms/SpacePak/HWL2-1225.pdf|SpacePak HWL2
+Mestek|https://www.literature.mestek.com/dms/SpacePak/AIRCL2-0118.pdf|SpacePak AIRCL2
+NTI (Northern Thermal Inc.)|https://www.ntiboilers.com/content/dam/nti/products/h-mktlit-2-nti-product-catalogue-010926-interactive-1.pdf|NTI product catalogue
+Motivair|https://www.motivaircorp.com/uploads/files/brochures/2024/The%20ChilledDoor.pdf|ChilledDoor brochure 2024
+Motivair|https://www.motivaircorp.com/uploads/files/brochures/CCGS%20brochure%202020.pdf|CCGS brochure
+Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688337_HISENSE_AST-18UW3SBN00B-IDU_18MBH_WMNT_Specification_Sheet.pdf|AST-18UW3SBN00B spec sheet
+Hisense HVAC|https://www.hisense.it/wp-content/uploads/2022/08/IOM_AHU_KIT_202106.pdf|VRF AHU kit IOM
+Hisense HVAC|https://schiessl.pl/Dokumenty_doPobrania/Hisense_Referans_Katalog_2026.pdf|Hisense reference catalog 2026
+Hisense HVAC|https://hisense.co.za/wp-content/uploads/2024/08/Hisense-HVAC-Cassette-Inverter-Specifications.pdf|cassette inverter specifications
+Hisense HVAC|https://www.hisense.es/wp-content/uploads/2026/06/FOLLETO-Hi-Smart.pdf|Hi-Smart brochure
+Spirax Sarco|https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/us/ti/TD42-TI-2-502-US|TD42 TI US
+Spirax Sarco|https://content.spiraxsarco.com/-/media/spiraxsarco/international/documents/us/im/TD62-IM-2-525-US|TD62 IM US
+Trion|https://www.allfilters.com/files/trion-electronic-air-cleaner-manual.pdf|Trion electronic air cleaner manual
+Exhausto|https://cdn.shopify.com/s/files/1/0100/7917/4734/files/RSHT009-016_Installation_Manual.pdf|RSHT009-016 installation manual
+Exhausto|https://woodstovepro.com/store/pdf/Enervex-RS-009-016-Chimney-Fan-Manual.pdf|RS 009-016 chimney fan manual
+Dantherm Group|https://www.esta-poolshop.de//tpl/download/CDP40_50_70_QSG_DA_UK_DE_FR_RU_IT_PT_094018.pdf|CDP 40/50/70 quick guide
+Perfect Aire|https://assets.unilogcorp.com/187/ITEM/DOC/Perfect_Aire_103333167_Owners_User_Manual.pdf|owner manual 103333167
+Perfect Aire|https://s3-assets.sylvane.com/media/documents/products/mobile-app-owner-manual-perfect-aire-u-shaped-window-ac.pdf|U-shaped window AC app manual
+Perfect Aire|https://s3-assets.sylvane.com/media/documents/products/owner-manual-perfect-aire-u-shaped-window-ac.pdf|U-shaped window AC owner manual
+Perfect Aire|https://oldm1.hvacdirect.com/hvac/pdf/PORT_Manual.pdf|PORT portable AC manual
+Perfect Aire|https://cdn.shopify.com/s/files/1/0704/3399/7116/files/23_M116_PA_2024_RAC_catalog.pdf|2024 room AC catalog
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-matrix-jan-2026.pdf|product matrix 2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-product-catalog2026.pdf|all product catalog 2026
+Multistack|https://www.multistack.com/wp-content/uploads/2023/06/marinestack-brochure2023.pdf|Marinestack brochure
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-ara-salessheet-2021.pdf|ARA sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2022/01/ms-auragreen-v5.pdf|AuraGreen
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-doas-salessheet-2021.pdf|DOAS sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-flexsys-salessheet-2021.pdf|FlexSys sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-msh-m-salessheet-2021.pdf|MSH-M sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-mss-m-salessheet-2021.pdf|MSS-M sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-mss-v-salessheet-2021.pdf|MSS-V sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/11/ms-multiprocore-salessheet-2021.pdf|MultiPro Core sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/07/ms-multipro-salessheet-2021.pdf|MultiPro sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2021/09/n-ms-vmeii-v-salessheet-2021.pdf|VME II sales sheet
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-afh-sellsheet-2026.pdf|ms-afh-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-hsh-sellsheet-2026.pdf|ms-hsh-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-msh-g-sellsheet-2026.pdf|ms-msh-g-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/msh-ekp-sellsheet-2026.pdf|msh-ekp-sellsheet-2026
+Multistack|https://www.multistack.com/wp-content/uploads/2026/01/ms-acf-data-sellsheet-2026.pdf|ms-acf-data-sellsheet-2026
+Midea Group|https://www.midea.com/content/dam/midea-aem/de/hvac/vrf/v8-easyfit/PD-Midea-V8EasyFit-8-22HP-EU-VRF-Catalogue-2023-12-06-V1.pdf|PD-Midea-V8EasyFit-8-22HP-EU-VRF-Catalogue-2023-12-06-V1
+Midea Group|https://midea.com/content/dam/midea-aem/global/hvac/vrf/v6r-series-heat-recovery-vrf/Midea%20V6R%20Heat%20Recovery%20VRF%20Owner%20Manual.pdf|Midea V6R Heat Recovery VRF Owner Manual
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/chiller/%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83chiller%E7%B4%A0%E6%9D%90/PD-Midea-INVERTER-AIR-COOLED-SCREW-CHILLER-HIGH-EFFICIENCY-PRODUCT-SOLUTION-FOR-DATA-CENTER.pdf|PD-Midea-INVERTER-AIR-COOLED-SCREW-CHILLER-HIGH-EFFICIENCY-PRODUCT-SOLUTION-FOR-DATA-CENTER
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/chiller/liquid-chiller-for-energy-storage-system/Midea%20Liquid%20chiller%20for%20energy%20storage%20system%20.pdf|Midea Liquid chiller for energy storage system
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MDV10IU-044KW.pdf|MDV10IU-044KW
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD20U-033C-EN.pdf|MD20U-033C-EN
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD15IU-013IW.pdf|MD15IU-013IW
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD20IU-010BW.pdf|MD20IU-010BW
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/hvac-goods/midea-products-category/heat-pumps/4kw-16kw-r32-m-thermal-a-series-mono-split220v/pdf1.pdf|pdf1
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/aqua-thermal-super/WP-MD22IU-107C-EN-DZ50kW-.pdf|WP-MD22IU-107C-EN-DZ50kW-
+Midea Group|https://www.midea.com/content/dam/midea-aem/de/hvac/luft-wasser-w%C3%A4rmepumpen/aqua-thermal-super/PD-Midea-Aqua-thermal-Super-Series.pdf|PD-Midea-Aqua-thermal-Super-Series
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD22IU-046AB-EN.pdf|MD22IU-046AB-EN
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/MD18IU-010MW.pdf|MD18IU-010MW
+Midea Group|https://midea.com/content/dam/midea-aem/mbt/hvac-goods/us-product-2022/documents/product-line-card/%E5%8C%97%E7%BE%8EMidea%20Unitary%20Product%20Line%20Card%E5%8D%95%E9%A1%B5%20%EF%BC%883053%EF%BC%89.pdf|北美Midea Unitary Product Line Card单页 （3053）
+Midea Group|https://www.midea.com/content/dam/midea-aem/my/catalogue/CAC%20Catalogue%202022.pdf|CAC Catalogue 2022
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/Midea-iEasyEnergy-solution-Brochure-2024-01.pdf|Midea-iEasyEnergy-solution-Brochure-2024-01
+ABB (HVAC drives)|https://www.hoffman-hoffman.com/wp-content/uploads/2025/09/ACH580_Inst_Op_Maint_Rev-K.pdf|ACH580 IOM rev K
+ABB (HVAC drives)|https://library.e.abb.com/public/b91f151b4d2c4f57a8c467bf68e3f568/EN_ACS580-01_QISG_A_B5.pdf|ACS580-01 quick install
+Taco Comfort Solutions|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Taco_Comfort_Solutions_5000_3_Specification_Sheet.pdf|5000-3 spec sheet
+Taco Comfort Solutions|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Taco_Comfort_Solutions_5000_3_G_Specification_Sheet.pdf|5000-3-G spec sheet
+Taco Comfort Solutions|https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/5000HX-Series_LeadFreeMixingValve_Catalog_100-112|5000HX catalog
+Taco Comfort Solutions|https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/5000HX-Series-LeadFreeMixingValve_Submittal_101-164|5000HX submittal
+Taco Comfort Solutions|https://res.cloudinary.com/dzhpkjoqj/image/upload/Taco/Taco_RecircCatalog|recirc catalog
+Taco Comfort Solutions|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Taco-3450-T1-Submittal.pdf|3450-T1 submittal
+Taco Comfort Solutions|https://northstock.com/content/product-catalogs/taco/Taco-5000-Series-Heating-Only-Mixing-Valve-Submittal-Data-Information.pdf|5000 heating mixing valve submittal
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/95451_Zoneline_V10_A_E_manual_spreads.pdf|Zoneline V10 manual
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--yBWLTQci--/786665ce11ea65c79246ad3c44b58258b9feb265.pdf|GE product doc
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--Y2kgoZcX--/436f44f15f6e1415d0c550095a2eb57b780c29f3.pdf|GE product doc
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/580482/AI553440836705en-010102.pdf|AI553440836705en-010102
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/598183/AD334945898859en-010403.pdf|AD334945898859en-010403
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/89852/AB216786428116en-000301.pdf|AB216786428116en-000301
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/89929/AB221086441234en-011102.pdf|AB221086441234en-011102
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/356433/AB395145937071en-000202.pdf|AB395145937071en-000202
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/397261/AN464543903088en-000201.pdf|AN464543903088en-000201
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/latest/588421/AB478735922007en-010302.pdf|AB478735922007en-010302
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/178970/AB288965961751en-001001.pdf|AB288965961751en-001001
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/90016/AB232986440751en-001301.pdf|AB232986440751en-001301
+Danfoss (Climate Solutions)|https://assets.danfoss.com/documents/588252/AB245486497018en-000802.pdf|AB245486497018en-000802
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/doc_MG11B922.pdf|doc_MG11B922
+Danfoss (Climate Solutions)|https://files.danfoss.com/test/Drives/FC102_SG_up_400kW_DKDDPB102A102.pdf|FC102_SG_up_400kW_DKDDPB102A102
+Hitachi|https://temperzone.biz/SiteAssets/Public/7291/GetFile/Hitachi_Wall_Mounted_Splits_NZ_1124.pdf|wall mounted splits
+Hitachi|https://new.abb.com/docs/librariesprovider84/gr-files/hvac/primairy-r32-leaflet.pdf|Primairy R32 leaflet
+American Wheatley|https://www.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/4-10-00-tass-2024-11-26-24.pdf|TASS air separator datasheet
+American Wheatley|https://pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/4-00-00-tas-2024-11-26-24.pdf|TAS air separator datasheet
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionA.pdf|Caloritech catalog section A elements
+CCI Thermal Technologies|https://www.acomee.com.mx/catalogos/catalogosc/CCI%20THERMAL%20TECHNOLOGIES%20CALORITECH%20ENGINEERED%20ELECTRIC%20HEAT.pdf|Caloritech engineered electric heat
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-29.pdf|6601-29
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-U.pdf|6601-22-U
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-H-EC.pdf|6601-22-H-EC
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-HR.pdf|6601-22-HR
+American Wheatley|https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/3-05-32-wfa-asme-bladder-expansion-tank-large-2024-11-26-24.pdf|WFA ASME bladder expansion tank large
+American Wheatley|https://pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/2-15-00-american-wheatley-fabricated-flow-diverter-2024-bleeds-11-26-24.pdf|fabricated flow diverter
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-23-HR.pdf|6601-23-HR
+American Wheatley|https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/1-30-00-globe-style-triple-duty-valve-2024-11-26-24.pdf|globe style triple duty valve
+American Wheatley|https://pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/2-00-00-wheatley-hvac-suction-diffuser-2024-bleeds-11-26-24.pdf|HVAC suction diffuser
+American Wheatley|https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/industrial-flow-technologies/flow/american-wheatley/datasheets/1-20-00-tdv-n-tsv-n-valve-2024-11-26-24.pdf|TDV-N TSV-N valve
+LG Electronics (HVAC)|https://media.us.lg.com/m/407e37d55ade25dd/original/SB_SZ_FourWayCassette2x2_LC188HV-pdf.pdf|SB_SZ_FourWayCassette2x2_LC188HV-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/b39b6a0e0255ccc/original/LG-Multi-Position-Air-Handler-Unit-and-A-Coil-Brochure.pdf|LG-Multi-Position-Air-Handler-Unit-and-A-Coil-Brochure
+LG Electronics (HVAC)|https://media.us.lg.com/m/2a56652ae62bd71b/original/Multi-F-Indoor-Unit-Engineering-Manual.pdf|Multi-F-Indoor-Unit-Engineering-Manual
+LG Electronics (HVAC)|https://media.us.lg.com/m/3352c14e233e27b4/original/IM_MultiV_Wall_Mounted-pdf.pdf|IM_MultiV_Wall_Mounted-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/633cb82e600a24ee/original/EM_MultiV_Ducted_IDU_R32_04_25.pdf|EM_MultiV_Ducted_IDU_R32_04_25
+LG Electronics (HVAC)|https://media.us.lg.com/m/37313acd37d8d139/original/IM_SZ_ArtCoolPremier_HYV3-pdf.pdf|IM_SZ_ArtCoolPremier_HYV3-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/2409432c89b2295d/original/Multi-V_Indoor_Installation-Manual_Wall-Mounted_MFL71421924.pdf|Multi-V_Indoor_Installation-Manual_Wall-Mounted_MFL71421924
+LG Electronics (HVAC)|https://media.us.lg.com/m/5d0380b4b18a6d87/original/OM_Multi_V_Mid_Static_Ducted_IDU-pdf.pdf|OM_Multi_V_Mid_Static_Ducted_IDU-pdf
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/2025%20LG%20Multi%20V%20Catalogue%5B20250728_175554450%5D.pdf|2025 LG Multi V Catalogue[20250728_175554450]
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/0415_2026%20LG%20MULTI%20V%20Catalogue_low%5B20260820_110537434%5D.pdf|0415_2026 LG MULTI V Catalogue_low[20260820_110537434]
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/Multi_V_S_Leaflet%5B20230321_183142126%5D.pdf|Multi_V_S_Leaflet[20230321_183142126]
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/Commercial%20Catalogue%202022%5B20220621_224243730%5D.pdf|Commercial Catalogue 2022[20220621_224243730]
+LG Electronics (HVAC)|https://lg.com/gr/business/download/airsolution/Air%20Conditioner%20Catalogue%202024%5B20240918_193930480%5D.pdf|Air Conditioner Catalogue 2024[20240918_193930480]
+LG Electronics (HVAC)|https://www.lg.com/ph/business/download/airsolution/LG_AIR%20SOLUTION%20SAC%20HANDBOOK%5B20221223_110036653%5D.pdf|LG_AIR SOLUTION SAC HANDBOOK[20221223_110036653]
+LG Electronics (HVAC)|https://gp1prod.lg.com/content/dam/channel/wcms/sg/business/download/airsolution/lg-multi-v-catalogue_20240521_160525_.pdf|lg-multi-v-catalogue_20240521_160525_
+LG Electronics (HVAC)|https://media.us.lg.com/m/1181c14bbce05b2e/original/EM_MultiV_Water5-pdf.pdf|EM_MultiV_Water5-pdf
+LG Electronics (HVAC)|https://lg.com/content/dam/channel/wcms/br/business/download/airsolution/Multi%20V%205%20Trouble%20Shooting%20Guide_20240208_214108274_.pdf|Multi V 5 Trouble Shooting Guide_20240208_214108274_
+LG Electronics (HVAC)|https://media.us.lg.com/m/1ceb9a246dc4890c/original/EM_Multi_F-MAX_LGRED_ODU_R32_01_26.pdf|EM_Multi_F-MAX_LGRED_ODU_R32_01_26
+LG Electronics (HVAC)|https://media.us.lg.com/m/59bf47246a1e2d52/original/EM_Multi_F-MAX_ODU_R32_05_25.pdf|EM_Multi_F-MAX_ODU_R32_05_25
+LG Electronics (HVAC)|https://media.us.lg.com/asset/d91c5b18-9e95-4c9f-8d25-b66e0a5a7fcc/EM_Multi_F-MAX_ODU_R32_06_26-pdf.pdf|EM_Multi_F-MAX_ODU_R32_06_26-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/5019c35d7ada1074/original/IM_Multi_F_CeilingCassette-pdf.pdf|IM_Multi_F_CeilingCassette-pdf
+LG Electronics (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/LG-LSN120HSV4-Engineering-Bulletin.pdf|LG-LSN120HSV4-Engineering-Bulletin
+LG Electronics (HVAC)|https://media.us.lg.com/m/74362fdbbeb4b613/original/SB-PI485ERV-PSNFP14A0-pdf.pdf|SB-PI485ERV-PSNFP14A0-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/56d2eb89cdb24570/original/IM_AC_Smart5_PACS5A000_MFL70206503_2024-pdf.pdf|IM_AC_Smart5_PACS5A000_MFL70206503_2024-pdf
+LG Electronics (HVAC)|https://media.us.lg.com/m/5c81a352ab8651c5/original/PC_MultiV_Controls_Accessories-pdf.pdf|PC_MultiV_Controls_Accessories-pdf
+LG Electronics (HVAC)|https://www.lg.com/gr/business/download/airsolution/Control_Solutions%202022_Catalogue%5B20220621_225359463%5D.pdf|Control_Solutions 2022_Catalogue[20220621_225359463]
+LG Electronics (HVAC)|https://media.us.lg.com/m/2432b66b72035905/original/EM_SZ_VAHU-pdf.pdf|EM_SZ_VAHU-pdf
+LG Electronics (HVAC)|https://www.lg.com/content/dam/channelbtb/lgcom/global/es/data-center/LG-Data-Center-Thermal-Management-Solutions-Catalogue.pdf|LG-Data-Center-Thermal-Management-Solutions-Catalogue
+LG Electronics (HVAC)|https://www.lg.com/global/business/download/airsolution/2019%20Heating%20Product%20Catalogue_EU%5B20200713_185859565%5D.pdf|2019 Heating Product Catalogue_EU[20200713_185859565]
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-463404-Submittal-Sheet.pdf|Fantech-463404-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-463401-Submittal-Sheet.pdf|Fantech-463401-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-463411-Submittal.pdf|Fantech-463411-Submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-ATMO150E-Submittal-Sheet.pdf|Fantech-ATMO150E-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER700-Install-Instructions.pdf|Fantech-SER700-Install-Instructions
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-ATMO200E-Submittal-Sheet.pdf|Fantech-ATMO200E-Submittal-Sheet
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-FIT-80E-D-M-Install-Instructions.pdf|Fantech-FIT-80E-D-M-Install-Instructions
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-FIT-80E-D-M-Product-Overview.pdf|Fantech-FIT-80E-D-M-Product-Overview
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-FIT-80E-M-Product-Overview.pdf|Fantech-FIT-80E-M-Product-Overview
+Systemair (incl. Fantech)|https://www.sylvane.com/cdn/shop/files/owners-manual-fantech-hero-120e-ec-140e-160e-ec-energy-recovery-ventilator.pdf|owners-manual-fantech-hero-120e-ec-140e-160e-ec-energy-recovery-ventilator
+Loren Cook Company|https://assets.unilogcorp.com/267/ITEM/DOC/COOK_90C15_Manual.pdf|COOK_90C15_Manual
+Loren Cook Company|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/1181/962.0/Catalog/19657_Approved%20Catalog_Gemini%20February%202015_2015_03_16.pdf|19657_Approved Catalog_Gemini February 2015_2015_03_16
+STULZ|https://www.hts.com/wp-content/uploads/2019/03/STULZ-CyberHandler-Engineering-Manual-QENA003A-1.pdf|STULZ-CyberHandler-Engineering-Manual-QENA003A-1
+Panasonic (HVAC)|https://panasonic.com/content/dam/Panasonic/HVAC/Catalogue/PDF/AU/DX-AHU_VRFsystem_Catalog_AU.pdf|DX-AHU_VRFsystem_Catalog_AU
+Panasonic (HVAC)|https://panasonic.com/content/dam/Panasonic/nz/Learn-More/brochur/VRF-Catalogue-2023.pdf|VRF-Catalogue-2023
+Panasonic (HVAC)|https://panasonic.com/content/dam/pim/nz/en/CZ/CZ-RWR/CZ-RWR-SPP/VRF%20SYSTEMS%202023-2024.pdf|VRF SYSTEMS 2023-2024
+Panasonic (HVAC)|https://www.panasonicproclub.com/uploads/general/default_catalogues/catalogues_english/2014/Panasonic_VRF_14_EN.pdf|Panasonic_VRF_14_EN
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/common/HVAC/Catalogue/PDF/NZ/Air-Conditioning-Solutions-Portfolio-Brochure.pdf|Air-Conditioning-Solutions-Portfolio-Brochure
+Panasonic (HVAC)|https://www.panasonic.com/content/dam/Panasonic/Global/Learn-More/air-solutions/air-conditioning-vn/product-specifications/SEAVN_VRF_CAT_2021_V1.pdf|SEAVN_VRF_CAT_2021_V1
+Panasonic (HVAC)|https://manuals.totalhomesupply.com/wp-content/uploads/manuals/S-07MK2U6-Submittal.pdf|S-07MK2U6-Submittal
+Panasonic (HVAC)|https://www.panasonicproclub.com/uploads/TR/catalogues/2018/EU%20ECO%20G%2018%20v2%20LR.pdf|EU ECO G 18 v2 LR
+Panasonic (HVAC)|https://panasonic.ca/brochures/EN/housing/heating-ac/ac_XE24WKUA_Install_Manual_en.pdf|ac_XE24WKUA_Install_Manual_en
+Panasonic (HVAC)|https://aircon.cis.panasonic.com/wp-content/uploads/s-mz-installation.pdf|s-mz-installation
+Lennox International|https://www.lennox.com/dA/02d50ae134/ehb_lhx_abox_a2l_2512.pdf|ehb_lhx_abox_a2l_2512
+Lennox International|https://www.lennox.com/dA/cfd038842f/37J55_Xion_brochure_LR+%281%29.pdf|37J55_Xion_brochure_LR (1)
+Lennox International|https://www.lennox.com/dA/7e30e6a612/ehb_el297dfe_2407.pdf|ehb_el297dfe_2407
+Lennox International|https://www.lennox.com/dA/64731d6b98/ehb_el297uhv_k_2610.pdf|ehb_el297uhv_k_2610
+Lennox International|https://www.lennox.com/dA/58d77148a1/508463-02c.pdf|508463-02c
+Lennox International|https://www.lennox.com/dA/3491139a66/guidespecs_model-l_2106.pdf|guidespecs_model-l_2106
+Lennox International|https://www.lennox.com/dA/532a560220/sbmtl_vpd048s6m-5p_2509.pdf|sbmtl_vpd048s6m-5p_2509
+Lennox International|https://www.lennox.com/dA/9d7cf9f6c1/VPD240S6M-5Y.pdf|VPD240S6M-5Y
+Lennox International|https://www.lennox.com/dA/dd198b1ab3/sbmtl_vpd060s6m-5p_2509.pdf|sbmtl_vpd060s6m-5p_2509
+Lennox International|https://www.lennox.com/dA/caa96e4540/VPD336S6M-5Y.pdf|VPD336S6M-5Y
+Lennox International|https://www.lennox.com/dA/3e52f59ecd/VPD120S6M-5Y.pdf|VPD120S6M-5Y
+Lennox International|https://www.lennox.com/dA/dd198b1ab3/VPD060H6M-5P_V1.1.pdf|VPD060H6M-5P_V1.1
+Lennox International|https://www.lennox.com/dA/b3b5926506/VPD456S6M-5Y.pdf|VPD456S6M-5Y
+Lennox International|https://www.lennox.com/dA/119b632cdb/VRD048S6M-5P.pdf|VRD048S6M-5P
+Lennox International|https://www.lennox.com/dA/250b375721/VRD120L6M-5G.pdf|VRD120L6M-5G
+Lennox International|https://www.lennox.com/dA/2027ef1481/VVCD012S6-5P.pdf|VVCD012S6-5P
+Lennox International|https://www.lennox.com/dA/a71d3533e9/VVCD030S6-5P.pdf|VVCD030S6-5P
+Lennox International|https://www.lennox.com/dA/79d244aedb/VVCD036S6-5P.pdf|VVCD036S6-5P
+Lennox International|https://www.lennox.com/dA/9fbb63bab3/sbmtl_v33d018s6-5p_2412.pdf|sbmtl_v33d018s6-5p_2412
+Lennox International|https://www.lennox.com/dA/303ce32171/VVCD048S6-5P.pdf|VVCD048S6-5P
+Lennox International|https://www.lennox.com/dA/d36616fe64/VVCD060S6-5P.pdf|VVCD060S6-5P
+Lennox International|https://www.lennox.com/dA/173328bf97/508324-01.pdf|508324-01
+Lennox International|https://www.lennox.com/dA/7382b21494/ehb_el297uhv_k_2509.pdf|ehb_el297uhv_k_2509
+Lennox International|https://www.lennox.com/dA/02f877b6a8/100125a.pdf|100125a
+Lennox International|https://www.lennox.com/dA/dbddaf49be/ehb_edak_2608.pdf|ehb_edak_2608
+Lennox International|https://www.lennox.com/dA/b5bc57f1c2/ehb_el296uhv_2407.pdf|ehb_el296uhv_2407
+Lennox International|https://www.lennox.com/dA/d4114b19b0/508200-02.pdf|508200-02
+Lennox International|https://www.lennox.com/dA/69b884896c/508069-01.pdf|508069-01
+Lennox International|https://www.lennox.com/dA/f6dd9ce0e1/507906-05.pdf|507906-05
+Lennox International|https://www.lennox.com/dA/aab3642e71/DB68-14033A-00.pdf|DB68-14033A-00
+Lennox International|https://www.lennox.com/dA/b777f9db98/507809-07.pdf|507809-07
+Lennox International|https://www.lennox.com/dA/14990cdb20/507888-02.pdf|507888-02
+Lennox International|https://www.lennox.com/dA/71a0363183/508070-01.pdf|508070-01
+Lennox International|https://www.lennox.com/dA/599a92dca2/507897-03+LVM+%26+BACnet+V0CTRL85P-3+Installation+Instructions.pdf|507897-03 LVM & BACnet V0CTRL85P-3 Installation Instructions
+Lennox International|https://www.lennox.com/dA/720c6b2898/507887-01.pdf|507887-01
+Lennox International|https://www.lennox.com/dA/8f30360e5f/507904-01.pdf|507904-01
+Lennox International|https://www.lennox.com/dA/8447077fb6/507896-02.pdf|507896-02
+Lennox International|https://www.lennox.com/dA/963549c8cd/507895-02.pdf|507895-02
+Lennox International|https://www.lennox.com/dA/8bbef928d0/508369-02+Mini-VRF+VPC.pdf|508369-02 Mini-VRF VPC
+Lennox International|https://www.lennox.com/dA/221a8932b2/508397.pdf|508397
+Lennox International|https://www.lennox.com/dA/d4c1d0496b/507662-01.pdf|507662-01
+Lennox International|https://www.lennox.com/dA/471fce072f/sbmtl_mmld048s6s-1p_mmd048s6-1p_2501.pdf|sbmtl_mmld048s6s-1p_mmd048s6-1p_2501
+Lennox International|https://www.lennox.com/dA/75670af8b9/sbmtl_mmld030s6s-1p_mmd030s6-1p_2501.pdf|sbmtl_mmld030s6s-1p_mmd030s6-1p_2501
+Lennox International|https://www.lennox.com/dA/533662b8b6/sbmtl_mmld030s6s-1p_mddd030s6-1p_2501.pdf|sbmtl_mmld030s6s-1p_mddd030s6-1p_2501
+Lennox International|https://www.lennox.com/dA/263545854c/sbmtl_mpc060s4s-1p_mma060sm4-1p_2407.pdf|sbmtl_mpc060s4s-1p_mma060sm4-1p_2407
+Lennox International|https://www.lennox.com/dA/d06ace5f65/sbmtl_mlb024s4s-1p_mma024sm4-1p_2407.pdf|sbmtl_mlb024s4s-1p_mma024sm4-1p_2407
+Lennox International|https://www.lennox.com/dA/b40f99468f/sbmtl_3wpd036s6s-1p_3wmd036s6-1p_2501.pdf|sbmtl_3wpd036s6s-1p_3wmd036s6-1p_2501
+Lennox International|https://www.lennox.com/dA/7ed6bd3ae6/sbmtl_mmld024s6s-1p_mmd024s6-1p_2501.pdf|sbmtl_mmld024s6s-1p_mmd024s6-1p_2501
+Lennox International|https://www.lennox.com/dA/151ebfcbda/sbmtl_mmld009s6s-1p_mddd009s6-1p_2501.pdf|sbmtl_mmld009s6s-1p_mddd009s6-1p_2501
+Lennox International|https://www.lennox.com/dA/c8124e7129/sbmtl_mmld018s6s-1p_mfmd018s6-1p_2501.pdf|sbmtl_mmld018s6s-1p_mfmd018s6-1p_2501
+Lennox International|https://www.lennox.com/dA/aabfab0882/sbmtl_mmpd018s6s-1p_mmd018s6-1p_2501.pdf|sbmtl_mmpd018s6s-1p_mmd018s6-1p_2501
+Lennox International|https://www.lennox.com/dA/402e0cf9b0/sbmtl_mpc048s4s-1p_mma048sm4-1p_2407.pdf|sbmtl_mpc048s4s-1p_mma048sm4-1p_2407
+Lennox International|https://www.lennox.com/dA/0b91333fcb/sbmtl_mlb036s4s-1p_mmdb036s4-2p_2109.pdf|sbmtl_mlb036s4s-1p_mmdb036s4-2p_2109
+Lennox International|https://www.lennox.com/dA/5f9cab42b5/ehb_lf25lrg_2509.pdf|ehb_lf25lrg_2509
+Lennox International|https://www.lennox.com/dA/d055499d1f/ehb_ls25sm_2509.pdf|ehb_ls25sm_2509
+Lennox International|https://www.lennox.com/dA/4ddada0770/ehb_ls25lrg_2404.pdf|ehb_ls25lrg_2404
+Lennox International|https://www.lennox.com/dA/a66b09b33b/ehb_ls25sm_2404.pdf|ehb_ls25sm_2404
+Lennox International|https://www.lennox.com/dA/96c8a964cf/ehb_ldt_cbox_2401.pdf|ehb_ldt_cbox_2401
+Lennox International|https://www.lennox.com/dA/fa37b63241/ehb_sdh_03to20_a2l_2604.pdf|ehb_sdh_03to20_a2l_2604
+Lennox International|https://www.lennox.com/dA/39b605fad8/ehb_ldt_cbox_a2l_2611.pdf|ehb_ldt_cbox_a2l_2611
+Lennox International|https://www.lennox.com/dA/9970af1076/39G58_Strategos_QRG+%281%29.pdf|39G58_Strategos_QRG (1)
+Lennox International|https://www.lennox.com/dA/7086ded6d7/ehb_el297uhv_k_2507.pdf|ehb_el297uhv_k_2507
+Lennox International|https://www.lennox.com/dA/84956b9f03/ehb_el297dfv_k_2510.pdf|ehb_el297dfv_k_2510
+Lennox International|https://www.lennox.com/dA/493aa6eb25/ehb_el297dfe_k_2510.pdf|ehb_el297dfe_k_2510
+Lennox International|https://www.lennox.com/dA/bb3aaef200/ehb_el297dfv_k_2509.pdf|ehb_el297dfv_k_2509
+Lennox International|https://www.lennox.com/dA/b56a3105b6/ehb_el196uhe_k_2510.pdf|ehb_el196uhe_k_2510
+Lennox International|https://www.lennox.com/dA/1689fa865b/ehb_el297dfe_k_2507.pdf|ehb_el297dfe_k_2507
+Lennox International|https://www.lennox.com/dA/4bc88c7d01/ehb_el180uhne_2503.pdf|ehb_el180uhne_2503
+Lennox International|https://www.lennox.com/dA/451e09cab1/ehb_el297uhe_k_2510.pdf|ehb_el297uhe_k_2510
+Lennox International|https://www.lennox.com/dA/d1bf319d00/ehb_model_id_r-454b-r32_2503.pdf|ehb_model_id_r-454b-r32_2503
+Lennox International|https://www.lennox.com/dA/61cd06f2-834b-4e86-b75a-c1006464680c/file1/ehb_el296dfv_2407.pdf|ehb_el296dfv_2407
+Lennox International|https://www.lennox.com/dA/a112cb32b0/ehb_el280dfe_k_2509.pdf|ehb_el280dfe_k_2509
+Lennox International|https://www.lennox.com/dA/723631633e/ehb_el180uhne_k_2509.pdf|ehb_el180uhne_k_2509
+Lennox International|https://www.lennox.com/dA/e0f2cbc995/508479-01.pdf|508479-01
+Lennox International|https://www.lennox.com/dA/bb70a51911/508448-02.pdf|508448-02
+Lennox International|https://www.lennox.com/dA/b4aa6185cd/508909-02.pdf|508909-02
+Lennox International|https://www.lennox.com/dA/3695546862/508443-01.pdf|508443-01
+Lennox International|https://www.lennox.com/dA/6f7dab48c0/508485-01.pdf|508485-01
+Lennox International|https://www.lennox.com/dA/847581285a/508782-02.pdf|508782-02
+Lennox International|https://www.lennox.com/dA/16c48e54a4/507785-02.pdf|507785-02
+Lennox International|https://www.lennox.com/dA/f13f475a8f/guidespecs_edak_2609.pdf|guidespecs_edak_2609
+Lennox International|https://www.lennox.com/dA/685f4f97a1/508589-03.pdf|508589-03
+Lennox International|https://www.lennox.com/dA/b912a47671/100172.pdf|100172
+Lennox International|https://www.lennox.com/dA/add83dcd50/100171.pdf|100171
+Price Industries|https://priceindustries.com/wp-content/uploads/fcve-vertical-exposed-fan-coil-flat-top-submittal.pdf|fcve-vertical-exposed-fan-coil-flat-top-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/fcvc-vertical-concealed-fan-coil-top-discharge-submittal.pdf|fcvc-vertical-concealed-fan-coil-top-discharge-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/achu-horizontal-air-change-blower-coil-catalog.pdf|achu-horizontal-air-change-blower-coil-catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/performance-data/section%20f/fdc-doas-fan-curves--performance-data.pdf|fdc-doas-fan-curves--performance-data
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/performance-data/section%20a/fdu-underfloor-fan-powered-booster--terminal-unit-water-coil-data.pdf|fdu-underfloor-fan-powered-booster--terminal-unit-water-coil-data
+Price Industries|https://www.priceindustries.com/Content/Uploads/Assets/Literature/Engineering-Updates/Volume-02/pdf/ACBL.pdf|ACBL
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/pcbl-passive-chilled-beam-linear-submittal.pdf|pcbl-passive-chilled-beam-linear-submittal
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/service-installation-manuals/section%20l/servi_l45_pcbl.pdf|servi_l45_pcbl
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/manuals/section%20g/pic-price-intelligent-controller-manual.pdf|pic-price-intelligent-controller-manual
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/manuals/section%20a/sdv-manual.pdf|sdv-manual
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/manuals/section%20f/sdv-miscellaneous-parts-list.pdf|sdv-miscellaneous-parts-list
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/manuals/section%20a/pcm-power-and-control-module-interior-and-perimeter-zone-cooling-and-heating---iz2--pz1.pdf|pcm-power-and-control-module-interior-and-perimeter-zone-cooling-and-heating---iz2--pz1
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/manuals/section%20f/fdvlp-miscellaneous-parts-lists.pdf|fdvlp-miscellaneous-parts-lists
+Price Industries|https://priceindustries.com/wp-content/uploads/Catalog_RDV_100_v007.pdf|Catalog_RDV_100_v007
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/manuals/section%20c/pcv---pressure-control-valve-manual.pdf|pcv---pressure-control-valve-manual
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/manuals/section%20g/pic-manual.pdf|pic-manual
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20a/pdspdr-architectural--perforated-diffuser-catalog.pdf|pdspdr-architectural--perforated-diffuser-catalog
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/specifications/section%20a/lineardiffusersandgrilles-linearslotdiffusers.pdf|lineardiffusersandgrilles-linearslotdiffusers
+Price Industries|https://holyoake.com/wp-content/uploads/2024/07/pda-perforated-laboratory-diffuser-submittal.pdf|pda-perforated-laboratory-diffuser-submittal
+Price Industries|https://holyoake.com/wp-content/uploads/2024/07/lfd-laminar-flow-diffuser-catalog-.pdf|lfd-laminar-flow-diffuser-catalog-
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/brochures/vantage-specification-guidance-document.pdf|vantage-specification-guidance-document
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/submittals/section%20a/pbd-prodigy-square-blade-style-vav-diffuser-submittal.pdf|pbd-prodigy-square-blade-style-vav-diffuser-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/brochures/vantage-brochure.pdf|vantage-brochure
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20a/sdv-sdvlp-sdvq-single-duct-terminal-unit-catalog.pdf|sdv-sdvlp-sdvq-single-duct-terminal-unit-catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/sdv-vantage-high-performance-single-duct-unit-submittal.pdf|sdv-vantage-high-performance-single-duct-unit-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/specifications/section%20f/terminal-units-air-volume-control-valve.pdf|terminal-units-air-volume-control-valve
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/submittals/section%20a/-sdv---single-duct-variable-volume-submittal-current-sdv-1-1.pdf|-sdv---single-duct-variable-volume-submittal-current-sdv-1-1
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20a/usa-ultrasuite-catalog.pdf|usa-ultrasuite-catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/puraflo-clean-room-technologies-for-commercial-applications-catalog.pdf|puraflo-clean-room-technologies-for-commercial-applications-catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20d/540640-residential-grille-submittal.pdf|540640-residential-grille-submittal
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/300-series-industrial-grille-submittal.pdf|300-series-industrial-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20d/-500-steel-louvered-grille-submittal.pdf|-500-steel-louvered-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20d/600-aluminum-louvered-supply-grille-submittal.pdf|600-aluminum-louvered-supply-grille-submittal
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/submittals/section%20d/lg-lattice-grille-submittal.pdf|lg-lattice-grille-submittal
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/300g-gang-operated-grille-submittal.pdf|300g-gang-operated-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20d/600-aluminum-louvered-return-grille-submittal.pdf|600-aluminum-louvered-return-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/40r-stamped-residential-grille-submittal.pdf|40r-stamped-residential-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/MSLG-Submittal.pdf|MSLG-Submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/MSLGP-Submittal.pdf|MSLGP-Submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/40s-stamped-residential-grille-submittal.pdf|40s-stamped-residential-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/LG-Lattice-Grille-Catalog.pdf|LG-Lattice-Grille-Catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20d/500600700-louvered-grille-catalog.pdf|500600700-louvered-grille-catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/40ff-stamped-residential-grille-submittal.pdf|40ff-stamped-residential-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/MSSL-Submittal.pdf|MSSL-Submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/lfg-linear-floor-grille-submittal.pdf|lfg-linear-floor-grille-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20d/150-heavy-duty-louvered-supply-grille-catalog.pdf|150-heavy-duty-louvered-supply-grille-catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20d/540640-residential-supply-grille-catalog.pdf|540640-residential-supply-grille-catalog
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20a/dual-duct-catalog-page.pdf|dual-duct-catalog-page
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/catalog-pages/section%20a/fdclp2-catalog-.pdf|fdclp2-catalog-
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/catalogs/performance-data/section%20f/fdc-fan-curves-performance-data.pdf|fdc-fan-curves-performance-data
+Price Industries|https://priceindustries.com/content/uploads/assets/literature/catalogs/performance-data/section%20a/fdu-underfloor-fan-powered-booster--terminal-unit-sound-data.pdf|fdu-underfloor-fan-powered-booster--terminal-unit-sound-data
+Price Industries|https://holyoake.com/wp-content/uploads/2024/08/fdu-underfloor-fan-powered-booster-terminal-unit-catalog.pdf|fdu-underfloor-fan-powered-booster-terminal-unit-catalog
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/de439---fixed-blade-louver-submittal.pdf|de439---fixed-blade-louver-submittal
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/submittals/section%20a/ze439---fixed-blade-louver-submittal.pdf|ze439---fixed-blade-louver-submittal
+Price Industries|https://priceindustries.com/wp-content/uploads/HCD-Submittal.pdf|HCD-Submittal
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/louvered-products-engineering-guide.pdf|louvered-products-engineering-guide
+Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20d/hcd-catalog-page.pdf|hcd-catalog-page
+Price Industries|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/32458/Catalog/Submittal_DE245M_001.pdf|Submittal_DE245M_001
+Price Industries|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/32457/Catalog/Submittal_DE635M_001.pdf|Submittal_DE635M_001
+Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20j/displacement-diffuser-accessories-submittal.pdf|displacement-diffuser-accessories-submittal
+Price Industries|https://holyoake.com/wp-content/uploads/2024/08/mfd-modular-floor-diffuser-catalog-.pdf|mfd-modular-floor-diffuser-catalog-
+Price Industries|https://priceindustries.com/wp-content/uploads/CF-Custom-Flow-Architectural-Slot-Diffuser-Catalog.pdf|CF-Custom-Flow-Architectural-Slot-Diffuser-Catalog
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/InteractiveDamperSelectionGuide_Rev2_August2017.pdf|InteractiveDamperSelectionGuide_Rev2_August2017
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/HTD%20Rev%202%20August%202016.pdf|HTD Rev 2 August 2016
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10012/HTD_iom.pdf|HTD_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10001/474014AMDAMSSeries_iom.pdf|474014AMDAMSSeries_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10003/483326%20vcd_iom.pdf|483326 vcd_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10001/482752HBT221_iom.pdf|482752HBT221_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10002/dampermaintenance.pdf|dampermaintenance
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10006/483591ABD_iom.pdf|483591ABD_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10001/473325RBD_iom.pdf|473325RBD_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10001/474916HBS_iom.pdf|474916HBS_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10001/482600AMDTD_iom.pdf|482600AMDTD_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10001/464604HSD_iom.pdf|464604HSD_iom
+Greenheck Group|https://fms.northshore.org/Greenheck/DFDR-510/481319FireandCombinationFireSmokeDampers_iom.pdf|481319FireandCombinationFireSmokeDampers_iom
+Greenheck Group|https://fms.northshore.org/Greenheck/DFD-110/481324CurtainFireDampers_iom.pdf|481324CurtainFireDampers_iom
+Greenheck Group|https://content.greenheck.com/public/DAMProd/Original/10011/KVS_often%20Imitated_flyer.pdf|KVS_often Imitated_flyer
+VTS|https://vtsgroup.com/files/document-files/3049/VOLCANO%20-%20Catalog%20%5BUS%5D.pdf|VOLCANO - Catalog [US]
+VTS|https://vtsgroup.com/files/document-files/3106/Volcano%20-%20Leaflet%20%5BUS%5D.pdf|Volcano - Leaflet [US]
+VTS|https://www.vtsgroup.com/files/document-files/3163/VOLCANO%20-%20technical%20documentation%20v0.6.pdf|VOLCANO - technical documentation v0.6
+VTS|https://vtsgroup.com/files/document-files/3584/USA_VOLCANO%20leaflet%208%20pages_102022%20letter%20PRV.pdf|USA_VOLCANO leaflet 8 pages_102022 letter PRV
+VTS|https://vtsgroup.com/files/document-files/2625/Volcano%20-%20Catalog%20%5BEN%5D.pdf|Volcano - Catalog [EN]
+VTS|https://www.vtsgroup.com/files/document-files/3707/VOLCANO%20-%20OMM%20ver_6.0_2024_EN.pdf|VOLCANO - OMM ver_6.0_2024_EN
+VTS|https://www.vtsgroup.com/files/document-files/3813/EN_WING_WINGPRO_VOLCANO%20leaflet_ROZ%2002.2025.pdf|EN_WING_WINGPRO_VOLCANO leaflet_ROZ 02.2025
+VTS|https://eshop.vtsgroup.com/usa/catalogs/DTR%20Volcano.pdf|DTR Volcano
+VTS|https://eshop.vtsgroup.com/usa/catalogs/VTS%20Volcano%20catalog.pdf|VTS Volcano catalog
+VTS|https://vtsgroup.com/files/document-files/3160/HMI%20VOLCANO%20UL%20controller%20-%20manual%20v17.pdf|HMI VOLCANO UL controller - manual v17
+VTS|https://vtsgroup.com/files/document-files/2621/WING%20-%20Catalog%20%5BEN%5D.pdf|WING - Catalog [EN]
+VTS|https://www.vtsgroup.com/files/document-files/3599/WING_WINGPRO%20leaflet.pdf|WING_WINGPRO leaflet
+VTS|https://eshop.vtsgroup.com/usa/catalogs/DTR%20Wing.pdf|DTR Wing
+VTS|https://vtsgroup.com/files/document-files/3199/WING%20-%20Leaflet%5BUS%5D.pdf|WING - Leaflet[US]
+VTS|https://www.vtsgroup.com/files/document-files/3255/WING%20PRO%20LEAFLET_EN.pdf|WING PRO LEAFLET_EN
+VTS|https://vtsgroup.com/files/document-files/3162/WING%20-%20technical%20documentation%20v2.8.pdf|WING - technical documentation v2.8
+VTS|https://www.vtsgroup.com/files/document-files/3797/WING%20II%20-%20technical%20documentation%20EN_1_4.pdf|WING II - technical documentation EN_1_4
+VTS|https://eshop.vtsgroup.com/usa/catalogs/VTS%20Wing%20catalog.pdf|VTS Wing catalog
+VTS|https://vtsgroup.com/files/document-files/3505/IN_VENTUS%20catalogue_2022.pdf|IN_VENTUS catalogue_2022
+VTS|https://www.vtsgroup.com/files/document-files/2587/American%20VENTUS%20catalogue%202019.pdf|American VENTUS catalogue 2019
+VTS|https://vtsgroup.com/files/document-files/3193/OMM_VVSc_EN.pdf|OMM_VVSc_EN
+VTS|https://vtsgroup.com/files/document-files/3728/VENTUS%20PRO%20catalogue_EN_RO.pdf|VENTUS PRO catalogue_EN_RO
+VTS|https://vtsgroup.com/files/document-files/2726/Installation%2C%20Operation%2C%20Maintenance%20Manual%20VENTUS%20COMPACT%20VVS021c-VVS150c.pdf|Installation, Operation, Maintenance Manual VENTUS COMPACT VVS021c-VVS150c
+VTS|https://vtsgroup.com/files/document-files/3081/America%20VENTUS%20catalogue_072020_www.pdf|America VENTUS catalogue_072020_www
+VTS|https://www.vtsgroup.com/files/document-files/3807/America%20VENTUS%20catalogue.pdf|America VENTUS catalogue
+VTS|https://vtsgroup.com/_upload/ventus_usa/Advertising_materials/VENTUS%20Born%20in%20the%20USA_catalogue_1.pdf|VENTUS Born in the USA_catalogue_1
+HTP (Heat Transfer Products)|https://inspectapedia.com/heat/HTP-UFT-Wall-Mount-Boiler-Users-Manual.pdf|HTP-UFT-Wall-Mount-Boiler-Users-Manual
+HTP (Heat Transfer Products)|https://fwwebbimage.fwwebb.com/ProductInfo/installation-manual-150-199.pdf|installation-manual-150-199
+Schwank|https://www.webstaurantstore.com/documents/pdf/schwank_spw2_and_stw2_manual.pdf|schwank_spw2_and_stw2_manual
+Schwank|https://www.webstaurantstore.com/documents/pdf/p40_manual.pdf|p40_manual
+Schwank|https://www.webstaurantstore.com/documents/pdf/ecoschwank_manual.pdf|ecoschwank_manual
+Schwank|https://www.webstaurantstore.com/documents/pdf/ecoschwaank_36-52_manual.pdf|ecoschwaank_36-52_manual
+Schwank|https://cdn.shopify.com/s/files/1/0326/3129/2039/files/SPW-JZ_STW-JZ_Manual_IM101229-15A.pdf|SPW-JZ_STW-JZ_Manual_IM101229-15A
+Schwank|https://www.webstaurantstore.com/documents/pdf/builderschwank_s100_and_s100u_manual.pdf|builderschwank_s100_and_s100u_manual
+Schwank|https://inspectapedia.com/heat/Schwank-SPW_STW_IWP_IW_Manual.pdf|Schwank-SPW_STW_IWP_IW_Manual
+Schwank|https://inspectapedia.com/heat/Schwank-P40-R_Manual.pdf|Schwank-P40-R_Manual
+Schwank|https://www.powerequipmentdirect.com/manuals/infrasave-c6a7ba0697dcb608601d50e7ba7a6459.pdf|infrasave-c6a7ba0697dcb608601d50e7ba7a6459
+Slant/Fin|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Slantfin_61000020_Catalog.pdf|Slantfin_61000020_Catalog
+Slant/Fin|https://www.nyrpcorp.com/content/Images/uploaded/Slant%20Fin/Catalog%20Sheet%20Pdf.pdf|Catalog Sheet Pdf
+Slant/Fin|https://www.afsupply.com/pub/media/catalog/product/matridtech/slantfin/spec/RVTLFS2.pdf|RVTLFS2
+Unico|https://www.unicosystem.com/wp-content/uploads/literatures/bulletin-30-005.004-2018-11.pdf|bulletin-30-005.004-2018-11
+Unico|https://www.unicosystem.com/wp-content/uploads/literatures/bulletin-30-054.pdf|bulletin-30-054
+Unico|https://unicosystem.com/wp-content/uploads/2026/02/Bulletin-30-020.pdf|Bulletin-30-020
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-ultra-aire-70-dehumidifier-2024-a2l-3.pdf|owners-manual-ultra-aire-70-dehumidifier-2024-a2l-3
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-santa-fe-ultra-v205-ventilating-dehumidifier.pdf|owners-manual-santa-fe-ultra-v205-ventilating-dehumidifier
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-santa-fe-ultra120-dehumidifier-2024.pdf|owners-manual-santa-fe-ultra120-dehumidifier-2024
+Therma-Stor|https://www.sylvane.com/cdn/shop/files/owners-manual-santa-fe-advance-dry110-dehumidifier.pdf|owners-manual-santa-fe-advance-dry110-dehumidifier
+Therma-Stor|https://www.domyown.com/msds/SF-Impact155-Manual.pdf|SF-Impact155-Manual
+Therma-Stor|https://www.natlallergy.com/images/art/Santa_Fe_Max_Dry_Dual_XT_Manual.pdf|Santa_Fe_Max_Dry_Dual_XT_Manual
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/officepro12_specs.pdf|officepro12_specs
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/OfficePro60_spec_sheet.pdf|OfficePro60_spec_sheet
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/OfficePro18_spec_sheet.pdf|OfficePro18_spec_sheet
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/officeprow20_catalog.pdf|officeprow20_catalog
+MovinCool|https://theacoutlet.com/cdn/shop/files/Specsheet-Movincool-R-32.pdf|Specsheet-Movincool-R-32
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/OfficePro36_spec_cheet.pdf|OfficePro36_spec_cheet
+MovinCool|https://assets.ajmadison.com/ajmadison/itemdocs/CPK24-spec_sheet.pdf|CPK24-spec_sheet
+MovinCool|https://www.acomee.com.mx/catalogos/catalogosm/MOVINCOOL%20CATALOG.pdf|MOVINCOOL CATALOG
+Klimaire Products|https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Klimaire/KIWP-KMIP-DIY-MULTIZONE/KIWP-KMIP%20User%C2%B4s%20and%20Installation%20Manual.pdf|KIWP-KMIP User´s and Installation Manual
+Klimaire Products|https://hacspace.sfo3.digitaloceanspaces.com/pdfs/Klimaire/KSIH/KSIH%20SERIES%20-%20BROCHURE.pdf|KSIH SERIES - BROCHURE
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/images/microsites/kathabar/alfa-laval-kathabar---reduced-refrigerant-charge-flyer.pdf|alfa-laval-kathabar---reduced-refrigerant-charge-flyer
+Kathabar Dehumidification Systems|https://www.alfalaval.com/globalassets/images/microsites/kathabar/alfa-laval-kathabar-twin-cel---total-energy-recovery.pdf|alfa-laval-kathabar-twin-cel---total-energy-recovery
