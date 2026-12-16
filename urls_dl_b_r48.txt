@@ -1,0 +1,19 @@
+Phoenix Mfg|https://resource.gemaire.com/is/content/Watscocom/Gemaire/phoenix_h8801_article_1379329960429_en_ccs.pdf?fmt=pdf|H8801 evaporative cooler
+Phoenix Mfg|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/PhoenixAerocool%20ProSeries%20Brochure.pdf|AeroCool Pro series brochure
+Phoenix Mfg|https://resource.gemaire.com/is/content/Watscocom/Gemaire/phoenix_pd4802c_article_1379329960373_en_ss.pdf?fmt=pdf|PD4802C spec sheet
+Phoenix Mfg|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Commercial%20Aero%20Cool.pdf|Commercial AeroCool
+Phoenix Mfg|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/2502.1/Catalog/13457_Catalog_ACFAN_10_V04%20September%202010.pdf|AeroCool fan catalog (AMCA)
+Airia Brands|https://lifebreath.com/wp-content/uploads/2024/08/Lifebreath-130-ERVD-Specificaiton-Sheet-.pdf|Lifebreath 130 ERVD specification sheet
+Airia Brands|https://www.lifebreath.com/wp-content/uploads/2024/04/Lifebreath-PARTS-List.pdf|Lifebreath parts list
+Airia Brands|https://www.hvacquick.com/catalog_files/Lifebreath_Full_Catalog.pdf|Lifebreath full catalog
+Airia Brands|https://www.lifebreath.com/wp-content/uploads/2025/06/100-Commercial-Sell.pdf|Lifebreath commercial sell sheet
+Airia Brands|https://www.lifebreath.com/wp-content/uploads/2024/07/100-130-ERVD-Spec-1.pdf|Lifebreath 130 ERVD spec
+Airia Brands|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/LifeBreath-330ERV-ECM-Submittal Sheet.pdf|Lifebreath 330ERV ECM submittal
+Airia Brands|https://www.lifebreath.com/wp-content/uploads/2023/11/180-ERVD-AB-spec.pdf|Lifebreath 180 ERVD spec
+Airia Brands|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/LifeBreath-650FD-User-Guide.pdf|Lifebreath 650FD user guide
+Airia Brands|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/LifeBreath-180-ERVD-FID-Product-Overview.pdf|Lifebreath 180 ERVD product overview
+Airia Brands|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/LifeBreath-1230ERV-ECM-Submittal Sheet.pdf|Lifebreath 1230ERV ECM submittal
+Airia Brands|https://www.lifebreath.com/wp-content/uploads/2023/12/170-ERVD-spec.pdf|Lifebreath 170 ERVD spec
+Airia Brands|https://lifebreath.com/wp-content/uploads/2025/01/ERV-Series-Sales-Sheet.pdf|Lifebreath ERV series sales sheet
+Airia Brands|https://www.lifebreath.com/wp-content/uploads/2026/05/Consumer-Brochure.pdf|Lifebreath consumer brochure
+Airia Brands|https://lifebreath.com/wp-content/uploads/2024/08/30-ERV-spec.pdf|Lifebreath 30 ERV spec
