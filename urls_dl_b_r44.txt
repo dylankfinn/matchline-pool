@@ -1,0 +1,32 @@
+Sussman Electric Boilers|https://www.genemco.com/cdn/shop/files/GGEP001sussmanboiler.pdf|Sussman electric boiler data
+Ultraviolet Devices Inc (UVDI)|https://www.hts.com/wp-content/uploads/2019/03/VMAX_GRID_Low_Res_Brochure-2.pdf|V-MAX GRID brochure
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_5500_Instruction_Installation_Manual.pdf|GF 5500 installation manual
+GeneralAire|https://meiersupply.com/customer/docs/skudocs/Document_Links/Vendors/General%20Aire/GENAIREINSTALL.pdf|GeneralAire installation manual
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_1042DMM_Instruction_Installation_Manual.pdf|GF 1042DMM installation manual
+GeneralAire|https://www.sylvane.com/cdn/shop/files/owners-manual-general-aire-1042lh-bypass-humidifier.pdf|1042LH bypass humidifier manual
+GeneralAire|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/General-Aire-7811-Install-Instructions.pdf|7811 install instructions
+GeneralAire|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/General-Aire-5961-Submittal-Sheet.pdf|5961 submittal sheet
+Fresh-Aire UV|https://conklinmetal.com/wp-content/uploads/2020/09/APCO-X-Spec-Sheet.pdf|APCO-X spec sheet
+Fresh-Aire UV|https://www.sidharvey.com/documents/TUV-APCO.pdf|TUV-APCO
+Fresh-Aire UV|https://assets.kele.com/content/wp-content/uploads/2021/04/TUV-APCO-SALES-BROC-web.pdf|APCO sales brochure
+Fresh-Aire UV|https://alltemp.ca/framework/uploads/2025/03/Fresh-Aire-UV-Catalog-2023.pdf|Fresh-Aire UV catalog 2023
+Fresh-Aire UV|https://www.kele.com/content/wp-content/uploads/2020/12/TUV-AHU-SPEC.pdf|TUV-AHU spec
+Fresh-Aire UV|https://cdn.bakerdist.com/fresh-aire-uv_tuv-apco-di_article_1367841289643_en_ss.pdf|TUV-APCO-DI spec sheet
+Fresh-Aire UV|https://cdn.bakerdist.com/fresh-aire-uv_tuv-apco-rt-er_article_1367841290202_en_ss.pdf|TUV-APCO-RT-ER spec sheet
+Fresh-Aire UV|https://d3nq8rpsskbdh6.cloudfront.net/userfiles/documents/ap/co/-x/apco-x_specs.pdf|APCO-X specs
+Fresh-Aire UV|https://www.rhs1.com/Documents/diversitech-fresh-aire-uv-apco-one-air-treatment-system-tuv-apco-one.pdf|APCO One air treatment system
+Hygromatik|https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000006202501/422147/1734615514622_3274278663.pdf|HygroMatik brochure (ISH 2025)
+Hygromatik|https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000006202501/422147/1734613824785_3056684805.pdf|HygroMatik brochure 2 (ISH 2025)
+Klingenburg|https://marketdirectory.messefrankfurt.com/images/original/document_downloads/10000006202501/431300/1741076862070_4012799654.pdf|Klingenburg brochure (ISH 2025)
+Reggio Register Co.|https://s3.amazonaws.com/rb-production/rgo/2022_RR_Digital_Catalog_No_Pricing.pdf|2022 digital catalog
+Reggio Register Co.|https://rb-production.s3.amazonaws.com/rgo/Reggio-Register-Buyers-Guide-Residential.pdf|Made to order buyer's guide
+Suncourt Inc|https://zoro.com/static/cms/enhanced_pdf/Suncourt Inc_InxxLineDuctFanwarrantyandinstallxx1e7c52.pdf|In-line duct fan warranty and install
+Suncourt Inc|https://www.sylvane.com/cdn/shop/files/owner-manual-suncourt-in-line-duct-fan.pdf|In-line duct fan owner manual
+Suncourt Inc|https://www.1000bulbs.com/pdf/suncourt-scdf4-instructions.pdf|SCDF4 instructions
+Suncourt Inc|https://hvacquick.com/catalog_files/Suncourt_Duct_Fan_IOM.pdf|Duct fan IOM
+Suncourt Inc|https://zoro.com/static/cms/enhanced_pdf/Suncourt Inc_CentrifugalFanWithCordWarrantyandInstallxx0d162f.pdf|Centrifugal fan with cord install
+Suncourt Inc|https://zoro.com/static/cms/enhanced_pdf/Suncourt Inc_RadonMitigationWarrantyandInstallxx6376c2.pdf|Radon mitigation fan install
+Suncourt Inc|https://cdn.shopify.com/s/files/1/0060/8659/0528/files/In-LineDuctFan_FAQ.pdf?441|In-line duct fan FAQ
+Vortec|https://assets.rs-online.com/v1698065257/Datasheets/8fe2960f051fcf2f0fb4c3af8593196b.pdf|Vortec datasheet (distributor copy)
+Unilux|https://d28lr5f94gk1xl.cloudfront.net/uploads/boiler_manufacturers_downloads/UNILUX-HIGH-PRESSURE-STEAM-BOILERS.pdf|High pressure steam boilers
+Paragon Controls|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5235/17209.1/Catalog/17245_Catalog_OAFE15501212%20December%202012.pdf|OAFE-1550 outdoor airflow catalog (AMCA)
