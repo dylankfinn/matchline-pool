@@ -1,0 +1,12 @@
+# Downloader A r17: makers with no documents yet (new sources)
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_SHN_062023.pdf|SmogHog SHN IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_SGN-Electrostatic-Precipitator_082721.pdf|SmogHog SGN electrostatic precipitator IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/IAF/SmogHog_PSG_Industrial_Food_Brochure.pdf|SmogHog PSG industrial food brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/BRO_IOU_PNP-Portfolio_122025.pdf|DustHog and SmogHog portfolio brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://distranet.blob.core.windows.net/assets/parker/Literature and Reference Materials/Brochures & Datasheets/SmogHog_SGN_SHN_Electrostatic_Precipitator_Mist_Collectors.pdf|SmogHog SGN SHN ESP mist collectors
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/SmogHog-Machine-Mount-Media-Mist-Collector-Data-Sheet-PH1810-041.pdf|SmogHog machine mount media mist collector data sheet
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/SmogHog-PSG-Series-Kitchen-Emission-Control-Systems-Brochure-PH2202-017_012023%20.pdf|SmogHog PSG kitchen emission control brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/PIS_IOU_Dust-Mist-Overview_042026.pdf|Dust and mist collector overview
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://parker.com/Literature/IGFG/PDF-Files/SmogHog-PSH-Modular-ESP-Mist-Collector-Brochure-PH1904-038.pdf|SmogHog PSH modular ESP brochure
+Coen Burners Canada|https://acomee.com.mx/catalogos/catalogosc/COEN INDUSTRIAL GENERATION SOLUTIONS.pdf|Coen industrial generation solutions
+Sunpentown (SPT Appliance)|https://assets.ajmadison.com/ajmadison/itemdocs/SD-52PE.72PE_manual.pdf|SD-52PE / SD-72PE dehumidifier manual
