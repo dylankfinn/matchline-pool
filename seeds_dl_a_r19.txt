@@ -1,0 +1,5 @@
+# Downloader A r19: ARCAT company datasheet pages (public product data sheets)
+GeoComfort|https://www.arcat.com/company/geocomfort-geothermal-systems-51783/datasheet
+Smart Fog Inc.|https://www.arcat.com/company/smart-fog-inc-54165/datasheet
+Air Distribution Concepts|https://www.arcat.com/company/air-distribution-concepts-inc-47312/datasheet
+Terra Universal|https://www.arcat.com/company/terra-universal-inc-43448/datasheet

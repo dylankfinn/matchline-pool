@@ -146,3 +146,39 @@ Kinetics Noise Control|https://inoise.squarespace.com/s/Model-SL-Housed-Spring-I
 Kinetics Noise Control|https://inoise.squarespace.com/s/Model-SM-Housed-Spring-Isolator.pdf|Model SM housed spring isolator
 Kinetics Noise Control|https://inoise.squarespace.com/s/Model-FDS-Free-Standing-Spring-Isolator.pdf|Model FDS free standing spring isolator
 Kinetics Noise Control|https://inoise.squarespace.com/s/Model-RH-Isolation-Hanger.pdf|Model RH isolation hanger
+Runtal|https://www.arcat.com/datasheets/runtal/vertical_hx_radiators.pdf|Runtal vertical hx radiators
+Runtal|https://www.arcat.com/datasheets/runtal/wallpanel_vlx_radiators.pdf|Runtal wallpanel vlx radiators
+Runtal|https://www.arcat.com/datasheets/runtal/PBInstockBaseboardandWallpanels.pdf|Runtal PBInstockBaseboardandWallpanels
+Runtal|https://www.arcat.com/datasheets/runtal/PBVerticalPanel.pdf|Runtal PBVerticalPanel
+Runtal|https://www.arcat.com/datasheets/runtal/piping_options_r2f_r3f_main-1.pdf|Runtal piping options r2f r3f main 1
+Runtal|https://www.arcat.com/datasheets/runtal/versus.pdf|Runtal versus
+Runtal|https://www.arcat.com/datasheets/runtal/type_uflt_index-1.pdf|Runtal type uflt index 1
+Runtal|https://www.arcat.com/datasheets/runtal/type_tt_index-1.pdf|Runtal type tt index 1
+Runtal|https://www.arcat.com/datasheets/runtal/type_rv_index-1.pdf|Runtal type rv index 1
+Runtal|https://www.arcat.com/datasheets/runtal/type_rs2_index.pdf|Runtal type rs2 index
+Runtal|https://www.arcat.com/datasheets/runtal/type_rf_index.pdf|Runtal type rf index
+Runtal|https://www.arcat.com/datasheets/runtal/type_rc_index-1.pdf|Runtal type rc index 1
+Runtal|https://www.arcat.com/datasheets/runtal/type_r_index-1.pdf|Runtal type r index 1
+Runtal|https://www.arcat.com/datasheets/runtal/type_r3f_index.pdf|Runtal type r3f index
+Runtal|https://www.arcat.com/datasheets/runtal/type_r2f_index.pdf|Runtal type r2f index
+Runtal|https://www.arcat.com/datasheets/runtal/steamview-radiator.pdf|Runtal steamview radiator
+Runtal|https://www.arcat.com/datasheets/runtal/steam-flow-form-radiator.pdf|Runtal steam flow form radiator
+Runtal|https://www.arcat.com/datasheets/runtal/radia.pdf|Runtal radia
+Runtal|https://www.arcat.com/datasheets/runtal/omnipanelv2.pdf|Runtal omnipanelv2
+Runtal|https://www.arcat.com/datasheets/runtal/neptune.pdf|Runtal neptune
+Runtal|https://www.arcat.com/datasheets/runtal/field_curved_radiators.pdf|Runtal field curved radiators
+Runtal|https://www.arcat.com/datasheets/runtal/curved_radiators.pdf|Runtal curved radiators
+Runtal|https://www.arcat.com/datasheets/runtal/column_r_radiators.pdf|Runtal column r radiators
+Runtal|https://www.arcat.com/datasheets/runtal/charleston-radiator.pdf|Runtal charleston radiator
+Runtal|https://www.arcat.com/datasheets/runtal/baseboard_vlx.pdf|Runtal baseboard vlx
+Runtal|https://www.arcat.com/datasheets/runtal/Wall_Panel_Install.pdf|Runtal Wall Panel Install
+Runtal|https://www.arcat.com/datasheets/runtal/Versus-Installation-Sheet.pdf|Runtal Versus Installation Sheet
+Runtal|https://www.arcat.com/datasheets/runtal/UHX-vertical-radiators-Overview.pdf|Runtal UHX vertical radiators Overview
+Runtal|https://www.arcat.com/datasheets/runtal/UF-wallpanel_radiators-Overview.pdf|Runtal UF wallpanel radiators Overview
+Runtal|https://www.arcat.com/datasheets/runtal/UF-Baseboard-Spec-Sheet-2022.pdf|Runtal UF Baseboard Spec Sheet 2022
+Runtal|https://www.arcat.com/datasheets/runtal/Omnipanel_II_Install_Booklet.pdf|Runtal Omnipanel II Install Booklet
+Runtal|https://www.arcat.com/datasheets/runtal/HotSpring.pdf|Runtal HotSpring
+Runtal|https://www.arcat.com/datasheets/runtal/FlowForm.pdf|Runtal FlowForm
+Runtal|https://www.arcat.com/datasheets/runtal/Factory_Curve_Work_Sheet.pdf|Runtal Factory Curve Work Sheet
+Runtal|https://www.arcat.com/datasheets/runtal/Baseboard_Pedestal_Install_Sht_8_4_15.pdf|Runtal Baseboard Pedestal Install Sht 8 4 15
+Runtal|https://runtalnorthamerica.com/wp-content/uploads/2022/10/Runtal-Limited-Warranty-10-2022.pdf|Runtal limited warranty 2022
