@@ -1,0 +1,26 @@
+Tower Tech|https://hcai.ca.gov/wp-content/uploads/2020/10/OSP-0289.pdf|OSP-0289 seismic preapproval
+Power Flame Incorporated|https://parcelsfolder.portlandmaine.gov/Files/010/010%20%20A008/Building%20Permits/2017-01621%20HVAC%20-%20boiler/2.%20Documents/Powerflame%20JA-Bulletin.pdf|JA bulletin
+Power Flame Incorporated|https://controlscentral.com/Portals/0/data_sheets/410632_Power%20Flame%20Inc%20F30031%20Data%20Sheet.pdf|F30031 data sheet
+Power Flame Incorporated|https://www.weil-mclain.com/wp-content/uploads/PowerFlame-550141937-0625.pdf|Burner data 550-141-937
+Power Flame Incorporated|https://www.weil-mclain.com/wp-content/uploads/80-powerflame-wcr-550-141-938_1.pdf|80 WCR burner data
+Power Flame Incorporated|https://www.weil-mclain.com/wp-content/uploads/80-powerflame-wjr-550-141-937_1.pdf|80 WJR burner data
+Power Flame Incorporated|https://www.burnhamcommercial.com/wp-content/uploads/2019/pdfs/technical_Burner20Sheets_Series4FH50PowerFlame.pdf|Series 4FH50 burner sheets
+Power Flame Incorporated|https://www.burnhamcommercial.com/wp-content/uploads/2019/pdfs/technicalinfo_castiron_Cast_Iron_Technical_Info_Burner_Data_Sheets_v11hseries.pdf|V11H burner data sheets
+KSB|https://drainstore.com/wp-content/uploads/2024/04/KSB-Movitec-Technical-Booklet.pdf|Movitec technical booklet
+KSB|https://www.puffer.com/getattachment/8567a384-2589-44d2-b085-cbbf0898961b/ksb-general-industry-brochure-2026.pdf|General industry brochure 2026
+KSB|https://www.pumpa.eu/-/media/Files/commerce/MAS00/06/20/03_EN_Movitec-50-Hz.pdf|Movitec 50 Hz
+Hercules Industries|https://herculesindustries.com/sites/default/files/pdgs/spec_docs/SO2ADT9000%20SERIES%20REVISED%20DTR%201%20%28002%29.pdf|SO2ADT9000 series
+Hercules Industries|https://www.herculesindustries.com/ASSETS/DOCUMENTS/CMS/EN/Resources/SpecSheets/Gorelock%20End%20Cap.pdf|Gorelock end cap
+Hercules Industries|https://herculesindustries.com/sites/default/files/pdgs/spec_docs/SPIRAL%20PIPE.pdf|Spiral pipe
+Hercules Industries|https://www.herculesindustries.com/ASSETS/DOCUMENTS/CMS/EN/Resources/SpecSheets/Gorelock%20Spiral%20Reducer.pdf|Gorelock spiral reducer
+Hercules Industries|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/SPIRAL%20PIPE%20%20SUBMITTALS%207-28-15.pdf|Spiral pipe submittals
+Hercules Industries|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Spiral%20Elbow%2090%20DEG%20Spec.pdf|Spiral elbow 90 spec
+Nordfab Ducting|https://www.messe.de/apollo/ligna_2019/obs/Binary/A922956/922956_01820824.pdf|Nordfab brochure
+Nordfab Ducting|https://www.messe.de/apollo/ligna_2019/obs/Binary/A922956/922956_01820834.pdf|Nordfab brochure 2
+Nordfab Ducting|https://catalog.jamiesonequipment.com/Asset/Nordfab Quick Fit Ducting for Concrete JEC.pdf|Quick-Fit ducting for concrete
+Ultravation|https://www.allfilters.com/files/ultravation-uvphotomax-brochure.pdf|UVPhotoMAX brochure
+Ultravation|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Ultravation-ADVPWPCO2412-Brochure.pdf|ProMAX brochure
+Ultravation|https://www.allfilters.com/files/ultravation-uvcatalyst-brochure.pdf|UVCatalyst brochure
+Ultravation|https://cdn.bakerdist.com/ultravation_adv1724_article_1485768782067_en_cl.pdf|ADV1724
+Iwaki America|https://www.pumping.com.au/products/Iwaki_MX.pdf|MX series
+Iwaki America|https://www.pumpworld.com/assets/iwaki-mx-series-magnetic-drive-pump-manual.pdf|MX series manual
