@@ -1,0 +1,5 @@
+Bilco|https://www.bilco.com/Content/BILCO/Documents/Roof-Hatch.pdf|Roof hatch brochure
+Bilco|https://www.bilco.com/Content/BILCO/DownloadCenter/Documents/AVS-B-3-Roofing Products.pdf|Roofing products (hatches, smoke vents)
+Bilco|https://www.bilco.com/Content/BILCO/DownloadCenter/Documents/AVS-C-1.pdf|Smoke vents
+Bilco|https://www.buildsite.com/pdf/bilco/Bilco-U.S.-Catalog-966498.pdf|US catalog
+Bilco|https://absupply.net/pdf/Bilco-US-Catalog.pdf|US catalog (distributor copy)
