@@ -1,0 +1,3 @@
+Hitachi|https://new.abb.com/docs/librariesprovider84/gr-files/hvac/vrf-catalog-2022-eng.pdf|VRF catalog 2022 (air365 Max, Set Free, indoor units)
+Hitachi|https://new.abb.com/docs/librariesprovider8/air-conditioning-systems/ctlg-hitachi-vrf.pdf|VRF Catalogue
+Hitachi|https://cloud.uelements.com/ueg/marketing/5_Hitachi/Documentation/VRF/Air365%20Max%20training%20&%20TechDocs-20250313T121836Z-001/Air365%20Max%20training%20&%20TechDocs/APN-2022021%20-%20Launching%20of%20New%20air365Max_Pro_Top%20Flow%20VRF%20Outdoor%20Units%20Series_rev0.pdf|APN-2022021 Launching of new air365 Max (Pro) Top Flow VRF outdoor units

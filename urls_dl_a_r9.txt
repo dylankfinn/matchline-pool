@@ -1,0 +1,94 @@
+Vent-A-Kiln Corp.|https://www.theceramicshop.com/downloads/VentAKiln.pdf|Vent-A-Kiln installation and operating instructions
+Concept & Designs|https://www.hts.com/wp-content/uploads/2019/03/Concepts__Designs_MDH_Brochure-1.pdf|MDH dehumidification series brochure
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2018/06/GRC_Data_Sheet_ICEraQ_Quad-Duo-One.pdf|ICEraQ Quad Duo One data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/grc_iceraq_series_10_data_sheet.pdf|ICEraQ Series 10 data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/grc_iceraq_micro_data_sheet.pdf|ICEraQ Micro data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2022/03/grc-iceraq-series-data-sheet.pdf|ICEraQ series Quad Duo data sheet
+Tricon Piping Systems|https://www.aecinfo.com/triconinsulpex-pdf-1005204/file-files/TriconInsulpex.pdf|Tricon Insulpex pre-insulated PEX
+Tricon Piping Systems|https://www.aecinfo.com/triconcomposite-pdf-1005183/file-files/TriconComposite.pdf|Tricon Composite
+Tricon Piping Systems|https://www.aecinfo.com/triconpvc-pdf-1005200/file-files/TriconPVC.pdf|Tricon PVC
+Tricon Piping Systems|https://www.aecinfo.com/triconcopper-pdf-1005198/file-files/TriconCopper.pdf|Tricon Copper
+Tricon Piping Systems|https://www.aecinfo.com/triconfrp-pdf-1005199/file-files/TriconFRP.pdf|Tricon FRP
+Tricon Piping Systems|https://www.aecinfo.com/triconductile-pdf-1005201/file-files/TriconDuctile.pdf|Tricon Ductile iron
+Tricon Piping Systems|https://www.aecinfo.com/triconsteel-250-pdf-1005197/file-files/TriconSteel-250.pdf|TriconSteel 250
+Tricon Piping Systems|https://www.aecinfo.com/triconsteel-conplus-pdf-1005181/file-files/TriconSteel-ConPlus.pdf|TriconSteel ConPlus
+4Front Engineered Solutions|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28831/Catalog/EPIC%20Apex%20Fan%20Spec%20Sheet%20Submittal.pdf|Epic Apex HVLS fan spec sheet submittal
+4Front Engineered Solutions|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28832/Catalog/EPIC%20Brevis%20Fan%20Spec%20Sheet%20Submittal.pdf|Epic Brevis fan spec sheet submittal
+4Front Engineered Solutions|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/32625/Catalog/Serco%20Commercial%20Fan%20Spec%20Sheet%20Submittal.pdf|Serco commercial fan spec sheet submittal
+4Front Engineered Solutions|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/32626/Catalog/Serco%203-Blade%20Fan%20Spec%20Sheet%20Submittal.pdf|Serco 3-blade fan spec sheet submittal
+4Front Engineered Solutions|https://www.arcat.com/datasheets/kelley_entre/Kelley_Spec_Sheet_Direct_Drive_HVLS_Fan.pdf|Kelley direct drive HVLS fan spec sheet
+4Front Engineered Solutions|https://www.arcat.com/datasheets/kelley_entre/Kelley_Commercial_Fan_Spec_Sheet_Submittal.pdf|Kelley commercial fan spec sheet submittal
+4Front Engineered Solutions|https://www.arcat.com/datasheets/kelley_entre/Kelley_3-Blade_Fan_Spec_Sheet_Submittal.pdf|Kelley 3-blade fan spec sheet submittal
+4Front Engineered Solutions|https://library.entrematic.com/dock/HVLS-Warranty-and-Factory-Service-Procedure.pdf|HVLS warranty and factory service procedure
+ADEY (Adey Professional Heating Solutions)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/M032303_MagnaClean_HP_Spec_sheet_US.pdf|MagnaClean HP spec sheet (US)
+ADEY (Adey Professional Heating Solutions)|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/ADEY_CH1_03_01723_Specification_Sheet.pdf|CH1-03-01723 specification sheet
+ADEY (Adey Professional Heating Solutions)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Adey-FL1-03-02701-ProductOverview.pdf|FL1-03-02701 product overview
+ADEY (Adey Professional Heating Solutions)|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/ADEY_FL1_03_02988_Instruction_Installation_Manual.pdf|FL1-03-02988 installation manual
+ADEY (Adey Professional Heating Solutions)|https://pexuniverse.com/uploads/literature/ad-fl1-03-02990-inst.pdf|FL1-03-02990 installation instructions
+ADEY (Adey Professional Heating Solutions)|https://pexuniverse.com/uploads/literature/ad-fl1-03-02990-br.pdf|FL1-03-02990 brochure
+ADEY (Adey Professional Heating Solutions)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Adey-FL1-03-02991-InstallInstructions.pdf|FL1-03-02991 install instructions
+ADEY (Adey Professional Heating Solutions)|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/ADEY_FL1_03_02829_Catalog.pdf|FL1-03-02829 catalog
+Airocide Systems (Akida)|https://www.shopapt.com/UserFiles/Images/PDF/2021%20Airocide%20Brochure%20-%20Reader.pdf|Airocide 2021 brochure
+Intellihot|https://intellihot.com/wp-content/uploads/2022/12/iQ3001-Submittal-2.25-Compressed.pdf|iQ3001 submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2025/04/iQ251D-Submittal-2.25.pdf|iQ251D submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/iQ251-Submittal-8.20.pdf|iQ251 submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/iQ751-Submittal-2.25-Compressed.pdf|iQ751 submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2025/07/iQ2001-iQ3001-Gen-II-IOM-07-09-2025.pdf|iQ2001 / iQ3001 Gen II IOM
+Intellihot|https://intellihot.com/wp-content/uploads/2023/04/iE1-Submittal-4.23.pdf|iE1 submittal
+Intellihot|https://intellihot.com/wp-content/uploads/2023/01/iQ751-iQ1501-Gen-II-Manual-V2.pdf|iQ751 / iQ1501 Gen II manual
+Intellihot|https://www.intellihot.com/wp-content/uploads/2022/12/iQ251D-Series-Gen-II-Manual-1.622.pdf|iQ251D Gen II manual
+Intellihot|https://res.cloudinary.com/dzhpkjoqj/image/upload/Intellihot/iQ2001-Submittal-9.23|iQ2001 submittal
+Intellihot|https://res.cloudinary.com/dzhpkjoqj/image/upload/Intellihot/iQ1501-Submittal-9.23|iQ1501 submittal
+Intellihot|https://res.cloudinary.com/dzhpkjoqj/image/upload/Intellihot/iQSeriesSpecSheet|iQ series spec sheet
+Intellihot|https://res.cloudinary.com/dzhpkjoqj/image/upload/Intellihot/iSeries-Submittal-9.23|iSeries submittal
+Intellihot|https://res.cloudinary.com/dzhpkjoqj/image/upload/Intellihot/Gen-II-Industrial-Product-Spec-Sheet-8.20|Gen II industrial spec sheet
+Intellihot|https://res.cloudinary.com/dzhpkjoqj/image/upload/Intellihot/iN501-Submittal-form-fill|iN501 submittal
+SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/swep-b4ts-en.pdf|B4T datasheet
+SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/SWEP-B12-en.pdf|B12 datasheet
+SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/SWEP-B4-en.pdf|B4 datasheet
+SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/SWEP-V26-en.pdf|V26 datasheet
+SWEP|https://www.swepgroup.com/content/dam/swep/swepweb/product/product-datasheet/SWEP-B224.pdf|B224 datasheet
+SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/SWEP-B18-en.pdf|B18 datasheet
+SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/SWEP-B185-en.pdf|B185 datasheet
+SWEP|https://www.swepgroup.com/content/dam/swep/product-datasheets/SWEP-SXB15T-en.pdf|SXB15T datasheet
+SWEP|https://cdn.shopify.com/s/files/1/0610/4108/2554/files/B25T_638520795380159853_2.pdf|B25T product sheet
+ECR Technologies|https://earthlinked.com/wp-content/uploads/2014/11/ProductGuide_02-27-17.pdf|EarthLinked product guide
+ECR Technologies|https://earthlinked.com/wp-content/uploads/2015/01/ETI-QSA-SC-410-11.10.14.pdf|QSA SC 410 spec
+ECR Technologies|https://earthlinked.com/wp-content/uploads/2015/05/ETI-QSA-SD-410_05-22-15.pdf|QSA SD 410 spec
+ECR Technologies|https://earthlinked.com/wp-content/uploads/2015/11/ETI-SSPT-60CLPS-11.20.15.pdf|System sizing and performance tables 60CLPS
+ECR Technologies|https://earthlinked.com/wp-content/uploads/2014/11/Dealer-Guide_02-27-17.pdf|Dealer guide
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionA.pdf|Caloritech catalog section A elements and specialty heaters
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionD.pdf|Caloritech catalog section D engineered products
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionF.pdf|Caloritech catalog section F controls and accessories
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/CPA_CPB_CPE_CPG_CPP_CPS_CPSS_Catalog.pdf|CP series catalog
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/CX_Catalog.pdf|CX catalog
+J.P. Lamborn|https://econtent.adhq.com/dam/Original/33/J_P_Lamborn_MHP25R6B10_Specification_Sheet.pdf|MHP25 specification sheet
+J.P. Lamborn|https://resource.gemaire.com/is/content/Watscocom/Gemaire/jp-lamborn_mf07-06_article_1389108585372_en_ss.pdf?fmt=pdf|MF07 spec sheet
+J.P. Lamborn|https://resource.bakerdist.com/is/content/Watscocom/Gemaire/jp-lamborn_amf07r8-06_article_1369225576214_en_ss.pdf|AMF07R8 spec sheet
+J.P. Lamborn|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/j/4043890/JPLamborn_ss3.pdf|Product sell sheet 3
+J.P. Lamborn|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/j/4043890/JPLamborn_ss2.pdf|Product sell sheet 2
+J.P. Lamborn|https://www.hvacquick.com/catalog_files/JPL_AMR25R8_Duct_Catalog.pdf|AMR25R8 duct catalog
+J.P. Lamborn|https://hvacquick.com/catalog_files/JPL_AMBlue_Duct_Specifications.pdf|AM Blue duct specifications
+J.P. Lamborn|https://resource.ecmdi.com/is/content/Watscocom/Gemaire/jp-lamborn_pr45r8b-07_article_3350930427793909_en_ss.pdf|PR45R8B spec sheet
+Elgen Manufacturing|https://assets.unilogcorp.com/267/ITEM/DOC/Elgen_SM0804_Specification_Sheet.pdf|SM0804 specification sheet
+Energy Labs|https://www.vertiv.cn/globalassets/products/thermal-management/vertiv-energylabs-customairhandling-br-en-na-sl-18875-web_298469_0.pdf|Energy Labs custom air handling brochure
+Edpac International|https://munters.com/globalassets/digizuite/16466-en-edpac-crac-crah-ps-en-202403pdf|Edpac CRAC / CRAH product sheet
+Wakefield Acoustics|https://cecoenviro.com/wp-content/uploads/2024/02/Wakefield-Acoustics-Corporate-Brochure-Sept-2020-V5-Pages-Web.pdf|Wakefield Acoustics corporate brochure
+Terra Universal|https://www.terrauniversal.com/media/asset-library/W/h/WhisperFlow-Product-Data-and-Submittals-1788-50-Rev21.pdf|WhisperFlow FFU product data and submittals
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/7/1788-46-Reverse-Flow-FFU-with-Dust-Pan-20260409.pdf|Reverse-flow FFU with dust pan
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/8/1800-34-CE-Fan-Filter-Unit-20260508.pdf|CE fan filter unit
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/7/1788-49-Combined-FFU-Manual-20260625.pdf|Combined FFU manual
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/7/1788-18-Room-Side-Replaceable-Fan-Filter-Unit-20250623.pdf|Room-side replaceable fan filter unit
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-1636-H.pdf|6601-1636-H FFU data sheet
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-24-H.pdf|6601-24-H FFU data sheet
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-HR.pdf|6601-22-HR FFU data sheet
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22-H-EC.pdf|6601-22-H-EC FFU data sheet
+Broad USA / Broad Group|https://broadusa.com/broad/wp-content/uploads/2026/07/BROAD-Power-Efficient-ChillerUS-Small_07232026.pdf|BROAD power efficient chiller (US)
+Broad USA / Broad Group|https://broadusa.com/broad/wp-content/uploads/2020/04/BROAD-Power-Efficient-Chiller-Catalog-2018.pdf|BROAD power efficient chiller catalog 2018
+Broad USA / Broad Group|https://broadusa.com/broad/wp-content/uploads/2021/06/1.Basic-Principles-Webinar-2021-Final.pdf|Absorption chiller basic principles
+Broad USA / Broad Group|https://www.hgpauction.com/wp-content/uploads/2014/08/Broad-X-Non-Electric-Absorption-Chiller-Model-SB5800.pdf|BROAD X non-electric absorption chiller SB5800
+Champion Cooler|https://xrefs1.plumbersstock.com/product/c/h/champion_wc50_spec_sheet-qzr1rzqcw4kz.pdf|WC50 spec sheet
+Draabe|https://www.condairgroup.com/m/0/draabe-turbofogneo-direct-room-humidification.pdf|TurboFogNeo direct room humidification
+Draabe|https://www.condair.co.uk/m/0/draabe-turbofog-4-32-nanofog-evolution-technical-manual.pdf|TurboFog 4-32 NanoFog Evolution technical manual
+Draabe|https://www.condair.com/m/0/draabe-neo-technical-document-07162013.pdf|Draabe Neo technical document
+Draabe|https://www.Condair.co.uk/m/0/draabe-nanofog-brochure-en-hh.pdf|NanoFog brochure
