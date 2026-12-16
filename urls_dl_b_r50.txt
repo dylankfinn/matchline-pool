@@ -160,3 +160,21 @@ Mitsubishi Electric (METUS)|https://hvacdirect.com/media/pdf/SB_PVA-A42AA7_PUZ-H
 Mitsubishi Electric (METUS)|https://www.trane.com/content/dam/Trane/Commercial/north-america/products-systems/vrf/Trane-Mitsubishi-Electric-Model-Number-Reference-Guide.pdf|Trane Mitsubishi Electric model number reference guide
 Mitsubishi Electric (METUS)|https://trane.com/content/dam/Trane/Commercial/north-america/products-systems/vrf/VRF-SLC047-EN_06102024.pdf|VRF-SLC047 CITY MULTI sales
 Mitsubishi Electric (METUS)|https://www.trane.com/content/dam/Trane/Commercial/global/products-systems/equipment/ductless/TR_CM_1281_08-20_S-Series_TUMY_Catalog.20200910145047749.pdf|S-Series TUMY catalog
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/PLA-AE36NL_PUY-AK36NL_Submittal_Sheet.pdf|PLA-AE36NL_PUY-AK36NL_Submittal_Sheet
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/PLA-A36EA7_PUZ-A36NKA7_Submittal_Sheet.pdf|PLA-A36EA7_PUZ-A36NKA7_Submittal_Sheet
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/PLA-A12EA7_PUZ-A12NKA7_Submittal_Sheet.pdf|PLA-A12EA7_PUZ-A12NKA7_Submittal_Sheet
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_SVZ-AP18NL.pdf|ME_SUBMITTAL_SVZ-AP18NL
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/SUBMITTAL-KA36NA2.pdf|SUBMITTAL-KA36NA2
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_SVZ-AP12NL_SUZ-AA12NL.pdf|ME_SUBMITTAL_SVZ-AP12NL_SUZ-AA12NL
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_SVZ-AP36NL.pdf|ME_SUBMITTAL_SVZ-AP36NL
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/SUBMITTAL-KA36NAHZ.pdf|SUBMITTAL-KA36NAHZ
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_SVZ-AP36NL_SUZ-AK36NLHZ.pdf|ME_SUBMITTAL_SVZ-AP36NL_SUZ-AK36NLHZ
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/SVZ-AP48NL_Service_Manual.pdf|SVZ-AP48NL_Service_Manual
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/SVZ-AP36NL_Service_Manual.pdf|SVZ-AP36NL_Service_Manual
+Mitsubishi Electric (METUS)|https://oldm1.hvacdirect.com/hvac/pdf/M_SUBMITTAL_MXZ-2C20NA2-en.pdf|M_SUBMITTAL_MXZ-2C20NA2-en
+Mitsubishi Electric (METUS)|https://images.greenbuildingadvisor.com/app/uploads/2023/07/23232427/52554_1690169067_M_SUBMITTAL_MXZ-SM36NAMHZ_en.pdf|52554_1690169067_M_SUBMITTAL_MXZ-SM36NAMHZ_en
+Mitsubishi Electric (METUS)|https://resource.gemaire.com/is/content/Watscocom/Gemaire/mitsubishi_mxz-8c48na_article_1449567148470_en_subs.pdf?fmt=pdf|mitsubishi_mxz-8c48na_article_1449567148470_en_subs
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/fam.s3.2/damprod/Original/10061/Mitsubishi_SEZ-KD09NA4_Catalog.pdf|Mitsubishi_SEZ-KD09NA4_Catalog
+Mitsubishi Electric (METUS)|https://resource.bakerdist.com/is/content/Watscocom/Gemaire/mitsubishi_mxz-3b24na-1_article_1369225212764_en_subs.pdf?fmt=pdf|mitsubishi_mxz-3b24na-1_article_1369225212764_en_subs
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/Submittal_Sheet_MXZ-SM36NL.pdf|Submittal_Sheet_MXZ-SM36NL
+Mitsubishi Electric (METUS)|https://images.greenbuildingadvisor.com/app/uploads/2020/06/16074933/SB_MXZ-3C24NA2-U1_201805_0.pdf|SB_MXZ-3C24NA2-U1_201805_0
