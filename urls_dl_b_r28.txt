@@ -371,3 +371,5 @@ Grundfos|https://api-sand.grundfos.com/literature/Grundfosliterature-1584568.pdf
 Grundfos|https://api.grundfos.com/literature/Grundfosliterature-6911458.pdf|GENIECON panel data booklet
 Grundfos|https://www.lenntech.com/uploads/grundfos/97924257/Grundfos_MAGNA3-32-100.pdf|MAGNA3 32-100 data sheet
 Grundfos|https://www.lenntech.com/uploads/grundfos/97924246/Grundfos_MAGNA3-25-80.pdf|MAGNA3 25-80 data sheet
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/loc/americas/local-literature/ebm-papst_North%20America.pdf|ebm-papst North America overview
+ebm-papst|https://www.mouser.lt/pdfdocs/RadiCal_Brochure.pdf|RadiCal centrifugal fan brochure (distributor copy)
