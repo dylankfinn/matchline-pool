@@ -123,6 +123,10 @@ def is_doc(u):
     p = urllib.parse.urlparse(u)
     if p.path.lower().endswith(DOC_EXT) or ID_DOWNLOAD.search(p.path):
         return True
+    # WordPress Download Manager: /download/<slug>/?wpdmdl=<id> serves the file
+    # (a /download/<slug>/ page alone is HTML; non-PDFs are rejected on download).
+    if "wpdmdl" in urllib.parse.parse_qs(p.query):
+        return True
     return is_pdf(u)
 
 def file_name(u):
