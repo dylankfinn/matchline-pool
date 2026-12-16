@@ -1,0 +1,9 @@
+MRCOOL|https://doxrepo.mrcool.com/mc-cat-en-01.pdf|MRCOOL product catalog
+MRCOOL|https://doxrepo.mrcool.com/mc-uni-5-sf-HP-36.pdf|Universal 36 heat pump spec sheet
+MRCOOL|https://doxrepo.mrcool.com/mc-uni-5-sf-HP-60.pdf|Universal 60 heat pump spec sheet
+MRCOOL|https://mrcool.com/wp-content/dox_repo/mc-cat-2020-en-01.pdf|MRCOOL catalog 2020
+MRCOOL|https://mrcool.com/wp-content/dox_repo/mc-uni-cc-br-en-01.pdf|Universal cooling only brochure
+MRCOOL|https://hvacquick.com/catalog_files/MrCool_UNIVERSAL_Catalog.pdf|Universal catalog
+MRCOOL|https://www.webstaurantstore.com/documents/specsheets/mrcool_a-coil_specsheet.pdf|A-coil spec sheet
+Resideo|https://customer.resideo.com/resources/techlit/TechLitDocuments/33-00000s/33-00455EFS.pdf|33-00455 technical literature
+Resideo|https://customer.resideo.com/resources/techlit/TechLitDocuments/33-00000s/33C-00455.pdf|33C-00455 technical literature
