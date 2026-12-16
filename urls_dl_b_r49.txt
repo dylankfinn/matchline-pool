@@ -12,3 +12,11 @@ ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specificat
 ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/brochures/products/Brochure_RadiCal_dc_centrifugal_fans_en.pdf|RadiCal DC centrifugal fans brochure
 ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecifcation_RadiPac_250-1000_EN.pdf|RadiPac 250-1000 tender specification
 ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/loc/americas/us/local-assets/residential-ventilation/Brochure%20RadiCal-2%20US.pdf|RadiCal US brochure
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tender_specifications_HyBlade_500-1250_EN.pdf|HyBlade 500-1250 tender specifications
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/ebmpapst_Tenderspecification_AxiBlade_630-910_EN.pdf|AxiBlade 630-910 tender specification
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecification_AxiBlade_800-910_EN.pdf|AxiBlade 800-910 tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/campaigns/exhibition-and-event-campaigns/atmosphere/AxiEco_630_910_Brochure_EN.pdf|AxiEco 630-910 brochure
+ebm-papst|https://nl.farnell.com/wcsstore/ExtendedSitesCatalogAssetStore/cms/asset/pdf/common/storefront/ebm-papst/Technology-Basic_principles.pdf|Technology basic principles
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/loc/europe/fr/brochures/Datacenter_Brochure_EN_240603.pdf|Data center brochure
+Yaskawa (HVAC drives)|https://www.cochranesupply.com/media/assets/product/documents/Yaskawa/HV60U4052CTA_Data Sheet.pdf|HV600 HV60U4052CTA data sheet
+Yaskawa (HVAC drives)|https://bim.yaskawa.com/Asset/HV600-Catalog.pdf|HV600 catalog
