@@ -220,3 +220,18 @@ EVAPCO|https://www.evapco.com/media/341295|EVAPCO document 341295
 EVAPCO|https://www.evapco.com/media/129957|EVAPCO document 129957
 EVAPCO|https://www.evapco.com/sites/evapco.com/files/2024-02/ESWA%20Closed%20Circuit%20Cooler%20Brochure.pdf|ESWA closed circuit cooler brochure
 EVAPCO|https://www.evapco.com/sites/evapco.com/files/2020-05/eco-Air-Coolers%20270B%20Dry%20Cooling.pdf|eco-Air coolers 270B dry cooling
+CaptiveAire|https://captiveaire.com/request-handler/doc/CaptiveAire_DOAS.pdf|CaptiveAire CaptiveAire_DOAS
+CaptiveAire|https://captiveaire.com/request-handler/doc/built_to_last.pdf|CaptiveAire built_to_last
+CaptiveAire|https://captiveaire.com/request-handler/doc/ca-cds.pdf|CaptiveAire ca-cds
+CaptiveAire|https://captiveaire.com/request-handler/doc/DCV_2018.pdf|CaptiveAire DCV_2018
+CaptiveAire|https://captiveaire.com/manuals/makeupair/doas-oim.pdf|CaptiveAire doas-oim
+CaptiveAire|https://www.captiveaire.com/request-handler/doc/CASLink_2018.pdf|CaptiveAire CASLink_2018
+CaptiveAire|https://captiveaire.com/request-handler/doc/CASService_CaptiveAire.pdf|CaptiveAire CASService_CaptiveAire
+CaptiveAire|https://captiveaire.com/request-handler/doc/one-system-one-source-brochure.pdf|CaptiveAire one-system-one-source-brochure
+CaptiveAire|https://captiveaire.com/manuals/electrical/scada-manual.pdf|CaptiveAire scada-manual
+CaptiveAire|https://www.captiveaire.com/Manuals/MakeUpAir/paragon-oim.pdf|CaptiveAire paragon-oim
+CaptiveAire|https://www.captiveaire.com/catalogcontent/fans/sup_ad/doc/ddc-application-guide.pdf|CaptiveAire ddc-application-guide
+CaptiveAire|https://captiveaire.com/Manuals/MakeUpAir/Compact MUA OIM.pdf|CaptiveAire Compact MUA OIM
+CaptiveAire|https://captiveaire.com/request-handler/doc/captiveaire-hvac-for-grow-rooms-flyer.pdf|CaptiveAire captiveaire-hvac-for-grow-rooms-flyer
+CaptiveAire|https://www.captiveaire.com/MANUALS/HOODS/OEM/DOC/HOODMAN.PDF|CaptiveAire HOODMAN.PDF
+Fulton Companies|https://d28lr5f94gk1xl.cloudfront.net/uploads/boiler_manufacturers_downloads/VSRT_BRO_2017-1227-1-_2.pdf|VSRT brochure
