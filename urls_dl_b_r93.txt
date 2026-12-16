@@ -131,3 +131,8 @@ Filtrine Manufacturing|https://bakeryequipment.com/genUpload/1545153019_Filtrine
 Condair Group (Nortec)|https://www.condair.co.uk/downloads/brochures/bro_condair_dehumidifiers_brochure_en_07-25.pdf|Condair dehumidifiers brochure
 Condair Group (Nortec)|https://www.condair.com/m/0/25-552-dehumidificaiton-planning-guide.pdf|Dehumidification planning guide
 Condair Group (Nortec)|https://www.condair.com/m/0/26-626-condair-dehumidifier-brochure.pdf|Condair dehumidifier brochure
+Fresh-Aire UV|https://www.kele.com/content/wp-content/uploads/2020/12/TUV-AHU-MANUAL.pdf|TUV AHU manual
+Fresh-Aire UV|https://powerequipmentdirect.com/manuals/fresh-aire-7400108a3b2dcdfdb21a771023e2ff93.pdf|Fresh-Aire UV manual
+Fresh-Aire UV|https://resource.bakerdist.com/is/content/Watscocom/Gemaire/fresh-aire-uv_tuv-100d-i_article_1367841289979_en_ii.pdf?fmt=pdf|TUV-100D-I
+Ebara Pumps Americas|https://otcindustrial.com/media/sftp_uploads/documents/brochures/EBARA/EVMSU-Series-IOM.pdf|EVMSU series IOM
+Ebara Pumps Americas|https://ebara.com/global/emi/pdf/Industry/Catalogue_GS Series Pump.pdf|GS series catalogue
