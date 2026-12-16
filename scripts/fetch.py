@@ -114,9 +114,10 @@ DOC_EXT = (".pdf", ".docx", ".doc", ".xlsx", ".xlsm")
 # Download handlers with a numeric id and no file extension, e.g. Nortek Air's
 # public literature links https://www.nortekrep.com/Document/Download/1125 and
 # Laars' https://www.laars.com/document-library/file/5094-38 and Marvair's
-# https://marvair.com/doc/40/<title>. Whatever is not
+# https://marvair.com/doc/40/<title>, and Kentico CMS attachments
+# (/getattachment/<guid>/attachment.aspx, /getattachment/.../X.pdf.aspx). Whatever is not
 # a PDF is still rejected when downloaded.
-ID_DOWNLOAD = re.compile(r"/(documents?/download|document-library/file)/\d+(-\d+)?/?$|^/doc/\d+/[^/]+$", re.I)
+ID_DOWNLOAD = re.compile(r"/(documents?/download|document-library/file)/\d+(-\d+)?/?$|^/doc/\d+/[^/]+$|/getattachment/.+\.aspx$", re.I)
 
 def is_doc(u):
     p = urllib.parse.urlparse(u)
