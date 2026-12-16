@@ -1,0 +1,3 @@
+# Public document-portal JSON lists (Fluid Topics); depth 0
+Johnson Controls (YORK)|https://docs.johnsoncontrols.com/bas/api/khub/documents|building automation and controls document list
+Johnson Controls (YORK)|https://docs.johnsoncontrols.com/industrialrefrigeration/api/khub/documents|industrial refrigeration (Frick) document list
