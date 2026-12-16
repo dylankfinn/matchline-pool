@@ -2,3 +2,10 @@
 Chromalox|https://www.chromalox.com/en/products-and-technologies/industrial-heaters-and-systems/air-and-radiant-heaters|air and radiant heaters
 Chromalox|https://www.chromalox.com/en/products-and-technologies/industrial-heaters-and-systems/air-and-radiant-heaters/industrial-unit-and-convection-heaters/industrial-unit-heaters|industrial unit heaters
 Chromalox|https://www.chromalox.com/en/products-and-technologies|products and technologies
+Chromalox|https://northstock.com/brands/chromalox/|distributor brand page (product pages link catalogs and install guides)
+Markel|https://northstock.com/brands/markel/|distributor brand page (product pages link submittals)
+TPI Corporation|https://northstock.com/brands/fostoria-markel-tpi|distributor brand page (Fostoria / Markel / TPI)
+Nationwide Coils|https://nationwidecoils.com/brochure|brochure page
+Nationwide Coils|https://nationwidecoils.com/resources|toolbox
+Preferred Utilities Manufacturing|https://www.preferred-mfg.com/products.html|products
+Vanaire|https://vanaire.com/literature/|literature page
