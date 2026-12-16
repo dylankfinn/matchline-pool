@@ -1,0 +1,27 @@
+# Downloader A r28: unit ventilator manuals (Daikin Applied), school product manuals (Airedale by Modine)
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_817_UV-AVS-V-B-R_7-15_LR.pdf/|IM 817 unit ventilator AVS installation (2015)
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_830_UV_AHF-B-V-R_7-20_LR.pdf/|IM 830 unit ventilator AHF installation
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1073-1_UV_WallSleeve_AZQ-R-U_AEQ%20Slf-Cntnd_LR.pdf/|IM 1073 unit ventilator wall sleeve
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1083-4_UV_ARQ-GRQ_SlfCntnd_024-044-048_LR.pdf/|IM 1083 self-contained unit ventilator ARQ GRQ
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1066-1_UV_LouverInstall_AZQ-R-U-AEQ_LR.pdf/|IM 1066 unit ventilator louver install
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1386.pdf|IM1386
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1399-4.pdf/|IM1399-4
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1396.pdf|IM1396
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1392.pdf|IM1392
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1065-5.pdf/|IM1065-5
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1282-1.pdf|IM1282-1
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1286-2.pdf|IM1286-2
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/OM1280-6.pdf|OM1280-6
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED%2019110-8%20MicroTech%20UV%20Unit%20Controller%20Protocol%20Information.pdf|ED 19110 MicroTech UV unit controller protocol
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%202-136.pdf|STUDY package sell sheet
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%202-504.pdf|ClassMate SchoolMate R-454B installation and service manual
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%202-501.pdf|ClassMate SchoolMate installation and service manual
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%202-595.pdf|Front plate installation manual
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%203-500.pdf|Sentinel CW HW vertical unit ventilator installation and service manual
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%202-104.pdf|ClassMate technical manual
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%202-126.pdf|SchoolMate water source heat pump technical manual
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%203-101.pdf|Sentinel technical manual
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%208-105.pdf|Ductless mini-split ceiling cassette catalog
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%205-161.pdf|Indirect fired duct furnace and make up air units
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR%207-116.pdf|Direct fired make up air units DCV DVV
+Airedale by Modine|https://modine.worksmartsuite.com/PORTAL/io_modules/IOGETIMAGE.php?type=stream&filename=AIR75-805.pdf|2025 refrigerant changes
