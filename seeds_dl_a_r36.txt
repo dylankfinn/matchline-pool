@@ -11,3 +11,10 @@ Genesis Air|https://www.genesisair.com/falcon
 Genesis Air|https://www.genesisair.com/kestrel-portable
 Genesis Air|https://www.genesisair.com/freestandingrack
 Krueger|https://www.krueger-hvac.com/public/learn/literature
+Midea Group|https://hvac.midea.com/products/vrf_r454b/
+Midea Group|https://hvac.midea.com/products/packaged/
+Midea Group|https://hvac.midea.com/products/heat_pump_modular_chiller/
+Midea Group|https://hvac.midea.com/products/air_to_water_heat_pump/
+Midea Group|https://hvac.midea.com/resource/literature_m134a/
+Midea Group|https://hvac.midea.com/resource/literature_atom_x_minivrf/
+Munters|https://www.munters.com/en-us/products-cms/coolers-humidifiers/oasis-standard

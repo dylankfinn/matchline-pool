@@ -146,3 +146,24 @@ Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literatur
 Price Industries|https://www.priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20c/spd-square-plaque-diffuser-catalog.pdf|SPD square plaque diffuser catalog
 Price Industries|https://priceindustries.com/wp-content/uploads/Assets/literature/submittals/section%20a/pdf-perforated-face-supply-diffuser-face-mounted-controllers-submittal.pdf|PDF perforated diffuser face-mounted controllers submittal
 Price Industries|https://priceindustries.com/content/uploads/assets/literature/catalogs/catalog-pages/section%20g/piping-package-catalog.pdf|Piping package catalog
+Midea Group|https://mksmart.midea.com/share/content?rowId=S01DAQAAKxoAAAAQaAgpsC0YjiptKqzPVWd9IQ%3D%3D&expireType=1|Technical manual VRF V8 heat pump standard series R454B
+Midea Group|https://mksmart.midea.com/share/content?rowId=S01DAQAAKxoAAAAQYqm5qbSgDC2ggcASD8b6hw%3D%3D&expireType=1|Service manual VRF V8 heat pump standard series R454B
+Midea Group|https://mksmart.midea.com/share/content?rowId=S01DAQAAKxoAAAAQuDYLVl8nWWL4GQQjLbBn_Q%3D%3D&expireType=1|IOM VRF standard series HP ODU installation manual
+Midea Group|https://mksmart.midea.com/share/content?rowId=S01DAQAAKxoAAAAQ0olnUdQeQQmRrWagAtbpYQ%3D%3D&expireType=1|Submittal MV8-X288V2XN10
+Midea Group|https://mksmart.midea.com/share/content?rowId=S01DAQAAKxoAAAAQ5v4vD_D1fTZzedrsXPwHNQ%3D%3D&expireType=1|Submittal MV8-X72V2XN10
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER1300-Submittal-Sheet.pdf|Fantech SER1300 ERV submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER9504-Submittal.pdf|Fantech SER9504 ERV submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER6004-Product-Overview.pdf|Fantech SER6004 product overview
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER6004-Submittal.pdf|Fantech SER6004 submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-PRIOAIR10EC-Submittal-Sheet.pdf|Fantech PRIOAIR 10 EC submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER8504-Submittal.pdf|Fantech SER8504 submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER8504-Product-Overview.pdf|Fantech SER8504 product overview
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-HERO100E-Brochure.pdf|Fantech HERO100E brochure
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-463409-Submittal-Sheet.pdf|Fantech 463409 submittal
+Systemair (incl. Fantech)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Fantech-SER1300-User-Guide.pdf|Fantech SER1300 user guide
+Systemair (incl. Fantech)|https://www.sylvane.com/cdn/shop/files/brochure-fantech-fit-80e-low-profile-erv.pdf|Fantech FIT 80E low profile ERV brochure
+Munters|https://munters.com/globalassets/digizuite/24293-en-oasis-iec-ps-en-202409pdf|Oasis IEC product sheet
+Munters|https://munters.com/globalassets/digizuite/7993-en-oasis-standard-ps-en-202110pdf|Oasis standard product sheet
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_DBA-SHA-Convector-Q_Submittal_2025-08-web.pdf|DBA-SHA convector submittal 2025-08
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_DSH-Convector-Q_Submittal_2025-08-web.pdf|DSH convector submittal 2025-08
+QMark|https://marleymep.com/wp-content/uploads/MEP_DBSL-Convector-Q_Submittal_2024-01-web.pdf|DBSL convector submittal 2024-01
