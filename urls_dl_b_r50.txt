@@ -254,3 +254,13 @@ Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Document
 Hisense HVAC|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents3/1688339_HISENSE_AMW2-18U3SFA-ODU_18MBH_HT_PMP_Catalog.pdf|AMW2-18U3SFA outdoor unit catalog
 Delhi Industries|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/606/463.1/Catalog/17384_Catalog_DELHI-DIST-FEB-13%20February%202013.pdf|AMCA certified fan catalog
 Ductmate Industries|https://cdn.bakerdist.com/ductmate_di128ga_article_1484395598371_en_cc1.pdf|Ductmate product sheet
+Seiho International|https://hvacquick.com/catalog_files/Seiho_SX_Submittal.pdf|SX exhaust fan submittal
+Seiho International|https://www.hvacquick.com/catalog_files/Seiho_SFX_Submittal.pdf|SFX exhaust fan submittal
+Seiho International|https://hvacquick.com/catalog_files/Seiho_CFX_Submittal.pdf|CFX exhaust fan submittal
+Purmo (Purmo USA / QHT)|https://www.purmo.com/docs/Purmo-technical-catalogue-panel-radiators-1-2018-EN.pdf|Panel radiators technical catalogue 2018
+Purmo (Purmo USA / QHT)|https://s3.amazonaws.com/media.blueridgecompany.com/documents/PurmoType21CVLiterature.pdf|Type 21 CV panel radiator literature
+Purmo (Purmo USA / QHT)|https://www.purmo.com/docs/Purmo-Catalogue-GB2024.pdf|Purmo catalogue 2024
+Purmo (Purmo USA / QHT)|https://purmo.com/-/media/project/publicwebsites/purmo-brand/documents/global/technical-guide-verticals_master_eng-global_240503_web.pdf|Vertical radiators technical guide
+Purmo (Purmo USA / QHT)|https://www.purmo.com/public/uat/bcd2c0f2-6156-46c6-99cd-ddcde7354507/16669/e9eebcb0362f45ca3a871e770ef2cc2c/en-files-technical-datasheet_ulow-e_master_eng-global_240125_web.pdf|Ulow-E technical datasheet
+Purmo (Purmo USA / QHT)|https://www.purmo.com/docs/purmo-technical-catalogue-decorative-bathroom-radiators-fan-convectors-2019-EE.pdf|Decorative radiators and fan convectors catalogue
+Winters Instruments|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Winters_TTD401_Catalog.pdf|TTD401 thermometer catalog
