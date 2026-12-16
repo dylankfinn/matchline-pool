@@ -149,3 +149,6 @@ Hitachi|https://www.hitachiaircon.com/us/download_datatable/297|US data sheet 29
 Hitachi|https://www.hitachiaircon.com/us/download_datatable/298|US data sheet 298
 Hitachi|https://www.hitachiaircon.com/us/download_datatable/299|US data sheet 299
 Hitachi|https://www.hitachiaircon.com/us/download_datatable/300|US data sheet 300
+Hitachi|https://www.temperzone.biz/SiteAssets/Public/6746/Hitachi_Set_Free_VRF_Au_0819LR.pdf|Set Free VRF catalogue (AU)
+Hitachi|https://temperzone.biz/SiteAssets/Public/7203/Hitachi_PPIM-2.0to6.0FA1NQ_Installation_1023.pdf|PPIM ducted indoor unit installation manual
+Hitachi|https://www.rsd.net/assets/item/2601.pdf|PAS-48BUFASDQ1 / PPIM-B48UFA1DQ ducted heat pump submittal
