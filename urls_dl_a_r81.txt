@@ -1,0 +1,4 @@
+# Downloader A r81: direct links found late in run
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/UH-SVX006A-EN_07182026.pdf|UH-SVX006A unit heater IOM
+Trane Technologies|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Installation%20Operation%20and%20Maintenance/UNT-SVX07Q-EN_06302025.pdf|UniTrane fan coil and Force-Flo cabinet heater IOM UNT-SVX07Q
+Ambi-Rad|https://www.specifiedby.com/ambirad/cabinet-heaters/AmbiRad_Cabinet-Heaters_Brochures_AmbiRad.pdf|Cabinet heaters brochure
