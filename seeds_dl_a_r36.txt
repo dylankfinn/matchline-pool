@@ -18,3 +18,28 @@ Midea Group|https://hvac.midea.com/products/air_to_water_heat_pump/
 Midea Group|https://hvac.midea.com/resource/literature_m134a/
 Midea Group|https://hvac.midea.com/resource/literature_atom_x_minivrf/
 Munters|https://www.munters.com/en-us/products-cms/coolers-humidifiers/oasis-standard
+Detroit Radiant Products|https://www.reverberray.com/documentation/
+HTP (Heat Transfer Products)|https://www.htproducts.com/elitexl.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/phoenixpluswaterheater.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/Phoenix-Multi-Fit.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/phoenix-sanitizer.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/RGH75100.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/everlast-light-duty-commercial-water-heater.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/everlast-medium-duty-commercial-water-heater.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/elitexl-vwh.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/superstor-ultramax-multisource.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/elitexl-documents.html
+HTP (Heat Transfer Products)|https://www.htproducts.com/literature.html
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/horizontal-dehumidifiers/
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/vertical-dehumidifiers/
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/product-category/dca-catalog/
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/resource-library/
+Tutco|https://tutco.com/commercial-duct/duct-heaters
+Tutco|https://tutco.com/commercial-duct/e-series-vav-duct-heaters
+Tutco|https://tutco.com/commercial-duct/e-series-round-duct-heaters
+Tutco|https://tutco.com/commercial-duct/outdoor-duct-heaters
+Tutco|https://tutco.com/commercial-duct/custom-duct-heaters
+Tutco|https://tutco.com/commercial-duct/rmc-remote-panels
+Tutco|https://tutco.com/commercial-duct/duct-accessories
+Tutco|https://tutco.com/commercial-duct/open-coil-heaters

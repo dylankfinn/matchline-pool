@@ -1,0 +1,74 @@
+# Downloader A r37: links for makers still at 0 documents (earlier runs lost or refused them); rerun
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionD.pdf|Caloritech (CCI) Section D engineered products catalog
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionF.pdf|Caloritech (CCI) Section F catalog
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionC.pdf|Caloritech catalog section C air and space heaters
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Product_Guide/Caloritech_Product_Guide.pdf|Caloritech product guide
+CCI Thermal Technologies|https://content.thermon.com/pdf/Ruffneck/Product_Guide/Ruffneck_Product_Guide.pdf|Ruffneck product guide
+CCI Thermal Technologies|https://content.thermon.com/pdf/Ruffneck/Catalog/RGX_Catalog.pdf|Ruffneck RGX catalog
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Owners_Manuals/RCH3_Owners_Manual.pdf|RCH3 owners manual
+CityScapes|https://www.arcat.com/spec-doc/cityscapes-international-inc-40042/10_82_13css/docx|Rooftop equipment screens guide specification
+Cleatech|https://www.laboratory-supply.net/wp-content/uploads/2023/10/Cleatech-Catalog-2023-Online.pdf|Cleatech catalog 2023 (distributor copy)
+Coen Burners Canada|https://acomee.com.mx/catalogos/catalogosc/COEN INDUSTRIAL GENERATION SOLUTIONS.pdf|Coen industrial generation solutions
+Draabe|https://www.condairgroup.com/m/0/draabe-turbofogneo-direct-room-humidification.pdf|Draabe TurboFog neo brochure (Condair)
+Draabe|https://www.condairgroup.com/m/0/draabe-nanofog-evolution-office-direct-room-humidification.pdf|Draabe NanoFog evolution brochure (Condair)
+Draabe|https://www.condair.ch/downloads/brochures/bro_draabe_pur-compact_en_01-2024.pdf|Draabe PUR compact brochure
+Edpac International|https://munters.com/globalassets/digizuite/16466-en-edpac-crac-crah-ps-en-202403pdf|Edpac CRAC/CRAH product sheet
+Edpac International|https://www.munters.com/globalassets/digizuite/27317-en-data-center-br-en-202503pdf|Munters data center brochure
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/grc_iceraq_series_10_data_sheet.pdf|ICEraQ Series 10 data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2022/03/grc-iceraq-series-data-sheet.pdf|ICEraQ series data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/grc_iceraq_micro_data_sheet.pdf|ICEraQ Micro data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2018/06/GRC_Data_Sheet_ICEtank_IT20-IT40.pdf|ICEtank IT20-IT40 data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/virdien-operational-considerations-guide.pdf|Operational considerations guide
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2018/06/GRC_Data_Sheet_ICEraQ_Quad-Duo-One.pdf|ICEraQ Quad Duo One data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2022/07/grc-systems-manager-fact-sheet.pdf|Systems Manager fact sheet
+Hero Fabric Duct|https://www.conklinmetal.com/wp-content/uploads/2018/10/Hero-Fabriduct-Specs-8.1-Non-Porous-wColorChart.pdf|Hero Fabriduct specs (distributor copy)
+Oxygen8|https://www.zebx.org/wp-content/uploads/2022/12/Oxygen8-Overview-Brochure-003.pdf|Overview brochure
+Oxygen8|https://www.zebx.org/wp-content/uploads/2022/12/Oxygen8-Overview-Presentation_ZebX.pdf|Overview presentation
+REHAU|https://www.rehau.com/downloads/497804/radiantheatingsystemsdesignguide-855601-rehau.pdf|Radiant Heating Systems Design Guide
+REHAU|https://www.rehau.com/downloads/497834/radiantheatingsystemsinstallationguide-855603-rehau.pdf|Radiant Heating Systems Installation Guide
+REHAU|https://www.rehau.com/downloads/714706/raupexspeedinstallationguide-855682-rehau.pdf|RAUPEX Speed installation guide
+REHAU|https://www.rehau.com:443/downloads/465022/rauboardproductinstructions-855670-rehau.pdf|RAUBOARD product instructions
+REHAU|https://www.rehau.com/downloads/714710/raupanelproductinstructions-855625-rehau.pdf|RAUPANEL product instructions
+REHAU|https://www.rehau.com:443/downloads/911654/pb-stainles-steel-manifold-product-instructions-855664-rehau.pdf|Stainless manifold instructions
+REHAU|https://www.rehau.com/downloads/478832/rauplateproductinstructions-855606-rehau.pdf|RAUPLATE product instructions
+REHAU|https://www.rehau.com/downloads/458950/radiantheatingsystemsperformancediagrams-855605-rehau.pdf|Radiant performance diagrams
+REHAU|https://www.rehau.com/downloads/381998/technical-tabs-thermally-activated-building-structures.pdf|TABS technical guide
+REHAU|https://rehau.com/downloads/499222/radiantheatingcoolingspecification-rehau.pdf|Radiant Heating/Cooling Specification
+REHAU|https://www.rehau.com/downloads/497322/heatexchangerproductinstructions-rehau.pdf|Heat exchanger product instructions
+Sheet Metal Connectors Inc|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Spin%20In%20Specification%20Sheet.pdf|Spin-in specification sheet (distributor)
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/K_IOM_30_Manual_01062021_1.pdf|K & STK High Intensity Heater IOM
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/MT_MTA_SMT_IOM_10_FULL_MANUAL_08082022_14.pdf|True Dual Low Intensity Heater Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/MT_OS_A_IOM_1_FULL_MANUAL_08232022_2.pdf|Original Style True Dual Heater Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/ST_V_G_O_A_IOM_1_FULL_MANUAL_08082022_5.pdf|Suntube IV STG/U Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/SST_IOM_22_FULL_MANUAL_08082022_5.pdf|Suntube Stainless Steel Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/RH_IOM_18a_FULL_MANUAL_08082022.pdf|Residential Garage Heater RHG/U Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/PCTH-IOM-9%20MANUAL.pdf|Compact Tube Heater Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/DJTE_IOM_10.pdf|DJTE IOM (Honeywell)
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/DJTE_F_IOM_10.pdf|DJTE-F IOM (Fireye)
+Solaronics|https://solaronicsusa.com/pdf/tube-heaters/thermostatic-control/132026-4%20Standard%20Thermostat.pdf|Standard Thermostat
+Solaronics|https://solaronicsusa.com/assets/files/00K2_10_005_1_Heat_Shield_for_K_70_K_100.pdf|Heat Shield for K-70/K-100
+Terra Universal|https://www.terrauniversal.com/media/asset-library/W/h/WhisperFlow-Product-Data-and-Submittals-1788-50-Rev21.pdf|WhisperFlow FFU product data and submittals
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/7/1788-49-Combined-FFU-Manual-20260625.pdf|FFU manual
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-1636-H.pdf|6601-1636-H
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22A-H-EC.pdf|6601-22A-H-EC
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-24-H.pdf|6601-24-H
+Terra Universal|https://www.terrauniversal.com/media/asset-library/s/t/std2-unheated_submittal_package.pdf|STD2 unheated air curtain submittal package
+Tricon Piping Systems|https://www.aecinfo.com/triconinsulpex-pdf-1005204/file-files/TriconInsulpex.pdf|Insulpex brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconpvc-pdf-1005200/file-files/TriconPVC.pdf|PVC brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconductile-pdf-1005201/file-files/TriconDuctile.pdf|Ductile brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconcomposite-pdf-1005183/file-files/TriconComposite.pdf|Composite brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconpoly-pdf-1005205/file-files/TriconPoly.pdf|Poly brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconfrp-pdf-1005199/file-files/TriconFRP.pdf|FRP brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconcopper-pdf-1005198/file-files/TriconCopper.pdf|Copper brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconsteel-conplus-pdf-1005181/file-files/TriconSteel-ConPlus.pdf|Steel Con-Plus brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconsteel-250-pdf-1005197/file-files/TriconSteel-250.pdf|Steel 250 brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconsubzero-pdf-1005202/file-files/TriconSubZero.pdf|SubZero brochure
+Wakefield Acoustics|https://cecoenviro.com/wp-content/uploads/2024/02/Wakefield-Acoustics-Corporate-Brochure-Sept-2020-V5-Pages-Web.pdf|Wakefield Acoustics corporate brochure
+Wakefield Acoustics|https://cecoenviro.com/resources/wakefield-attenuator-flyer-2024|Wakefield attenuator flyer 2024 (CECO)
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19d.pdf|MH-Z19D manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19e.pdf|MH-Z19E manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19b.pdf|MH-Z19B manual
+Winsen|https://www.winsen-sensor.com/d/files/MH-Z19B.pdf|MH-Z19B datasheet
+Winsen|https://www.winsen-sensor.com/d/files/zph02-particles-and-voc-module-manual-v1_0.pdf|ZPH02 particles and VOC module manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/zphs01b.pdf|ZPHS01B air quality module manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/zp16.pdf|ZP16 air quality module manual

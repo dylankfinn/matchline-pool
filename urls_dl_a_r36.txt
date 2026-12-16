@@ -167,3 +167,111 @@ Munters|https://munters.com/globalassets/digizuite/7993-en-oasis-standard-ps-en-
 QMark|https://www.marleymep.com/wp-content/uploads/MEP_DBA-SHA-Convector-Q_Submittal_2025-08-web.pdf|DBA-SHA convector submittal 2025-08
 QMark|https://www.marleymep.com/wp-content/uploads/MEP_DSH-Convector-Q_Submittal_2025-08-web.pdf|DSH convector submittal 2025-08
 QMark|https://marleymep.com/wp-content/uploads/MEP_DBSL-Convector-Q_Submittal_2024-01-web.pdf|DBSL convector submittal 2024-01
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/10/Product-Catalog.pdf|Condensed product catalog
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/09/LBCL3_CL3SeriesBrochure_0918.pdf|CL3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/09/LBCX3_CX3SeriesBrochure_9-18.pdf|CX3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LBDES3_DES3-Series-Brochure.pdf|DES3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/02/LBDET3_DET3-Brochure_1-19.pdf|DET3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2021/06/LBDSR_DSR-Series-Brochure_4-21.pdf|DSR tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/02/LBDSRF_DSRF-Series-Brochure.pdf|DSRF tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LBDST_DST-Series-Brochure.pdf|DST tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/lbdx3l_dx3l_series_brochure.pdf|DX3L tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LBDXSS_DX2-SS-Series-Brochure.pdf|DX2 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/lbhl3_hl3_series_brochure.pdf|HL3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LBHLSS_HL2-SS-Series-Brochure.pdf|HL2 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/02/LBHLV_HLVSeriesBrochure_02-19.pdf|HLV tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LBLD3_LD3-Brochure_2-14.pdf|LD3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LBLS3_LS3-Brochure_2-14.pdf|LS3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/02/LBMP3_MP3SeriesBrochure.pdf|MP3 tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LBSV_SV-Brochure_10-11.pdf|SV tube heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LBDR_DR-Series-Brochure_4-11.pdf|DR high intensity brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2021/09/LBELX_ELX-Series-Brochure.pdf|ELX electric heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/12/ELD-Series-Brochure.pdf|ELD electric heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2026/06/LBHRE_HRE-Series-Brochure.pdf|HRE electric heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/10/bah_brochure.pdf|BAH electric heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/09/LBDGS_DGS-Series-Brochure_918.pdf|DGS electric heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LBDSS_DSS-Series-Brochure.pdf|DSS electric heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LBFA_FA-Series-Unit-Heater-Brochure_11-13_r1.pdf|FA unit heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LBUH_UH-Series-Unit-Heater-Brochure_11-13_r1.pdf|UH unit heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2025/03/LBUHFASS_UH_FA-SS-Series-Brochure.pdf|UH FA stainless unit heater brochure
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2026/07/LBCDSP_TH-DSP-Controller-Cut-Sheet.pdf|TH-DSP controller cut sheet
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/03/LIOCL3_CL3-Series-IOPM_Rev-25417.pdf|CL3 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/03/LIOCX3_CX3-Series-IOPM_Rev-25417.pdf|CX3 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/liodes3_v814.pdf|DES3 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/liodet3_v814.pdf|DET3 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/02/LIODSRF_DSRF-Series-Manual_Rev33823.pdf|DSRF manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2021/06/LIODSRL_DSRL-Series-Manual_Rev-32319.pdf|DSRL manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2021/06/LIODSRS_DSRS-Series-Manual_Rev-32319.pdf|DSRS manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/09/LIODST_DST-Series-Manual.pdf|DST manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/01/LIODX2a_DX2-SS-Manual.pdf|DX2 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2023/04/LIODX3L_DX3L-Manual_16215V6-15_10-25.pdf|DX3L manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2023/04/LIOGTa_General-Manual_Rev-25711_10-25.pdf|V2 general tube heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2023/04/LIOGT3_General-Manual_Rev-10211_5-26.pdf|V3 general tube heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LIOHL2a_HL2-Manual-SS_24414V9-14_8-13_r3_9-14.pdf|HL2 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2023/04/LIOHL3_HL3-Series-Manual_21314_5-26.pdf|HL3 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/liohlva_r21711.pdf|HLV manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/11/LIOLD3_LD3-Series-Manual-r31216.pdf|LD3 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/11/LIOLS3_LS3-Series-Manual_r31216.pdf|LS3 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/02/LIOMP3_MP3-Series-Modulating-Manual_Rev-33123.pdf|MP3 modulating manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/11/LIOQTD2_IOPM_Rev.-26416.pdf|QTD2 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/11/LIOQTS2_IOPM_Rev.-27716.pdf|QTS2 manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/liosva_18111.pdf|SV manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2023/04/LIODR_DR-Series-Manual_23014_10-25.pdf|DR high intensity manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/BAH-Series-Manual.pdf|BAH electric heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LIODGS_DGS-Series-Manual29515.pdf|DGS electric heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/09/LIODSS_DSS-Series-Manual12118.pdf|DSS electric heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2021/09/LIOELX_ELX-Series-Manual_Rev-17720.pdf|ELX electric heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/12/LIOELD_ELD-Series-Manual_Rev-33924.pdf|ELD electric heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2026/08/LIOHRE_HRE-Series-Manual_Rev-15226.pdf|HRE electric heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/11/LIOFA_FA-IOPM_8-13_r3.pdf|FA unit heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/liouh_05313.pdf|UH unit heater manual
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/03/LSCL3_CL3-Submittal_FORM.pdf|CL3 submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/03/LSCX3-_CX3-Submittal_FORM.pdf|CX3 submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSDES3_DES3-Submittal-New_FULL-PACKAGE.pdf|DES3 submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSDET3_DET3-Submittal-New_FULL-PACKAGE.pdf|DET3 submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/02/LSDSRF_DSRF-Submittal-New_FULL-PACKAGE.pdf|DSRF submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2021/06/LSDSRL-Submittal_3-21.pdf|DSRL submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2021/06/LSDSRS-Submittal_3-21.pdf|DSRS submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2017/10/LSDST_FORM.pdf|DST submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSDX3L_DX3L-Submittal-New_FULL-PACKAGE.pdf|DX3L submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LSDXSB_SUBMITTAL_FORM.pdf|DX2-SB submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LSDXSS_SUBMITTAL_FORM.pdf|DX2-SS submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSHL3_HL3-Submittal-New_FULL-PACKAGE.pdf|HL3 submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LSHLSB_Submittal_FORM.pdf|HL2-SB submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LSHLSS_Submittal_FORM.pdf|HL2-SS submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/09/LSHLV_FORM.pdf|HLV submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LSLD3_LD3-Submittal-FORM.pdf|LD3 submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LSLS3_LS3-Submittal-FORM.pdf|LS3 submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2024/02/LSMP3_MP3-Submittal_FULL-PACKAGE.pdf|MP3 submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LSSV_SV-Submittal-FORM.pdf|SV submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSDR_DR-Submittal-New_FULL-PACKAGE.pdf|DR submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2019/01/LSBAH_Submittal_FORM.pdf|BAH submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/05/LSDGS_DGSDS-FORM.pdf|DGS submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2018/04/LSDSS_DSS-Series-Submittal_FORM.pdf|DSS submittal
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSELX24_ELX-24-Submittal_FULL-PACKAGE.pdf|ELX 24 submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSELX33_ELX-33-Submittal_FULL-PACKAGE.pdf|ELX 33 submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSELX46_ELX-46-Submittal_FULL-PACKAGE.pdf|ELX 46 submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSFA_FA-Submittal-New_FULL-PACKAGE.pdf|FA unit heater submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2022/11/LSUH_UH-Submittal-New_FULL-PACKAGE.pdf|UH unit heater submittal package
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2016/06/LIODEG_Design-Engineering-Guide_12-15.pdf|Engineering and application design guide
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2023/04/LIOEDG_Electric-Heater-Design-Guide.pdf|Electric heater design guide
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2020/06/LTL009_Radiant-Efficiency.pdf|AHRI 1330 radiant efficiency
+Detroit Radiant Products|https://www.reverberray.com/wp-content/uploads/2020/09/LTL006_Understanding-Efficiencies.pdf|Understanding efficiencies
+HTP (Heat Transfer Products)|https://htproducts.com/literature/HTP_MKTLIT-210_Water_Heating_Catalog_09.22.26.pdf|Water heating product catalog
+HTP (Heat Transfer Products)|http://www.htproducts.com/literature/mktlit-103.pdf|Elite XL brochure and specifications
+HTP (Heat Transfer Products)|http://www.htproducts.com/literature/HTP_EliteMAX_Brochure_H_MKTLIT-14_REV_110926.pdf|EliteMAX brochure
+HTP (Heat Transfer Products)|http://www.htproducts.com/literature/HTP_EliteMAX_Submittal_H_MKSD-6_REV_110326.pdf|EliteMAX submittal
+HTP (Heat Transfer Products)|https://www.htproducts.com/literature/420012040200_IOM_HCW400_1M.pdf|EliteMAX HCW400-1M installation manual
+HTP (Heat Transfer Products)|https://www.htproducts.com/literature/420019018700_LP_Conversion_Instructions_EliteMax_HCW400-1000_2026.07.31.pdf|EliteMAX LP conversion instructions
+HTP (Heat Transfer Products)|https://www.htproducts.com/literature/420030066700_HTP_Warranty_Gas_Products_2026.06.21.pdf|Gas products warranty
+HTP (Heat Transfer Products)|http://www.htproducts.com/literature/MKTLIT-68_HTP_Phoenix-Phoenix_Multifit_10.19.25.pdf|Phoenix and Phoenix Multi-Fit spec sheet
+HTP (Heat Transfer Products)|https://www.htproducts.com/literature/lp-354.sub.pdf|Phoenix submittal
+HTP (Heat Transfer Products)|http://www.htproducts.com/literature/lp-727.pdf|ELU EFTU 0-10V clip-in board
+HTP (Heat Transfer Products)|https://htproducts.com/literature/lp-743.pdf|ELU EFTU cascade kit
+Dehumidifier Corporation of America|https://dehumidifiercorp.com/wp-content/uploads/Company-Brochure-.pdf|DCA company brochure
+Tutco|https://d3dmuhgh3oppig.cloudfront.net/media/images/page_media/3c7e553a-6560-4095-bb15-ad85f41e8dbb.pdf|Duct heater experience brochure
+Tutco|https://d3dmuhgh3oppig.cloudfront.net/media/images/page_media/b4e111e6-ba56-446f-b21b-bb213273c047.pdf|E-Series duct heater installation guide
+Tutco|https://d3dmuhgh3oppig.cloudfront.net/media/files/2024/8/14/tutco-e-series-duct-heater-engineering-spec-03a3d71c.pdf|E-Series duct heater engineering spec
+Tutco|https://d3dmuhgh3oppig.cloudfront.net/media/airflow-switch-troubleshooting-218c9f0e.pdf|Airflow switch troubleshooting
+Tutco|https://d3dmuhgh3oppig.cloudfront.net/media/images/page_media/thermal-limits-troubleshooting-d74de319.pdf|Thermal limits troubleshooting
+Tutco|https://d3dmuhgh3oppig.cloudfront.net/media/images/page_media/vertical-rack-troubleshooting-307baccc.pdf|Vertical rack troubleshooting
