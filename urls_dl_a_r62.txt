@@ -1,0 +1,4 @@
+# Munters brochures
+Munters|https://munters.com/globalassets/digizuite/27317-en-data-center-br-en-202501pdf|Data center brochure
+Munters|https://munters.com/globalassets/digizuite/19618-en-fa6-br-en-202404pdf|FA6 brochure
+Munters|https://munters.com/globalassets/digizuite/19675-en-humidification-and-cooling-br-en-202406pdf|Humidification and cooling brochure
