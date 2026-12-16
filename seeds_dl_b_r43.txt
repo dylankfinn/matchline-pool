@@ -10,3 +10,4 @@ Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/commerc
 Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/commercial/dvm-s2-max-heat
 Samsung Electronics (HVAC incl. FläktGroup)|https://www.samsunghvac.com/commercial/DVM_S2Plus
 Heatrim|https://www.literature.mestek.com/dms/Sterling%20Residential%20Hydronics/Heatrim/
+Vertiv (Thermal)|https://www.vertiv.com/en-in/support/parts-documentation/thermal-parts-manuals/room-cooling/liebert-dse

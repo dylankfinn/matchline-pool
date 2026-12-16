@@ -65,3 +65,20 @@ Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/
 Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/c3000-r4-2021.pdf|B&G c3000-r4-2021
 Xylem (Bell & Gossett)|https://prod.xylem.com/siteassets/brand/bell-amp-gossett/resources/curve/c750-r4-2021.pdf|B&G c750-r4-2021
 Xylem (Bell & Gossett)|https://amp.xylem.com/asset/d53986c3-c471-46d0-8fbb-8e63bc87534c/CBS-Data-Center-Brochure_Single_LowRes.pdf|CBS data center brochure
+Vertiv (Thermal)|https://www.vertiv.com/4ab720/globalassets/products/thermal-management/room-cooling/liebert-dse-50-165kw-user-manual_0.pdf|liebert-dse-50-165kw-user-manual_0
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-dse-250kw-installer-user-guide.pdf|liebert-dse-250kw-installer-user-guide
+Vertiv (Thermal)|https://vertiv.com/4922fe/globalassets/products/thermal-management/room-cooling/liebert-dse-80-165kw-23-43-tons-downflow-system-design-manual.pdf|liebert-dse-80-165kw-23-43-tons-downflow-system-design-manual
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/outdoor-packaged-systems/liebert-dse-packaged-solution-system-design-catalog.pdf|liebert-dse-packaged-solution-system-design-catalog
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/outdoor-packaged-systems/liebert-dse-dp060-packaged-solution-installeruser-guide.pdf|liebert-dse-dp060-packaged-solution-installeruser-guide
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-econophase-pumped-refrigerant-economizer/liebert-dse-60hz-user-manual--r0914-sl-18925.pdf|liebert-dse-60hz-user-manual--r0914-sl-18925
+Vertiv (Thermal)|https://www.vertiv.com/4ad049/globalassets/products/thermal-management/outdoor-packaged-systems/liebert-dse-freecooling-system-400kw-rooftop/liebert-dse-packaged-solution-user-guide-sl-71286.pdf|liebert-dse-packaged-solution-user-guide-sl-71286
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/outdoor-packaged-systems/liebert-dse-packaged-solution-installeruser-guide.pdf|liebert-dse-packaged-solution-installeruser-guide
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-dse---dx-cooling-and-refrigerant-economizer-system-80kw--150kw.pdf|liebert-dse---dx-cooling-and-refrigerant-economizer-system-80kw--150kw
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-ds-5060hz-user-manual.pdf|liebert-ds-5060hz-user-manual
+Vertiv (Thermal)|https://www.vertiv.com/4b0280/globalassets/products/thermal-management/outdoor-packaged-systems/liebert-dse060-data-sheet-sl-70396.pdf|liebert-dse060-data-sheet-sl-70396
+Vertiv (Thermal)|https://www.vertiv.com/globalassets/products/thermal-management/room-cooling/liebert-ds-28-105kw-8-30-tons-system-design-manual.pdf|liebert-ds-28-105kw-8-30-tons-system-design-manual
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/bElwYjjaeRIhUbBJxT~jHg/content|Siemens damper actuator document bElwYjjaeRIhUbBJxT~jHg
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/ZwAdwxBVN0d4MZJ9l1zpJw/content|Siemens damper actuator document ZwAdwxBVN0d4MZJ9l1zpJw
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/O~G83K~kkSY~aLACbmWmKw/content|Siemens damper actuator document O~G83K~kkSY~aLACbmWmKw
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/YkzcCW~eaBd08rPL2DuR7A/content|Siemens damper actuator document YkzcCW~eaBd08rPL2DuR7A
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/XmVQN1vbYrRy3zyNfD4pmg/content|Siemens damper actuator document XmVQN1vbYrRy3zyNfD4pmg
