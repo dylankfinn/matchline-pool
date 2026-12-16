@@ -706,3 +706,26 @@ Samsung Electronics (HVAC incl. FläktGroup)|https://partnerhub.samsung.com/sfc/
 Samsung Electronics (HVAC incl. FläktGroup)|https://manuals.plus/m/c18291bbd03ffde528ccccd80189d24cb62cd12a97138be5c7b8686cf6b2fad1|AM048NXMDCR/AA DVM S Eco heat recovery submittal (copy)
 Samsung Electronics (HVAC incl. FläktGroup)|https://manuals.plus/m/1cfbfb04347484490ef90f264a826410e495ed9ab383dfa18622d281cb7a6376|FJM series 3-port condensing unit submittal (copy)
 Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/lt/documents/TDB%20VRF%20ODU%20DVM%20S2%20(R410A,%2050Hz,%20HP)%20for%20Baltics_Ver.1.0_240820.pdf|DVM S2 heat pump ODU technical data book (EU)
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/T_SUBMITTAL_DRX-16_en.pdf|DRX-16 submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/T_Submittal_TPEFYP048OA140A.pdf|TPEFYP048OA140A submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10009/T_%20Submittal_TAR-40MAAU.pdf|TAR-40MAAU submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/T_Submittal_FBM_Series_Filter_Boxes.pdf|FBM series filter boxes submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/TPKFYP030KM142A_Submittal.pdf|TPKFYP030KM142A submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/T_SUBMITTAL_TPKFYP008LM140B.pdf|TPKFYP008LM140B submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/T_%20Submittal_TAR-41MAAU.pdf|TAR-41MAAU submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/M_PUHY-EP%2072-168%20A1_PARTS.pdf|PUHY-EP 72-168 A1 parts catalog
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_PKA-A_KA8_SERVICE.pdf|PKA-A KA8 service manual
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/SH_HWE1402A_AE-200A_AE-200E.pdf|AE-200A/E service handbook
+Mitsubishi Electric (METUS)|https://www.mitsubishitechinfo.ca/sites/default/files/SH_PURY-P-TGMU-A_(HWE05020)_1.pdf|PUHY/PURY-P TGMU-A service handbook (Canada)
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/T_TPEFY-PMH140A_SERVICE_HWE1852A.pdf|TPEFY-PMH140A service manual
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/T_TPLFY-NFMU-E_SERVICE_TCHT003.pdf|TPLFY NFMU-E service manual
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/T_PLA_A_EA8_SERVICE.pdf|PLA-A EA8 service manual
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10003/M_PDFY-P~NMU-E_SERVICE_HWE05160_2005-08.pdf|PDFY-P NMU-E technical and service manual
+Mitsubishi Electric (METUS)|https://cdn.agilitycms.com/mesca/productdownloads/city-multi_next-gen_series_section_booklet.9.15.20.pdf|CITY MULTI next generation units booklet (Canada)
+Mitsubishi Electric (METUS)|https://cdn.agilitycms.com/mesca/productdownloads/mem-202104-e-p-series-catalogue.pdf|P-Series catalogue (Canada)
+Mitsubishi Electric (METUS)|https://cdn.agilitycms.com/mesca/pdfs-hvac/mesca_m-and-p-series-warranty-2019_en.pdf|M and P-Series warranty (Canada)
+Mitsubishi Electric (METUS)|https://cdn.agilitycms.com/mesca/mem-201907-e-bc-brochure-generic_lr_2.18.22.pdf|Commercial HVAC solutions brochure (Canada)
+Mitsubishi Electric (METUS)|https://cdn.agilitycms.com/mesca/city-multi_controllers_section_booklet_fin.pdf|CITY MULTI controllers booklet (Canada)
+Mitsubishi Electric (METUS)|https://cdn.agilitycms.com/mesca/productdownloads/mem-202009-e-corporate-brochure.pdf|Corporate brochure (Canada)
+Mitsubishi Electric (METUS)|https://greenbuildingadvisor.com/sites/default/files/PVA-A36AA7___PUZ-HA36NHA5_Product_Data_Sheet-en-2.pdf|PVA-A36AA7 / PUZ-HA36NHA5 product data sheet (copy)
+Mitsubishi Electric (METUS)|https://images.greenbuildingadvisor.com/app/uploads/2020/06/16074933/SB_MXZ-3C24NA2-U1_201805_0.pdf|MXZ-3C24NA2-U1 submittal (copy)
