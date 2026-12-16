@@ -10,3 +10,11 @@ Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/con
 Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://parker.com/Literature/IGFG/PDF-Files/SmogHog-PSH-Modular-ESP-Mist-Collector-Brochure-PH1904-038.pdf|SmogHog PSH modular ESP brochure
 Coen Burners Canada|https://acomee.com.mx/catalogos/catalogosc/COEN INDUSTRIAL GENERATION SOLUTIONS.pdf|Coen industrial generation solutions
 Sunpentown (SPT Appliance)|https://assets.ajmadison.com/ajmadison/itemdocs/SD-52PE.72PE_manual.pdf|SD-52PE / SD-72PE dehumidifier manual
+Breidert Air Products|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/389/290.0/Catalog/HRE_0107_Breidert.pdf|HRE catalog
+Breidert Air Products|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/402/303.0/Catalog/Breidert%20FF_FFC0107%20January%202007.pdf|FF FFC catalog
+Breidert Air Products|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/1037/836.0/Catalog/TXD%20January%202007.pdf|TXD catalog
+Breidert Air Products|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/1032/831.0/Catalog/LPD-RED%20January%202007.pdf|LPD RED catalog
+Breidert Air Products|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/1041/840.0/Catalog/FF-FFC%20January%202007.pdf|FF FFC catalog 2007
+Breidert Air Products|https://www.fjevans.net/fjeec/images/red-c.pdf|RED catalog
+Breidert Air Products|https://www.fjevans.net/fjeec/images/txd-c.pdf|TXD catalog
+Breidert Air Products|https://www.fjevans.net/fjeec/images/ubs-c.pdf|UBS catalog
