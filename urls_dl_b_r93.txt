@@ -148,3 +148,5 @@ Phoenix Mfg|https://resource.gemaire.com/is/content/Watscocom/Gemaire/phoenix_h8
 Phoenix Mfg|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Commercial%20Aero%20Cool.pdf|Commercial Aero Cool
 Phoenix Mfg|https://resource.gemaire.com/is/content/Watscocom/Gemaire/phoenix_is500_article_1379329960387_en_ccs.pdf?fmt=pdf|IS500
 Phoenix Mfg|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Commercial-Aspen-Coolers-Spec-Sheet.pdf|Commercial Aspen coolers spec sheet
+Winters Instruments|https://delvalcontrols.com/wp-content/uploads/WintersFullCatalog2024.pdf|Winters full catalog 2024
+Austin Air Systems|https://s3-assets.sylvane.com/media/documents/products/austin-air-healthmate-plus-specification-sheet.pdf|HealthMate Plus specification sheet
