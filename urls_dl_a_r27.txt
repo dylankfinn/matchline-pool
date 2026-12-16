@@ -1,0 +1,48 @@
+# Downloader A r27: electric heat submittals, flyers and manuals from the maker's own site
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_MWUH-UnitHeat-Q_Submittal_2025-01-web.pdf|MWUH unit heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_IUH-UnitHeat-Q_Submittal_2025-05-web.pdf|IUH unit heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_CUS900-UnitHeat-Q_Submittal_2026-07-web.pdf|CUS900 cabinet unit heater submittal 2026
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_THX-Convector-Q_Submittal_2025-03-web.pdf|THX convector submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_QMKC-Baseboard-Q_Submittal_2023-12-web.pdf|QMKC baseboard submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_2500-Baseboard-Q_Submittal_2023-12-web.pdf|2500 baseboard submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_DSH-Convector-Q_Submittal_2024-01-web.pdf|DSH convector submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_DBSL-Convector-Q_Flyer_2025-08-web.pdf|DBSL convector flyer
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_DBA-SHA-Convector-Q_Submittal_2025-03-web.pdf|DBA SHA convector submittal
+QMark|https://marleymep.com/wp-content/uploads/Instruction-Manual_ENM-4154-01-ThermazoneThin-Qmark.pdf|ThermazoneThin instruction manual
+QMark|https://www.marleymep.com/wp-content/uploads/5200-2452-006.pdf|instruction manual 5200-2452-006
+QMark|https://marleymep.com/wp-content/uploads/5200-2288-001_1.pdf|instruction manual 5200-2288-001
+QMark|https://www.marleymep.com/wp-content/uploads/5200-2409-002.pdf|instruction manual 5200-2409-002
+QMark|https://www.marleymep.com/wp-content/uploads/5200-2397-007.pdf|instruction manual 5200-2397-007
+QMark|https://www.marleymep.com/wp-content/uploads/5200-2452-004_2_1.pdf|instruction manual 5200-2452-004
+QMark|https://marleymep.com/wp-content/uploads/5200-11227-000_Final.pdf|instruction manual 5200-11227-000
+QMark|https://marleymep.com/wp-content/uploads/DuctHeat-InstallationInstructions.pdf|duct heater installation instructions
+QMark|https://marleymep.com/wp-content/uploads/5200-2487-003.pdf|instruction manual 5200-2487-003
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_CPL-Convector-B_Submittal_2025-11-web.pdf|CPL convector submittal 2025
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_BWD-HEP-B_Submittal_2026-06-web.pdf|BWD submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_FFCH-CeilingHeat-B_Submittal_2025-10-web.pdf|FFCH ceiling heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_Thermazone-RadiantHeat-B_Submittal_2025-04-web.pdf|Thermazone radiant submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_JFK-RadiantHeat-B_Submittal_2025-04-2-web.pdf|JFK radiant submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_ThermazoneThin-RadiantHeat-B_Submittal_2025-05-web-1.pdf|ThermazoneThin radiant submittal
+Berko|https://www.marleymep.com/wp-content/uploads/Submittal_IHD-CeilingFan-B_2024-06_v1-Fillable.pdf|IHD ceiling fan submittal
+Berko|https://marleymep.com/wp-content/uploads/MEP_VFK-Wallheat-B_Submittal_2025-03-web.pdf|VFK wall heater submittal
+QMark|https://marleymep.com/wp-content/uploads/DuctHeat-EngineeringSpecification.pdf|duct heater engineering specification
+QMark|https://marleymep.com/wp-content/uploads/zss-mdhss_final_0.pdf|duct heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/Submittal_EFF-CeilingHeat-Q_2026-06_v1-Fillable.pdf|EFF ceiling heater submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_ExplosionProof-Convector-HEP-Q_Submittal_2024-11-web.pdf|explosion proof convector submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_GUX-HEP-Q_Submittal_2025-03-web.pdf|GUX explosion proof unit heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_RUX-HEP-B_Submittal_2025-03-web.pdf|RUX explosion proof unit heater submittal
+Berko|https://marleymep.com/wp-content/uploads/MEP_ExplosionProof-Convector-HEP-B_Submittal_2024-11-web.pdf|explosion proof convector submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_QX-HEP-Q_Flyer_2025-03-web-1.pdf|QX flyer
+QMark|https://marleymep.com/wp-content/uploads/ZSS-QWDUH_0617.pdf|QWDUH washdown unit heater submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_GUX-HEP-Q_Flyer_2025-03-web.pdf|GUX flyer
+QMark|https://marleymep.com/system/files/node/file/field-file/Submittal_THERMAZONE-RadiantHeat-2-QMark.pdf|Thermazone radiant submittal
+QMark|https://www.marleymep.com/wp-content/uploads/5200-2474-000.pdf|instruction manual 5200-2474-000
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_AWH-Wallheat-Q_Submittal_2025-03-web.pdf|AWH wall heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/Submittal_EFQ-Wallheat-Q_2025-03_v1-Fillable.pdf|EFQ wall heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_CWH3000-WallHeat-Q_Submittal_2025-05-web.pdf|CWH3000 wall heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_SSAR-WallHeat-Q_Submittal_2025-07-web.pdf|SSAR wall heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_CWH1000-WallHeat-Q_Submittal_2026-01-web.pdf|CWH1000 wall heater submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_SED-WallHeat-Q_Submittal_2024-01-web.pdf|SED wall heater submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_SSHO-WallHeat-Q_Submittal_2024-11-web.pdf|SSHO wall heater submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_LFK-Wallheat-Q_Submittal_2025-03-web.pdf|LFK wall heater submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP_COS-E-Wallheat-Q_Submittal_2024-11-web.pdf|COS-E wall heater submittal
