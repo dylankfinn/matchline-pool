@@ -346,3 +346,15 @@ Soler & Palau|https://www.solerpalau-usa.com/documents/Specsheet/UBB-UBX.pdf|Spe
 Soler & Palau|https://www.solerpalau-usa.com/documents/Specsheet/UBS.pdf|Spec sheet UBS
 Soler & Palau|https://www.solerpalau-usa.com/documents/Specsheet/UBSRD-UBSRD-P.pdf|Spec sheet UBSRD-UBSRD-P
 Soler & Palau|https://www.solerpalau-usa.com/documents/Specsheet/UBSRD-HT.pdf|Spec sheet UBSRD-HT
+Metal Industries (Metalaire)|https://www.metalaire.com/doc/catalog-info-brochures-15838.pdf|Metalaire product handbook
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1596827428/5b294f9467c0d0489028b276/DVMChillerIntroandBasicInstallRev2.0.pdf|DVM Chiller intro and basic install training
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1594418095/5b294f9467c0d0489028b276/Full%20Color%20DVM%20S%20Installation%20and%20Startup%20Training%20V12302019.pdf|DVM S installation and startup training (full color)
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1556721190/5b294f9467c0d0489028b276/DVMS%20Adv%20Serv%20and%20Trble%20Pt%20II%20Rev%202%20handout.pdf|DVM S advanced service and troubleshooting part II
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1605224153/5b294f9467c0d0489028b276/RLC_5_5_Basic_Serv___Trbl__Rev_1_4.pdf|RLC basic service and troubleshooting
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1622831152/5b294f9467c0d0489028b276/Controls%20product%20overvierw%20course_6_4_2021_JDLP_V2.pdf|Controls product overview
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1618950228/5b294f9467c0d0489028b276/ECO11IntroInstallCommRev35.pdf|DVM S Eco intro, install and commissioning training
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1603389608/5b294f9467c0d0489028b276/Tenth_and_Main_Samsung_VRF_CaseStudy.pdf|VRF case study
+Samsung Electronics (HVAC incl. FläktGroup)|https://device.report/m/c50b4d686d7e79800a48442b007ffde293ebe83966b549a9fd7a462b3ddb6818.pdf|DVM document (device.report copy)
+Samsung Electronics (HVAC incl. FläktGroup)|https://s3.amazonaws.com/samsung-files/Tech_Files/DVM/DVM+S2/TDB/%5BTDB%5D+DVM+S2+VRF+ODU_Heat+Pump_Ver.1.1_220926.pdf|DVM S2 heat pump ODU technical data book
+Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-files.s3.amazonaws.com/Tech_Files/DVM/DVM+S2/TDB/%5BTDB%5D+DVM+S2+VRF+ODU_Heat+Pump_Ver.1.1_220926.pdf|DVM S2 heat pump ODU technical data book (virtual-host URL)
+Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-files.s3.amazonaws.com/Tech_Files/DVM/DVM+S2/Service+Manual/SM_DVM_S2_AM072BXV_AC_00294E_1_220223.pdf|DVM S2 AM072BXV service manual (virtual-host URL)
