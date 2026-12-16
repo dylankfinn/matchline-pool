@@ -1,0 +1,62 @@
+# Downloader A r78: direct links for thin-pool odd-share makers
+Seresco|https://serescodehumidifiers.com/wp-content/uploads/2025/04/omm-np-rev13.pdf|NP series operation and maintenance manual
+Seresco|https://serescodehumidifiers.com/wp-content/uploads/2025/04/omm-ne-rev15.pdf|NE series operation and maintenance manual
+Seresco|https://serescodehumidifiers.com/documents/manuals/SERESCO_NV_IOM.pdf|NV series IOM
+Seresco|https://serescodehumidifiers.com/documents/manuals/SERESCO_OA_IOM.pdf|OA series IOM
+Seresco|https://serescodehumidifiers.com/documents/manuals/SERESCO_NP_IOM.pdf|NP series IOM
+Seresco|https://dehumidifiedairservices.com/wp-content/uploads/2022/08/seresco-nv-nw-series-omm.pdf|NV NW series OMM
+Seresco|https://dehumidifiedairservices.com/wp-content/uploads/2022/08/seresco-nh-series-omm-may-2022.pdf|NH series OMM
+Krueger|https://www.krueger-hvac.com/file/10255/FCU_Thermostats.pdf|FCU Thermostats
+Krueger|https://www.krueger-hvac.com/file/9408/KBH-KBV_Mini_Catalog.pdf|KBH-KBV Mini Catalog
+Krueger|https://www.krueger-hvac.com/file/10237/Fan_Powered_TU_IOM.pdf|Fan Powered TU IOM
+Krueger|https://www.krueger-hvac.com/file/9845/Fan_Coil_Piping_Packages.pdf|Fan Coil Piping Packages
+Krueger|https://www.krueger-hvac.com/file/9414/KSL-KSB_Mini_Catalog.pdf|KSL-KSB Mini Catalog
+Krueger|https://www.krueger-hvac.com/file/9609/KBM_IOM.pdf|KBM IOM
+Krueger|https://www.krueger-hvac.com/file/10499/KBHD-KBVD_MiniCatalog.pdf|KBHD-KBVD MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/9629/KHG_Series_Mini_Catalog.pdf|KHG Series Mini Catalog
+Krueger|https://www.krueger-hvac.com/file/10414/KHGA_Series_EngineeringSpecification.pdf|KHGA Series EngineeringSpecification
+Krueger|https://www.krueger-hvac.com/file/10178/KHGH_QRPC.pdf|KHGH QRPC
+Krueger|https://www.krueger-hvac.com/file/10174/KHFE_QRPC.pdf|KHFE QRPC
+Krueger|https://www.krueger-hvac.com/file/10179/KHGP_QRPC.pdf|KHGP QRPC
+Krueger|https://www.krueger-hvac.com/file/10417/KHGP_QRPC.pdf|KHGP QRPC
+Krueger|https://www.krueger-hvac.com/file/10182/KVFH_QRPC.pdf|KVFH QRPC
+Krueger|https://www.krueger-hvac.com/file/10180/KVFF_QRPC.pdf|KVFF QRPC
+Krueger|https://www.krueger-hvac.com/file/10343/KHFE-A-QRPC.pdf|KHFE-A-QRPC
+Krueger|https://www.krueger-hvac.com/file/10184/KVPH_QRPC.pdf|KVPH QRPC
+Krueger|https://www.krueger-hvac.com/file/10256/FCRB_IOM.pdf|FCRB IOM
+Krueger|https://www.krueger-hvac.com/file/10704/CB_IOM_Active.pdf|CB IOM Active
+Krueger|https://www.krueger-hvac.com/file/10257/FRBii_IOM.pdf|FRBii IOM
+Krueger|https://www.krueger-hvac.com/file/10253/FCU_ICM_IOM.pdf|FCU ICM IOM
+Krueger|https://www.krueger-hvac.com/file/10413/KHGA_Series_IOM.pdf|KHGA Series IOM
+Krueger|https://www.krueger-hvac.com/file/9823/KHG_IOM.pdf|KHG IOM
+Krueger|https://www.krueger-hvac.com/file/9840/KVF_IOM.pdf|KVF IOM
+Krueger|https://www.krueger-hvac.com/file/7365/SDIOM.pdf|SDIOM
+Krueger|https://www.krueger-hvac.com/file/4110/1340_MiniCatalog.pdf|1340 MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/9261/GRD_Engineering.pdf|GRD Engineering
+Krueger|https://www.krueger-hvac.com/file/4121/STAINLESS_ALL_MiniCatalog.pdf|STAINLESS ALL MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4048/PLQR_MiniCatalog.pdf|PLQR MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4076/6600_56600_MiniCatalog.pdf|6600 56600 MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/6757/KSD_MiniCatalog.pdf|KSD MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4089/PTBSS_PTBSSFB_MiniCatalog.pdf|PTBSS PTBSSFB MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/9262/Terminal_Unit_Engineering.pdf|Terminal Unit Engineering
+Krueger|https://www.krueger-hvac.com/file/4034/LMHS_MiniCatalog.pdf|LMHS MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/9922/LMHS-LC_MiniCatalog.pdf|LMHS-LC MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/10217/LMHS-VP_MiniCatalog.pdf|LMHS-VP MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4035/KLPP_MiniCatalog.pdf|KLPP MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/10370/KFSS_MiniCatalog.pdf|KFSS MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/8824/AFB_MiniCatalog.pdf|AFB MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/10181/KVFS_QRPC.pdf|KVFS QRPC
+Krueger|https://www.krueger-hvac.com/file/9645/KVP_Series_Mini_Catalog.pdf|KVP Series Mini Catalog
+Krueger|https://www.krueger-hvac.com/file/9263/Fan_Coil_Engineering.pdf|Fan Coil Engineering
+Krueger|https://www.krueger-hvac.com/file/9646/KVP_Series_Introduction.pdf|KVP Series Introduction
+Krueger|https://www.krueger-hvac.com/file/9638/kvf_series_mini_catalog.pdf|kvf series mini catalog
+Krueger|https://www.krueger-hvac.com/file/10332/KHF-A-MiniCatalog.pdf|KHF-A-MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/9620/KHF_Series_Mini_Catalog.pdf|KHF Series Mini Catalog
+Krueger|https://www.krueger-hvac.com/file/10335/KHFH-A-DimensionalData.pdf|KHFH-A-DimensionalData
+Krueger|https://www.krueger-hvac.com/file/10344/KHFH-A-QRPC.pdf|KHFH-A-QRPC
+Krueger|https://www.krueger-hvac.com/file/10329/KHF-A-Introduction.pdf|KHF-A-Introduction
+Krueger|https://www.krueger-hvac.com/file/9624/KHF_Series_Performance.pdf|KHF Series Performance
+Krueger|https://www.krueger-hvac.com/file/9625/KHF_Series_Engineering_Specification.pdf|KHF Series Engineering Specification
+Krueger|https://www.krueger-hvac.com/file/10337/KHF-A-EngineeringSpecification.pdf|KHF-A-EngineeringSpecification
+Krueger|https://www.krueger-hvac.com/file/9627/KHFH_Dimensional_Data.pdf|KHFH Dimensional Data
+Krueger|https://www.krueger-hvac.com/file/9824/KHF_IOM.pdf|KHF IOM
