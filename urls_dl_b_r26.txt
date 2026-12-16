@@ -1,0 +1,13 @@
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10009/09_2014_CM_Engineering_Manual_PEFY-P-NMSU-ER2_-NMAU-E3_-NMHU-E2_-NMHSU.pdf|City Multi PEFY engineering manual 2014
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_PEFY-L12NMAU-A.pdf|PEFY-L12NMAU-A submittal
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_PEFY-L48NMAU-A.pdf|PEFY-L48NMAU-A submittal
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_PEFY-L06NMAU-A.pdf|PEFY-L06NMAU-A submittal
+Mitsubishi Electric (METUS)|https://gotductless.com/cdn/shop/files/ME_SUBMITTAL_PEFY-L24NMSU-A.pdf|PEFY-L24NMSU-A submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10003/M_PVFY-P54E00A_Submittal.pdf|PVFY-P54E00A submittal
+Mitsubishi Electric (METUS)|https://www.mitsubishi-electric.co.nz/materials/citymulti/brochures/2019_Citymulti_catalogue_CM19AN-E-NZ.pdf|City Multi catalogue 2019 (NZ)
+Mitsubishi Electric (METUS)|https://www.acomee.com.mx/catalogos/catalogosm/MITSUBISHI%20HVAC%20CITY%20MULTI.pdf|City Multi catalog (MX distributor)
+Samsung Electronics (HVAC incl. FläktGroup)|https://cdn.shopify.com/s/files/1/0649/9670/4427/files/AM_NXMDCRAA_-_DVM_S_ECO.pdf|DVM S Eco AM NXMDCRAA spec
+Samsung Electronics (HVAC incl. FläktGroup)|https://surpluscityliquidators.com/cdn/shop/files/AM012FNNDCH-SPECSHEET-198703.pdf|AM012FNNDCH spec sheet
+Samsung Electronics (HVAC incl. FläktGroup)|https://samtech.co.il/wp-content/uploads/2023/08/WM-WindFree.pdf|WindFree wall mount data
+Samsung Electronics (HVAC incl. FläktGroup)|https://res.cloudinary.com/govimg/image/upload/v1576011860/5b294f9467c0d0489028b276/DVM%20S%20Installation%20%20Startup%20Training%20V12%202%202019.pdf|DVM S installation and startup training 2019
+Samsung Electronics (HVAC incl. FläktGroup)|https://manuals.plus/m/2bb5505f32fca3991ab715d3ae948c15f3e1bd41e94291afc82e7e2684c24c8b.pdf|DVM S2 AM080AXVGGH installation guide
