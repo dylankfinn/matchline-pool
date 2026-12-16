@@ -1,0 +1,18 @@
+Miura|https://miuraboiler.com/technical-resources/
+Haskris|https://haskris.com/chiller-manuals/
+Guntner|https://guntner.com/en-us/products/dry-coolers/v-shape-compact-dc-nla
+Buffalo Pumps (Air & Liquid Systems)|https://www.buffalopumps.com/
+Durkeesox|https://www.ductsox.com/resources/documents
+Durkeesox|https://www.ductsox.com/why-fabric/warranty
+GEA North America|https://www.gea.com/en/search/?t=document&q=chiller&pg=1
+GEA North America|https://www.gea.com/en/search/?t=document&q=heat%20pump&pg=1
+GEA North America|https://www.gea.com/en/search/?t=document&q=condenser&pg=1
+SHARC Energy Systems|https://www.sharcenergy.com/products/pirahna/
+SHARC Energy Systems|https://www.sharcenergy.com/sharc-wastewater-heat-exchange-system/
+Veris Industries|https://www.veris.com/126817/category/co2-sensors
+Veris Industries|https://www.veris.com/126876/category/temperature-sensors
+Veris Industries|https://www.veris.com/126859/category/pressure-sensors
+Veris Industries|https://www.veris.com/126838/category/humidity-sensors
+Veris Industries|https://www.veris.com/126822/category/current-monitoring
+Veris Industries|https://www.veris.com/126827/category/flow-btu-meters
+Veris Industries|https://www.veris.com/Application%20Notes
