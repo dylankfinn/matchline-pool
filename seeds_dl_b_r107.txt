@@ -72,3 +72,6 @@ Niles Steel Tank|https://www.nilesst.com/expansion-bladder-tanks/
 Sellers Boiler|https://sellersmfg.com/m-series-low-nox-emission-industrial-boiler/
 Thybar|https://www.thybar.com/catalog-spec/product-catalog/
 Thybar|https://www.thybar.com/instructions/
+Tuff Duct|https://tuffductsystems.com/install-instructions/
+Rossi HVAC Hardware|https://rossihardware.com/engineering-specs/
+Thermotech (Thermowheel)|https://thermotech-usa.com/products/

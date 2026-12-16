@@ -337,3 +337,10 @@ Thybar|https://www.thybar.com/assets/1/6/Thybar_Product_Catalog_2025.pdf|product
 Thybar|https://sweets.construction.com/swts_content_files/653/706228.pdf|company overview
 Thybar|https://www.thybar.com/assets/1/6/Retro-Mate.pdf|Retro-Mate curb
 Thybar|https://www.thybar.com/assets/1/6/FilterCurb-BRO.pdf|FilterCurb brochure
+Tuff Duct|https://tuffductsystems.com/wp-content/uploads/2023/12/Tuff-Duct-Submittal-12-4-23.pdf|submittal
+Thermotech (Thermowheel)|https://thermotech-usa.com/wp-content/uploads/2022/03/TR-series-Brochure-rev5.pdf|TR series brochure
+Thermotech (Thermowheel)|https://thermotech-usa.com/wp-content/uploads/2022/03/OM-Manual-Direct-Drive-rev5.pdf|O&M manual direct drive
+Thermotech (Thermowheel)|https://thermotech-usa.com/wp-content/uploads/2022/03/OM-Manual-rev10.pdf|O&M manual
+Winters Instruments|https://fribi.at/wp-content/uploads/2025/05/Winters_FullCatalog2024-min.pdf|full catalog 2024
+Winters Instruments|https://canaflex.com/wp-content/uploads/Winters-Complete.pdf|complete catalog
+Winters Instruments|https://kembla.com.hk/images/Winters%20-%20Product%20Catalogue.pdf|product catalogue
