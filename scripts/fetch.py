@@ -181,6 +181,39 @@ def allowed(u):
             _robots[host] = rp
     return rp.can_fetch(UA, u)
 
+# Fluid Topics document portals (e.g. docs.johnsoncontrols.com/<portal>/api/khub/documents)
+# publish a public JSON list of every document. A seed pointing at that list adds each
+# English (or unmarked) PDF's /content link, named after its file name.
+KHUB_LIST = re.compile(r"/api/khub/documents/?$")
+
+def khub_documents(list_url, body, found):
+    try:
+        recs = json.loads(body)
+    except ValueError:
+        return 0
+    if isinstance(recs, dict):
+        recs = recs.get("results") or recs.get("documents") or []
+    base = list_url.split("/api/khub/")[0]
+    n = 0
+    for d in recs if isinstance(recs, list) else []:
+        if not isinstance(d, dict) or "pdf" not in str(d.get("mimeType", "")).lower():
+            continue
+        langs = [str(v) for m in d.get("metadata") or [] if isinstance(m, dict)
+                 and str(m.get("key", "")).lower() in ("ft:locale", "ft:lang", "language", "lang", "locale")
+                 for v in (m.get("values") or [])]
+        if langs and not any(v.lower().startswith("en") for v in langs):
+            continue
+        doc_id = d.get("id")
+        if not doc_id:
+            continue
+        u = f"{base}/api/khub/documents/{doc_id}/content"
+        fn = d.get("filename") or ""
+        if fn:
+            u += "?filename=" + urllib.parse.quote(fn if fn.lower().endswith(".pdf") else fn + ".pdf")
+        found.setdefault(u, d.get("title") or fn)
+        n += 1
+    return n
+
 def crawl(maker, page, found, report):
     """From a seed page, follow same-site links that look like literature /
     product / download pages, breadth first, up to DEPTH levels and PAGES
@@ -199,6 +232,10 @@ def crawl(maker, page, found, report):
             count += 1
             try:
                 body, ctype = get(p)
+                if KHUB_LIST.search(urllib.parse.urlparse(p).path):
+                    n = khub_documents(p, body, found)
+                    report.append([maker, p, "page", f"ok (document list, {n} PDFs)", len(body)])
+                    continue
                 if "html" not in ctype.lower():
                     continue
                 report.append([maker, p, "page", "ok", len(body)])

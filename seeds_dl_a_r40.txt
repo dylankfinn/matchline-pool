@@ -1,0 +1,4 @@
+# Public document-portal JSON lists (Fluid Topics); depth 0
+Johnson Controls (YORK)|https://docs.johnsoncontrols.com/airhandling/api/khub/documents|air handling document list
+Johnson Controls (YORK)|https://docs.johnsoncontrols.com/chillers/api/khub/documents|chillers document list
+Johnson Controls (YORK)|https://docs.johnsoncontrols.com/ductedsystems/api/khub/documents|ducted systems document list
