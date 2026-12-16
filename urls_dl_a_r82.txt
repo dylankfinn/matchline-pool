@@ -1,0 +1,19 @@
+# Downloader A r82: more direct links (fan coil / blower coil / terminal unit / chilled beam sections)
+Krueger|https://www.krueger-hvac.com/file/7700/VPQ_MiniCatalog.pdf|VPQ MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/9416/KSL-KSB_Engineering_Specification.pdf|KSL-KSB Engineering Specification
+Krueger|https://www.krueger-hvac.com/file/10189/KBM_QRPC.pdf|KBM QRPC
+Krueger|https://www.krueger-hvac.com/file/8907/AHH_Introduction.pdf|AHH Introduction
+Krueger|https://www.krueger-hvac.com/file/10185/KBH_QRPC.pdf|KBH QRPC
+Krueger|https://www.krueger-hvac.com/file/10186/KBV_QRPC.pdf|KBV QRPC
+Krueger|https://www.krueger-hvac.com/file/8918/APT_MiniCatalog.pdf|APT MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/10552/AFH_MiniCatalog.pdf|AFH MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4083/1900_MiniCatalog.pdf|1900 MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4106/1700_MiniCatalog.pdf|1700 MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4085/DFL_MiniCatalog.pdf|DFL MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4097/SUPPLY_ALL_MiniCatalog.pdf|SUPPLY ALL MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/10400/KHGA_Series_MiniCatalog.pdf|KHGA Series MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/10402/KHGA_Series_MotorFanData.pdf|KHGA Series MotorFanData
+Krueger|https://www.krueger-hvac.com/file/8869/KLPS-D_MiniCatalog.pdf|KLPS-D MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4038/KQFS_MiniCatalog.pdf|KQFS MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/6734/LMHD_MiniCatalog.pdf|LMHD MiniCatalog
+Krueger|https://www.krueger-hvac.com/file/4037/kqfp_minicatalog.pdf|kqfp minicatalog

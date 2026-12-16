@@ -1,0 +1,5 @@
+# Downloader A r82: catalog section pages
+Krueger|https://www.krueger-hvac.com/Catalog%20Home/Fan%20Coils/Fan%20Coils%20-%20Horizontal%20High%20Capacity/khge%20-%20series%20a
+Krueger|https://www.krueger-hvac.com/Catalog%20Home/Fan%20Coils/Fan%20Coils%20-%20Horizontal%20High%20Capacity/KHGP%20-%20Series%20A
+Krueger|https://www.krueger-hvac.com/Catalog%20Home/Fan%20Coils/Fan%20Coils%20-%20Horizontal%20High%20Capacity/KHGH%20-%20Series%20A
+Krueger|https://www.krueger-hvac.com/Catalog%20Home/Fan%20Coils/Fan%20Coils%20-%20Horizontal%20Standard/KHFP%20-%20Series%20A
