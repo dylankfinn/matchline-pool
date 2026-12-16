@@ -1,0 +1,22 @@
+Watts Water Technologies (AERCO)|https://www.aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57911-source/benchmark-platinum-edge-brochure|Benchmark Platinum Edge brochure
+Watts Water Technologies (AERCO)|https://aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57921-source/bmk-tds|BMK technical data sheet
+Watts Water Technologies (AERCO)|https://aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/641757-source/benchmark-e-tds|Benchmark E technical data sheet
+Watts Water Technologies (AERCO)|https://www.aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57988-source/options/download|AERCO document 57988
+Vertiv (Thermal)|https://www.vertiv.com/4a3121/globalassets/shared/liebert-pdx-econophase_user-manual_en.pdf|Liebert PDX EconoPhase user manual
+CORE Energy Recovery Solutions|https://constructioninstruction.com/wp-content/uploads/2020/11/Core-Technology-Information-Sheet.pdf|CORE technology information sheet
+CORE Energy Recovery Solutions|https://exhibitorsearch.messefrankfurt.com/images/original/document_downloads/10000006202501/393587/1741170594553_3343749494.pdf|CORE exhibitor document
+Powrmatic|https://s3.amazonaws.com/powrmatic/powrmatic/content/31850_445788_PVRE_70_Spec_Sheet_EN.pdf|PVRE 70 spec sheet
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19161.pdf|Daikin Applied ED19161
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Daikin_CAT_735-12_LR_Large_Capacity_Fan_Coils_Catalog.pdf|CAT 735-12 large capacity fan coils
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT%20722-11%20(Online).pdf|CAT 722-11 ThinLine vertical fan coils
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ThinLine%20Vertical%20Cabinet%20Unit%20Heater%20Catalog%20Daikin%20CAT%20723-5%20LR.pdf|CAT 723-5 ThinLine vertical cabinet unit heater
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ThinLine%20Horizontal%20Cabinet%20Unit%20Heater%20Catalog%20Daikin%20CAT%20725-4%20LR.pdf|CAT 725-4 ThinLine horizontal cabinet unit heater
+Daikin Industries|https://www.hts.com/wp-content/uploads/2019/03/DA_Thinline_4P_ASP_31-362_LR-2.pdf|ThinLine 4-pipe ASP 31-362
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1152-12.pdf|IM 1152-12
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19140.pdf|Daikin Applied ED19140
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM980-11.pdf|IM 980-11
+Daikin Industries|https://oslo.daikinapplied.com/api/sharepoint/getdocument/Doc100/Cat720-13_Horizontal.pdf|CAT 720-13 horizontal fan coils
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_817-9.pdf|IM 817-9
+Carrier Global|https://www.carrier.com/commercial/en/hk/media/CAT_42CT_E_202101-11_tcm173-147444.pdf|42CT fan coil catalog
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/04/40RU-05SB.pdf|40RU service bulletin 05SB
+Carrier Global|https://www.shareddocs.com/hvac/docs/1009/Public/0E/40RU-04SB.pdf|40RU 04SB
