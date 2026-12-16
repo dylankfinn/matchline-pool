@@ -16,3 +16,4 @@ Viega|https://www.viega.us/en/products/Heating-and-Cooling-Solutions/Downloads.h
 Viega|https://www.viega.us/en/products/Catalog/Heating-and-Cooling-Systems/Heating-and-Cooling-Solutions.html
 Thermal Care, Inc.|https://thermalcare.com/4-to-40-ton-portable-chillers/
 Tempeff North America|https://www.tempeff.com/products/
+Yaskawa (HVAC drives)|https://www.yaskawa.com/products/drives/hvac-drives/fan-pump-drives/hv600-drive/-/content/_37db237b-d17e-47e9-9eea-7ae1eee099ce_Manuals-All

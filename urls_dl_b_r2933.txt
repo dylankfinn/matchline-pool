@@ -642,3 +642,7 @@ Siemens Smart Infrastructure (Buildings)|https://kele.com/Catalog/02%20Actuators
 Siemens Smart Infrastructure (Buildings)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/GQD121.1P-siemens-product.pdf|GQD121.1P product sheet
 Siemens Smart Infrastructure (Buildings)|https://assets.kele.com/Catalog/02%20Actuators_Dampers/PDFs/GCA%20Installation%20Instructions.pdf|GCA installation instructions
 Siemens Smart Infrastructure (Buildings)|https://kele.com/Catalog/02%20Actuators_Dampers/PDFs/GEB%20Technical%20Instructions.pdf|GEB technical instructions
+KMC Controls|https://lit.stromquist.com/docs/Library/KMC/ds_can-5901_92503503i.pdf|CAN-5901 I/O expansion module data sheet (distributor copy)
+KMC Controls|https://www.anemostat-hvac.com/literature/SELECTION_Guide_Conquest_Controllers_Sensors_Accessories.pdf|Conquest controllers, sensors and accessories selection guide (copy)
+KMC Controls|https://manuals.plus/kmc-controls/bac-5900-series-bacnet-purpose-controller-manual.pdf|BAC-5900 series controller manual (copy)
+Yaskawa (HVAC drives)|https://www.cochranesupply.com/media/assets/product/documents/Yaskawa/HV60U4052CTA_Data%20Sheet.pdf|HV600 HV60U4052CTA data sheet (distributor copy)
