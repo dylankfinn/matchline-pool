@@ -112,3 +112,9 @@ Cleaver-Brooks|https://rfmacdonald.com/wp-content/themes/skt-naturo-pro/pdf/CBLE
 Cleaver-Brooks|https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2025/362-2025/362-2025_Appendix F - CLEAVER-BROOKS MODEL CB, CB-LE PACKAGED BOILER (750-184).pdf|Model CB CB-LE packaged boiler manual 750-184
 Cleaver-Brooks|https://www.dir.ca.gov/dosh/pressure-vessels/documents/Cleaver-Brooks-Boiler-Presentation.pdf|Cleaver-Brooks boiler presentation
 Carnes Company|https://www.partstown.com/modelManual/CRS-VAV_spm.pdf|Carnes VAV service parts manual
+Belimo|https://assets.kele.com/Catalog/04 Control Valves/PDFs/HTCCV_Tech_Doc.pdf|HTCCV technical documentation (distributor copy)
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B308+LF24-SR.pdf|B308+LF24-SR data sheet
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B310+LF24-MFT US.pdf|B310+LF24-MFT US data sheet
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B316+LF24-SR.pdf|B316+LF24-SR data sheet
+Belimo|https://cdn.shopify.com/s/files/1/0229/3052/2190/files/SR_Actuators_-_RA.pdf|SR actuators
+Belimo|https://cdn.shopify.com/s/files/1/0229/3052/2190/files/DR-5_Actuators_-_RA.pdf|DR-5 actuators
