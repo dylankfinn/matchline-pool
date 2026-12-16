@@ -6,3 +6,5 @@ Price Industries|https://priceindustries.com/product/vertical-fan-coil/
 Price Industries|https://priceindustries.com/product/fan-coil-horizontal/
 Price Industries|https://priceindustries.com/beams/resources
 Price Industries|https://priceindustries.com/product-category/resources/
+Midea Group|https://mbt.midea.com/hvac-goods/midea-products-category/vrfs/vrf-odu/8hp-42hp-v8-series-vrf-50-60hz
+Haier (GE Appliances)|https://www.geappliances.com/ge/zoneline/how-to-install.htm

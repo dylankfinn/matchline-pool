@@ -72,3 +72,24 @@ Panasonic (HVAC)|https://powerequipmentdirect.com/manuals/panasonic_fv-04ve1_sub
 Panasonic (HVAC)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Panasonic-FV-0709VBL1-Specification-Sheet-4.28.26.pdf|FV-0709VBL1 specification sheet
 Panasonic (HVAC)|https://cdn.shopify.com/s/files/1/0355/9043/9052/files/WhisperCeilingDC_sellsheet.pdf|WhisperCeiling DC sell sheet
 Panasonic (HVAC)|https://www.buildersshow.com/assets/docs/ibs/pressReleases/ExhibitorProductLit_39408_IAQSlimJimJuly2021.pdf|Intelli-Balance / IAQ product literature
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0421.pdf|Zoneline PTAC spec 20-S0421
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/20-S0221.pdf|Zoneline PTAC spec 20-S0221
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/GEA21083_Zoneline_PTAC_PrdctGde_HR.pdf|Zoneline PTAC product guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/2016-265V-Zoneline-AC-31-9257.pdf|Zoneline 265V AC 31-9257
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/2020-265V-Zoneline-31-9303-2.pdf|Zoneline 265V 31-9303
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/2016-230V-208V-Zoneline-AC-31-9252.pdf|Zoneline 230/208V AC 31-9252
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/31-9197-AZ85-Service-Guide.pdf|AZ85 service guide
+Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/AZ90-91-Technical-Service-Guide-31-9269.pdf|AZ90/91 technical service guide
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--LsxjaVty--/b8b4ed1b6d1d4c46488eb644ee1f1ec17d2f0bfd.pdf|Zoneline document
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--iTF6YYor--/f0458154e346d353e1b153c28660c16ea46d94d3.pdf|Zoneline document
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--YkK5ZE8W--/qdab1fvgfbvgodsflbsv.pdf|Zoneline document
+Midea Group|https://www.midea.com/content/dam/midea-aem/mbt/v8-product/PD_Midea_VRF_V8 Master_brochure.pdf|VRF V8 Master brochure
+Midea Group|https://www.midea.com/content/dam/midea-aem/id/PD-Midea-V8S-VRF-Catalogue-2025-06-30-V6.pdf|V8S VRF catalogue 2025
+Midea Group|https://www.midea.com/content/dam/midea-aem/au/au-new/vrf/mv8-252wv2rn1e(ma)/V8-master.pdf|V8 Master
+Midea Group|https://www.midea.com/content/dam/midea-aem/de/hvac/vrf/v8s-vrf/PD-Midea-V8S-VRF-EU-Catalogue-20230519-V3.pdf|V8S VRF catalogue (EU)
+Midea Group|https://midea.com/content/dam/midea-aem/de/hvac/vrf/v8-pro/PD-Midea-VRF-V8-PRO-EU-Brochure.pdf|V8 Pro brochure
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/Mini-MD24IU-100B-EN.pdf|V8 Mini VRF manual MD24IU-100B
+Midea Group|https://www.midea.com/content/dam/midea-aem/de/hvac/vrf/vr8-mini/PD-Midea-V8-Mini-VRF-R32-Catalogue-20230525-V4.pdf|V8 Mini VRF R32 catalogue
+Midea Group|https://www.midea.com/content/dam/midea-aem/id/PD-Midea-V8-EasyFit-VRF-380V-Catalogue-2025-06-30-V5.pdf|V8 EasyFit VRF catalogue
+Midea Group|https://mbt.midea.com/content/dam/midea-aem/mbt/Easyfit%E2%85%A1-MD26IU-023A-EN.pdf|EasyFit II manual MD26IU-023A
+Midea Group|https://midea.com/content/dam/midea-aem/de/hvac/vrf/v8-controller/PD-Midea-V8-VRF-Controller-solution-English-2024-02-02-V1.pdf|V8 VRF controller solution
