@@ -67,3 +67,15 @@ Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/
 Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/GEA21057_BuiltInBrochure_Updte_08.pdf|AJ AK built-in and through-the-wall product guide
 Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/Hotpoint-H12-R32-Prod%20-Access-Guide.pdf|Hotpoint PTAC product sales guide
 Haier (GE Appliances)|https://www.geappliances.com/content/migrated-ge/zoneline/downloads/Commericial-Air-Thermostat-Product-Guide_0723.pdf|Commercial air thermostat product guide
+Hitachi|https://new.abb.com/docs/librariesprovider8/air-conditioning-systems/ctlg-hitachi-vrf.pdf|VRF catalogue (distributor copy)
+Hitachi|http://alkashifac.com/wp-content/uploads/2023/10/HITACHI-VRF-catalogue_220907_compressed.pdf|VRF catalogue 2022 (distributor copy)
+Hitachi|https://cloud.uelements.com/ueg/marketing/5_Hitachi/Documentation/VRF/Air365%20Max%20training%20&%20TechDocs-20250313T121836Z-001/Air365%20Max%20training%20&%20TechDocs/APN-2022021%20-%20Launching%20of%20New%20air365Max_Pro_Top%20Flow%20VRF%20Outdoor%20Units%20Series_rev0.pdf|air365 Max Pro top flow outdoor units launch bulletin
+Hitachi|https://cloud.uelements.com/ueg/marketing/%D0%A2%D0%B5%D1%81%D1%82/HITACHI/VRF/TM/2009_09_TC_SF_FSNM_EN.pdf|Set Free FSNM(E) outdoor units technical catalogue
+Hitachi|https://cloud.uelements.com/ueg/marketing/5_Hitachi/Documentation/VRF/China/HAPQ%20new%20products%20March%202025/HHJGY2025-010%20Product%20News,Introduction%20of%20Heat%20Pump%20mini%20VRF..pdf|Heat pump mini VRF product news 2025
+Hitachi|https://cloud.uelements.com/ueg/marketing/5_Hitachi/Documentation/VRF/China/HAPQ%20new%20products%20March%202025/HH%20JGY2025-016-Introduction%20of%20HITACHI%20Intelligent%20Platform%20and%20Centralized%20Controller%20.pdf|Intelligent platform and centralized controller bulletin
+Hitachi|https://cloud.uelements.com/ueg/marketing/5_Hitachi/Documentation/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/airCloud%20Pro%20-%20Features%20&%20Benefits%20-%20EU%20release%20December%202020_rev1.pdf|airCloud Pro features and benefits
+Hitachi|https://cloud.uelements.com/ueg/marketing/%D0%A2%D0%B5%D1%81%D1%82/HITACHI/VRF/TM/TCGB0076_rev5_03-15_FSXN(1-H)E.pdf|Set Free FSXN1E FSXNH(E) technical catalogue
+Hitachi|https://library.e.abb.com/public/e4ce8296c2004101b637eb42bca7c77f/Technical_Ctlg_IVX_Premium-IVX_StandardSeries_2013.pdf.pdf|Utopia IVX Premium Standard technical catalogue 2013
+Hitachi|https://new.abb.com/docs/librariesprovider8/professional-air-condition-systems/technical-catalog-ivx-premium-ivx-standard.pdf?sfvrsn=2|Utopia IVX Premium Standard technical catalogue
+Hitachi|https://www.hitachiaircon.su/system/docs/Hitachi_RAS-5FSNY2E.pdf|Set Free Mini FSVN2E FSNY2E technical catalogue
+Hitachi|http://www.images-bricolage.com/docs-clim/hitachi-ras-4-hvnce.pdf|Utopia IVX advanced product news
