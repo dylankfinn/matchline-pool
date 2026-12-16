@@ -114,3 +114,7 @@ Beacon Morris|https://res.cloudinary.com/dzhpkjoqj/BeaconMorris/VISM-12.pdf|VISM
 Beacon Morris|https://res.cloudinary.com/dzhpkjoqj/BeaconMorris/BTUC-14-Cat.pdf|BTUC-14 catalog
 Beacon Morris|https://res.cloudinary.com/dzhpkjoqj/BeaconMorris/Model-W_bm.pdf|Model W
 Beacon Morris|https://northstock.com/content/product-catalogs/beacon-morris/Beacon-Morris-CUH-Accessories-Guide.pdf|CUH accessories guide
+Slant-Fin|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Slantfin - 104001050 - Install Instructions.pdf|Install instructions 104001050
+Slant-Fin|https://www.literature.mestek.com/dms/SlantFin/30-10-3.pdf|30-10-3
+Slant-Fin|https://www.afsupply.com/pub/media/catalog/product/spec_main/SFA80IC135.pdf|SFA80 spec
+Sterling|https://www.literature.mestek.com/dms/Sterling Commercial Hydronics/Commercial Finned-Tube/Sterling LT Series LTS-5.pdf|Sterling LT series LTS-5
