@@ -609,3 +609,13 @@ nVent (Hoffman)|https://www.nvent.com/sites/default/files/acquiadam_assets/2022-
 nVent (Hoffman)|https://res.cloudinary.com/wernerelectric/image/upload/f_pdf/commerce/brand/hoffman/Hoffman-Climate-Control-Solutions.pdf|Hoffman climate control solutions (distributor copy)
 nVent (Hoffman)|https://ese-co.com/hubfs/PDF/Hoffman%20Cooling%20Solutions.pdf|Hoffman cooling solutions (distributor copy)
 nVent (Hoffman)|https://onlinecomponents.com/productfiles/mf-hfp/89115550.pdf|Hoffman cooling document 89115550 (distributor copy)
+Parker Boiler Co.|https://d28lr5f94gk1xl.cloudfront.net/uploads/boiler_manufacturers_downloads/30-to-50-hp-104-steam.pdf|30 to 50 hp 104 steam boiler
+Parker Boiler Co.|https://d28lr5f94gk1xl.cloudfront.net/uploads/boiler_manufacturers_downloads/70-to-150-hp-105-steam.pdf|70 to 150 hp 105 steam boiler
+Parker Boiler Co.|https://d28lr5f94gk1xl.cloudfront.net/uploads/boiler_manufacturers_downloads/7-to-25-hp-103-steam.pdf|7 to 25 hp 103 steam boiler
+Parker Boiler Co.|https://www.dir.ca.gov/dosh/pressure-vessels/documents/Parker-Boiler-Presentation.pdf|Parker boiler presentation
+Thermal Care, Inc.|https://www.diecastmachinery.com/UserFiles/InventoryFiles/t/Thermal%20Care%20AccuChiller%20NQ%20Series%20Specification.pdf|AccuChiller NQ series specification (copy)
+Thermal Care, Inc.|https://www.ballardintl.com/wp-content/uploads/2025/10/NQA04.pdf|AccuChiller NQA04 (distributor copy)
+Tempeff North America|https://www.hts.com/wp-content/uploads/2019/03/Tempeff-Catalogue-1.pdf|Tempeff catalogue (rep copy)
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2023/11/14094-Tempeff_RGSP-K_Sellsheet.pdf|RGSP-K sell sheet
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/07/DualCore-Tempeff-Benefits.pdf|DualCore benefits
+Tempeff North America|https://images.greenbuildingadvisor.com/app/uploads/2022/10/24134243/48443_1666633362_Tempeff_Submittal_Sheet_RGSP-K_100ECM_Proof5.pdf|RGSP-K 100ECM submittal sheet (copy)
