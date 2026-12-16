@@ -1,0 +1,14 @@
+Reznor|https://hvacdirect.com/media/pdf/Spec%20EUH-TSL%20(08-25)%20REV-G.pdf|EUH electric unit heater TSL rev G
+Reznor|https://hvacdirect.com/media/pdf/Reznor EUH Tech Data.pdf|EUH tech data
+Reznor|https://hvacdirect.com/media/pdf/EUHC-TSL%20(09-25)%20REV-0.pdf|EUHC TSL rev 0
+Reznor|https://hvacdirect.com/media/pdf/RZEPBNA%20Electric%20Products%20Brochure%20Orig.pdf|Electric products brochure
+Reznor|https://hvacdirect.com/media/pdf/Reznor EGEB Electric Heater Catalog.pdf|EGEB electric heater catalog
+Reznor|https://hvacdirect.com/media/pdf/Reznor EGEB Electric Heat Brochure.pdf|EGEB electric heat brochure
+Reznor|https://hvacdirect.com/media/pdf/Reznor UBXC Unit Heater Brochure.pdf|UBXC unit heater brochure
+Reznor|https://d2yn8sruhmqjt4.cloudfront.net/userfiles/documents/inriver/original/574286_rezegw3-specification-sheet-7-15-2025.pdf|EGW specification sheet
+Reznor|https://partner.reznorhvac.com/files/P-EEDU%20%2806-18%29%20PN263547R4%20smallest_0.pdf|EEDU duct furnace parts
+Reznor|https://partner.reznorhvac.com/files/I-EEDU%20%282-17%29%20PN150492R8%20Smallest.pdf|EEDU duct furnace IOM
+Reznor|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/MARKETING%20UDZ%20AND%20UDX.pdf|UDZ and UDX marketing spec
+Reznor|https://assets.reznorhvac.com/download/0d71d9d1-7616-11f1-ae67-0016e1e579b9/RZREBNA%20Residential%20Electric%20Brochure.pdf|Residential electric brochure
+Reznor|https://assets.reznorhvac.com/download/7bf2d1a1-7785-11f0-b53d-0016e1e579b9|Electric heat download
+Reznor|https://assets.reznorhvac.com/download/f7a61230-3f48-11f1-ae67-0016e1e579b9|Electric heat download 2
