@@ -1,0 +1,122 @@
+Thermal Care, Inc.|https://www.thermalcare.com/assets/pdf/files/NQ%20Series%20Brochure.pdf|NQ Series Brochure
+Cleaver-Brooks|https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2025/362-2025/362-2025_Appendix F - CLEAVER-BROOKS MODEL CB, CB LE PACKAGED BOILER (750-184).pdf|Model CB CB-LE packaged boiler manual 750-184
+Cleaver-Brooks|https://inspectapedia.com/heat/Cleavr-Brooks-CBR0-boiler-manual-cb-cbr.pdf|CB CBR boiler manual
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748525/10431062/wilo748525.pdf|Stratos GIGA2.0 document wilo748525
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748523/10431056/wilo748523.pdf|Stratos GIGA2.0 document wilo748523
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748513/10431008/wilo748513.pdf|Stratos GIGA2.0 document wilo748513
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748520/10431092/wilo748520.pdf|Stratos GIGA2.0 document wilo748520
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748527/10431122/wilo748527.pdf|Stratos GIGA2.0 document wilo748527
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748534/10431146/wilo748534.pdf|Stratos GIGA2.0 document wilo748534
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748529/10431116/wilo748529.pdf|Stratos GIGA2.0 document wilo748529
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748504/10431074/wilo748504.pdf|Stratos GIGA2.0 document wilo748504
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo744053/10293392/wilo744053.pdf|Stratos GIGA2.0 document wilo744053
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748503/10430984/wilo748503.pdf|Stratos GIGA2.0 document wilo748503
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748514/10431002/wilo748514.pdf|Stratos GIGA2.0 document wilo748514
+Wilo|https://cms.media.wilo.com/cdndoc/wilo744054/10485350/wilo744054.pdf|Wilo document wilo744054
+Alfa Laval|https://pre-assets.alfalaval.com/documents/p3048b75c/alfa-laval-cb30aq-product-leaflet-en.pdf|CB30AQ product leaflet
+Alfa Laval|https://www.zoro.com/static/cms/enhanced_pdf/Alfa Laval Inc_alfaxxlavalxxcb18dwaqxxproductxxleafletxxenxx9638db.pdf|CB18DWAQ product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/aq1l-ahri-certified-plate-heat-exchanger.pdf|AQ1L AHRI certified plate heat exchanger
+Alfa Laval|https://www.alfalaval.dk/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/productleaflet_aq2a_en.pdf|AlfaQ AQ2A product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/productleaflet_aq18_en.pdf|AlfaQ AQ18 product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/gasketed-plate-and-frame-heat-exchangers/alfaq/aq4-ahri-certified-plate-heat-exchanger.pdf|AQ4 AHRI certified plate heat exchanger
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/products/heat-transfer/plate-heat-exchangers/brazed-plate-heat-exchangers/cb/cb24_product-leaflet_en.pdf|CB24 product leaflet
+Alfa Laval|https://www.zoro.com/static/cms/enhanced_pdf/Alfa Laval Inc_alfaxxlavalxxcb16xxproductxxleafletxxenxx3b665a.pdf|CB16 product leaflet
+Alfa Laval|https://www.zoro.com/static/cms/enhanced_pdf/Alfa Laval Inc_alfaxxlavalxxcb110xxproductxxleafletxxenxx5ef72f.pdf|CB110 product leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/microsites/heating-and-cooling-hub/pd-leaflets/cb60.pdf|CB60 leaflet
+Alfa Laval|https://test03.alfalaval.com/globalassets/documents/microsites/heating-and-cooling-hub/pd-leaflets/cb30.pdf|CB30 leaflet
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/368369/319629/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0Xpress%20Trak%20Radiant%20Panel,%206-%20o_c_,%204%20runs|Submittal Xpress Trak radiant panel
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/20072/15321/Uponor%C2%A0Submittal%C2%A0%7C%C2%A01-%20Wirsbo%20hePEX,%20300-ft_%20coil|Submittal Wirsbo hePEX 1in 300ft
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/383996/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Xpress%20Trak|Submittal Xpress Trak
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/20081/15322/Uponor%C2%A0Submittal%C2%A0%7C%C2%A01-%20Wirsbo%20hePEX|Submittal Wirsbo hePEX 1in
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22261/0/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0PEX%20rails|Submittal PEX rails
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22215/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0Ecoflex%20thermal%20twin%20coils|Submittal Ecoflex thermal twin
+Uponor (radiant)|https://www.uponor.com/en-ca/getsubmittalpdf/22536/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Uponor%20helioPEX%20X2|Submittal helioPEX X2
+Uponor (radiant)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Uponor-A2740802-Submittal-Sheet.pdf|A2740802 submittal sheet
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22198/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20(type%20L)%20valveless%20manifolds|Submittal Copper type L valveless manifolds
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22207/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20R20-R25%20threaded%20ball%20valves|Submittal Copper valved manifolds R20-R25 ball valves
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22242/standard/Uponor%C2%A0Submittal%C2%A0%7C%20HDPE%20valveless%20manifolds|Submittal HDPE valveless manifolds
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22205/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20ProPEX%20ball%20valves|Submittal Copper valved manifolds ProPEX ball valves
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22204/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20ProPEX%20ball%20and%20balancing%20valves|Submittal Copper valved manifolds ProPEX ball and balancing
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/290865/0/Uponor%C2%A0Submittal%C2%A0%7C%C2%A0Commercial%20stainless-steel%20manifold%20assembly|Submittal Commercial stainless steel manifold assembly
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22398/standard/Uponor%C2%A0Submittal%C2%A0%7C%20TruFLOW%20Classic%20assemblies%20with%20balancing%20and%20isolation%20valves|Submittal TruFLOW Classic assemblies
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22208/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valveless%20manifolds%20with%20ProPEX%20connections|Submittal Copper valveless manifolds ProPEX
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22406/standard/Uponor%C2%A0Submittal%C2%A0%7C%20TruFLOW%20Jr_%20return%20manifolds%20with%20isolation%20valves|Submittal TruFLOW Jr return manifolds
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22206/standard/Uponor%C2%A0Submittal%C2%A0%7C%20Copper%20valved%20manifolds%20with%20R20-R25%20threaded%20ball%20and%20balancing%20valves|Submittal Copper valved manifolds R20-R25 ball and balancing
+Uponor (radiant)|https://www.uponor.com/en-us/getsubmittalpdf/22340/standard/Uponor%C2%A0Submittal%C2%A0%7C%20ProPEX%20(type%20L)%20lead-free%20(LF)%20copper%20manifolds|Submittal ProPEX type L lead-free copper manifolds
+Daikin Industries|https://daikincomfort.com/docs/default-source/dhg-series-3-6-tons/cb-lche_r32.pdf|DHG light commercial R-32
+Daikin Industries|https://daikincomfort.com/docs/default-source/dx13/lc-pm-lcdl_11-23.pdf|Light commercial product manual LCDL
+Daikin Industries|https://daikincomfort.com/docs/default-source/dfg-series-15-25-tons/ss-dfg15.pdf|DFG 15-25 ton spec sheet
+Daikin Industries|https://daikinac.com/docs/default-source/general/light-commercial-products/pm-lcdl.pdf|Light commercial product manual
+Daikin Industries|https://daikincomfort.com/docs/default-source/daq-series-r-32/daq09033.pdf|DAQ series R-32 document
+Daikin Industries|https://daikincomfort.com/docs/default-source/general/light-commercial-products/ds-dh-mechanical-guide.pdf|DS DH mechanical guide
+Daikin Industries|https://daikincomfort.com/docs/default-source/dfc-series-3-6-tons/df-mech-guide-2022.pdf|DF mechanical guide 2022
+Daikin Industries|https://daikincomfort.com/docs/default-source/literature/light-commercial/pm-lc-accessories.pdf|Light commercial accessories
+Daikin Industries|https://daikincomfort.com/docs/default-source/drh-series-3-6-tons/cb-lche.pdf|DRH light commercial
+Daikin Industries|https://daikincomfort.com/docs/default-source/nexiomax/iod-4066.pdf|NexioMax IOM IOD-4066
+Daikin Industries|https://daikincomfort.com/docs/default-source/dsg-series-15--25-tons/ss-dsg15-r32.pdf|DSG 15-25 ton spec sheet R-32
+Daikin Industries|https://daikincomfort.com/docs/default-source/dfh-series-3-6-tons/ss-dfh3.pdf|DFH 3-6 ton spec sheet
+Daikin Industries|https://daikincomfort.com/docs/default-source/dhg-series-7-5---12-5-tons/ss-dhg7-r32.pdf|DHG 7.5-12.5 ton spec sheet R-32
+Daikin Industries|https://daikincomfort.com/docs/default-source/dsg-series-7-5-12-5-tons/ss-dsg7-r32.pdf|DSG 7.5-12.5 ton spec sheet R-32
+Daikin Industries|https://daikinac.com/docs/default-source/general/general/pc-ct-dgen.pdf|Daikin product catalog
+Daikin Industries|https://cdn.shopify.com/s/files/1/0766/1171/5363/files/DFC_DFG_DFH_3to10.pdf|DFC DFG DFH 3-10 ton
+Bard Manufacturing|https://techdoc.bardhvac.com:8443/digcat/S3364_TechDoc_CD/TechDoc-PDF/F2083%20(2024%2002).pdf|Bard F2083 spec sheet
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F1937.pdf|Bard F1937
+Bard Manufacturing|https://www.bardwallmount.com/files/2100-692.pdf|Bard 2100-692 manual
+Bard Manufacturing|https://www.bardwallmount.com/files/S3409_(2014_10).pdf|Bard S3409
+Bard Manufacturing|https://www.bardwallmount.com/files/S3581-0822.pdf|Bard S3581
+Bard Manufacturing|https://www.bardwallmount.com/files/S3584-0121.pdf|Bard S3584
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc3sea-r-32/im-iod-4062c.pdf|Daikin Comfort im-iod-4062c
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc3se/im-iod-4048c.pdf|Daikin Comfort im-iod-4048c
+Daikin Industries|https://daikincomfort.com/docs/default-source/dh6te-r-32/im-iod-1065b.pdf|Daikin Comfort im-iod-1065b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dp3hm---m-series/im-iod-3035b.pdf|Daikin Comfort im-iod-3035b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc6te-r-32/im-iod-1064b.pdf|Daikin Comfort im-iod-1064b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dh5se/im-iod-4064a.pdf|Daikin Comfort im-iod-4064a
+Daikin Industries|https://daikincomfort.com/docs/default-source/daq-series-r-32/im-iod-1063b.pdf|Daikin Comfort im-iod-1063b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dz4sea/im-iod-4045b.pdf|Daikin Comfort im-iod-4045b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dz14/im-iod-4002g.pdf|Daikin Comfort im-iod-4002g
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc6te-r-32/sm-rsd6512301.pdf|Daikin Comfort sm-rsd6512301
+Daikin Industries|https://daikincomfort.com/docs/default-source/dx3sq/ag-tp-110.pdf|Daikin Comfort ag-tp-110
+Daikin Industries|https://daikincomfort.com/docs/default-source/capta-(r-32)/im-io-4012c.pdf|Daikin Comfort im-io-4012c
+Daikin Industries|https://daikincomfort.com/docs/default-source/nexiomax/sm-rsd6432301.pdf|Daikin Comfort sm-rsd6432301
+Daikin Industries|https://daikincomfort.com/docs/default-source/dz5se/nom-pf-2023_nomenclature-g.pdf|Daikin Comfort nom-pf-2023_nomenclature-g
+Daikin Industries|https://dwt-front-prod.daikincomfort.com/docs/default-source/dh7tc/im-iod-4056b.pdf|Daikin Comfort im-iod-4056b
+Daikin Industries|https://www.daikinac.com/docs/default-source/dz5se/im-iod-4038d.pdf|Daikin Comfort im-iod-4038d
+Daikin Industries|https://s3.amazonaws.com/s3.supplyhouse.com/manuals/1249544712473/Goodman-All-In-One-Packaged-Unit-GPG-Gas-Electric-Specs.pdf|Goodman GPG packaged gas electric specs
+Daikin Industries|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Goodman_GPG1624060M41_Specification_Sheet.pdf|Goodman GPG16 specification sheet
+Daikin Industries|https://hvacdirect.com/media/hvac/pdf/GPG16-Spec-Sheet.pdf|Goodman GPG16 spec sheet
+Daikin Industries|https://cdn.shopify.com/s/files/1/0748/4745/3475/files/GPM3_Spec_Sheet_734b1d70-8ed5-49e6-8b3a-89429687298e.pdf|Goodman GPM3 spec sheet
+Daikin Industries|https://cdn.shopify.com/s/files/1/0796/1005/2898/files/Goodman_Master_Spec_Sheet_-_Compressed.pdf|Goodman master spec sheet
+ebm-papst|https://www.mouser.lt/pdfdocs/RadiCal_Brochure.pdf|RadiCal brochure
+ebm-papst|https://www.mouser.com/datasheet/2/120/ec_centrifugalfans_radipac_en-471449.pdf|RadiPac EC centrifugal fans
+ebm-papst|https://www.onlinecomponents.com/productfiles/mf-pap/ec centrifugal fans - radical datasheets.pdf|RadiCal datasheets
+ebm-papst|https://www.mouser.com/datasheet/2/120/EC_Plug_Fans-3388005.pdf|EC plug fans
+Whalen Company|https://hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Brochure.pdf|Heat pump replacement chassis brochure
+Whalen Company|https://www.hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Catalog.pdf|Heat pump replacement chassis catalog
+Whalen Company|https://www.hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Spec-Sheet.pdf|Heat pump replacement chassis spec sheet
+Condair Group (Nortec)|https://www.condair.com/m/0/2596645-a-nortec-gs-series-installation-manual.pdf|Nortec GS series installation manual
+Condair Group (Nortec)|https://www.condair.com/m/0/2596646-b-nortec-gs-series-operation-manual.pdf|Nortec GS series operation manual
+Condair Group (Nortec)|https://www.condair.com/m/0/19-22-nortec-product-handbook.pdf|Nortec product handbook
+Condair Group (Nortec)|https://www.condair.com/m/0/2568051-l-rh2-installation-and-operation-manual.pdf|RH2 installation and operation manual
+Condair Group (Nortec)|https://www.condair.com/m/0/2573068-d-rh2-quick-start-instal.pdf|RH2 quick start installation
+Condair Group (Nortec)|https://www.condair.com/m/0/2582419-c-rs-series-installation-manual.pdf|RS series installation manual
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-rs-installation-manual-en-pf.pdf|Condair RS installation manual
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B225HT2800+LF120 US.pdf|B225HT2800+LF120 US
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B310+LF24-MFT US.pdf|B310+LF24-MFT US
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B229+LF24-MFT US.pdf|B229+LF24-MFT US
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/F780-150SHP+GMX24-MFT-T-X1 N4.pdf|F780-150SHP+GMX24-MFT
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/F6 Series Buttefly Valve & Actuator.pdf|F6 series butterfly valve and actuator
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B225VS+GRCX120-3 N4.pdf|B225VS+GRCX120-3
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B212B+LF24-3 US.pdf|B212B+LF24-3 US
+Belimo|https://www.cochranesupply.com/media/assets/product/documents/Belimo/B219+LF24-S US.pdf|B219+LF24-S US
+Belimo|https://assets.kele.com/Catalog/04 Control Valves/PDFs/HTCCV_Tech_Doc.pdf|HTCCV tech doc
+Belimo|https://www.belimo.com/mam/americas/marketing_communication/brochures/product-overview.pdf|Product overview
+Belimo|https://belimo.com/mam/americas/technical_documents/Tech docs/belimo_ball-valve_technical-documentation_en-us.pdf|Ball valve technical documentation
+Belimo|https://belimo.com/mam/americas/technical_documents/Tech docs/belimo_hd-hdu-l-butterfly_technical-documentation_en-us.pdf|HD HDU butterfly technical documentation
+Belimo|https://belimo.com/mam/americas/technical_documents/Tech docs/belimo_v-ball_technical-documentation_en-us.pdf|V-ball technical documentation
+Belimo|https://www.belimo.com/mam/general-documents/datasheets/en-us/belimo_LFX24-SR_US_datasheet_en-us.pdf|LFX24-SR US datasheet
+Belimo|https://cdn.shopify.com/s/files/1/0271/6975/1137/files/LF24-3-S_US_91f04fc3-d7c5-4bba-86d6-15c278284125.pdf|LF24-3-S US
+Siemens Smart Infrastructure (Buildings)|https://assets.kele.com/images/Product-Assets/1056_siemens/pdfs/installation/A6V10323144.pdf|Siemens A6V10323144 installation
+KMC Controls|https://www.kmccontrols.com/wp-content/uploads/kmc_documents/IO_ConnectLite_91001912L.pdf|IO ConnectLite
+KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/DS_BAC-5901_92503501W.pdf|DS BAC-5901
+KMC Controls|https://www.kmccontrols.com/images/com_kmcproducts/products_documents/weblite_kmd5270_brochure.pdf|WebLite KMD-5270 brochure
+KMC Controls|https://www.KMCcontrols.com/wp-content/uploads/kmc_documents/DS_BAC-93x1_92503502W.pdf|DS BAC-93x1
