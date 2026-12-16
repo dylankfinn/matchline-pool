@@ -1,0 +1,15 @@
+# Reznor documents (distributor-hosted copies; maker site refuses runners)
+Madison Air Solutions|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/UDZ%20Spec%20sheet_0.pdf|UDZ Spec sheet_0
+Madison Air Solutions|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/UBX-UBZ-UDX-UDZ-UEZ-CL31%2C32%20%2805-22%29%201041279-0.pdf|UBX-UBZ-UDX-UDZ-UEZ-CL31%2C32 %2805-22%29 1041279-0
+Madison Air Solutions|https://abrwholesalers.com/media/assets/product/documents/reznor/udz/tech_specs.pdf|tech_specs
+Madison Air Solutions|https://abrwholesalers.com/media/assets/product/documents/reznor/udx/installation.pdf|installation
+Madison Air Solutions|https://abrwholesalers.com/media/assets/product/documents/reznor/uez/tech_spec.pdf|tech_spec
+Madison Air Solutions|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Reznor-UEZ-85-Submittal-Sheet.pdf|Reznor-UEZ-85-Submittal-Sheet
+Madison Air Solutions|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/reznor-EUHC0001020-specifications.pdf|reznor-EUHC0001020-specifications
+Madison Air Solutions|https://cdn.bakerdist.com/reznor_udap100_article_330758703379762_en_ss.pdf|reznor_udap100_article_330758703379762_en_ss
+Madison Air Solutions|https://hvacdirect.com/media/pdf/Reznor%20UBXC%20Gas%20Fired%20Unit%20Heater%20Brochure.pdf|Reznor UBXC Gas Fired Unit Heater Brochure
+Madison Air Solutions|https://powerequipmentdirect.com/manuals/udas-series_technical_data_sheet.pdf|udas-series_technical_data_sheet
+Madison Air Solutions|https://www.acomee.com.mx/catalogos/catalogosr/REZNOR%20SPLIT%20SYSTEM.pdf|REZNOR SPLIT SYSTEM
+Madison Air Solutions|https://www.acomee.com.mx/catalogos/catalogosr/REZNOR%20PACKAGED%20HVAC%20EQUIPMENT.pdf|REZNOR PACKAGED HVAC EQUIPMENT
+Madison Air Solutions|https://www.crescentparts.com/userfiles/pdfs/reznor-make-up-air-worksheet.pdf|reznor-make-up-air-worksheet
+Madison Air Solutions|https://thefurnaceoutlet.com/cdn/shop/files/Reznor_UDX_Installation_Guide.pdf|Reznor_UDX_Installation_Guide
