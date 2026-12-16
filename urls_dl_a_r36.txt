@@ -317,3 +317,12 @@ BAPI (Building Automation Products Inc.)|https://acomee.com.mx/catalogos/catalog
 BAPI (Building Automation Products Inc.)|https://www.industrialstores.com/media/industrialstores/product/attachments/Thermobuffer-Transmitter-Data-Sheet.pdf|Thermobuffer transmitter data sheet
 BAPI (Building Automation Products Inc.)|https://www.industrialstores.com/media/industrialstores/product/attachments/BAPI-Surface-Temperature-Sensor-Data-Sheet.pdf|Surface temperature sensor data sheet
 BAPI (Building Automation Products Inc.)|https://zotsupply.com/content/PDFs/BAPI/Temperature/20907_ins_Immersion_Passive.pdf|Immersion passive sensor instructions
+Nederman|https://www.nederman.com/catalog-images/resources/514056/original/en-us_product%20sheet%20pdf_pak-m.pdf|PAK-M product sheet
+Nederman|https://www.nederman.com/catalog-images/product/422849/original/en-us/product_leaflet_fume_eliminator_860_422849.pdf|Fume Eliminator 860 leaflet
+Nederman|https://www.nederman.com/catalog-images/resources/29389/original/extraction_arms_en.pdf|Extraction arms
+Nederman|https://nederman.com/catalog-images/resources/406028/original/welding%20brochure_nam_406028.pdf|Welding brochure North America
+Nederman|https://www.nederman.com/catalog-images/resources/424263/original/fume%20eliminator%2024_7%20sales%20leaflet.pdf|Fume Eliminator 24/7 leaflet
+Nederman|https://www.nederman.com/catalog-images/resources/424241/original/sales%20leaflet%20fume%20eliminator.pdf|Fume eliminator sales leaflet
+Nederman|https://www.nederman.com/catalog-images/product/113/original/en/product_leaflet_extraction_arm__nex_hd_113.pdf|NEX HD extraction arm leaflet
+Nederman|https://www.nederman.com/catalog-images/resources/508806/original/en-us_product%20sheet%20pdf_benchtop_extraction_kits.pdf|Benchtop extraction kits
+Spirax Sarco|https://www.cooneybrothers.com/userfiles/ad/documents/Spirax_Sarco_70932_Specification_Sheet.pdf|70932 specification sheet
