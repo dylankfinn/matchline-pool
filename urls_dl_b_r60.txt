@@ -1,0 +1,17 @@
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2020/09/Tempeff-DualCorePlus.pdf|DualCorePlus
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/05/Tempeff_Air_Handling_Unit-Sellsheet.pdf|Air handling unit sell sheet
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/05/Tempeff_Energy_Recovery_Wheel-Sellsheet.pdf|Energy recovery wheel sell sheet
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/05/Tempeff_HeatPipe-Sellsheet.pdf|Heat pipe sell sheet
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/05/Tempeff_Plate_Frame-Sellsheet.pdf|Plate energy recovery sell sheet
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2023/11/14094-Tempeff_RGSP-K_Sellsheet.pdf|RGSP-K sell sheet
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/11/RGN-Series-Sellsheet.pdf|RGN series sell sheet
+Tempeff North America|https://www.tempeff.com/wp-content/uploads/2022/07/DualCore-Tempeff-Benefits.pdf|DualCore benefits
+Tempeff North America|https://www.hts.com/wp-content/uploads/2019/03/Tempeff-Catalogue-1.pdf|Tempeff catalogue
+Kooltronic|https://bl831.als.lbl.gov/~gmeigs/PDF/kooltronic_air_conditioner.pdf|Enclosure air conditioner
+Yazaki|https://personales.upv.es/vsoto/index_archivos/FTP/SOLAR/WFCYAZAKI.pdf|WFC absorption chiller
+Yazaki|https://personales.upv.es/vsoto/index_archivos/FTP/SOLAR/CatalogoSerieSC.pdf|WFC-SC series catalog
+Stiebel Eltron|https://www.stiebel-eltron-usa.com/sites/default/files/pdf/submittal-sheet-accelera-e.pdf|Accelera E submittal
+Stiebel Eltron|https://www.stiebel-eltron-usa.com/sites/default/files/pdf/tech-specs-accelera-e.pdf|Accelera E tech specs
+Stiebel Eltron|https://stiebel-eltron-usa.com/sites/default/files/pdf/brochure-accelera-e.pdf|Accelera E brochure
+Stiebel Eltron|https://stiebel-eltron-usa.com/sites/default/files/pdf/submittal-sheet-sb-e.pdf|SB E submittal
+Stiebel Eltron|https://www.stiebel-eltron-usa.com/sites/default/files/pdf/specification-sheet-psh-plus.pdf|PSH Plus specification
