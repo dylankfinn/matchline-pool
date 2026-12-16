@@ -358,3 +358,8 @@ Samsung Electronics (HVAC incl. FläktGroup)|https://device.report/m/c50b4d686d7
 Samsung Electronics (HVAC incl. FläktGroup)|https://s3.amazonaws.com/samsung-files/Tech_Files/DVM/DVM+S2/TDB/%5BTDB%5D+DVM+S2+VRF+ODU_Heat+Pump_Ver.1.1_220926.pdf|DVM S2 heat pump ODU technical data book
 Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-files.s3.amazonaws.com/Tech_Files/DVM/DVM+S2/TDB/%5BTDB%5D+DVM+S2+VRF+ODU_Heat+Pump_Ver.1.1_220926.pdf|DVM S2 heat pump ODU technical data book (virtual-host URL)
 Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-files.s3.amazonaws.com/Tech_Files/DVM/DVM+S2/Service+Manual/SM_DVM_S2_AM072BXV_AC_00294E_1_220223.pdf|DVM S2 AM072BXV service manual (virtual-host URL)
+Applied Comfort Products|https://hometradestandards.com/wp-content/uploads/2021/06/Applied-Comfort-PTAC-Unit-U42-C42-i42-Brochure-.pdf|PTAC U42 C42 i42 brochure (distributor copy)
+Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVS%20SERIES%20PUMPS.pdf|GVS series pumps (distributor copy)
+Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVC%20SERIES%20PUMPS.pdf|GVC series pumps (distributor copy)
+Carver Pump Company|https://www.hasmak.com.tr/yeni/eta-series.pdf|eta series (distributor copy)
+Columbia Boiler Company|https://www.questargas.com/ForEmployees/qgcOperationsTraining/Boilers/Columbia%20MPH_20.pdf|MPH 20 manual
