@@ -1,0 +1,34 @@
+Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/lt/documents/TDB%20VRF%20ODU%20DVM%20S2%20R410A,%2050Hz,%20HR%20for%20Baltics_Ver.2.1_251222.pdf|DVM S2 heat recovery ODU technical data book
+Samsung Electronics (HVAC incl. FläktGroup)|https://www.essaircon.com/sites/default/files/2024-06/3-pipe_hr_outdoor_0.pdf|DVM S2 3-pipe heat recovery ODU data book
+Petra Engineering Industries|https://petramisr.com/files/PAH-Jan2021.pdf|PAH air handling unit catalog
+Synexis|https://synexis.com/wp-content/uploads/2020/12/The-Science-Behind-Dry-Hydrogen-Peroxide-Technology-and-the-Synexis%C2%AE-BioDefense-System_1.pdf|DHP technology guide
+Synexis|https://synexis.com/wp-content/uploads/2022/06/SNX_HEALTHCARE-BROCHURE_HC-BRO-120921-0015-1485.pdf|healthcare brochure
+Synexis|https://synexis.com/wp-content/uploads/2021/06/SYN-GEN-0820-0021_GENERAL-BROCHURE.pdf|general brochure
+Synexis|https://olivierbiodefense.com/wp-content/uploads/resources/Sentry-Manual-SYN-GEN-0820-006.pdf|Sentry owners manual
+Hays Fluid Controls|https://isatts.com/pdf-documents/ISAT-Hays-Control-Valves.pdf|control valves
+Hays Fluid Controls|http://www.metex.us/metex_pdf/Hays/automatic_flow_control_valves.pdf|Mesurflo automatic flow control valves
+Hays Fluid Controls|https://www.hurleyengineering.com/hubfs/Hays%20Fluid%20Controls%20Literature%202025/Installation%20and%20Operation%20Manual/hays.iom_auto-flow-control_model-2511-2521.pdf|2511/2521 auto flow control IOM
+Clean Air Industries|https://universalairsys.com/wp-content/uploads/2024/03/Clean_Air_Industries_Portable_Weld_Fume_Extractor_User_Manual_August_2023.pdf|portable weld fume extractor user manual
+Qair Environmental Controls|https://qair.com/wp-content/uploads/2023/09/Qair-Merv11-2023.pdf|MERV 11 pleated filter
+Qair Environmental Controls|https://qair.com/wp-content/uploads/2023/09/Qair-Merv13-2023.pdf|MERV 13 pleated filter
+Qair Environmental Controls|https://qair.com/wp-content/uploads/2023/09/Qair-V-Cell-2023.pdf|V-cell filter
+Mojave HVAC|https://mojavehvac.com/wp-content/uploads/2026/07/FINAL-ArctiDry-DX-Product-Summary-060926.pdf|ArctiDry DX product summary
+Mojave HVAC|https://mojavehvac.com/wp-content/uploads/2025/03/Healthcare-One-Pager-Feb-25.pdf|healthcare one pager
+Mojave HVAC|https://mojavehvac.com/wp-content/uploads/2026/07/FINAL-ArctiDry-Hydro-Product-Summary-073026.pdf|ArctiDry Hydro product summary
+Mojave HVAC|https://mojavehvac.com/wp-content/uploads/2025/07/070325-FINAL-Mojave-ArctiDry-IOM.pdf|ArctiDry IOM
+Mojave HVAC|https://mojavehvac.com/wp-content/uploads/2025/02/ArctiDry-Product-Summary-Feb-2025.pdf|ArctiDry product summary Feb 2025
+Mojave HVAC|https://mojavehvac.com/wp-content/uploads/2024/10/ArctiDry-Product-Summary-Nov24.pdf|ArctiDry product summary Nov 2024
+Heat Timer|https://www.heat-timer.com/wp-content/uploads/2022/09/Heat-Timer-Genesis-Manual-Rev.C.pdf|Genesis manual
+Heat Timer|https://www.heat-timer.com/wp-content/uploads/2026/03/059031-00-HWRQ-Platinum-Man.pdf|HWRQ Platinum manual rev C
+Heat Timer|https://www.heat-timer.com/wp-content/uploads/2018/11/Multi-Mod-Manual-1st-RLS-BW1-059299A.pdf|Multi-Mod Platinum manual
+Heat Timer|https://www.heat-timer.com/wp-content/uploads/2018/12/HWRQ-Plat-Manual-059031-B.pdf|HWRQ Platinum manual rev B
+Hygromatik|https://www.hygromatik.com/files/pdf/standardline-eldb-en.pdf|FlexLine electrode steam humidifier manual
+Hygromatik|https://airtrend.rs/sites/default/files/images/pdf/hygromatik/Flexline_control.pdf|FlexLine control manual
+Hygromatik|https://hygromatik.com/files/pdf/standardline-hkdb-en.pdf|FlexLine electric heater steam humidifier manual
+Hygromatik|https://www.hygromatik.com/us/download/get/x0df9fe51-3b2d-cb8d-c085-835105092553|US download 1
+Hygromatik|https://www.hygromatik.com/us/download/get/x7a612ac8-8017-ff83-d9c5-9becc2727ea4|US download 2
+Ideal-Air|https://s2.img-b.com/build.com/mediabase/specifications/ideal-air/1439930/ideal-air-700834-owners-manual.pdf|700834 dehumidifier owners manual
+Ideal-Air|http://eastwesthydro.com/sites/default/files/product-docs/700899_Owners-Manual.pdf|CG2 700899 commercial dehumidifier manual
+Pluggit|https://kete-rvs.com/wp-content/uploads/2018/10/8_pluggit_iconvent_v02_eng_feb_web.pdf|iconVent brochure
+Pluggit|https://www.pluggit.it/fileserver/files/1316/308404550100918/internet_pdf_bia_ap190_310_460_v08.12_18_din_a4_farbig_de_21_12_18.pdf|Avent P190/310/460 installation manual (DE)
+Pluggit|https://bauunternehmen-falkenstein.de/wp-content/uploads/2020/04/pluggit-prospekt-avent-1.pdf|Avent ventilation units brochure (DE)
