@@ -85,3 +85,5 @@ Smardt Chiller Group|https://eurefa.dk/wp-content/uploads/SMARDT_Catalogue_Tw-Cl
 Smardt Chiller Group|http://m-inergy.com.au/files/SMARDT%20WC%20CATALOGUE%20TD-0080B.pdf|Water cooled catalogue TD-0080B (distributor copy)
 Smardt Chiller Group|https://www.kankyo-solutions.com/th/pdf/02_Smardt.pdf|Smardt chillers overview (distributor copy)
 Engineered Air|https://myerscontrols.com/images/uploads/HE_SERIES_MANUAL.pdf|HE series IOM (distributor copy)
+Triangle Tube|https://res.cloudinary.com/consolidated-supply/resource/raw/acv_triangle_psrkit13_user_manual.pdf|PSRKIT13 user manual (distributor copy)
+Triangle Tube|https://www.gtsanders.com/userfiles/ad/documents/ACV_Triangle_Tube_1286442_Specification_Sheet.pdf|1286442 specification sheet (distributor copy)
