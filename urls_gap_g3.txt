@@ -1,0 +1,9 @@
+Reznor|https://northstock.com/content/product-catalogs/reznor/reznor-all-product-catalog.pdf|Reznor all product catalog
+Reznor|https://www.robertsgordon.com/wp-content/uploads/2024/01/657F-1023-Reznor-Unit-Heater-Brochure.pdf|Reznor unit heater brochure
+Reznor|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/MARKETING%20UDZ%20AND%20UDX.pdf|Reznor UDZ and UDX
+Reznor|https://abrwholesalers.com/media/assets/product/documents/reznor/udx/brochure.pdf|Reznor UDX brochure
+Reznor|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Reznor-UEZ-85-Product-Overview.pdf|Reznor UEZ product overview
+Reznor|https://s3.amazonaws.com/fam.s3.2/damprod/Original/10162/Reznor_EUHC_unitheaters_brochure.pdf|Reznor EUHC brochure
+Johnson Controls (YORK)|https://webselect.johnsoncontrols.com/pdf/catalog/hvB-catalog.pdf|hvB blower coil catalog
+Trane|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/BCX-PRC003C-EN_12052025.pdf|Trane BCX blower coil product catalog
+Trane|https://elibrary.tranetechnologies.com/public/commercial-hvac/Literature/Product%20Catalog/UNT-PRC001AA-EN_02262026.pdf|Trane UniTrane fan coil product catalog (rev AA)
