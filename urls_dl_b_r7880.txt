@@ -34,3 +34,15 @@ Airtecnics|https://www.airtecnics.com/download/file/1534/max-legacy.pdf|Max lega
 Airtecnics|https://airtecnics.com/download/file/11915/kool-mg.pdf|Kool MG
 Airtecnics|https://www.airtecnics.com/download/file/13134/brochure-air-curtains-selection.pdf|air curtains selection brochure
 Airtecnics|https://www.airtecnics.com/download/file/1952/windbox-mg.pdf|Windbox MG
+Miura|https://miuraboiler.com/wp-content/uploads/2025/06/2025-05-29-Miura-LX-Series-Steam-Boiler-Brochure_PRINT.pdf|LX series steam boiler brochure 2025
+Miura|https://www.miuraboiler.com/wp-content/uploads/2019/04/EN-SC-012-00.pdf|EN-SC-012
+Guntner|https://cms.guntner.com/volumes/files/Guntner_Flyer_Condensers_and_Gas_Coolers_That-Thing_US_RGB.pdf|condensers and gas coolers flyer US
+Guntner|https://thermalproducts.com/PDF/Guntner/AdiabaticAirCoolers.pdf|adiabatic air coolers
+Guntner|https://www.achrnews.com/ext/resources/images/directories/hvacr_directory/2023/g/619415/Guntner_ss1.pdf|Guntner sell sheet 1
+Guntner|https://www.achrnews.com/ext/resources/images/directories/hvacr_directory/2023/g/619415/Guntner_ss2.pdf|Guntner sell sheet 2
+RAE Corporation|https://northstock.com/content/product-catalogs/rae-coils/RAE-Coils-Booster-Coil-Flyer.pdf|booster coil flyer
+RAE Corporation|https://northstock.com/content/product-catalogs/rae-coils/Blank-Coil-Drawings.pdf|coil drawings
+RAE Corporation|https://www.hts.com/wp-content/uploads/2019/03/coils_ref_guide_new-4.pdf|coils reference guide
+RAE Corporation|https://www.hts.com/wp-content/uploads/2019/03/evaporator_expansion-1.pdf|evaporator expansion coils
+RAE Corporation|https://www.hts.com/wp-content/uploads/2019/03/insulated-coil-boxes-1.pdf|insulated coil boxes
+Annexair|https://annexweb.azurewebsites.net/Portals/0/Resources/Literature/corpo.pdf|corporate brochure
