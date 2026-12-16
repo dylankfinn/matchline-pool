@@ -500,3 +500,86 @@ Daikin Industries|https://daikincomfort.com/docs/default-source/skyair-ftq-ducte
 Daikin Industries|https://daikincomfort.com/docs/default-source/skyair-system---heat-pump/sius281117-rzr-p-rzq-p(9)-skyair-service-manual.pdf|SkyAir service manual SiUS281117
 Daikin Industries|https://daikincomfort.com/docs/default-source/skyair-system---heat-pump/cb-skyhpac.pdf|SkyAir series brochure
 Daikin Industries|https://backend.daikincomfort.com/docs/default-source/product-documents/residential/manuals/engineeringmanual/edus281849-d_rzr_rzq-t.pdf|RZR/RZQ-T engineering manual EDUS281849
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/09/42B-7PD.pdf|42B-7PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0D/42D-2PD.pdf|42D-2PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/02/42-11PD.pdf|42-11PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1013/Public/0C/CAT-42CE-ME-E-1301-02.pdf|CAT-42CE-ME-E-1301-02
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0D/42C-1PD.pdf|42C-1PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/08/42D-3PD.pdf|42D-3PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/09/42C-2PD.pdf|42C-2PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1013/Public/0F/42CD-E13-7PD.pdf|42CD-E13-7PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0E/42-5W.pdf|42-5W
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0C/39S-6PD.pdf|39S-6PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0B/39S-5PD.pdf|39S-5PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0F/39L-11PD.pdf|39L-11PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0F/39L-9PD.pdf|39L-9PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/03/39L-8PD.pdf|39L-8PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/06/39L-7SI.pdf|39L-7SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0A/39L-M-3SIS.pdf|39L-M-3SIS
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0B/39S-3SI.pdf|39S-3SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/01/39L-12SI.pdf|39L-12SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/08/50PT-12PD.pdf|50PT-12PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0E/50PT-11PD.pdf|50PT-11PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/04/50PEC-16PD.pdf|50PEC-16PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/04/50PEC-15PD.pdf|50PEC-15PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/06/50PEC-8SI.pdf|50PEC-8SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/06/50BV_XJ-2T.pdf|50BV_XJ-2T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/04/50PEC-17PD.pdf|50PEC-17PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/09/50BV-12PD.pdf|50BV-12PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/00/50BV-8SI.pdf|50BV-8SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0C/45-5SI.pdf|45-5SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/04/45-6SI.pdf|45-6SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1001/Public/02/37VMH-1P-01SM.pdf|37VMH-1P-01SM
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0E/48-50FE-8-16-01PD.pdf|48-50FE-8-16-01PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/06/30HX-16PD.pdf|30HX-16PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0A/30HX-19SI.pdf|30HX-19SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0B/30HX-5PD.pdf|30HX-5PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0E/30RAP-8T.pdf|30RAP-8T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/08/30G_H-9T.pdf|30G_H-9T
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/01/30RAP-17SI.pdf|30RAP-17SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0F/30HX-12PD.pdf|30HX-12PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/04/30HX-16SI.pdf|30HX-16SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/02/38AU-7-14-04SI.pdf|38AU-7-14-04SI
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/01/38AU-7-28-C01PD.pdf|38AU-7-28-C01PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/08/38AU-7-28-01PD.pdf|38AU-7-28-01PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0A/40RU-7-30-02PD.pdf|40RU-7-30-02PD
+Carrier Global|https://www.shareddocs.com/hvac/docs/1005/Public/0B/38AU-16-28-02SI.pdf|38AU-16-28-02SI
+Carrier Global|https://www.aireclima.com/carrier/pdf/45-3PD.pdf|45J/M/K/N/Q/R terminals product data 45-3PD (copy)
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10005/PUMY-P60NKMU%28-BS%29_Submittal.pdf|PUMY-P60NKMU(-BS) submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/M_PUMY-HP48NKMU_SUBMITTAL-en.pdf|PUMY-HP48NKMU submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10006/M_M-Series_Compatibility.pdf|M-Series controls compatibility table
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10008/M_SUBMITTAL_SEZ-KD18NA4_SUZ-KA18NA2-en.pdf|SEZ-KD18NA4 / SUZ-KA18NA2 submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10003/M_SEZ-KD15NA4_SUZ-KA15NA_Submittal.pdf|SEZ-KD15NA4 / SUZ-KA15NA submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10008/M_SUBMITTAL_SEZ-KD12NA4_SUZ-KA12NAHZ-en.pdf|SEZ-KD12NA4 / SUZ-KA12NAHZ submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10009/M_Submittal_PAC-USWHS002-WF-2.pdf|PAC-USWHS002-WF-2 submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/M_SUBMITTAL_MSZ-GL09NA_MUZ-GL09NA-en.pdf|MSZ-GL09NA / MUZ-GL09NA submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10009/M_SUBMITTAL_PVA-A24AA7_PUZ-HA24NHA-en.pdf|PVA-A24AA7 / PUZ-HA24NHA submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10008/M_SUBMITTAL_PVA-A42AA7___PUZ-HA42NKA-en.pdf|PVA-A42AA7 / PUZ-HA42NKA submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10008/M_SUBMITTAL_PVA-A36AA7___PUZ-HA36NHA5-en.pdf|PVA-A36AA7 / PUZ-HA36NHA5 submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10003/M_MSZ-GE15NA-9_For_MXZ_MULTI-ZONE_SYSTEMS_Submittal.pdf|MSZ-GE15NA multi-zone submittal
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10005/PVFY-P-NAMU-E_Install_PA79D201H03_03-15.pdf|PVFY-P NAMU-E installation manual
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/T_PKFY-P_NLMU-ER1.TH_SERVICE.pdf|PKFY-P NLMU-ER1 technical and service manual
+Mitsubishi Electric (METUS)|https://s3.amazonaws.com/enter.mehvac.com/DAMRoot/Original/10007/T_PKFY_WL_NKMU_SERVICE.pdf|PKFY WL/NKMU technical and service manual
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1282_UV_AV_AH_AZ-AE_AR_GR_LUI_Kits_LR.pdf|IM 1282 unit ventilator kits
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_1066-1_UV_LouverInstall_AZQ-R-U-AEQ_LR.pdf|IM 1066-1 unit ventilator louver installation
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/MicroTech%20Unit%20Ventilator%20Controller%20-%20OM%201280-4.pdf|OM 1280-4 MicroTech unit ventilator controller
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED_18507-1_UV_AV_CoolingCapData_HR.pdf|ED 18507-1 unit ventilator cooling capacity data
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT_1600-11.pdf|Catalog 1600-11 classroom unit ventilators
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1102-1.pdf|IM 1102-1 applied air systems
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM1093-2.pdf|IM 1093-2 controls
+Daikin Industries|https://www.stinebaugh.com/wp-content/uploads/DAIKIN-APPLIED-AVS-AVV-AVB-AVR-Classroom-Unit-Ventilators.pdf|AVS/AVV/AVB/AVR classroom unit ventilators catalog (rep copy)
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Destiny%20Indoor%20Air%20Handler%20Catalog%20Daikin%20CAT%20580.pdf|Catalog 580-8 Destiny indoor air handler
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Daikin_CAT_221-1_LR_AC-SS_Condensing_Units_Catalog.pdf|Catalog 221-1 air-cooled split condensing units
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/downloadDocument/mediaprd/89883|Scroll or screw compressor product document 89883
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Daikin%20Applied%20Solutions%20Offering.pdf|Daikin Applied solutions offering
+Daikin Industries|https://tahoewebuat.daikinapplied.com/api/general/DownloadDocumentByName/media/Daikin%20Destiny%20Large%20Cap%20Blower-Air%20Handler%20Flyer%20ASP%2031%20183A%20LR.pdf|Destiny large capacity blower air handler flyer
+Daikin Industries|https://tahoewebuat.daikinapplied.com/api/general/DownloadDocumentByName/media/Rooftops_-_DOAS_with_VRV_-_Brochure_LR__-_ASP31-335.pdf|DOAS with VRV brochure ASP31-335
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT%20726-8%20(Online).pdf|Catalog 726-8 PreciseLine air handler
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/Daikin%20Steam%20Coils%20Catalog%20CAT%20413-6%20LR.pdf|Catalog 413-6 steam coils
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT%201116-12.pdf|Catalog 1116-12 SmartSource compact vertical WSHP
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT%20724-13%20(Online).pdf|Catalog 724-13 ThinLine horizontal fan coils
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/IM_901_Steam_Coil.pdf|IM 901 steam coils
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED_18519.pdf|ED 18519 unit ventilator steam coil heating capacity
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/MicroTech%20Unit%20Controller%20LonWorks-BACnet%20Tech%20Sheet%20-%20ED%2015120-11.pdf|ED 15120-11 MicroTech chiller unit controller
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED%2019131-1.pdf|ED 19131 MicroTech unit controller AGZ-F/WMT
+Daikin Industries|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/ED19111-3.pdf|ED 19111-3
