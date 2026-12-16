@@ -1,0 +1,151 @@
+# Downloader A r14: retry of earlier A direct links, makers still with no documents in the pool
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/grc_iceraq_series_10_data_sheet.pdf|ICEraQ Series 10 data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2022/03/grc-iceraq-series-data-sheet.pdf|ICEraQ series data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/grc_iceraq_micro_data_sheet.pdf|ICEraQ Micro data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2018/06/GRC_Data_Sheet_ICEtank_IT20-IT40.pdf|ICEtank IT20-IT40 data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/virdien-operational-considerations-guide.pdf|Operational considerations guide
+Tricon Piping Systems|https://www.aecinfo.com/triconinsulpex-pdf-1005204/file-files/TriconInsulpex.pdf|Insulpex brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconpvc-pdf-1005200/file-files/TriconPVC.pdf|PVC brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconductile-pdf-1005201/file-files/TriconDuctile.pdf|Ductile brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconcomposite-pdf-1005183/file-files/TriconComposite.pdf|Composite brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconpoly-pdf-1005205/file-files/TriconPoly.pdf|Poly brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconfrp-pdf-1005199/file-files/TriconFRP.pdf|FRP brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconcopper-pdf-1005198/file-files/TriconCopper.pdf|Copper brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconsteel-conplus-pdf-1005181/file-files/TriconSteel-ConPlus.pdf|Steel Con-Plus brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconsteel-250-pdf-1005197/file-files/TriconSteel-250.pdf|Steel 250 brochure
+Tricon Piping Systems|https://www.aecinfo.com/triconsubzero-pdf-1005202/file-files/TriconSubZero.pdf|SubZero brochure
+Evoqua Water Technologies|https://WWW.EVOQUA.COM/siteassets/documents/products/filtration/vaf-ctf-ds.pdf|VAF CTF data sheet
+Evoqua Water Technologies|https://WWW.EVOQUA.COM/siteassets/documents/products/filtration/vaf-cts-ds.pdf|VAF CTS data sheet
+Evoqua Water Technologies|https://WWW.EVOQUA.COM/siteassets/documents/products/filtration/vaf-lcf-ds.pdf|VAF LCF data sheet
+Evoqua Water Technologies|https://WWW.EVOQUA.COM/siteassets/documents/products/filtration/vaf-ctseries-br.pdf|VAF CT series brochure
+Evoqua Water Technologies|https://WWW.EVOQUA.COM/siteassets/documents/products/filtration/vs-datacenter-br.pdf|data center brochure
+Evoqua Water Technologies|https://WWW.EVOQUA.COM/siteassets/documents/products/filtration/vaf-xsystems-ds.pdf|VAF X systems
+Evoqua Water Technologies|https://epiprod.evoqua.com/siteassets/documents/products/filtration/vs-hydrocyclone-separator-br.pdf|hydrocyclone separator
+Evoqua Water Technologies|https://epipreprod.evoqua.com/siteassets/documents/products/filtration/vs-cseries-br.pdf|C series separators
+Kalamazoo Industries|https://kalamazooind.com/wp-content/uploads/DCV-6_Sales_Presentation-4.pdf|DCV-6 presentation
+Kalamazoo Industries|https://kalamazooind.com/wp-content/uploads/DCV-4_Manual.pdf|DCV-4 manual
+Filtrine Manufacturing|https://bakeryequipment.com/genUpload/1545153019_Filtrine%20PCP%2075%20spec.pdf|PCP 75 spec
+Paragon Controls|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/5235/17209.1/Catalog/17245_Catalog_OAFE15501212%20December%202012.pdf|OAFE-1550 airflow station catalog (AMCA)
+Omnitec Design|https://www.airpurifiersandcleaners.com/files/4281506/uploaded/OmniAire_1000Series_ProductSheet_11302022.pdf|OmniAire 1000 series product sheet
+Omnitec Design|https://punchout.acklandsgrainger.com/ec/pdf/49K223_2.pdf|OmniAire spec (Grainger 49K223)
+Omnitec Design|https://punchout.acklandsgrainger.com/ec/pdf/49K231_2.pdf|OmniAire spec (Grainger 49K231)
+Omnitec Design|https://punchout.acklandsgrainger.com/ec/pdf/49K230_2.pdf|OmniAire spec (Grainger 49K230)
+CityScapes|https://www.arcat.com/spec-doc/cityscapes-international-inc-40042/10_82_13css/docx|Rooftop equipment screens guide specification
+Oxygen8|https://www.zebx.org/wp-content/uploads/2022/12/Oxygen8-Overview-Brochure-003.pdf|Overview brochure
+Oxygen8|https://www.zebx.org/wp-content/uploads/2022/12/Oxygen8-Overview-Presentation_ZebX.pdf|Overview presentation
+REHAU|https://www.rehau.com/downloads/497804/radiantheatingsystemsdesignguide-855601-rehau.pdf|Radiant heating systems design guide
+REHAU|https://www.rehau.com/downloads/497834/radiantheatingsystemsinstallationguide-855603-rehau.pdf|Radiant heating installation guide
+REHAU|https://www.rehau.com/downloads/714706/raupexspeedinstallationguide-855682-rehau.pdf|RAUPEX speed installation guide
+REHAU|https://www.rehau.com:443/downloads/465022/rauboardproductinstructions-855670-rehau.pdf|RAUBOARD product instructions
+REHAU|https://www.rehau.com/downloads/714710/raupanelproductinstructions-855625-rehau.pdf|RAUPANEL product instructions
+REHAU|https://www.rehau.com:443/downloads/911654/pb-stainles-steel-manifold-product-instructions-855664-rehau.pdf|Stainless manifold instructions
+REHAU|https://www.rehau.com/downloads/478832/rauplateproductinstructions-855606-rehau.pdf|RAUPLATE product instructions
+REHAU|https://www.rehau.com/downloads/458950/radiantheatingsystemsperformancediagrams-855605-rehau.pdf|Radiant performance diagrams
+REHAU|https://www.rehau.com/downloads/381998/technical-tabs-thermally-activated-building-structures.pdf|TABS technical guide
+REHAU|https://rehau.com/downloads/499222/radiantheatingcoolingspecification-rehau.pdf|Radiant heating/cooling specification
+REHAU|https://www.rehau.com/downloads/497322/heatexchangerproductinstructions-rehau.pdf|Heat exchanger product instructions
+Edpac International|https://munters.com/globalassets/digizuite/16466-en-edpac-crac-crah-ps-en-202403pdf|Edpac CRAC/CRAH product sheet
+Edpac International|https://www.munters.com/globalassets/digizuite/27317-en-data-center-br-en-202503pdf|Munters data center brochure
+Sheet Metal Connectors Inc|https://www.herculesindustries.com/sites/default/files/pdgs/spec_docs/Spin%20In%20Specification%20Sheet.pdf|Spin-in specification sheet (distributor)
+Terra Universal|https://www.terrauniversal.com/media/asset-library/W/h/WhisperFlow-Product-Data-and-Submittals-1788-50-Rev21.pdf|WhisperFlow FFU product data and submittals
+Terra Universal|https://www.terrauniversal.com/media/asset-library/1/7/1788-49-Combined-FFU-Manual-20260625.pdf|FFU manual
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-1636-H.pdf|6601-1636-H
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-22A-H-EC.pdf|6601-22A-H-EC
+Terra Universal|https://www.terrauniversal.com/product_pdf/Terra_6601-24-H.pdf|6601-24-H
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19d.pdf|MH-Z19D manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19e.pdf|MH-Z19E manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/mh-z19b.pdf|MH-Z19B manual
+Winsen|https://www.winsen-sensor.com/d/files/MH-Z19B.pdf|MH-Z19B datasheet
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://parker.com/Literature/IGFG/PDF-Files/SmogHog-PSH-Modular-ESP-Mist-Collector-Brochure-PH1904-038.pdf|SmogHog PSH brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/IAF/SmogHog_PSG_Industrial_Food_Brochure.pdf|SmogHog PSG industrial food brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/SmogHog-PSG-Series-Kitchen-Emission-Control-Systems-Brochure-PH2202-017_012023%20.pdf|SmogHog PSG kitchen emission brochure
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_SHN_062023.pdf|SHN IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_SGN-Electrostatic-Precipitator_082721.pdf|SGN ESP IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/IOM_PKR_PSG_2024 Combined Rev B.pdf|PSG IOM
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/Smog-Hog-Model-MSH-Compact-Machine-Mount-Mist-Collector-Data-Sheet-PH1810-002.pdf|MSH data sheet
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/content/dam/Parker-com/Literature/IGFG/PDF-Files/PIS_IOU_Dust-Mist-Overview_042026.pdf|Dust/mist overview
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/K_IOM_30_Manual_01062021_1.pdf|K & STK High Intensity Heater IOM
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/MT_MTA_SMT_IOM_10_FULL_MANUAL_08082022_14.pdf|True Dual Low Intensity Heater Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/MT_OS_A_IOM_1_FULL_MANUAL_08232022_2.pdf|Original Style True Dual Heater Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/ST_V_G_O_A_IOM_1_FULL_MANUAL_08082022_5.pdf|Suntube IV STG/U Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/SST_IOM_22_FULL_MANUAL_08082022_5.pdf|Suntube Stainless Steel Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/RH_IOM_18a_FULL_MANUAL_08082022.pdf|Residential Garage Heater RHG/U Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/PCTH-IOM-9%20MANUAL.pdf|Compact Tube Heater Manual
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/DJTE_IOM_10.pdf|DJTE IOM (Honeywell)
+Solaronics|https://solaronicsusa.com/assets/files/assets/files/DJTE_F_IOM_10.pdf|DJTE-F IOM (Fireye)
+Solaronics|https://solaronicsusa.com/pdf/tube-heaters/thermostatic-control/132026-4%20Standard%20Thermostat.pdf|Standard Thermostat
+Solaronics|https://solaronicsusa.com/assets/files/00K2_10_005_1_Heat_Shield_for_K_70_K_100.pdf|Heat Shield for K-70/K-100
+Wakefield Acoustics|https://cecoenviro.com/wp-content/uploads/2024/02/Wakefield-Acoustics-Corporate-Brochure-Sept-2020-V5-Pages-Web.pdf|Corporate brochure
+Accord Ventilation Products|https://assets.unilogcorp.com/187/ITEM/DOC/ACCORD_PRO_102264681_Catalog.pdf|Accord product catalog (distributor-hosted)
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionD.pdf|Caloritech (CCI) Section D engineered products catalog
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionF.pdf|Caloritech (CCI) Section F catalog
+Cleatech|https://www.laboratory-supply.net/wp-content/uploads/2023/10/Cleatech-Catalog-2023-Online.pdf|Cleatech catalog 2023 (distributor copy)
+Draabe|https://www.condairgroup.com/m/0/draabe-turbofogneo-direct-room-humidification.pdf|Draabe TurboFog neo brochure (Condair)
+Draabe|https://www.condairgroup.com/m/0/draabe-nanofog-evolution-office-direct-room-humidification.pdf|Draabe NanoFog evolution brochure (Condair)
+Draabe|https://www.condair.ch/downloads/brochures/bro_draabe_pur-compact_en_01-2024.pdf|Draabe PUR compact brochure
+Galltec Mess- und Regeltechnik|https://galltec-mela.de/wp-content/uploads/GalltecMela-Humidity-Temperature-catalogue2024_interactive.pdf|Product Catalogue 2024
+Galltec Mess- und Regeltechnik|https://galltec-mela.de/wp-content/uploads/products/c48_en.pdf|Product info sheet C 4.8
+Galltec Mess- und Regeltechnik|https://galltec-mela.de/wp-content/uploads/c47_en.pdf|Product info sheet C 4.7
+Galltec Mess- und Regeltechnik|https://galltec-mela.de/wp-content/uploads/c23_en.pdf|Product info sheet C 2.3
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2018/06/GRC_Data_Sheet_ICEraQ_Quad-Duo-One.pdf|ICEraQ Quad Duo One data sheet
+Green Revolution Cooling (GRC)|https://www.grcooling.com/wp-content/uploads/2022/07/grc-systems-manager-fact-sheet.pdf|Systems Manager fact sheet
+HaVACo Technologies|https://hvacquick.com/catalog_files/Havaco_Product_Catalog.pdf|Havaco Product Catalog (distributor copy)
+Hero Fabric Duct|https://www.conklinmetal.com/wp-content/uploads/2018/10/Hero-Fabriduct-Specs-8.1-Non-Porous-wColorChart.pdf|Hero Fabriduct specs (distributor copy)
+Intec Controls|https://www.gasdetectorsusa.com/GDUSA/download/Intec_Controls_SPC33300_Datasheet.pdf|SPC33300 datasheet (distributor copy)
+Leading Edge Ventilation Products|https://www.marleymep.com/wp-content/uploads/zbl-lecac_0.pdf|Leading Edge air curtain catalog
+Linx Industries|https://li-hvac.com/wp-content/uploads/2021/11/LinxAirDistribution_Catalog.pdf|Linx Air Distribution Catalog
+Linx Industries|https://li-hvac.com/wp-content/uploads/2021/11/LinxFlatOval_Catalog.pdf|Linx Flat Oval Catalog
+Linx Industries|https://li-hvac.com/wp-content/uploads/2021/11/lindab-products.pdf|Lindab products
+Miller-Picking Corporation|https://miller-picking.devlive.jci.com/-/media/files/miller-picking/miller-picking-brochure.pdf|Miller-Picking brochure
+Miller-Picking Corporation|https://miller-picking.devlive.jci.com/-/media/files/miller-picking/millerpickingcasingbro.pdf|Miller-Picking casing brochure
+MUE (Heat Exchangers)|https://www.paulmueller.com/downloads/temp-plate--brochure|Temp Plate brochure (Paul Mueller)
+MUE (Heat Exchangers)|https://d2ml4epyqkutht.cloudfront.net/fs_public/Entries/Resources/Downloads/Temp-Plate-Industry-Applications-Brochure-EN-Paul-Mueller-Company.pdf|Temp-Plate industry applications brochure
+North American Kitchen Solutions (NAKS)|https://www.hoodmart.com/media/productattach//n/a/naks_ventless_manual_25-0822.pdf|NAKS ventless hood manual (distributor copy)
+North American Kitchen Solutions (NAKS)|https://www.webstaurantstore.com/documents/pdf/naks_control_panel_v3_22-0808.pdf|NAKS control panel (distributor copy)
+Powered Aire|https://www.dacocorp.com/wp-content/uploads/2023/06/Powered-Aire-Air-Curtain-Brochure.pdf|Powered Aire air curtain brochure
+Terra Universal|https://www.terrauniversal.com/media/asset-library/s/t/std2-unheated_submittal_package.pdf|STD2 unheated air curtain submittal package
+Wakefield Acoustics|https://cecoenviro.com/resources/wakefield-attenuator-flyer-2024|Wakefield attenuator flyer 2024 (CECO)
+Winsen|https://www.winsen-sensor.com/d/files/zph02-particles-and-voc-module-manual-v1_0.pdf|ZPH02 particles and VOC module manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/zphs01b.pdf|ZPHS01B air quality module manual
+Winsen|https://www.winsen-sensor.com/d/files/manual/zp16.pdf|ZP16 air quality module manual
+Sunpentown (SPT Appliance)|https://assets.ajmadison.com/ajmadison/itemdocs/SD-52PE.72PE_manual.pdf|SD-52PE/72PE dehumidifier manual (retailer copy)
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/drop-box-diffusers/KEES_Drop_Box_Diffuser_Catalog.pdf|KEES Drop Box Diffuser Catalog
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/security-grilles-&-diffusers/KEES_Security_Diffuser_SD.pdf|KEES Security Diffuser SD
+C.L. Ward & Family|https://cdn.bakerdist.com/cl-ward_dsga24_article_1391689664299_en_cc1.pdf|DSGA24 spec sheet
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/kitchen-hoods/compensating/KEES_Compensating_Kitchen_Hood_Specification.pdf|Compensating kitchen hood specification
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/louvers-and-penthouses/louvers-brick-vents/KEES_Extruded_Louver-Model_DL.pdf|Extruded louver model DL
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/fans-and-accessories/louvered-filtered-supply-fans/KEES_Louvered_Penthouse_Supply_Fan_LEKS.pdf|LEKS penthouse supply fan
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/drop-box-diffusers/KEES_Drop_Box_Diffuser_DBD-44-DL.pdf|Drop box diffuser DBD-44-DL
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/louvers-and-penthouses/penthouses/KEES_Louvered_Penthouse_Catalog.pdf|Louvered penthouse catalog
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/fans-and-accessories/non-tempered-make-up-air-fans/KEES_Non-Tempered_Supply_Unit_NTS.pdf|NTS non-tempered supply unit
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/access-doors/KEES_Grease_Duct_Access_Door_KEDA.pdf|KEDA grease duct access door
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/access-doors/KEES_Grease_Duct_Access_Door_Manual_KEDA.pdf|KEDA manual
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/access-doors/KEES_Duct_Access_Door_AD.pdf|ADH ADC duct access doors
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/access-doors/KEES_Grease_Duct_Access_Door_Manual_KEDU.pdf|KEDU manual
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/access-doors/KEES_Walk_In_Access_Door_AD-K.pdf|Walk-in access door
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/kitchen-hoods/short-cycle/KEES_Energy_Saving_Kitchen_Hood_Catalog.pdf|KS-100 energy saving hood catalog
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/security-grilles-%26-diffusers/KEES_Security_Grille_SEG-15D.pdf|SEG-15D security diffuser
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/k-series-adjustable-slot-diffusers/KEES_Air_Diffusers_K-Series_Manual.pdf|K-Series slot diffusers
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/architectural-stamped-lattice-grilles/KEES_Decorative_Grille_FL300.pdf|FL300 decorative grille
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/fans-and-accessories/indirect-fired-gas-make-up-air-units/KEES_Indirect_Fired_Gas_Heater_IFG.pdf|IFG indirect fired MUA
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/specialty-air-distribution/KEES_Mushroom_Ventilator_MV.pdf|Mushroom ventilator
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/fans-and-accessories/tempered-make-up-air-fans/KEES_Tempered_Make-Up_Air_Unit_MUA_Curb.pdf|MUA curbs
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/industrial-ventilation/KEES_Overhead_Industrial_Hood.pdf|Overhead industrial hood
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/fans-and-accessories/tempered-make-up-air-fans/KEES_Tempered_Make-Up_Air_Unit_MUA.pdf|MUA tempered make-up air
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/industrial-ventilation/KEES_Industrial_Hood_Installation_and_Maintenance_Manual.pdf|Industrial hood IOM
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/specialty-air-distribution/KEES_Opposed_Blade_Damper_Round_Radial.pdf|Round radial damper
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-mixers/KEES_Air_Mixing_Box_Catalog.pdf|Air mixing box catalog
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/fans-and-accessories/KEES_Supply_Fan_Selection_Guide.pdf|Supply fan selection guide
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/gym-heavy-duty-grilles/KEES_Heavy_Duty_Filter_Grille_GHD-HFG.pdf|GHD heavy duty grille
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/security-grilles-%26-diffusers/KEES_Security_Grille_SEG-4P3.pdf|SEG-4P3 security grille
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/stainless-steel-registers-grilles-diffusers/KEES_Stainless_Steel_Slot_Diffuser.pdf|SS slot diffuser
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/stainless-steel-registers-grilles-diffusers/KEES_Stainless_Steel_Diffuser_LSD.pdf|SS diffuser LSD
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/drop-box-diffusers/KEES_Drop_Box_Diffuser_DBD-43-SDP.pdf|DBD-43-SDP
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/stainless-steel-registers-grilles-diffusers/KEES_Stainless_Steel_Plaque_Diffuser_PSD.pdf|SS plaque diffuser
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/stainless-steel-registers-grilles-diffusers/KEES_Stainless_Steel_Eggcrate_Grille_SSEC.pdf|SS eggcrate grille
+Kees Inc.|https://kees.sfo2.cdn.digitaloceanspaces.com/products/air-distribution/security-grilles-%26-diffusers/KEES_Security_Diffuser_SD.pdf|SD security diffuser
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Catalog/Caloritech_SectionC.pdf|Caloritech catalog section C air and space heaters
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Product_Guide/Caloritech_Product_Guide.pdf|Caloritech product guide
+CCI Thermal Technologies|https://content.thermon.com/pdf/Ruffneck/Product_Guide/Ruffneck_Product_Guide.pdf|Ruffneck product guide
+CCI Thermal Technologies|https://content.thermon.com/pdf/Ruffneck/Catalog/RGX_Catalog.pdf|Ruffneck RGX catalog
+CCI Thermal Technologies|https://content.thermon.com/pdf/Caloritech/Owners_Manuals/RCH3_Owners_Manual.pdf|RCH3 owners manual

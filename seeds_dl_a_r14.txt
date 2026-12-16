@@ -1,0 +1,158 @@
+# Downloader A r14: retry of earlier A lists, makers still with no documents in the pool (rate-limit losses Dec 13-14)
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sb-sb-pd/submittal-2/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sb-sb-pd/installation-instructions/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sb-sb-pd/specifications/
+Design Architectural Heating|https://designarchitecturalheating.com/hot-water-draft-barriers/model-wsbt-wsbf-wsbst/specifications/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-lb-lb-pd/
+Design Architectural Heating|https://designarchitecturalheating.com/electrical-draft-barriers/model-sbst-sbst-pd/submittal-2/st-1/
+Kees|https://kees.com/
+Panasonic|https://na.panasonic.com/us/hvac
+Air Enterprises|https://www.airenterprises.com/
+NuClimate Air Quality Systems|https://www.nuclimate.com/
+Airflow Products|https://www.airflowproducts.com/
+Alton Mfg. Co.|https://www.altonmfg.com/
+American Wheatley|https://www.american-wheatley.com/
+Applied Companies|https://www.appliedcompanies.com/
+Canadian General Filters (CGF)|https://www.cgfilters.com/
+CCI Thermal Technologies|https://www.ccithermal.com/
+ClimateWorx|https://www.climateworx.com/
+Critical Room Control (CRC)|https://www.criticalroomcontrol.com/
+Dry Solutions|https://www.drysolutions.com/
+Dynamic Air Quality Solutions|https://www.dynamicaqs.com/
+Empire Comfort Systems|https://www.empirecomfort.com/
+Envira-North Systems|https://www.envira-north.com/
+Fabric Duct Systems|https://www.fabricductsystems.com/
+FTF Chilled Beams|https://www.ftfgroup.com/
+Gustafson|https://www.gustafsonfab.com/
+Infrared Dynamics|https://www.infrareddynamics.com/
+Johnson Thermal Systems|https://www.johnsonthermal.com/
+Leading Edge Ventilation Products|https://www.leadingedgefans.com/
+MicroMetl|https://www.micrometl.com/
+NanoSox|https://www.nanosox.com/
+Preferred Utilities Manufacturing|https://www.preferred-mfg.com/
+Roy Manufacturing|https://www.roymfg.com/
+Schebler|https://www.schebler.com/
+Solaronics|https://www.solaronicsusa.com/
+Tricon Piping Systems|https://www.triconpiping.com/
+Vanaire|https://www.vanaire.com/
+Wakefield Acoustics|https://www.wakefieldacoustics.com/
+Chelsea Fan|https://www.chelseafan.com/
+Green Revolution Cooling (GRC)|https://www.grcooling.com/
+Laminar Flow Inc.|https://www.laminarflowinc.com/
+Thermal Edge|https://www.thermal-edge.com/
+Isolate, Inc.|https://www.isolateinc.com/
+Air Energy Systems|https://www.airenergysystems.com/
+AspenAir|https://www.aspenaircorp.com/
+Barker Metalcraft|https://www.barkermetalcraft.com/
+Bulldog Heat Pumps|https://www.bulldogheatpumps.com/
+Branch Environmental Solutions|https://www.branchenviro.com/
+Kees|https://kees.sfo2.cdn.digitaloceanspaces.com/products/kitchen-hoods/KEES_Kitchen_Hood_Installation_and_Maintenance_Manual-English.pdf|Kitchen hood installation and maintenance manual
+Kees|https://kees.sfo2.cdn.digitaloceanspaces.com/products/kitchen-hoods/compensating/KEES_Compensating_Kitchen_Hood_Catalog.pdf|Compensating kitchen hood catalog
+Kees|https://www.keesinc.com/
+Accord Ventilation Products|https://www.accordventilation.com/
+Air Distribution Concepts|https://www.adcair.com/
+AMP Promatic|https://www.amppromatic.com/
+Atmos-Tech Industries|https://www.atmos-tech.com/
+Breidert Air Products|https://www.breidert.com/
+Cannatrol|https://www.cannatrol.com/
+Coen Burners Canada|https://www.coen.com/
+Compax Chiller|https://www.compaxchiller.com/
+DeltaP Valves|https://www.deltapvalves.com/
+DN Tanks|https://www.dntanks.com/
+Draabe|https://www.draabe.com/
+Ducon Environmental Systems|https://www.ducon.com/
+DuraFin Tube|https://www.durafintube.com/
+ENEXIO|https://www.enexio.com/
+Gradian Thermal Solutions|https://www.gradianthermal.com/
+HaVACo Technologies|https://www.havaco.com/
+Hero Fabric Duct|https://www.herofabricduct.com/
+Hydronic Specialties|https://www.hydronicspecialties.com/
+Innovair Solutions|https://www.innovairsolutions.com/
+Intec Controls|https://www.inteccontrols.com/
+Konvekta|https://www.konvekta.com/
+Lairthermal|https://www.lairthermal.com/
+Louvers & Dampers Inc|https://www.louvers-dampers.com/
+Mojave Air Products|https://www.mojaveair.com/
+Nationwide Coils|https://www.nationwidecoils.com/
+North American Kitchen Solutions (NAKS)|https://www.naks.com/
+Novair Heat Pumps|https://www.novairheatpumps.com/
+Panelbloc|https://www.panelbloc.com/
+R&J Manufacturing (Air Trac)|https://www.airtrac.com/
+Radiant Hydronics (Thermal Hydronics)|https://www.thermalhydronics.com/
+Robert Soper Limited|https://www.robertsoper.com/
+Siebring Mfg|https://www.siebring.com/
+Sunpentown (SPT Appliance)|https://www.sunpentown.com/
+Thermoplus Air|https://www.thermoplusair.com/
+Turner EnviroLogic|https://www.turnerenvirologic.com/
+Unison Comfort Technologies|https://www.unisoncomfort.com/
+VMC Group|https://www.vmc-group.com/
+WellStat|https://www.wellstat.com/
+Aalberts Hydronic Flow Control|https://www.aalberts-hfc.com
+ChillMaster|https://www.svl.com/manufacturer/chillmaster/chillmaster-chillers/
+Fab-Tex Filtration|https://www.thomasnet.com/company/fab-tex-filtration-30215593/catalog
+Wakefield Acoustics|https://cecoenviro.com/resources/wakefield-attenuator-flyer-2024
+Raymon|http://www.raymon-hvac.com/default.aspx
+Kadant Johnson|https://www.kadant.com
+Kees Inc.|https://kees.com
+Quilt|https://www.quilt.com
+SE-Elektronic|https://www.se-elektronic.de
+Sierra Fresh Air Systems|https://www.sierrafreshair.com
+Sisco Manufacturing|https://www.siscomfg.com
+Tex-Air Filters|https://www.texairfilters.com
+United Enertech|https://unitedenertech.com
+Vibration Eliminator Co.|https://www.vibrationeliminator.com
+Tandem Chillers|https://www.arcat.com/company/tandem-chillers-43063
+Reymsa Cooling Towers|https://www.arcat.com/company/reymsa-cooling-towers-inc-47654
+Kalamazoo Industries|https://kalamazooind.com/?p=185
+NAD Klima|https://www.arcat.com/company/nad-klima-47579
+DCX Liquid Cooling Systems|https://www.directindustry.com/prod/dcx/product-212469-2636609.html
+PhaseStor|https://www.hts.com/product/phasestor/
+Composite Cooling Solutions|https://www.arcat.com/company/composite-cooling-solutions-l-p-47397
+Composite Cooling Solutions|https://www.environmental-expert.com/companies/composite-cooling-solutions-ccs-57283/products
+BRD Noise & Vibration Control|https://www.brdnoise.com
+Cascade Pump Company|https://www.cascadepump.com
+Commercial Acoustics|https://www.metalform.com/commercial-acoustics
+Control Solutions Inc|https://www.controlsolutions.com
+Russells Technical Products|https://www.environmental-expert.com/companies/russells-technical-products-120715/products
+Russells Technical Products|https://www.environmental-expert.com/downloads/russells-model-rh-series-altitude-chamber-brochure-1047941
+Stamped Fittings LLC|https://www.arcat.com/arcatcos/cos50/arc50119.html
+Thermal Edge|https://datasheets.globalspec.com/ds/3401/ThermalEdge
+MAFNA Air Technologies|https://www.arcat.com/company/mafna-air-technologies-inc-47555
+Design Architectural Heating|https://designarchitecturalheating.com/
+Kees Inc.|https://www.kees.com/
+Raymon|https://www.raymondonco.com/
+Echelon|https://www.echelon.com
+Edpac International|https://www.edpac.com
+Flow Control Industries|https://www.flowcontrolindustries.com
+Franklin Control Systems|https://www.franklincontrolsystems.com
+Galltec Mess- und Regeltechnik|https://www.galltec.de
+KE Fibertec|https://www.kefibertec.com
+Linx Industries|https://www.linxindustries.com
+Air Enterprises|https://monman.com/air-enterprises-custom-air-handlers
+Solaronics|https://solaronicsusa.com/product-manuals/
+Miller-Picking Corporation|https://www.millerpicking.com
+MUE (Heat Exchangers)|https://www.muel.com
+Neurologic Research|https://www.neurologic.com
+Oxygen8|https://www.oxygen8.com
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com
+Pegasus Automation International|https://www.pegasusautomation.com
+Powered Aire|https://www.achrnews.com/directories/2937-hvacr-directory/listing/10857-powered-aire-inc
+REHAU|https://www.rehau.com
+Seasons 4|https://www.seasons4.com
+Sheet Metal Connectors Inc|https://www.smconnectors.com
+Terra Universal|https://www.terrauniversal.com
+Cannatrol|https://www.cannatrols.com/faqs
+Galltec Mess- und Regeltechnik|https://galltec-mela.de/en/products/
+Green Revolution Cooling (GRC)|https://www.grcooling.com/asset-document-type/data-sheets/
+Leading Edge Ventilation Products|https://marleymep.com/leading-edge
+Linx Industries|https://li-hvac.com/products
+Parker Hannifin (Industrial Gas Filtration - SmogHog)|https://www.parker.com/us/en/divisions/industrial-gas-filtration-and-generation-division/solutions/smoghog-dusthog/products/psg-mist-collector.html
+Fab-Tex Filtration|https://www.environmental-expert.com/downloads/cartridge-filters-brochure-218488
+Fab-Tex Filtration|https://www.environmental-expert.com/downloads/filter-bags-cages-brochure-218498
+Kees Inc.|https://products.kees.com/Louver
+Kees Inc.|https://products.kees.com/Louvered-Penthouse
+Kees Inc.|https://products.kees.com/EKS-Louvered-Supply-Fan
+Kees Inc.|https://products.kees.com/LSD-Stainless-Steel-Louvered-Diffuser
+Kees Inc.|https://products.kees.com/
+VAWSystems|https://www.vawsystems.com
+Winsen|https://www.winsen-sensor.com
