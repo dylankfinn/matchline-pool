@@ -1,0 +1,55 @@
+EarthLinked Technologies|https://earthlinked.com/wp-content/uploads/2015/05/ETI-QSA-SC-410_04-18-15.pdf|SC-410 quick spec Apr 2015
+EarthLinked Technologies|https://earthlinked.com/wp-content/uploads/2015/05/ETI-QSA-SC-410_05-22-15.pdf|SC-410 quick spec Jun 2015
+EarthLinked Technologies|https://earthlinked.com/wp-content/uploads/2015/01/ETI-QS(A)-SD-410,-11.14.14.pdf|SD-410 quick spec
+EarthLinked Technologies|https://earthlinked.com/wp-content/uploads/2015/01/ETI-QS(A)-SCW-410,-11.22.14.pdf|SCW-410 quick spec
+Elbi of America|https://elbi.net/wp-content/uploads/2015/07/Elbi-DXT-Submittal-Form-52018.pdf|DXT A series submittal 2018
+Elbi of America|https://www.elbi.net/wp-content/uploads/2016/11/EOA-DXT-Submittal-2014.pdf|DXT submittal 2014
+Elbi of America|https://www.elbi.net/wp-content/uploads/2015/07/SUBMITTALS_ASME_HTS-HTL_Series_2016.pdf|ASME HTS-HTL submittal 2016
+Elbi of America|https://elbi.net/wp-content/uploads/2015/07/ASME-DTS-DTL-Series-Submittal-data-sheet-04-2018.pdf|ASME DTS-DTL submittal 2018
+Elbi of America|https://elbi.net/wp-content/uploads/2015/07/2025-SUBMITTAL_ASME-HTS-HTL_2pg_REV-52025.pdf|ASME HTS-HTL submittal 2025
+Elbi of America|https://elbi.net/wp-content/uploads/2015/07/ASME_DTS-DTL_Series_Submittals_2016.pdf|ASME DTS-DTL submittal 2016
+CORE Energy Recovery Solutions|https://exhibitorsearch.messefrankfurt.com/images/original/userdata/bata/186380/5c07e4cda837a.pdf|energy exchangers brochure
+CORE Energy Recovery Solutions|https://core.life/wp-content/uploads/2022/11/CORE_General_product_information_and_instructions_ERV.pdf|ERV general product information
+Drake Refrigeration, Inc.|https://static1.squarespace.com/static/5714cf8340261dc8baec17c2/t/5e7b764b151cdc60edfc7a1f/1585149521454/Drake+Application+Catalog.pdf|application catalog
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/ES-Drake-Nomenclature.pdf|nomenclature (ES)
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Industrial-Brochure.pdf|industrial chillers brochure
+Drake Refrigeration, Inc.|https://www.drakechillers.com/documents/Drake+Nomenclature.pdf|nomenclature
+Drake Refrigeration, Inc.|https://www.drakechillers.com/documents/Drake+Installation+Manual+-+MCS+MAGNUM.pdf|installation manual MCS Magnum
+Dwyer Instruments|https://assets.dwyeromega.com/manuals-do/616KD_LR_Instruction_Manual.pdf|616KD-LR instruction manual
+Dwyer Instruments|https://assets.dwyeromega.com/spec/DS_616KD.pdf|616KD data sheet
+Dwyer Instruments|https://www.jmesales.com/content/docs/Dwyer/616KD.i.pdf|616KD installation
+Epic Fans|https://epicfan.com/wp-content/uploads/2021/09/EPIC-Apex-Fans-Submittal.pdf|Apex HVLS submittal
+Epic Fans|https://epicfan.com/wp-content/uploads/2025/09/EPIC-Colossus-Fan-Spec-Sheet-Submittal.pdf|Colossus spec sheet 2025
+Epic Fans|https://epicfan.com/assets/Epic-Fan-Colossus-Submittal.pdf|Colossus submittal
+Epic Fans|https://epicfan.com/wp-content/uploads/2021/09/EPIC-Apex-Fan-Spec-Sheet-Submittal.pdf|Apex spec sheet
+Epic Fans|https://epicfan.com/assets/EPS-FIHVLS-1115_w.pdf|industrial HVLS submittal
+Envirco|https://www.envirco-hvac.com/getfile2.aspx?fileid=9241|MAC 10 LEDC guide spec
+Envirco|https://www.envirco-hvac.com/getfile2.aspx?fileid=9076|MAC 10 LEDC fan filter unit
+Envirco|https://www.envirco-hvac.com/getfile2.aspx?fileid=9183|instructions
+enVerid Systems|https://d3mm496e6885mw.cloudfront.net/manufacturer_product/607ef9ec82bcfa7f84fc392d/specsheet/spec_sheets/original/enVeridAirPurifier10.20.20SpecSheet1.pdf|air purifier spec sheet
+enVerid Systems|https://enverid.com/wp-content/uploads/2024/09/enVerid-HLR-100Z-Design-Guide-2024-09-18.pdf|HLR 100Z design guide
+enVerid Systems|https://cdn.asp.events/CLIENT_Oliver_K_15A4C8AE_5056_B739_54CFDE58102DEF33/sites/New-York-Build-2022/media/libraries/exhibitor-brochures/51048-HLR-200M-2021-12-12-V4.pdf|HLR 200M brochure
+enVerid Systems|https://atiofny.com/wp-content/uploads/2022/07/enVerid-Sorbent-Filters-SVT-250-2022-02-15-V6.pdf|sorbent filters SVT-250
+enVerid Systems|https://d1zsumpol7z5sg.cloudfront.net/product-data/6388767ed952946ee8cc97e2/63a96fc570be9e8c080a1c04/6/Guide.pdf|HLR design guide v3.1
+ATH / HydroTherm|https://www.literature.mestek.com/dms/Hydrotherm%20Boilers/KN%20Series%20Interactive%20Submittal%20Data%20Cover%20Sheet_2.pdf|KN series submittal data sheet
+ATH / HydroTherm|https://www.mesales.ca/wp-content/uploads/2011/09/ATH-KN-IOM.pdf|KN series IOM
+ATH / HydroTherm|https://www.mesales.ca/wp-content/uploads/2011/09/ATH-KN-Series-Interactive-Submittal-Data-Sheet-Set-SKN.pdf|KN series submittal set
+ATH / HydroTherm|https://www.literature.mestek.com/dms/Hydrotherm%20Boilers/KN%20Series%20Plus%20Interactive%20Submittal%20Data%20Cover%20Sheet_2.pdf|KN series Plus submittal
+ATH / HydroTherm|https://www.literature.mestek.com/dms/Hydrotherm%20Boilers/KN%20Series%20Masterspec%20(KNSP4-11).pdf|KN series master specification
+Filtration Group (HVAC Filtration)|https://www.parker.com/content/dam/Parker-com/Literature/HVAC/Airguard%20DP%20MERV%2010%20High-Efficiency%20Pleated%20Filters.pdf|Airguard DP MERV 10 pleated filters
+Filtration Group (HVAC Filtration)|https://www.parker.com/content/dam/Parker-com/Literature/HVAC/Drawings-Schematics/AIRGUARD/AIRGUARD-DP-HD---Heavy-Duty-Pleated-Filter-Specification.pdf|Airguard DP HD specification
+Filtration Group (HVAC Filtration)|https://www.parker.com/content/dam/Parker-com/Literature/HVAC/Airguard-PowerGuard_A-POWERG.pdf|Airguard PowerGuard
+Filtration Group (HVAC Filtration)|https://www.filtrationworld.com/assets/Airguard_All_Products_FG_HVAC_AGAP.pdf|Airguard all products
+Filtration Group (HVAC Filtration)|https://www.parker.com/content/dam/Parker-com/Literature/HVAC/Drawings-Schematics/AIRGUARD/AIRGUARD-DP-Max---Pleated-Filter-Specification.pdf|Airguard DP Max specification
+Airex Manufacturing|http://library.coburns.com/specs/CATALOG_Airex-Manufacturing_TGS-510-G.pdf|catalog TGS-510-G
+Agronomic IQ|https://agronomiciq.com/wp-content/uploads/2022/03/agronomiciq-system-installation-manual-sept-2020.pdf|IQ series dehumidifier installation manual
+Agronomic IQ|https://agronomiciq.com/wp-content/uploads/2022/03/agronomiciq-compressor-wall-omm-sept-2020.pdf|CompressorWall OMM
+Agronomic IQ|https://agronomiciq.com/wp-content/uploads/2022/03/agronomiciq-evolution-omm-sept-2020.pdf|Evolution OMM
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2019/09/AVK-L30_engr-man_AboveAir_10-06-14.pdf|VK vertical engineering manual
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2019/12/FC-L30.3_1-5T_eng-man_AboveAir_210111.pdf|FC console engineering manual L30.3
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2019/09/SC-LE30.1_Eng-Man_190908.pdf|SC spot cooler engineering manual
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2020/12/WC1-L10.4-1-5T_eng-man_AboveAir_201218.pdf|WC wall cassette engineering manual
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2019/09/HKS-LE30.0_Eng-Man_190915.pdf|HKS same-face ceiling engineering manual
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2019/09/FC-L30.1_1-5T_eng-man_AboveAir_190913.pdf|FC console engineering manual L30.1
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2019/12/AAT-SpotCool-3-Part-Guide-Spec-PDF-20201214.pdf|SpotCool guide specification
+AboveAir Technologies|https://www.aboveair.com/wp-content/uploads/2021/02/aa-product-overview_210215.pdf|product overview
