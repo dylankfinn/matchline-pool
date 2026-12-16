@@ -1,0 +1,7 @@
+# Downloader A r23: US product pages (look for data sheet download links)
+Hitachi|https://www.hitachiaircon.com/us/products/vrf-systems/6-36-ton-heat-recovery-systems
+Hitachi|https://www.hitachiaircon.com/us/products/vrf-systems/floor-exposed-indoor-unit
+Hitachi|https://www.hitachiaircon.com/us/products/vrf-indoor-units/wall-mount-unit
+Hitachi|https://www.hitachiaircon.com/us/products/vrf-systems/air365-max
+Hitachi|https://www.us.hitachiaircon.com/products/vrf-indoor-units/ducted-high-static
+Hitachi|https://www.hitachiaircon.com/us/resources
