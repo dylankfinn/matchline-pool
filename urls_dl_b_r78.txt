@@ -1,0 +1,14 @@
+Precision Boilers|https://content.thermon.com/pdf/PB_EN_ElectricSteamBoilers_Brochure_PBR0002-1224-ST.pdf|electric steam boilers brochure
+Precision Boilers|https://content.thermon.com/pdf/PB_EN_CompactElectWaterBoiler_Brochure_PBR0003-1224-PCW.pdf|compact electric water boiler brochure
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/PB_US_DS_MinkeDataSheet_10202025v1.pdf|Minke data sheet
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/PB_US_DS_MinkeDataSheetTABLES_10202025v1.pdf|Minke data sheet tables
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_Brochure_Minke_03272026.pdf|Minke brochure
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_DatasheetTables_Minke_03272026.pdf|Minke datasheet tables
+Precision Boilers|https://content.thermon.com/pdf/PB_US_BR_STSeriesMarketingBrochure_0102026v1.pdf|ST series brochure
+Precision Boilers|https://content.thermon.com/pdf/Precision-Boilers-STH-IOM-Manual.pdf|STH IOM manual
+Precision Boilers|https://content.thermon.com/pdf/us_pdf_files/VP_US_IOMManual_Minke_03272026.pdf|Minke IOM manual
+Kadant Johnson|https://fluidhandling.kadant.com/files/82/SX-SNX-Rotary-Joint/290/SNX-Rotary-Joints-Brochure.pdf|SNX rotary joints brochure
+Kadant Johnson|https://fluidhandling.kadant.com/files/16/Rotary-Joints-and-Unions/53/LJX-Rotary-Joint-and-Syphon-System-Brochure.pdf|LJX rotary joint and syphon system brochure
+Kadant Johnson|https://fluidhandling.kadant.com/files/82/SX-SNX-Rotary-Joint/292/SX-Rotary-Joint-Through-Flow-Brochure.pdf|SX rotary joint brochure
+Netix Global|https://static1.squarespace.com/static/5fe9fd2b8dc8ae15a038bc53/t/648db065e1d73916c9693d02/1687007362428/NX3+Series+IoT+Controller+%26+Gateway_compressed.pdf|NX3 series IoT controller and gateway
+Netix Global|https://www.bacnetinternational.net/btl/listings/netix global b.v./BTL_Listing_30732_NetixGlobal_IoTSmartBuildingNG.pdf|BTL listing IoT Smart Building NG
