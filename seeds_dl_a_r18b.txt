@@ -1,0 +1,6 @@
+# Downloader A r18b: more AMCA certified-product catalog pages
+AAON|https://www.amca.org/certified-listed/products.html?c=3081
+Air Performance|https://www.amca.org/certified-listed/products.html?c=2417
+Eastern Sheet Metal|https://www.amca.org/certified-listed/products.html?c=2631
+ebm-papst|https://www.amca.org/certified-listed/products.html?c=1003
+Nicotra India Pvt. Ltd.|https://www.amca.org/certified-listed/products.html?c=2282
