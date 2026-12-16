@@ -1,0 +1,5 @@
+# Downloader A r79: Runtal category and download pages
+Runtal|https://runtalnorthamerica.com/commercial-radiators/
+Runtal|https://runtalnorthamerica.com/residential-radiators/
+Runtal|https://runtalnorthamerica.com/product-downloads/
+Runtal|https://runtalnorthamerica.com/residential-electric-towel-radiators
