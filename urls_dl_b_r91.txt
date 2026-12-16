@@ -1,0 +1,50 @@
+Daikin Industries|https://daikincomfort.com/docs/default-source/dhg-series-3-6-tons/cb-lche_r32.pdf|DHG light commercial R-32
+Daikin Industries|https://daikincomfort.com/docs/default-source/dx13/lc-pm-lcdl_11-23.pdf|Light commercial product manual LCDL
+Daikin Industries|https://daikincomfort.com/docs/default-source/dfg-series-15-25-tons/ss-dfg15.pdf|DFG 15-25 ton spec sheet
+Daikin Industries|https://daikinac.com/docs/default-source/general/light-commercial-products/pm-lcdl.pdf|Light commercial product manual
+Daikin Industries|https://daikincomfort.com/docs/default-source/daq-series-r-32/daq09033.pdf|DAQ series R-32 document
+Daikin Industries|https://daikincomfort.com/docs/default-source/general/light-commercial-products/ds-dh-mechanical-guide.pdf|DS DH mechanical guide
+Daikin Industries|https://daikincomfort.com/docs/default-source/dfc-series-3-6-tons/df-mech-guide-2022.pdf|DF mechanical guide 2022
+Daikin Industries|https://daikincomfort.com/docs/default-source/literature/light-commercial/pm-lc-accessories.pdf|Light commercial accessories
+Daikin Industries|https://daikincomfort.com/docs/default-source/drh-series-3-6-tons/cb-lche.pdf|DRH light commercial
+Daikin Industries|https://daikincomfort.com/docs/default-source/nexiomax/iod-4066.pdf|NexioMax IOM IOD-4066
+Daikin Industries|https://daikincomfort.com/docs/default-source/dsg-series-15--25-tons/ss-dsg15-r32.pdf|DSG 15-25 ton spec sheet R-32
+Daikin Industries|https://daikincomfort.com/docs/default-source/dfh-series-3-6-tons/ss-dfh3.pdf|DFH 3-6 ton spec sheet
+Daikin Industries|https://daikincomfort.com/docs/default-source/dhg-series-7-5---12-5-tons/ss-dhg7-r32.pdf|DHG 7.5-12.5 ton spec sheet R-32
+Daikin Industries|https://daikincomfort.com/docs/default-source/dsg-series-7-5-12-5-tons/ss-dsg7-r32.pdf|DSG 7.5-12.5 ton spec sheet R-32
+Daikin Industries|https://daikinac.com/docs/default-source/general/general/pc-ct-dgen.pdf|Daikin product catalog
+Daikin Industries|https://cdn.shopify.com/s/files/1/0766/1171/5363/files/DFC_DFG_DFH_3to10.pdf|DFC DFG DFH 3-10 ton
+Bard Manufacturing|https://techdoc.bardhvac.com:8443/digcat/S3364_TechDoc_CD/TechDoc-PDF/F2083%20(2024%2002).pdf|Bard F2083 spec sheet
+Bard Manufacturing|https://docs.bardwallmount.com/digcat/S3364_TechDoc_CD/TechDoc-PDF/F1937.pdf|Bard F1937
+Bard Manufacturing|https://www.bardwallmount.com/files/2100-692.pdf|Bard 2100-692 manual
+Bard Manufacturing|https://www.bardwallmount.com/files/S3409_(2014_10).pdf|Bard S3409
+Bard Manufacturing|https://www.bardwallmount.com/files/S3581-0822.pdf|Bard S3581
+Bard Manufacturing|https://www.bardwallmount.com/files/S3584-0121.pdf|Bard S3584
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc3sea-r-32/im-iod-4062c.pdf|Daikin Comfort im-iod-4062c
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc3se/im-iod-4048c.pdf|Daikin Comfort im-iod-4048c
+Daikin Industries|https://daikincomfort.com/docs/default-source/dh6te-r-32/im-iod-1065b.pdf|Daikin Comfort im-iod-1065b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dp3hm---m-series/im-iod-3035b.pdf|Daikin Comfort im-iod-3035b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc6te-r-32/im-iod-1064b.pdf|Daikin Comfort im-iod-1064b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dh5se/im-iod-4064a.pdf|Daikin Comfort im-iod-4064a
+Daikin Industries|https://daikincomfort.com/docs/default-source/daq-series-r-32/im-iod-1063b.pdf|Daikin Comfort im-iod-1063b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dz4sea/im-iod-4045b.pdf|Daikin Comfort im-iod-4045b
+Daikin Industries|https://daikincomfort.com/docs/default-source/dz14/im-iod-4002g.pdf|Daikin Comfort im-iod-4002g
+Daikin Industries|https://daikincomfort.com/docs/default-source/dc6te-r-32/sm-rsd6512301.pdf|Daikin Comfort sm-rsd6512301
+Daikin Industries|https://daikincomfort.com/docs/default-source/dx3sq/ag-tp-110.pdf|Daikin Comfort ag-tp-110
+Daikin Industries|https://daikincomfort.com/docs/default-source/capta-(r-32)/im-io-4012c.pdf|Daikin Comfort im-io-4012c
+Daikin Industries|https://daikincomfort.com/docs/default-source/nexiomax/sm-rsd6432301.pdf|Daikin Comfort sm-rsd6432301
+Daikin Industries|https://daikincomfort.com/docs/default-source/dz5se/nom-pf-2023_nomenclature-g.pdf|Daikin Comfort nom-pf-2023_nomenclature-g
+Daikin Industries|https://dwt-front-prod.daikincomfort.com/docs/default-source/dh7tc/im-iod-4056b.pdf|Daikin Comfort im-iod-4056b
+Daikin Industries|https://www.daikinac.com/docs/default-source/dz5se/im-iod-4038d.pdf|Daikin Comfort im-iod-4038d
+Daikin Industries|https://s3.amazonaws.com/s3.supplyhouse.com/manuals/1249544712473/Goodman-All-In-One-Packaged-Unit-GPG-Gas-Electric-Specs.pdf|Goodman GPG packaged gas electric specs
+Daikin Industries|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Goodman_GPG1624060M41_Specification_Sheet.pdf|Goodman GPG16 specification sheet
+Daikin Industries|https://hvacdirect.com/media/hvac/pdf/GPG16-Spec-Sheet.pdf|Goodman GPG16 spec sheet
+Daikin Industries|https://cdn.shopify.com/s/files/1/0748/4745/3475/files/GPM3_Spec_Sheet_734b1d70-8ed5-49e6-8b3a-89429687298e.pdf|Goodman GPM3 spec sheet
+Daikin Industries|https://cdn.shopify.com/s/files/1/0796/1005/2898/files/Goodman_Master_Spec_Sheet_-_Compressed.pdf|Goodman master spec sheet
+ebm-papst|https://www.mouser.lt/pdfdocs/RadiCal_Brochure.pdf|RadiCal brochure
+ebm-papst|https://www.mouser.com/datasheet/2/120/ec_centrifugalfans_radipac_en-471449.pdf|RadiPac EC centrifugal fans
+ebm-papst|https://www.onlinecomponents.com/productfiles/mf-pap/ec centrifugal fans - radical datasheets.pdf|RadiCal datasheets
+ebm-papst|https://www.mouser.com/datasheet/2/120/EC_Plug_Fans-3388005.pdf|EC plug fans
+Whalen Company|https://hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Brochure.pdf|Heat pump replacement chassis brochure
+Whalen Company|https://www.hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Catalog.pdf|Heat pump replacement chassis catalog
+Whalen Company|https://www.hometradestandards.com/wp-content/uploads/2021/06/Whalen-Heat-Pump-Replacement-Chassis-The-Whalen-Company-Spec-Sheet.pdf|Heat pump replacement chassis spec sheet
