@@ -63,3 +63,28 @@ Johnson Controls (YORK)|https://files.hvacnavigator.com/p/dhx09nwb21s%20w%20seri
 Johnson Controls (YORK)|https://files.hvacnavigator.com/p/dhp09nwb21s%20m%20series%20(wall%20mount)%20submittal.pdf|dhp09nwb21s m series (wall mount) submittal
 Johnson Controls (YORK)|https://files.hvacnavigator.com/p/dhx12nwb21s%20w%20series%20(wall%20mount)%20submittal.pdf|dhx12nwb21s w series (wall mount) submittal
 Johnson Controls (YORK)|https://files.hvacnavigator.com/p/dhr36nkb21s%20dhr36csb21s%20submittal.pdf|dhr36nkb21s dhr36csb21s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyvahp096b31s%20submittal.pdf|hyvahp096b31s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyvahp360b31s%20submittal.pdf|hyvahp360b31s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyvahp168b31s%20submittal.pdf|hyvahp168b31s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyvahp120b41s_submittal.pdf|hyvahp120b41s_submittal
+Hitachi|https://files.hvacnavigator.com/p/hyvahp192b31s%20submittal.pdf|hyvahp192b31s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyvahp216b31s%20submittal.pdf|hyvahp216b31s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyvahp336b41s_submittal.pdf|hyvahp336b41s_submittal
+Hitachi|https://files.hvacnavigator.com/p/submittal%20heat%20pump%2020%20ton;%20575v%20outdoor%20unit.pdf|submittal heat pump 20 ton; 575v outdoor unit
+Hitachi|https://files.hvacnavigator.com/p/(h,y)vahp288b41cw%20submittal.pdf|(h,y)vahp288b41cw submittal
+Hitachi|https://files.hvacnavigator.com/p/(h,y)ic4048b21s%20submittal.pdf|(h,y)ic4048b21s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyidh036b21s%20submittal.pdf|hyidh036b21s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyidm008b21s%20submittal.pdf|hyidm008b21s submittal
+Hitachi|https://files.hvacnavigator.com/p/hyids006b21s%20submittal.pdf|hyids006b21s submittal
+Hitachi|https://files.hvacnavigator.com/p/submittal%20hyidm012b23s.pdf|submittal hyidm012b23s
+Hitachi|https://files.hvacnavigator.com/p/lit%2012012039%20im%20mini%20central%20controller%20(ccm01).pdf|lit 12012039 im mini central controller (ccm01)
+Hitachi|https://files.hvacnavigator.com/p/lit-12012047%20im%20large%20central%20controller%20(ccl01).pdf|lit-12012047 im large central controller (ccl01)
+Hitachi|https://files.hvacnavigator.com/p/lit-12013032%20im%20vrf%20central%20touchscreen%20controller%20adapter%20(ccxla01).pdf|lit-12013032 im vrf central touchscreen controller adapter (ccxla01)
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/guardian%20umulti%20-%2012k%20ducted%20idu%20submittal.pdf|guardian umulti - 12k ducted idu submittal
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/guardian%20umulti%20-%2018k%20ducted%20idu%20submittal.pdf|guardian umulti - 18k ducted idu submittal
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/guardian%20umulti%20-%209k%20hi%20wall%20idu%20submittal.pdf|guardian umulti - 9k hi wall idu submittal
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/2020_yorkvrfcatalog_021820_digital_version.pdf|2020_yorkvrfcatalog_021820_digital_version
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/2020%20mini%20split%20catalog_champion.pdf|2020 mini split catalog_champion
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/IG_US_TEC3000_ProportionalFanCoil_LIT-12013162_2021-12-14.pdf|IG_US_TEC3000_ProportionalFanCoil_LIT-12013162_2021-12-14
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/PB_JV%20Series_LIT-12013206_03%202022_EN.pdf|PB_JV Series_LIT-12013206_03 2022_EN
+Johnson Controls (YORK)|https://files.hvacnavigator.com/p/12011772.pdf|12011772
