@@ -1,0 +1,99 @@
+Midea Group|https://archive.org/services/search/v1/scrape?q=title%3Amidea&fields=identifier,title&count=1000
+Haier (GE Appliances)|https://archive.org/services/search/v1/scrape?q=title%3Ahaier%20AND%20title%3A%28conditioner%20OR%20%22heat%20pump%22%20OR%20dehumidifier%20OR%20ptac%29&fields=identifier,title&count=1000
+Danfoss (Climate Solutions)|https://archive.org/services/search/v1/scrape?q=title%3Adanfoss&fields=identifier,title&count=1000
+Munters|https://archive.org/services/search/v1/scrape?q=title%3Amunters&fields=identifier,title&count=1000
+AMTROL|https://archive.org/services/search/v1/scrape?q=title%3Aamtrol&fields=identifier,title&count=1000
+ADEY (Adey Professional Heating Solutions)|https://archive.org/services/search/v1/scrape?q=title%3Aadey&fields=identifier,title&count=1000
+Air Innovations|https://archive.org/services/search/v1/scrape?q=title%3A%22air%20innovations%22&fields=identifier,title&count=1000
+Airthings|https://archive.org/services/search/v1/scrape?q=title%3Aairthings&fields=identifier,title&count=1000
+American Wheatley|https://archive.org/services/search/v1/scrape?q=title%3Awheatley&fields=identifier,title&count=1000
+Anden|https://archive.org/services/search/v1/scrape?q=title%3Aanden&fields=identifier,title&count=1000
+Aranet|https://archive.org/services/search/v1/scrape?q=title%3Aaranet&fields=identifier,title&count=1000
+Arctic Heat Pumps|https://archive.org/services/search/v1/scrape?q=title%3A%22arctic%20heat%20pump%22&fields=identifier,title&count=1000
+BAPI (Building Automation Products Inc.)|https://archive.org/services/search/v1/scrape?q=title%3Abapi&fields=identifier,title&count=1000
+Benjamin Heating Products|https://archive.org/services/search/v1/scrape?q=title%3A%22benjamin%20heating%22&fields=identifier,title&count=1000
+Biasi|https://archive.org/services/search/v1/scrape?q=title%3Abiasi&fields=identifier,title&count=1000
+Bitzer Canada|https://archive.org/services/search/v1/scrape?q=title%3Abitzer&fields=identifier,title&count=1000
+Blackmer|https://archive.org/services/search/v1/scrape?q=title%3Ablackmer&fields=identifier,title&count=1000
+Bromic Heating|https://archive.org/services/search/v1/scrape?q=title%3Abromic&fields=identifier,title&count=1000
+Carel|https://archive.org/services/search/v1/scrape?q=title%3Acarel&fields=identifier,title&count=1000
+Champion Cooler|https://archive.org/services/search/v1/scrape?q=title%3A%22champion%20cooler%22&fields=identifier,title&count=1000
+Chronomite Laboratories|https://archive.org/services/search/v1/scrape?q=title%3Achronomite&fields=identifier,title&count=1000
+Colmac Coil Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3Acolmac&fields=identifier,title&count=1000
+Compu-Aire|https://archive.org/services/search/v1/scrape?q=title%3A%22compu-aire%22&fields=identifier,title&count=1000
+DDR Americas (De Dietrich boilers)|https://archive.org/services/search/v1/scrape?q=title%3A%22de%20dietrich%22&fields=identifier,title&count=1000
+DiversiTech|https://archive.org/services/search/v1/scrape?q=title%3Adiversitech&fields=identifier,title&count=1000
+Duro Dyne|https://archive.org/services/search/v1/scrape?q=title%3A%22duro%20dyne%22&fields=identifier,title&count=1000
+Empire Comfort Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22empire%20comfort%22&fields=identifier,title&count=1000
+Enerco Technical Products|https://archive.org/services/search/v1/scrape?q=title%3Aenerco&fields=identifier,title&count=1000
+Enertech Global|https://archive.org/services/search/v1/scrape?q=title%3Aenertech&fields=identifier,title&count=1000
+Enervex|https://archive.org/services/search/v1/scrape?q=title%3Aenervex&fields=identifier,title&count=1000
+Exhausto|https://archive.org/services/search/v1/scrape?q=title%3Aexhausto&fields=identifier,title&count=1000
+Extech Instruments (Teledyne FLIR)|https://archive.org/services/search/v1/scrape?q=title%3Aextech&fields=identifier,title&count=1000
+Fellowes Brands (AeraMax Professional)|https://archive.org/services/search/v1/scrape?q=title%3Aaeramax&fields=identifier,title&count=1000
+Gems Sensors & Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22gems%20sensors%22&fields=identifier,title&count=1000
+HTP (Heat Transfer Products)|https://archive.org/services/search/v1/scrape?q=title%3A%22heat%20transfer%20products%22&fields=identifier,title&count=1000
+ICM Inc.|https://archive.org/services/search/v1/scrape?q=title%3A%22icm%20controls%22&fields=identifier,title&count=1000
+Intellihot|https://archive.org/services/search/v1/scrape?q=title%3Aintellihot&fields=identifier,title&count=1000
+IQAir|https://archive.org/services/search/v1/scrape?q=title%3Aiqair&fields=identifier,title&count=1000
+Kaiterra|https://archive.org/services/search/v1/scrape?q=title%3Akaiterra&fields=identifier,title&count=1000
+Klimaire Products|https://archive.org/services/search/v1/scrape?q=title%3Aklimaire&fields=identifier,title&count=1000
+Magic Pak|https://archive.org/services/search/v1/scrape?q=title%3A%22magic%20pak%22&fields=identifier,title&count=1000
+MacroAir Technologies|https://archive.org/services/search/v1/scrape?q=title%3Amacroair&fields=identifier,title&count=1000
+Medify Air|https://archive.org/services/search/v1/scrape?q=title%3Amedify&fields=identifier,title&count=1000
+MovinCool|https://archive.org/services/search/v1/scrape?q=title%3Amovincool&fields=identifier,title&count=1000
+MSA Safety|https://archive.org/services/search/v1/scrape?q=title%3Amsa%20AND%20title%3A%28detector%20OR%20monitor%20OR%20sensor%20OR%20gas%29&fields=identifier,title&count=1000
+Nordfab Ducting|https://archive.org/services/search/v1/scrape?q=title%3Anordfab&fields=identifier,title&count=1000
+NuAire|https://archive.org/services/search/v1/scrape?q=title%3Anuaire&fields=identifier,title&count=1000
+ONICON|https://archive.org/services/search/v1/scrape?q=title%3Aonicon&fields=identifier,title&count=1000
+Perfect Aire|https://archive.org/services/search/v1/scrape?q=title%3A%22perfect%20aire%22&fields=identifier,title&count=1000
+Pfannenberg|https://archive.org/services/search/v1/scrape?q=title%3Apfannenberg&fields=identifier,title&count=1000
+Portacool|https://archive.org/services/search/v1/scrape?q=title%3Aportacool&fields=identifier,title&count=1000
+Purafil|https://archive.org/services/search/v1/scrape?q=title%3Apurafil&fields=identifier,title&count=1000
+RBI Water Heaters|https://archive.org/services/search/v1/scrape?q=title%3Arbi%20AND%20title%3A%28boiler%20OR%20%22water%20heater%22%20OR%20futera%29&fields=identifier,title&count=1000
+Rectorseal (GRD)|https://archive.org/services/search/v1/scrape?q=title%3Arectorseal&fields=identifier,title&count=1000
+Rotronic|https://archive.org/services/search/v1/scrape?q=title%3Arotronic&fields=identifier,title&count=1000
+Roth North America|https://archive.org/services/search/v1/scrape?q=title%3Aroth%20AND%20title%3A%28radiant%20OR%20geothermal%20OR%20tank%20OR%20%22heat%20pump%22%29&fields=identifier,title&count=1000
+Schebler|https://archive.org/services/search/v1/scrape?q=title%3Aschebler&fields=identifier,title&count=1000
+Seeley International|https://archive.org/services/search/v1/scrape?q=title%3A%28seeley%20OR%20breezair%20OR%20coolair%20OR%20climate-wizard%29&fields=identifier,title&count=1000
+Selkirk|https://archive.org/services/search/v1/scrape?q=title%3Aselkirk&fields=identifier,title&count=1000
+Sensocon|https://archive.org/services/search/v1/scrape?q=title%3Asensocon&fields=identifier,title&count=1000
+Sontay|https://archive.org/services/search/v1/scrape?q=title%3Asontay&fields=identifier,title&count=1000
+Steril-Aire|https://archive.org/services/search/v1/scrape?q=title%3A%22steril-aire%22&fields=identifier,title&count=1000
+Sunpentown (SPT Appliance)|https://archive.org/services/search/v1/scrape?q=title%3Asunpentown&fields=identifier,title&count=1000
+SWEP|https://archive.org/services/search/v1/scrape?q=title%3Aswep&fields=identifier,title&count=1000
+Telaire (Amphenol Advanced Sensors)|https://archive.org/services/search/v1/scrape?q=title%3Atelaire&fields=identifier,title&count=1000
+Thermogenics|https://archive.org/services/search/v1/scrape?q=title%3Athermogenics&fields=identifier,title&count=1000
+Trion|https://archive.org/services/search/v1/scrape?q=title%3Atrion%20AND%20title%3A%28air%20OR%20cleaner%20OR%20humidifier%20OR%20herrmidifier%29&fields=identifier,title&count=1000
+Triangle Tube|https://archive.org/services/search/v1/scrape?q=title%3A%22triangle%20tube%22&fields=identifier,title&count=1000
+Tutco|https://archive.org/services/search/v1/scrape?q=title%3Atutco&fields=identifier,title&count=1000
+Ultravation|https://archive.org/services/search/v1/scrape?q=title%3Aultravation&fields=identifier,title&count=1000
+Unico|https://archive.org/services/search/v1/scrape?q=title%3Aunico%20AND%20title%3A%28air%20OR%20system%20OR%20%22heat%20pump%22%20OR%20iseries%29&fields=identifier,title&count=1000
+United Electric Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22united%20electric%22&fields=identifier,title&count=1000
+Victaulic|https://archive.org/services/search/v1/scrape?q=title%3Avictaulic&fields=identifier,title&count=1000
+Webstone|https://archive.org/services/search/v1/scrape?q=title%3Awebstone&fields=identifier,title&count=1000
+White-Rodgers (Emerson)|https://archive.org/services/search/v1/scrape?q=title%3A%22white-rodgers%22%20OR%20title%3A%22white%20rodgers%22&fields=identifier,title&count=1000
+Williams Comfort Products|https://archive.org/services/search/v1/scrape?q=title%3A%22williams%20furnace%22%20OR%20title%3A%22williams%20comfort%22&fields=identifier,title&count=1000
+Tempmaster|https://archive.org/services/search/v1/scrape?q=title%3Atempmaster&fields=identifier,title&count=1000
+Westank|https://archive.org/services/search/v1/scrape?q=title%3Awestank&fields=identifier,title&count=1000
+Beckhoff Automation|https://archive.org/services/search/v1/scrape?q=title%3Abeckhoff&fields=identifier,title&count=1000
+Tranter|https://archive.org/services/search/v1/scrape?q=title%3Atranter&fields=identifier,title&count=1000
+Dehumidifier Corporation of America|https://archive.org/services/search/v1/scrape?q=title%3A%22dehumidifier%20corporation%22&fields=identifier,title&count=1000
+Atlantic Air Products Mfg|https://archive.org/services/search/v1/scrape?q=title%3A%22atlantic%20air%22&fields=identifier,title&count=1000
+Koch Air|https://archive.org/services/search/v1/scrape?q=title%3A%22koch%20air%22&fields=identifier,title&count=1000
+Klimor|https://archive.org/services/search/v1/scrape?q=title%3Aklimor&fields=identifier,title&count=1000
+Plymovent|https://archive.org/services/search/v1/scrape?q=title%3Aplymovent&fields=identifier,title&count=1000
+Hoffman Specialty|https://archive.org/services/search/v1/scrape?q=title%3A%22hoffman%20specialty%22&fields=identifier,title&count=1000
+Metraflex Company|https://archive.org/services/search/v1/scrape?q=title%3Ametraflex&fields=identifier,title&count=1000
+Miljoco|https://archive.org/services/search/v1/scrape?q=title%3Amiljoco&fields=identifier,title&count=1000
+MAMAC Systems|https://archive.org/services/search/v1/scrape?q=title%3Amamac&fields=identifier,title&count=1000
+Thermax|https://archive.org/services/search/v1/scrape?q=title%3Athermax%20AND%20title%3A%28chiller%20OR%20absorption%20OR%20boiler%29&fields=identifier,title&count=1000
+Della|https://archive.org/services/search/v1/scrape?q=title%3Adella%20AND%20title%3A%28conditioner%20OR%20%22heat%20pump%22%20OR%20mini%29&fields=identifier,title&count=1000
+Air2O|https://archive.org/services/search/v1/scrape?q=title%3Aair2o&fields=identifier,title&count=1000
+Airzone|https://archive.org/services/search/v1/scrape?q=title%3Aairzone&fields=identifier,title&count=1000
+Aggreko|https://archive.org/services/search/v1/scrape?q=title%3Aaggreko&fields=identifier,title&count=1000
+Smardt Chiller Group|https://archive.org/services/search/v1/scrape?q=title%3Asmardt&fields=identifier,title&count=1000
+Multistack|https://archive.org/services/search/v1/scrape?q=title%3Amultistack&fields=identifier,title&count=1000
+Iwaki America|https://archive.org/services/search/v1/scrape?q=title%3Aiwaki%20AND%20title%3Apump&fields=identifier,title&count=1000
+Viking Pump|https://archive.org/services/search/v1/scrape?q=title%3A%22viking%20pump%22&fields=identifier,title&count=1000
+Patterson Pump Company|https://archive.org/services/search/v1/scrape?q=title%3A%22patterson%20pump%22&fields=identifier,title&count=1000
