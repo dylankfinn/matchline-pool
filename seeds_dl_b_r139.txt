@@ -1,0 +1,5 @@
+Mitsubishi Electric (METUS)|https://archive.org/services/search/v1/scrape?q=title%3Amitsubishi%20AND%20title%3A%28submittal%20OR%20engineering%20OR%20m-series%20OR%20p-series%20OR%20puhz%20OR%20puz%20OR%20mxz%29&fields=identifier,title&count=1000
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Adaikin%20AND%20title%3A%28submittal%20OR%20ftx%20OR%20rxs%20OR%20rzq%20OR%20vrv%20OR%20fxmq%29&fields=identifier,title&count=1000
+Paloma Rheem (Rheem, Fujitsu General)|https://archive.org/services/search/v1/scrape?q=title%3Afujitsu%20AND%20title%3A%28halcyon%20OR%20asu%20OR%20aou%20OR%20submittal%29&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Akeeprite%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Dectron Internationale|https://archive.org/services/search/v1/scrape?q=title%3Arefplus%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
