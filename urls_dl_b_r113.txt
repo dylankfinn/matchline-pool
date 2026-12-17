@@ -1,0 +1,7 @@
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo535005/6603848/wilo535005.pdf|Wilo document wilo535005
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo535009/6604438/wilo535009.pdf|Wilo document wilo535009
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo535011/6604420/wilo535011.pdf|Wilo document wilo535011
+ebm-papst|https://www.onlinecomponents.com/productfiles/mf-pap/ec%20centrifugal%20fans%20-%20radical%20datasheets.pdf|RadiCal datasheets
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecifcation_RadiPac_355-630_with_high_static_pressure_EN.pdf|RadiPac 355-630 high static tender spec
+Camus Hydronics|http://bgpeterson.com/wp-content/uploads/2015/11/Advantus-Engineering-Data-11-3-15.pdf|Advantus engineering data
+Camus Hydronics|http://bgpeterson.com/wp-content/uploads/2015/11/DynaForce-Engineering-Data-11-17-15.pdf|DynaForce engineering data
