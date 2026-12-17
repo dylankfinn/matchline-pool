@@ -1,0 +1,13 @@
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E604Q.pdf|Hitachi HR-E604Q technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E577U.pdf|Hitachi HR-E577U technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E551V.pdf|Hitachi HR-E551V technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E608.pdf|Hitachi HR-E608 technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E618Q.pdf|Hitachi HR-E618Q technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E590T.pdf|Hitachi HR-E590T technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E621P.pdf|Hitachi HR-E621P technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E601.pdf|Hitachi HR-E601 technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HHESCACNP1401.pdf|Hitachi HHESCACNP1401 technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HHESFCO1310-1.pdf|Hitachi HHESFCO1310-1 technical manual
+Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HHEIVXMN1202.pdf|Hitachi HHEIVXMN1202 technical manual
+Hitachi|https://www.rsd.net/assets/item/2576.pdf|Hitachi VRF literature (distributor copy)
+Daikin Applied|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT_1620.pdf|CAT 1620 self-contained unit ventilators AZQ AZR AZU
