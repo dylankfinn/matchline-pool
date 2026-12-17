@@ -1,0 +1,84 @@
+Accord Ventilation Products|https://www.accordventilation.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Accord Ventilation Products|https://www.accordventilation.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Aero Tech Manufacturing|https://aerotechmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Aero Tech Manufacturing|https://aerotechmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Airocide Systems (Akida)|https://www.airocide.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Airocide Systems (Akida)|https://www.airocide.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Airtechni|https://www.airtechni.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Airtechni|https://www.airtechni.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Ambi-Rad|https://www.ambirad.co.uk/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Ambi-Rad|https://www.ambirad.co.uk/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+American Wheatley|https://www.american-wheatley.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+American Wheatley|https://www.american-wheatley.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Arctic Heat Pumps|https://www.arcticheatpumps.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Arctic Heat Pumps|https://www.arcticheatpumps.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Biasi|https://www.biasi.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Biasi|https://www.biasi.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Bromic Heating|https://www.bromicheating.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Bromic Heating|https://www.bromicheating.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Buffalo Air Handling|https://www.buffaloair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Buffalo Air Handling|https://www.buffaloair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+DESA LLC|https://www.desatech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+DESA LLC|https://www.desatech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+ECR Technologies|https://www.ecrtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+ECR Technologies|https://www.ecrtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Enerco Technical Products|https://www.enerco.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Enerco Technical Products|https://www.enerco.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Energy Labs|https://www.energylabs.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Energy Labs|https://www.energylabs.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Etter Engineering|https://www.etterengineering.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Etter Engineering|https://www.etterengineering.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Exhausto|https://www.exhausto.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Exhausto|https://www.exhausto.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+HaVACo Technologies|https://www.havaco.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+HaVACo Technologies|https://www.havaco.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Hecoclima|https://www.hecoclima.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Hecoclima|https://www.hecoclima.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Iceotope Technologies|https://www.iceotope.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Iceotope Technologies|https://www.iceotope.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+J.P. Lamborn|https://www.jplamborn.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+J.P. Lamborn|https://www.jplamborn.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Klimor|https://www.klimor.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Klimor|https://www.klimor.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Linea ModWerks|https://www.lineamodwerks.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Linea ModWerks|https://www.lineamodwerks.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+MicroMetl|https://www.micrometl.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+MicroMetl|https://www.micrometl.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Motivair|https://www.motivaircorp.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Motivair|https://www.motivaircorp.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Nordfab Ducting|https://www.nordfab.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Nordfab Ducting|https://www.nordfab.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Power Flame Incorporated|https://www.powerflame.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Power Flame Incorporated|https://www.powerflame.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Pro Hydronic Specialties|https://www.prohydronicspecialties.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Pro Hydronic Specialties|https://www.prohydronicspecialties.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Quantech|https://www.quantech-hvac.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Quantech|https://www.quantech-hvac.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Quiet Flex|https://www.quietflex.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Quiet Flex|https://www.quietflex.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+ReviveAire|https://www.reviveaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+ReviveAire|https://www.reviveaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+SecureAire|https://www.secureaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+SecureAire|https://www.secureaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Steril-Aire|https://www.steril-aire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Steril-Aire|https://www.steril-aire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Sunamp|https://sunamp.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Sunamp|https://sunamp.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Sunpentown (SPT Appliance)|https://www.sunpentown.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Sunpentown (SPT Appliance)|https://www.sunpentown.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+TECA (ThermoElectric Cooling America)|https://www.thermoelectric.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+TECA (ThermoElectric Cooling America)|https://www.thermoelectric.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Tempmaster|https://www.tempmaster.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Tempmaster|https://www.tempmaster.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+TMI Climate Solutions|https://www.tmiclimatesolutions.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+TMI Climate Solutions|https://www.tmiclimatesolutions.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Tongdy Control Technology|https://www.iaqtongdy.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Tongdy Control Technology|https://www.iaqtongdy.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Ventrol Air Handling Systems|https://www.ventrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Ventrol Air Handling Systems|https://www.ventrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Warren Technology|https://www.warrentech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Warren Technology|https://www.warrentech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Xnrgy Climate Systems|https://www.xnrgy.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Xnrgy Climate Systems|https://www.xnrgy.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Zephyr Fans|https://www.zephyrfans.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Zephyr Fans|https://www.zephyrfans.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
