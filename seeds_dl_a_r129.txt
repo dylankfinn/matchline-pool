@@ -1,0 +1,145 @@
+Madison Air Solutions|https://archive.org/services/search/v1/scrape?q=title%3Ahuntair&fields=identifier,title&count=1000
+Madison Air Solutions|https://archive.org/services/search/v1/scrape?q=title%3Atemtrol&fields=identifier,title&count=1000
+Madison Air Solutions|https://archive.org/services/search/v1/scrape?q=title%3Agovernair&fields=identifier,title&count=1000
+Madison Air Solutions|https://archive.org/services/search/v1/scrape?q=title%3Amammoth%20AND%20title%3A%28furnace%20OR%20hvac%20OR%20air%20handler%29&fields=identifier,title&count=1000
+Greenheck Group|https://archive.org/services/search/v1/scrape?q=title%3Agreenheck&fields=identifier,title&count=1000
+Greenheck Group|https://archive.org/services/search/v1/scrape?q=title%3Aaccurex&fields=identifier,title&count=1000
+SPX Technologies (HVAC segment)|https://archive.org/services/search/v1/scrape?q=title%3Arecold&fields=identifier,title&count=1000
+TROX|https://archive.org/services/search/v1/scrape?q=title%3Atrox&fields=identifier,title&count=1000
+Seresco|https://archive.org/services/search/v1/scrape?q=title%3Aseresco&fields=identifier,title&count=1000
+Hartzell Air Movement|https://archive.org/services/search/v1/scrape?q=title%3Ahartzell&fields=identifier,title&count=1000
+Ziehl-Abegg|https://archive.org/services/search/v1/scrape?q=title%3Aziehl&fields=identifier,title&count=1000
+First Co.|https://archive.org/services/search/v1/scrape?q=title%3Afirstco&fields=identifier,title&count=1000
+TPI Corporation|https://archive.org/services/search/v1/scrape?q=title%3Atpi%20AND%20title%3A%28heater%20OR%20fan%29&fields=identifier,title&count=1000
+ABB (HVAC drives)|https://archive.org/services/search/v1/scrape?q=title%3AACH580&fields=identifier,title&count=1000
+ABB (HVAC drives)|https://archive.org/services/search/v1/scrape?q=title%3AACH550&fields=identifier,title&count=1000
+Camfil|https://archive.org/services/search/v1/scrape?q=title%3Acamfil&fields=identifier,title&count=1000
+Camfil|https://archive.org/services/search/v1/scrape?q=title%3Afarr%20AND%20title%3A%28filter%20OR%20filters%29&fields=identifier,title&count=1000
+Desert Aire|https://archive.org/services/search/v1/scrape?q=title%3A%22desert%20aire%22&fields=identifier,title&count=1000
+Aermec|https://archive.org/services/search/v1/scrape?q=title%3Aaermec&fields=identifier,title&count=1000
+Air Monitor Corporation|https://archive.org/services/search/v1/scrape?q=title%3A%22air%20monitor%22&fields=identifier,title&count=1000
+Bry-Air|https://archive.org/services/search/v1/scrape?q=title%3Abry-air&fields=identifier,title&count=1000
+Therma-Stor|https://archive.org/services/search/v1/scrape?q=title%3Atherma-stor&fields=identifier,title&count=1000
+Therma-Stor|https://archive.org/services/search/v1/scrape?q=title%3Athermastor&fields=identifier,title&count=1000
+Therma-Stor|https://archive.org/services/search/v1/scrape?q=title%3A%22santa%20fe%22%20AND%20title%3A%28dehumidifier%29&fields=identifier,title&count=1000
+Tjernlund Products|https://archive.org/services/search/v1/scrape?q=title%3Atjernlund&fields=identifier,title&count=1000
+Lux Products|https://archive.org/services/search/v1/scrape?q=title%3Alux%20AND%20title%3A%28thermostat%29&fields=identifier,title&count=1000
+Glen Dimplex Americas|https://archive.org/services/search/v1/scrape?q=title%3Adimplex&fields=identifier,title&count=1000
+Embassy Industries|https://archive.org/services/search/v1/scrape?q=title%3Aembassy%20AND%20title%3A%28baseboard%20OR%20radiation%29&fields=identifier,title&count=1000
+Peerless Boilers|https://archive.org/services/search/v1/scrape?q=title%3Apeerless%20AND%20title%3A%28boiler%20OR%20boilers%29&fields=identifier,title&count=1000
+Spirax Sarco|https://archive.org/services/search/v1/scrape?q=title%3Aspirax&fields=identifier,title&count=1000
+Phoenix Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22phoenix%20controls%22&fields=identifier,title&count=1000
+Gorman-Rupp|https://archive.org/services/search/v1/scrape?q=title%3Agorman-rupp&fields=identifier,title&count=1000
+Gaylord Industries|https://archive.org/services/search/v1/scrape?q=title%3Agaylord%20AND%20title%3A%28hood%20OR%20ventilator%29&fields=identifier,title&count=1000
+RKI Instruments|https://archive.org/services/search/v1/scrape?q=title%3A%22rki%20instruments%22&fields=identifier,title&count=1000
+Hydro-Temp Corp|https://archive.org/services/search/v1/scrape?q=title%3Ahydro-temp&fields=identifier,title&count=1000
+Oceanaire|https://archive.org/services/search/v1/scrape?q=title%3Aoceanaire&fields=identifier,title&count=1000
+Motivair|https://archive.org/services/search/v1/scrape?q=title%3Amotivair&fields=identifier,title&count=1000
+Kathabar Dehumidification Systems|https://archive.org/services/search/v1/scrape?q=title%3Akathabar&fields=identifier,title&count=1000
+Energy Labs|https://archive.org/services/search/v1/scrape?q=title%3A%22energy%20labs%22&fields=identifier,title&count=1000
+Xnrgy Climate Systems|https://archive.org/services/search/v1/scrape?q=title%3Axnrgy&fields=identifier,title&count=1000
+Buffalo Air Handling|https://archive.org/services/search/v1/scrape?q=title%3A%22buffalo%20air%22&fields=identifier,title&count=1000
+Carlisle HVAC Brands|https://archive.org/services/search/v1/scrape?q=title%3Ahardcast&fields=identifier,title&count=1000
+Broad USA / Broad Group|https://archive.org/services/search/v1/scrape?q=title%3Abroad%20AND%20title%3A%28chiller%20OR%20absorption%29&fields=identifier,title&count=1000
+Nyle Systems|https://archive.org/services/search/v1/scrape?q=title%3Anyle&fields=identifier,title&count=1000
+Maritime Geothermal|https://archive.org/services/search/v1/scrape?q=title%3Anordic%20AND%20title%3A%28geothermal%20OR%20heat%20pump%29&fields=identifier,title&count=1000
+CO2Meter|https://archive.org/services/search/v1/scrape?q=title%3Aco2meter&fields=identifier,title&count=1000
+Monoxivent|https://archive.org/services/search/v1/scrape?q=title%3Amonoxivent&fields=identifier,title&count=1000
+Zoo Fans|https://archive.org/services/search/v1/scrape?q=title%3A%22zoo%20fans%22&fields=identifier,title&count=1000
+Rite-Hite Engineered Solutions Group|https://archive.org/services/search/v1/scrape?q=title%3Arite-hite&fields=identifier,title&count=1000
+Hunter Industrial|https://archive.org/services/search/v1/scrape?q=title%3A%22hunter%20industrial%22&fields=identifier,title&count=1000
+Regal Rexnord (motors)|https://archive.org/services/search/v1/scrape?q=title%3Agenteq&fields=identifier,title&count=1000
+Regal Rexnord (motors)|https://archive.org/services/search/v1/scrape?q=title%3Afasco&fields=identifier,title&count=1000
+Regal Rexnord (motors)|https://archive.org/services/search/v1/scrape?q=title%3Aleeson&fields=identifier,title&count=1000
+Pentair (Aurora, Berkeley, Fairbanks Nijhuis, Myers)|https://archive.org/services/search/v1/scrape?q=title%3Afairbanks%20AND%20title%3A%28pump%20OR%20pumps%29&fields=identifier,title&count=1000
+Pentair (Aurora, Berkeley, Fairbanks Nijhuis, Myers)|https://archive.org/services/search/v1/scrape?q=title%3Amyers%20AND%20title%3A%28pump%20OR%20pumps%29&fields=identifier,title&count=1000
+Pentair (Aurora, Berkeley, Fairbanks Nijhuis, Myers)|https://archive.org/services/search/v1/scrape?q=title%3A%22aurora%20pump%22&fields=identifier,title&count=1000
+Sensata Technologies|https://archive.org/services/search/v1/scrape?q=title%3Asensata&fields=identifier,title&count=1000
+Saia-Burgess Controls|https://archive.org/services/search/v1/scrape?q=title%3Asaia&fields=identifier,title&count=1000
+Lynxspring|https://archive.org/services/search/v1/scrape?q=title%3Alynxspring&fields=identifier,title&count=1000
+AirGradient|https://archive.org/services/search/v1/scrape?q=title%3Aairgradient&fields=identifier,title&count=1000
+Breidert Air Products|https://archive.org/services/search/v1/scrape?q=title%3Abreidert&fields=identifier,title&count=1000
+Quiet Flex|https://archive.org/services/search/v1/scrape?q=title%3Aquietflex&fields=identifier,title&count=1000
+Detroit Radiant Products|https://archive.org/services/search/v1/scrape?q=title%3A%22detroit%20radiant%22&fields=identifier,title&count=1000
+Detroit Radiant Products|https://archive.org/services/search/v1/scrape?q=title%3Are-verber-ray&fields=identifier,title&count=1000
+Johnson Thermal Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22johnson%20thermal%22&fields=identifier,title&count=1000
+Acme Engineering & Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3Aacme%20AND%20title%3A%28fan%20OR%20fans%20OR%20ventilator%29&fields=identifier,title&count=1000
+Addison HVAC|https://archive.org/services/search/v1/scrape?q=title%3Aaddison%20AND%20title%3A%28furnace%20OR%20heat%20pump%20OR%20conditioner%20OR%20hvac%29&fields=identifier,title&count=1000
+NuClimate Air Quality Systems|https://archive.org/services/search/v1/scrape?q=title%3Anuclimate&fields=identifier,title&count=1000
+Abatement Technologies|https://archive.org/services/search/v1/scrape?q=title%3A%22abatement%20technologies%22&fields=identifier,title&count=1000
+Abatement Technologies|https://archive.org/services/search/v1/scrape?q=title%3Ahepa-aire&fields=identifier,title&count=1000
+AbsolutAire|https://archive.org/services/search/v1/scrape?q=title%3Aabsolutaire&fields=identifier,title&count=1000
+Aircuity|https://archive.org/services/search/v1/scrape?q=title%3Aaircuity&fields=identifier,title&count=1000
+Aldrich Boiler|https://archive.org/services/search/v1/scrape?q=title%3Aaldrich%20AND%20title%3A%28boiler%29&fields=identifier,title&count=1000
+Alliance Air Products|https://archive.org/services/search/v1/scrape?q=title%3A%22alliance%20air%22&fields=identifier,title&count=1000
+American Auto-Matrix|https://archive.org/services/search/v1/scrape?q=title%3Aauto-matrix&fields=identifier,title&count=1000
+American Standard Water Heaters (commercial)|https://archive.org/services/search/v1/scrape?q=title%3A%22american%20standard%22%20AND%20title%3A%28water%20heater%29&fields=identifier,title&count=1000
+Antec Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22antec%20controls%22&fields=identifier,title&count=1000
+Arzel Zoning Technology|https://archive.org/services/search/v1/scrape?q=title%3Aarzel&fields=identifier,title&count=1000
+Atco Rubber Products|https://archive.org/services/search/v1/scrape?q=title%3Aatco%20AND%20title%3A%28duct%20OR%20flex%29&fields=identifier,title&count=1000
+Azbil Corporation|https://archive.org/services/search/v1/scrape?q=title%3Aazbil&fields=identifier,title&count=1000
+Azbil Corporation|https://archive.org/services/search/v1/scrape?q=title%3Ayamatake&fields=identifier,title&count=1000
+Babcock & Wilcox|https://archive.org/services/search/v1/scrape?q=title%3Ababcock%20AND%20title%3A%28boiler%29&fields=identifier,title&count=1000
+Cemline Corporation|https://archive.org/services/search/v1/scrape?q=title%3Acemline&fields=identifier,title&count=1000
+Clean Air Products|https://archive.org/services/search/v1/scrape?q=title%3A%22clean%20air%20products%22&fields=identifier,title&count=1000
+Cooney Technologies|https://archive.org/services/search/v1/scrape?q=title%3Acooney%20AND%20title%3A%28coil%20OR%20coils%29&fields=identifier,title&count=1000
+DuctSox|https://archive.org/services/search/v1/scrape?q=title%3Aductsox&fields=identifier,title&count=1000
+Ebtron|https://archive.org/services/search/v1/scrape?q=title%3Aebtron&fields=identifier,title&count=1000
+EIC Solutions|https://archive.org/services/search/v1/scrape?q=title%3A%22eic%20solutions%22&fields=identifier,title&count=1000
+Electro Industries (Electro Boilers)|https://archive.org/services/search/v1/scrape?q=title%3A%22electro%20industries%22&fields=identifier,title&count=1000
+Engineered Fluids|https://archive.org/services/search/v1/scrape?q=title%3A%22engineered%20fluids%22&fields=identifier,title&count=1000
+Fiorentini|https://archive.org/services/search/v1/scrape?q=title%3Afiorentini&fields=identifier,title&count=1000
+Fisair|https://archive.org/services/search/v1/scrape?q=title%3Afisair&fields=identifier,title&count=1000
+Flexmaster USA|https://archive.org/services/search/v1/scrape?q=title%3Aflexmaster&fields=identifier,title&count=1000
+Frore Systems|https://archive.org/services/search/v1/scrape?q=title%3Afrore&fields=identifier,title&count=1000
+G&D Chillers|https://archive.org/services/search/v1/scrape?q=title%3A%22g%26d%20chillers%22&fields=identifier,title&count=1000
+Gorman-Rupp|https://archive.org/services/search/v1/scrape?q=title%3A%22gorman%20rupp%22&fields=identifier,title&count=1000
+Hayward Tyler|https://archive.org/services/search/v1/scrape?q=title%3A%22hayward%20tyler%22&fields=identifier,title&count=1000
+Heat Pipe Technology|https://archive.org/services/search/v1/scrape?q=title%3A%22heat%20pipe%20technology%22&fields=identifier,title&count=1000
+Indelac Controls|https://archive.org/services/search/v1/scrape?q=title%3Aindelac&fields=identifier,title&count=1000
+Industrial Louvers Inc|https://archive.org/services/search/v1/scrape?q=title%3A%22industrial%20louvers%22&fields=identifier,title&count=1000
+J.P. Lamborn|https://archive.org/services/search/v1/scrape?q=title%3Alamborn&fields=identifier,title&count=1000
+Jordan Valve|https://archive.org/services/search/v1/scrape?q=title%3A%22jordan%20valve%22&fields=identifier,title&count=1000
+Kelvion|https://archive.org/services/search/v1/scrape?q=title%3Akelvion&fields=identifier,title&count=1000
+Krack|https://archive.org/services/search/v1/scrape?q=title%3Akrack%20AND%20title%3A%28evaporator%20OR%20unit%20cooler%20OR%20condenser%29&fields=identifier,title&count=1000
+KwiKool Portable Cooling Systems|https://archive.org/services/search/v1/scrape?q=title%3Akwikool&fields=identifier,title&count=1000
+McGill AirFlow|https://archive.org/services/search/v1/scrape?q=title%3A%22mcgill%20airflow%22&fields=identifier,title&count=1000
+MeeFog|https://archive.org/services/search/v1/scrape?q=title%3Ameefog&fields=identifier,title&count=1000
+Metz Connect|https://archive.org/services/search/v1/scrape?q=title%3A%22metz%20connect%22&fields=identifier,title&count=1000
+MOKON|https://archive.org/services/search/v1/scrape?q=title%3Amokon&fields=identifier,title&count=1000
+MrPEX Systems|https://archive.org/services/search/v1/scrape?q=title%3Amrpex&fields=identifier,title&count=1000
+Multitherm LLC|https://archive.org/services/search/v1/scrape?q=title%3Amultitherm&fields=identifier,title&count=1000
+Oilon|https://archive.org/services/search/v1/scrape?q=title%3Aoilon&fields=identifier,title&count=1000
+Parameter Generation & Control|https://archive.org/services/search/v1/scrape?q=title%3A%22parameter%20generation%22&fields=identifier,title&count=1000
+Pioneer (Parker Davis HVAC Systems)|https://archive.org/services/search/v1/scrape?q=title%3Apioneer%20AND%20title%3A%28mini%20split%20OR%20conditioner%20OR%20heat%20pump%29&fields=identifier,title&count=1000
+Process Sensing Technologies|https://archive.org/services/search/v1/scrape?q=title%3A%22michell%20instruments%22&fields=identifier,title&count=1000
+Puroflux|https://archive.org/services/search/v1/scrape?q=title%3Apuroflux&fields=identifier,title&count=1000
+RGF Environmental Group|https://archive.org/services/search/v1/scrape?q=title%3A%22reme%20halo%22&fields=identifier,title&count=1000
+RGF Environmental Group|https://archive.org/services/search/v1/scrape?q=title%3Argf%20AND%20title%3A%28uv%20OR%20air%20purifier%29&fields=identifier,title&count=1000
+Rosenberg|https://archive.org/services/search/v1/scrape?q=title%3Arosenberg%20AND%20title%3A%28fan%20OR%20fans%29&fields=identifier,title&count=1000
+RuppAir|https://archive.org/services/search/v1/scrape?q=title%3A%22rupp%20air%22&fields=identifier,title&count=1000
+SecureAire|https://archive.org/services/search/v1/scrape?q=title%3Asecureaire&fields=identifier,title&count=1000
+Senva|https://archive.org/services/search/v1/scrape?q=title%3Asenva&fields=identifier,title&count=1000
+Skidmore Pump|https://archive.org/services/search/v1/scrape?q=title%3Askidmore&fields=identifier,title&count=1000
+Spiral-Helix|https://archive.org/services/search/v1/scrape?q=title%3Aspiral-helix&fields=identifier,title&count=1000
+Sunamp|https://archive.org/services/search/v1/scrape?q=title%3Asunamp&fields=identifier,title&count=1000
+Systecon|https://archive.org/services/search/v1/scrape?q=title%3Asystecon&fields=identifier,title&count=1000
+Thermaflex|https://archive.org/services/search/v1/scrape?q=title%3Athermaflex&fields=identifier,title&count=1000
+Twin City Hose|https://archive.org/services/search/v1/scrape?q=title%3A%22twin%20city%20hose%22&fields=identifier,title&count=1000
+UV Resources|https://archive.org/services/search/v1/scrape?q=title%3Asteril-aire&fields=identifier,title&count=1000
+UV Resources|https://archive.org/services/search/v1/scrape?q=title%3A%22uv%20resources%22&fields=identifier,title&count=1000
+Young Regulator|https://archive.org/services/search/v1/scrape?q=title%3A%22young%20regulator%22&fields=identifier,title&count=1000
+Zephyr Fans|https://archive.org/services/search/v1/scrape?q=title%3Azephyr%20AND%20title%3A%28fan%20OR%20fans%29&fields=identifier,title&count=1000
+ZONEFIRST|https://archive.org/services/search/v1/scrape?q=title%3Azonefirst&fields=identifier,title&count=1000
+Sierra Monitor (FieldServer)|https://archive.org/services/search/v1/scrape?q=title%3Afieldserver&fields=identifier,title&count=1000
+Sierra Monitor (FieldServer)|https://archive.org/services/search/v1/scrape?q=title%3A%22sierra%20monitor%22&fields=identifier,title&count=1000
+E+E Elektronik|https://archive.org/services/search/v1/scrape?q=title%3A%22e%2Be%20elektronik%22&fields=identifier,title&count=1000
+Galltec Mess- und Regeltechnik|https://archive.org/services/search/v1/scrape?q=title%3Agalltec&fields=identifier,title&count=1000
+S+S Regeltechnik|https://archive.org/services/search/v1/scrape?q=title%3A%22s%2Bs%20regeltechnik%22&fields=identifier,title&count=1000
+Hubbell Building Automation|https://archive.org/services/search/v1/scrape?q=title%3Ahubbell%20AND%20title%3A%28automation%20OR%20occupancy%20sensor%29&fields=identifier,title&count=1000
+Iceotope Technologies|https://archive.org/services/search/v1/scrape?q=title%3Aiceotope&fields=identifier,title&count=1000
+Submer|https://archive.org/services/search/v1/scrape?q=title%3Asubmer&fields=identifier,title&count=1000
+Teikoku USA|https://archive.org/services/search/v1/scrape?q=title%3Ateikoku&fields=identifier,title&count=1000
+Tongdy Control Technology|https://archive.org/services/search/v1/scrape?q=title%3Atongdy&fields=identifier,title&count=1000
+Linea ModWerks|https://archive.org/services/search/v1/scrape?q=title%3Amodwerks&fields=identifier,title&count=1000
+SPX Technologies (HVAC segment)|https://archive.org/services/search/v1/scrape?q=title%3Amarley%20AND%20title%3A%22cooling%20tower%22&fields=identifier,title&count=1000
