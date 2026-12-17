@@ -1,0 +1,3 @@
+Carnes Company|https://northstock.com/content/product-catalogs/carnes/carnes-all-product-catalog.pdf|Carnes all-product catalog
+Carnes Company|https://acomee.com.mx/catalogos/catalogosc/CARNES.pdf|Carnes general products catalog CG-09O
+Cleaver-Brooks|https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2025/362-2025/362-2025_Appendix%20F%20-%20CLEAVER-BROOKS%20MODEL%20CB,%20CB-LE%20PACKAGED%20BOILER%20(750-184).pdf|Model CB / CB-LE packaged boiler manual 750-184
