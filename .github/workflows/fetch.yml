@@ -58,6 +58,12 @@ jobs:
         if: env.SKIP != '1'
         with:
           python-version: "3.12"
+      # pdftotext lets fetch.py read a document's first pages and drop
+      # customer paperwork (order emails, POs, invoices, tax or card forms).
+      # If the install fails, file names and link texts are still checked.
+      - name: Install pdftotext
+        if: env.SKIP != '1'
+        run: command -v pdftotext || (sudo apt-get install -y -qq poppler-utils >/dev/null 2>&1 || echo "pdftotext not installed; checking names only")
       - name: Download public literature
         if: env.SKIP != '1'
         env:

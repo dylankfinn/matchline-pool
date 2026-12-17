@@ -9,6 +9,8 @@ GitHub release assets in dylankfinn/matchline-pool (public: free Actions + stora
   python scripts/pool.py list              one line per maker: files, doc types
   python scripts/pool.py get "<Maker>" DIR download a maker's documents into
                                            DIR/<Maker>/<Doc type>/<name>
+  python scripts/pool.py purge [--dry-run] delete customer paperwork (order
+                                           emails, POs, invoices; private_docs.py)
 Needs the gh CLI signed in (GH_TOKEN in Actions).
 
 Overflow parts: GitHub caps a release at 1,000 assets, so a maker with more
@@ -19,6 +21,8 @@ list and get read every part and treat them as one set. "--" never appears
 in a slug, so a part tag can't clash with another maker's tag.
 """
 import shutil, datetime, hashlib, json, os, re, subprocess, sys, tempfile, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from private_docs import private_reason, private_content, blocked
 
 RATE_RE = re.compile(r"rate limit|secondary rate|abuse detection", re.I)
 WAITED = [0]  # seconds spent waiting for GitHub's rate limit this run
@@ -213,6 +217,11 @@ def publish(out_dir):
             src = os.path.join(out_dir, maker_dir, e["file"])
             if not os.path.isfile(src) or e["u"] in have_urls:
                 continue
+            why = (private_reason(e["file"], e.get("text", "")) or ("flagged by hand" if blocked(url=e["u"]) else "")
+                   or private_content(src))
+            if why:
+                print(f"  {maker}: not publishing {e['file']}: private paperwork ({why})")
+                continue
             name = asset_name(e["file"])
             if name in have_assets or name in {n for _, n, _ in todo}:
                 base, ext = os.path.splitext(name)
@@ -385,6 +394,40 @@ def get(maker, dest):
               open(os.path.join(dest, maker, "_manifest.json"), "w"), indent=1)
     print(f"{maker}: {n} new of {len(m)} documents in {os.path.join(dest, maker)}")
 
+def purge(dry_run=False):
+    """Delete customer paperwork (order emails, POs, invoices, quotes, tax or
+    card forms; see private_docs.py) from every pool release, and drop it from
+    the release's _manifest.json. Reads file names only, so it is cheap."""
+    removed = 0
+    for rel in all_releases():
+        tag = rel["tag_name"]
+        def why(name):
+            return private_reason(name.split("__", 1)[-1]) or ("flagged by hand" if blocked(tag, name) else "")
+        bad = {a["name"]: a["id"] for a in rel.get("assets", [])
+               if a["name"] != "_manifest.json" and why(a["name"])}
+        if not bad:
+            continue
+        for name in sorted(bad):
+            print(f"  {tag}: {name} ({why(name)})")
+        if dry_run:
+            removed += len(bad)
+            continue
+        # Manifest first, so a reader never lists a file that is gone.
+        m = read_manifest(tag, rel)
+        keep = [e for e in m if e.get("asset") not in bad]
+        if len(keep) != len(m):
+            r = write_manifest(tag, keep)
+            if r.returncode != 0:
+                print(f"  manifest upload failed ({tag}), files left: {r.stderr.strip()[:200]}")
+                continue
+        for name, aid in bad.items():
+            r = api(f"releases/assets/{aid}", "-X", "DELETE", check=False)
+            if r.returncode == 0:
+                removed += 1
+            else:
+                print(f"  delete failed {tag}/{name}: {r.stderr.strip()[:200]}")
+    print(f"{'would remove' if dry_run else 'removed'} {removed} private documents")
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
     if cmd == "publish":
@@ -393,6 +436,8 @@ if __name__ == "__main__":
         known(sys.argv[2])
     elif cmd == "list":
         list_pool()
+    elif cmd == "purge":
+        purge(dry_run="--dry-run" in sys.argv)
     elif cmd == "get":
         get(sys.argv[2], sys.argv[3])
     else:

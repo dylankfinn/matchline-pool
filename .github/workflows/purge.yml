@@ -1,0 +1,33 @@
+name: Remove private documents
+# Deletes customer paperwork (order emails, purchase orders, invoices, quotes,
+# tax or card forms) that a maker left in its public media and that reached
+# the pool before the fetch filter. Rules: scripts/private_docs.py.
+# Runs once a day, and by hand from the Actions tab (tick "dry run" to only
+# list what it would delete).
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list what would be deleted"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "17 9 * * *"
+permissions:
+  contents: write
+env:
+  GH_REPO: ${{ github.repository }}
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Remove private documents from the pool
+        env:
+          GH_TOKEN: ${{ github.token }}
+          POOL_REPO: ${{ github.repository }}
+        run: python scripts/pool.py purge ${{ inputs.dry_run && '--dry-run' || '' }}
