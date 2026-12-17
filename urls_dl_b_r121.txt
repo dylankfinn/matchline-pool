@@ -1,0 +1,56 @@
+Epic Fans|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28832/Catalog/EPIC%20Brevis%20Fan%20Spec%20Sheet%20Submittal.pdf|EPIC Brevis Fan Spec Sheet Submittal
+Epic Fans|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28831/Catalog/EPIC%20Apex%20Fan%20Spec%20Sheet%20Submittal.pdf|EPIC Apex Fan Spec Sheet Submittal
+Delhi Industries|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/606/463.1/Catalog/17384_Catalog_DELHI-DIST-FEB-13%20February%202013.pdf|Delhi distribution catalog Feb 2013
+Airmaster Fans|https://docs.steinerelectric.com/Airmaster_01683_Catalog.pdf|Airmaster 01683 Catalog
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/high_ambient_airmaster_fans.pdf|High ambient Airmaster fans
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0268/0409/3117/files/AMF-71582-Catalog.pdf|AMF 71582 Catalog
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-Low-Pressure-Industrial-Duty-Fan-PD-Series-Submittal-Sheet.pdf|PD Series Submittal Sheet
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-Commercial-Air-Circulators-Non-Oscillating-Submittal-Sheet.pdf|Commercial Air Circulators Non Oscillating Submittal Sheet
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-Heavy-Duty-Safety-Yellow-Air-Circulators-Submittal-Sheet.pdf|Heavy Duty Safety Yellow Air Circulators Submittal Sheet
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-230V-460V-Heavy-Duty-Air-Circulators-Non-Oscillating-.25HP-Submittal-Sheet.pdf|230V 460V Heavy Duty Air Circulators Submittal Sheet
+Airmaster Fans|https://www.stoneway.com/resources/Air-Master/71572/Brochure.pdf|71572 Brochure
+Airmaster Fans|https://cdn.dgisupply.ca/img/product-images/Asset_URL/Airmaster_21700_Specification_Sheet.pdf|21700 Specification Sheet
+Aerofin|https://www.aerofin.com/sites/default/files/Aerofin%20General%20Products%20Catalog_0.pdf|Aerofin General Products Catalog
+Haakon Industries|https://hcai.ca.gov/wp-content/uploads/2022/11/OSP-0301.pdf|OSP-0301 Haakon AHU preapproval
+Buffalo Pumps (Air & Liquid Systems)|https://buffalopumps.com/index.php/download_file/view/1381/86|Buffalo Pumps document 1381
+Austin Air Systems|https://s3-assets.sylvane.com/media/documents/products/austin-air-healthmate-plus-specification-sheet.pdf|HealthMate Plus specification sheet
+Austin Air Systems|https://www.sylvane.com/cdn/shop/files/spec-sheet-austin-air-healthmate-jr-air-purifier.pdf|HealthMate Jr spec sheet
+Austin Air Systems|https://cdn.shopify.com/s/files/1/0794/3104/1346/files/HMP_-_3-7-22.pdf|HealthMate Plus sheet
+Enlighted|https://files.orionlighting.com/resources/PRODUCT/Controls-Sensors/Enlighted%20Advanced%20Sensors.pdf|Enlighted Advanced Sensors
+Enlighted|https://files.orionlighting.com/resources/PRODUCT/Controls-Sensors/Controls%20New%20File%20Name%20Structure/EN_Enlighted_Troffer.pdf|Enlighted Troffer
+Eliwell|https://docs.rs-online.com/8612/0900766b811468c2.pdf|Eliwell ID Next datasheet
+Eliwell|https://docs.rs-online.com/a8b5/0900766b811468c3.pdf|Eliwell ID Next datasheet 2
+Eliwell|https://docs.rs-online.com/fe74/0900766b8114647c.pdf|Eliwell controller datasheet
+Eliwell|https://arbo.it/content/product_assets/f4/77/f47727ab713f1866c08303a0e0a2e552/schede_tecniche/IDN974PED303000.pdf|IDN974 technical sheet
+Reliable Controls|https://www.acomee.com.mx/catalogos/catalogosr/RELIABLE%20CONTROLS.pdf|Reliable Controls catalog
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-leac-spec-sheet.pdf|MAC 10 LEAC spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-iq-spec-sheet.pdf|MAC 10 IQ spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-ledc-spec-sheet.pdf|MAC 10 LEDC spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-iq-laf-spec-sheet.pdf|MAC 10 IQ LAF spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-leac2-spec-sheet.pdf|MAC 10 LEAC2 spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-ledc-pharma-spec-sheet.pdf|MAC 10 LEDC Pharma spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-rfac-spec-sheet.pdf|MAC 10 RFAC spec sheet
+Envirco|https://www.filtersales.com/wp-content/uploads/envirco-mac-10-spec-sheet.pdf|MAC 10 spec sheet
+Envirco|https://hcai.ca.gov/wp-content/uploads/2021/06/OSP-0634.pdf|OSP-0634 fan filter unit preapproval
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/installation/DHTB520.pdf|DHT B520 installation
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/specification/DHTB530.pdf|DHT B530 specification
+ALECO (ES Robbins)|https://www.rewonline.com/images/spec/ale/ale-475010.pdf|ALECO 475010 spec
+Amiad Water Systems|https://us.amiad.com/wp-content/uploads/2021/02/Products-Industry-Catalog-Letter.pdf|Products Industry Catalog (US letter)
+Amiad Water Systems|https://amiad.com/wp-content/uploads/2021/01/Industry-Catalogue-EN.pdf|Industry Catalogue EN
+Amiad Water Systems|https://amiad.com/wp-content/uploads/2020/12/Industry-Products-Catalogue-2020.pdf|Industry Products Catalogue 2020
+Giles Enterprises|https://www.webstaurantstore.com/documents/specsheets/65878ct_o_spec_sheet_gvh-c_20251103-rev.pdf|GVH-C spec sheet
+Giles Enterprises|https://www.webstaurantstore.com/documents/specsheets/fsh-2a-99_spec_072023_rev.pdf|FSH-2A spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/cdn/shop/files/Giles-FSH-5-Spec-Sheet.pdf|FSH-5 spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/wp-content/uploads/2016/04/Giles-FSH-3.5-Spec-Sheet.pdf|FSH-3.5 spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/wp-content/uploads/2016/04/Giles-FSH-4-Spec-Sheet-1.pdf|FSH-4 spec sheet
+Giles Enterprises|https://icc-es.org/wp-content/uploads/report-directory/PMG-1004.pdf|ICC-ES PMG-1004 ventless hood listing
+Giles Enterprises|https://parcelsfolder.portlandmaine.gov/Files/032/032%20%20F005/Building%20Permits/2016-02827%20Hood%20Systems,%20Commercial/2.%20Documents/Giles%20ventless%20hoods.pdf|Giles ventless hoods submittal
+Giles Enterprises|https://img.sigmaequipment.com/equipment-docs/87234/110-FSH6.pdf|FSH6 sheet
+Asperitas|https://www.cisco.com/c/dam/en/us/td/docs/engineering_alliances/Asperitas-Cisco_Solution_Brief.pdf|Asperitas Cisco solution brief
+Cielo (controls)|https://cielowigle.com/wp-content/uploads/2024/05/Spec-Sheet-Cielo-Breez-Max.pdf|Spec Sheet Cielo Breez Max
+Cielo (controls)|https://cielowigle.com/wp-content/uploads/2024/05/Submittal-Sheet-Cielo-Breez-Max.pdf|Submittal Sheet Cielo Breez Max
+Cielo (controls)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Cielo-BM101WA-User-Guide.pdf|Cielo BM101WA User Guide
+Cielo (controls)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Cielo-Wigle-BP101WA-Product-Overview.pdf|Cielo BP101WA Product Overview
+Accurate Perforating|https://accurateperforating.com/sites/default/files/2025-04/accurate_perforating_brochure_1-compressed.pdf|Accurate Perforating brochure
+Accurate Perforating|https://www.accurateperforating.com/sites/default/files/Architectural%20Applications.pdf|Architectural Applications
+Gofog|https://www.hts.com/wp-content/uploads/2019/03/GoFog_Catalog-3.pdf|GoFog Catalog
