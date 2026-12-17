@@ -141,3 +141,21 @@ Advanced Thermal Hydronics|https://inspectapedia.com/heat/ATH-KN2-KN4-BOILER-Hea
 Awair|https://atmosair.com/wp-content/uploads/2026/03/Awair_Omni_Solutions_OnePager.pdf|Awair Omni solutions one-pager
 Awair|https://www.sensorlab.arizona.edu/sites/default/files/2023-04/awairOmni_quickStart.pdf|Awair Omni quick start
 Awair|https://realcomm.com/filecabinet/ContactMedia/000000/awair-brochure.pdf|Awair brochure
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_3200DMM_Specification_Sheet.pdf|3200DMM specification sheet
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF55_Specification_Sheet.pdf|GF55 specification sheet
+GeneralAire|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/General-Aire-5961-Submittal-Sheet.pdf|5961 submittal sheet
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_DS15PBU_Specification_Sheet.pdf|DS15PBU specification sheet
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_1042DMM_Specification_Sheet.pdf|1042DMM specification sheet
+GeneralAire|https://meiersupply.com/customer/docs/skudocs/Document_Links/Vendors/General%20Aire/GENAIRESPECS.pdf|GeneralAire specs
+GeneralAire|https://meiersupply.com/customer/docs/skudocs/Document_Links/Vendors/General%20Aire/GENAIRE4400SPECS.pdf|4400 specs
+GeneralAire|https://meiersupply.com/customer/docs/skudocs/Document_Links/Vendors/General%20Aire/GENAIRE5500SPECS.pdf|5500 specs
+GeneralAire|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/General%20Aire_7172_Specification%20Sheet_2.5.26.pdf|7172 specification sheet
+GeneralAire|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/GeneralAire-5137-Submittal%20Sheet.pdf|5137 submittal sheet
+GeneralAire|https://www.sylvane.com/cdn/shop/files/spec-sheet-general-aire-1042lh-bypass-humidifier.pdf|1042LH spec sheet
+GeneralAire|https://www.sylvane.com/cdn/shop/files/spec-sheet-general-aire-1137-fan-assist-evaporative-humidifier.pdf|1137 spec sheet
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_900DMM_Catalog.pdf|900DMM catalog
+GeneralAire|https://www.sylvane.com/cdn/shop/files/brochure-general-aire-evaporative-humidifier-models-3200-4200-2-2026_0c679aab-ba03-4e8b-9358-13d1d22a756d.pdf|3200 4200 brochure
+GeneralAire|https://impressiveclimate.com/wp-content/uploads/2021/08/Generalaire-Model-900-Spec-Sheet.pdf|Model 900 spec sheet
+GeneralAire|https://impressiveclimate.com/wp-content/uploads/2021/08/Generalaire-Model-570-Spec-Sheet.pdf|Model 570 spec sheet
+GeneralAire|https://www.sidharvey.com/documents/UNI-22394_Broc.pdf|GeneralAire brochure
+GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_3200DMM_Catalog.pdf|3200DMM catalog
