@@ -1,1 +1,11 @@
-Miura|https://www.mmequip.com/wp-content/uploads/2022/07/LX-200SG-07-Specifications.pdf|LX-200SG specifications
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-leac-spec-sheet.pdf|MAC 10 LEAC spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-iq-spec-sheet.pdf|MAC 10 IQ spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-ledc-spec-sheet.pdf|MAC 10 LEDC spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-iq-laf-spec-sheet.pdf|MAC 10 IQ LAF spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-leac2-spec-sheet.pdf|MAC 10 LEAC2 spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-ledc-pharma-spec-sheet.pdf|MAC 10 LEDC Pharma spec sheet
+Envirco|https://www.gotopac.com/media/pdf/specs/envirco-mac-10-rfac-spec-sheet.pdf|MAC 10 RFAC spec sheet
+Envirco|https://www.filtersales.com/wp-content/uploads/envirco-mac-10-spec-sheet.pdf|MAC 10 spec sheet
+Envirco|https://hcai.ca.gov/wp-content/uploads/2021/06/OSP-0634.pdf|OSP-0634 fan filter unit preapproval
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/installation/DHTB520.pdf|DHT B520 installation
+Diversified Heat Transfer|https://www.afsupply.com/pub/media/catalog/product/matridtech/dht/specification/DHTB530.pdf|DHT B530 specification
