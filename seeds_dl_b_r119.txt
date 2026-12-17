@@ -1,0 +1,2 @@
+Amiad Water Systems|https://us.amiad.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Amiad Water Systems|https://us.amiad.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2

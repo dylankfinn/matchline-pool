@@ -1,0 +1,13 @@
+ALECO (ES Robbins)|https://www.rewonline.com/images/spec/ale/ale-475010.pdf|ALECO 475010 spec
+Amiad Water Systems|https://us.amiad.com/wp-content/uploads/2021/02/Products-Industry-Catalog-Letter.pdf|Products Industry Catalog (US letter)
+Amiad Water Systems|https://amiad.com/wp-content/uploads/2021/01/Industry-Catalogue-EN.pdf|Industry Catalogue EN
+Amiad Water Systems|https://amiad.com/wp-content/uploads/2020/12/Industry-Products-Catalogue-2020.pdf|Industry Products Catalogue 2020
+Giles Enterprises|https://www.webstaurantstore.com/documents/specsheets/65878ct_o_spec_sheet_gvh-c_20251103-rev.pdf|GVH-C spec sheet
+Giles Enterprises|https://www.webstaurantstore.com/documents/specsheets/fsh-2a-99_spec_072023_rev.pdf|FSH-2A spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/cdn/shop/files/Giles-FSH-5-Spec-Sheet.pdf|FSH-5 spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/wp-content/uploads/2016/04/Giles-FSH-3.5-Spec-Sheet.pdf|FSH-3.5 spec sheet
+Giles Enterprises|https://www.vortexrestaurantequipment.ca/wp-content/uploads/2016/04/Giles-FSH-4-Spec-Sheet-1.pdf|FSH-4 spec sheet
+Giles Enterprises|https://icc-es.org/wp-content/uploads/report-directory/PMG-1004.pdf|ICC-ES PMG-1004 ventless hood listing
+Giles Enterprises|https://parcelsfolder.portlandmaine.gov/Files/032/032%20%20F005/Building%20Permits/2016-02827%20Hood%20Systems,%20Commercial/2.%20Documents/Giles%20ventless%20hoods.pdf|Giles ventless hoods submittal
+Giles Enterprises|https://img.sigmaequipment.com/equipment-docs/87234/110-FSH6.pdf|FSH6 sheet
+Asperitas|https://www.cisco.com/c/dam/en/us/td/docs/engineering_alliances/Asperitas-Cisco_Solution_Brief.pdf|Asperitas Cisco solution brief
