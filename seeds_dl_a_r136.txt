@@ -1,0 +1,29 @@
+# Internet Archive manual-mirror searches by sister brand; depth 0, refresh=true
+Mestek|https://archive.org/services/search/v1/scrape?q=title%3Adadanco%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Mestek|https://archive.org/services/search/v1/scrape?q=title%3Akoldwave%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Mestek|https://archive.org/services/search/v1/scrape?q=title%3A%22arrow%20united%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Mestek|https://archive.org/services/search/v1/scrape?q=title%3Amyson%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Midea Group|https://archive.org/services/search/v1/scrape?q=title%3A%22comfort-aire%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Panasonic (HVAC)|https://archive.org/services/search/v1/scrape?q=title%3Asanyo%20AND%20title%3A%28conditioner%20OR%20%22heat%20pump%22%20OR%20ductless%20OR%20split%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Honeywell Building Automation|https://archive.org/services/search/v1/scrape?q=title%3Aalerton%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Honeywell Building Automation|https://archive.org/services/search/v1/scrape?q=title%3Atridium%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Systemair (incl. Fantech)|https://archive.org/services/search/v1/scrape?q=title%3Africo%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Systemair (incl. Fantech)|https://archive.org/services/search/v1/scrape?q=title%3Akanalflakt%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Munters|https://archive.org/services/search/v1/scrape?q=title%3Acargocaire%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Schneider Electric (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3Auniflair%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Schneider Electric (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3A%22andover%20continuum%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Schneider Electric (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3Aviconics%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Schneider Electric (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3A%22barber-colman%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Schneider Electric (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3Arobertshaw%20AND%20title%3A%28thermostat%20OR%20valve%20OR%20control%20OR%20ignition%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Aalberts Hydronic Flow Control|https://archive.org/services/search/v1/scrape?q=title%3A%22tour%20andersson%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Enertech Global|https://archive.org/services/search/v1/scrape?q=title%3Aeconar%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Glen Dimplex Americas|https://archive.org/services/search/v1/scrape?q=title%3A%22koolant%20koolers%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Groupe ACD / Ouellet|https://archive.org/services/search/v1/scrape?q=title%3Adettson%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Therma-Stor|https://archive.org/services/search/v1/scrape?q=title%3A%22santa%20fe%22%20AND%20title%3A%28dehumidifier%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Therma-Stor|https://archive.org/services/search/v1/scrape?q=title%3Aquest%20AND%20title%3A%28dehumidifier%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Seeley International|https://archive.org/services/search/v1/scrape?q=title%3Abreezair%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Seeley International|https://archive.org/services/search/v1/scrape?q=title%3Acoolerado%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Selkirk|https://archive.org/services/search/v1/scrape?q=title%3Ametalbestos%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carel|https://archive.org/services/search/v1/scrape?q=title%3Aheatersteam%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Spirax Sarco|https://archive.org/services/search/v1/scrape?q=title%3Agestra%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+4Front Engineered Solutions|https://archive.org/services/search/v1/scrape?q=title%3A%22epic%20fans%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
