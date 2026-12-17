@@ -56,3 +56,29 @@ Hidrostal North America|https://archive.org/services/search/v1/scrape?q=title%3A
 Sentry Air Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22sentry%20air%22&fields=identifier,title&count=1000
 Donaldson Torit|https://archive.org/services/search/v1/scrape?q=title%3Atorit%20OR%20title%3A%22donaldson%22%20AND%20title%3A%28collector%20OR%20filter%29&fields=identifier,title&count=1000
 Berner International Corp|https://archive.org/services/search/v1/scrape?q=title%3Aberner%20AND%20title%3A%28air%20curtain%20OR%20door%29&fields=identifier,title&count=1000
+Reymsa Cooling Towers|https://archive.org/services/search/v1/scrape?q=title%3Areymsa&fields=identifier,title&count=1000
+DanVex|https://archive.org/services/search/v1/scrape?q=title%3Adanvex&fields=identifier,title&count=1000
+Tandem Chillers|https://archive.org/services/search/v1/scrape?q=title%3Atandem%20AND%20title%3Achiller&fields=identifier,title&count=1000
+Pure Humidifier|https://archive.org/services/search/v1/scrape?q=title%3A%22pure%20humidifier%22&fields=identifier,title&count=1000
+Dri-Z-Air|https://archive.org/services/search/v1/scrape?q=title%3A%22dri-z-air%22&fields=identifier,title&count=1000
+Markair Inc.|https://archive.org/services/search/v1/scrape?q=title%3Amarkair&fields=identifier,title&count=1000
+Hazloc Heaters|https://archive.org/services/search/v1/scrape?q=title%3Ahazloc&fields=identifier,title&count=1000
+US Draft Co|https://archive.org/services/search/v1/scrape?q=title%3A%22us%20draft%22%20OR%20title%3A%22u.s.%20draft%22&fields=identifier,title&count=1000
+Tox Alert|https://archive.org/services/search/v1/scrape?q=title%3A%22tox%20alert%22%20OR%20title%3Atoxalert&fields=identifier,title&count=1000
+Macon Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22macon%20controls%22&fields=identifier,title&count=1000
+RLE Technologies|https://archive.org/services/search/v1/scrape?q=title%3A%22rle%20technologies%22%20OR%20title%3A%22rle%20seahawk%22&fields=identifier,title&count=1000
+Xetex|https://archive.org/services/search/v1/scrape?q=title%3Axetex&fields=identifier,title&count=1000
+Permatron|https://archive.org/services/search/v1/scrape?q=title%3Apermatron&fields=identifier,title&count=1000
+Enertrak|https://archive.org/services/search/v1/scrape?q=title%3Aenertrak&fields=identifier,title&count=1000
+ChillX Chillers|https://archive.org/services/search/v1/scrape?q=title%3Achillx&fields=identifier,title&count=1000
+Arid-Ice (CDIMS)|https://archive.org/services/search/v1/scrape?q=title%3A%22arid-ice%22&fields=identifier,title&count=1000
+Liberty Industries|https://archive.org/services/search/v1/scrape?q=title%3A%22liberty%20industries%22&fields=identifier,title&count=1000
+Thermal Exchange Cooling Towers|https://archive.org/services/search/v1/scrape?q=title%3A%22thermal%20exchange%22&fields=identifier,title&count=1000
+Flow-Tech|https://archive.org/services/search/v1/scrape?q=title%3A%22flow-tech%22%20OR%20title%3Aflowtech&fields=identifier,title&count=1000
+Filtrine Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3Afiltrine&fields=identifier,title&count=1000
+ETS-Lindgren|https://archive.org/services/search/v1/scrape?q=title%3A%22ets-lindgren%22%20OR%20title%3Alindgren&fields=identifier,title&count=1000
+Evoqua Water Technologies|https://archive.org/services/search/v1/scrape?q=title%3Aevoqua&fields=identifier,title&count=1000
+MANN+Hummel|https://archive.org/services/search/v1/scrape?q=title%3A%22mann%2Bhummel%22%20OR%20title%3A%22mann%20hummel%22&fields=identifier,title&count=1000
+Brentwood Industries|https://archive.org/services/search/v1/scrape?q=title%3Abrentwood%20AND%20title%3A%28fill%20OR%20media%20OR%20cooling%29&fields=identifier,title&count=1000
+Delta Cooling Towers, Inc.|https://archive.org/services/search/v1/scrape?q=title%3A%22delta%20cooling%22&fields=identifier,title&count=1000
+Precision Boilers|https://archive.org/services/search/v1/scrape?q=title%3A%22precision%20boilers%22%20OR%20title%3A%22precision%20boiler%22&fields=identifier,title&count=1000
