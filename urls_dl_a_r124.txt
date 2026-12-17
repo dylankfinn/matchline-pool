@@ -10,3 +10,15 @@ Kinetics Noise Control|https://inoise.squarespace.com/s/IsoMax-Clip-and-Channel-
 Kinetics Noise Control|https://inoise.squarespace.com/s/IsoMax-Installation-Guide.pdf|IsoMax Installation Guide
 Hitachi|https://device.report/m/114daec8915fa151365f85bcf4ad37ba69dfd1b64609478fdd205c7b1b90a5e8.pdf|Hitachi Variable Refrigerant Flow Systems Product Catalog (US)
 Hitachi|https://device.report/m/97d0bdb5f36404a13e53580219aedd78374b075d2a09a5b9429c9cadb302ae7c|Hitachi document (device.report copy)
+Van Packer|https://vpstack.com/wp-content/uploads/2021/08/GRS-Installation-Instructions-081021.pdf|Model GRS Installation Instructions
+Van Packer|https://vpstack.com/wp-content/uploads/2021/08/GS-Installation-Instructions-081021.pdf|Model GS Installation Instructions
+Van Packer|https://vpstack.com/wp-content/uploads/2022/08/DW-Installation-Instructions-081022.pdf|Model DW Double Wall Chimney Installation Instructions
+Van Packer|https://vpstack.com/wp-content/uploads/2021/08/GA-Installation-Instructions-081021.pdf|Model GA Grease Duct Installation Instructions
+Van Packer|https://vpstack.com/wp-content/uploads/2020/04/GRZ-Installation-Instructions-042420-reduced-slope.pdf|Model GRZ Installation Instructions (reduced slope)
+Van Packer|https://vpstack.com/wp-content/uploads/2025/05/GRZ-Installation-Instructions-Updated-03-24-2025.pdf|Model GRZ Installation Instructions 2025
+Van Packer|https://vpstack.com/wp-content/uploads/2021/08/GZ-Installation-Instructions-081021.pdf|Model GZ Installation Instructions
+Van Packer|https://vpstack.com/wp-content/uploads/2021/08/GRM-Installation-Instructions-published-copy-081021.pdf|Model GRM Installation Instructions
+Van Packer|https://vpstack.com/wp-content/uploads/2020/08/2020-CS-Catalog.pdf|Model CS Catalog 2020
+Van Packer|https://vpstack.com/wp-content/uploads/2021/03/Model-GRZ-Spec-Sheet-VP0058-030821.pdf|Model GRZ Spec Sheet
+Van Packer|https://vpstack.com/wp-content/uploads/2021/08/GZ-Data-Sheet-VP0060-081121.pdf|Model GZ Data Sheet
+Van Packer|https://vpstack.com/wp-content/uploads/2021/08/Model-GRZ-DATA-Sheet-VP0058-081021.pdf|Model GRZ Data Sheet
