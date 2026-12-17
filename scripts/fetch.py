@@ -213,6 +213,33 @@ def wp_media(body, found):
         n += 1
     return n
 
+# Internet Archive search (https://archive.org/services/search/v1/scrape?q=<query>
+# &fields=identifier,title&count=1000) is JSON: add each item from the manual-site
+# mirrors (manualzilla / manualzz / manualsbase / manualsonline), whose PDF is
+# https://archive.org/download/<identifier>/<id part>.pdf, with its title.
+IA_SCRAPE = re.compile(r"/services/search/v1/scrape/?$")
+IA_ITEM = re.compile(r"^(manualzilla-id-|manualzz-id-|manualsbase-id-|manualsonline-id-)([\w-]+)$")
+IA_NOT_HVAC = re.compile(r"\b(dvd|telephone|phone|camera|tv|television|oven|refrigerator|freezer|washer|dryer|dishwasher|microwave|cooktop|range hood|eddy current|bottle opener|audio|speaker)\b", re.I)
+
+def ia_scrape(body, found):
+    try:
+        data = json.loads(body)
+    except ValueError:
+        return 0
+    n = 0
+    for it in (data.get("items") if isinstance(data, dict) else None) or []:
+        if not isinstance(it, dict):
+            continue
+        m = IA_ITEM.match(str(it.get("identifier") or ""))
+        t = str(it.get("title") or "").strip()
+        if not m or IA_NOT_HVAC.search(t):
+            continue
+        ident = m.group(0)
+        u = f"https://archive.org/download/{ident}/{m.group(2)}.pdf"
+        found.setdefault(u, (t + " (archive copy)").strip())
+        n += 1
+    return n
+
 def khub_documents(list_url, body, found):
     try:
         recs = json.loads(body)
@@ -262,6 +289,10 @@ def crawl(maker, page, found, report):
                 if KHUB_LIST.search(urllib.parse.urlparse(p).path):
                     n = khub_documents(p, body, found)
                     report.append([maker, p, "page", f"ok (document list, {n} PDFs)", len(body)])
+                    continue
+                if IA_SCRAPE.search(urllib.parse.urlparse(p).path):
+                    n = ia_scrape(body, found)
+                    report.append([maker, p, "page", f"ok (archive search, {n} PDFs)", len(body)])
                     continue
                 if WP_MEDIA.search(urllib.parse.urlparse(p).path):
                     n = wp_media(body, found)

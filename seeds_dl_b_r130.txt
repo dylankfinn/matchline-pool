@@ -1,0 +1,65 @@
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Acarrier%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20furnace%20OR%20chiller%20OR%20fan%20OR%20coil%20OR%20unit%20OR%20thermostat%29&fields=identifier,title&count=1000
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Adaikin&fields=identifier,title&count=1000
+Mitsubishi Electric (METUS)|https://archive.org/services/search/v1/scrape?q=title%3Amitsubishi%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20split%20OR%20slim%20OR%20ventilator%20OR%20lossnay%29&fields=identifier,title&count=1000
+AAON|https://archive.org/services/search/v1/scrape?q=title%3Aaaon&fields=identifier,title&count=1000
+Bosch Home Comfort|https://archive.org/services/search/v1/scrape?q=title%3Abosch%20AND%20title%3A%28boiler%20OR%20furnace%20OR%20conditioner%20OR%20pump%20OR%20heater%20OR%20geothermal%29&fields=identifier,title&count=1000
+Samsung Electronics (HVAC incl. FläktGroup)|https://archive.org/services/search/v1/scrape?q=title%3Asamsung%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20dvm%20OR%20split%20OR%20ehs%29&fields=identifier,title&count=1000
+Paloma Rheem (Rheem, Fujitsu General)|https://archive.org/services/search/v1/scrape?q=title%3Arheem%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20furnace%20OR%20boiler%20OR%20heater%20OR%20air%29&fields=identifier,title&count=1000
+Paloma Rheem (Rheem, Fujitsu General)|https://archive.org/services/search/v1/scrape?q=title%3Afujitsu%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20split%20OR%20halcyon%20OR%20airstage%29&fields=identifier,title&count=1000
+Gree Electric Appliances|https://archive.org/services/search/v1/scrape?q=title%3Agree%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20split%20OR%20air%29&fields=identifier,title&count=1000
+Mitsubishi Heavy Industries Thermal Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22mitsubishi%20heavy%22&fields=identifier,title&count=1000
+Siemens Smart Infrastructure (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3Asiemens%20AND%20title%3A%28hvac%20OR%20actuator%20OR%20valve%20OR%20damper%20OR%20thermostat%20OR%20building%20OR%20controller%20OR%20apogee%29&fields=identifier,title&count=1000
+Belimo|https://archive.org/services/search/v1/scrape?q=title%3Abelimo&fields=identifier,title&count=1000
+EVAPCO|https://archive.org/services/search/v1/scrape?q=title%3Aevapco&fields=identifier,title&count=1000
+Twin City Fan Companies|https://archive.org/services/search/v1/scrape?q=title%3A%22twin%20city%22%20AND%20title%3Afan&fields=identifier,title&count=1000
+Nailor Industries|https://archive.org/services/search/v1/scrape?q=title%3Anailor&fields=identifier,title&count=1000
+Vertiv (Thermal)|https://archive.org/services/search/v1/scrape?q=title%3Aliebert%20AND%20title%3A%28cooling%20OR%20air%20OR%20deluxe%20OR%20challenger%20OR%20conditioner%20OR%20precision%20OR%20chiller%29&fields=identifier,title&count=1000
+CaptiveAire|https://archive.org/services/search/v1/scrape?q=title%3Acaptiveaire&fields=identifier,title&count=1000
+Bard Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3Abard%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20wall%20OR%20furnace%20OR%20thermostat%20OR%20economizer%20OR%20heater%20OR%20mount%20OR%20qtec%20OR%20manual%29%20AND%20NOT%20title%3A%28access%20OR%20medical%20OR%20catheter%20OR%20biopsy%29&fields=identifier,title&count=1000
+Cleaver-Brooks|https://archive.org/services/search/v1/scrape?q=title%3A%22cleaver%20brooks%22&fields=identifier,title&count=1000
+Camus Hydronics|https://archive.org/services/search/v1/scrape?q=title%3A%22camus%20hydronics%22&fields=identifier,title&count=1000
+ClimaCool|https://archive.org/services/search/v1/scrape?q=title%3Aclimacool%20AND%20NOT%20title%3Aadidas&fields=identifier,title&count=1000
+Dunham-Bush|https://archive.org/services/search/v1/scrape?q=title%3A%22dunham%20bush%22&fields=identifier,title&count=1000
+RenewAire|https://archive.org/services/search/v1/scrape?q=title%3Arenewaire&fields=identifier,title&count=1000
+Dectron Internationale|https://archive.org/services/search/v1/scrape?q=title%3Adectron&fields=identifier,title&count=1000
+Soler & Palau|https://archive.org/services/search/v1/scrape?q=title%3A%22soler%20palau%22&fields=identifier,title&count=1000
+New York Blower|https://archive.org/services/search/v1/scrape?q=title%3A%22new%20york%20blower%22&fields=identifier,title&count=1000
+ebm-papst|https://archive.org/services/search/v1/scrape?q=title%3Aebmpapst%20OR%20title%3A%22ebm%20papst%22&fields=identifier,title&count=1000
+Islandaire|https://archive.org/services/search/v1/scrape?q=title%3Aislandaire&fields=identifier,title&count=1000
+Wilo|https://archive.org/services/search/v1/scrape?q=title%3Awilo&fields=identifier,title&count=1000
+Alfa Laval|https://archive.org/services/search/v1/scrape?q=title%3A%22alfa%20laval%22&fields=identifier,title&count=1000
+KMC Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22kmc%20controls%22&fields=identifier,title&count=1000
+Reliable Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22reliable%20controls%22&fields=identifier,title&count=1000
+Uponor (radiant)|https://archive.org/services/search/v1/scrape?q=title%3Auponor&fields=identifier,title&count=1000
+Navien Canada|https://archive.org/services/search/v1/scrape?q=title%3Anavien&fields=identifier,title&count=1000
+Noritz America|https://archive.org/services/search/v1/scrape?q=title%3Anoritz&fields=identifier,title&count=1000
+Napoleon (Wolf Steel)|https://archive.org/services/search/v1/scrape?q=title%3Anapoleon%20AND%20title%3A%28furnace%20OR%20boiler%20OR%20heat%20OR%20conditioner%20OR%20fireplace%29&fields=identifier,title&count=1000
+MRCOOL|https://archive.org/services/search/v1/scrape?q=title%3Amrcool&fields=identifier,title&count=1000
+Micro Air|https://archive.org/services/search/v1/scrape?q=title%3A%22micro%20air%22&fields=identifier,title&count=1000
+Stelpro|https://archive.org/services/search/v1/scrape?q=title%3Astelpro&fields=identifier,title&count=1000
+Fireye|https://archive.org/services/search/v1/scrape?q=title%3Afireye&fields=identifier,title&count=1000
+Kiturami|https://archive.org/services/search/v1/scrape?q=title%3Akiturami&fields=identifier,title&count=1000
+Granby Furnaces|https://archive.org/services/search/v1/scrape?q=title%3Agranby%20AND%20title%3A%28furnace%20OR%20oil%20OR%20heating%29&fields=identifier,title&count=1000
+Newmac Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3Anewmac&fields=identifier,title&count=1000
+Sunstar Heating Products|https://archive.org/services/search/v1/scrape?q=title%3Asunstar%20AND%20title%3A%28heater%20OR%20heating%29&fields=identifier,title&count=1000
+Heat Timer|https://archive.org/services/search/v1/scrape?q=title%3A%22heat%20timer%22&fields=identifier,title&count=1000
+ECR International (US Boiler)|https://archive.org/services/search/v1/scrape?q=title%3A%28utica%20OR%20dunkirk%20OR%20pennco%20OR%20argo%29%20AND%20title%3Aboiler&fields=identifier,title&count=1000
+Aquatherm|https://archive.org/services/search/v1/scrape?q=title%3Aaquatherm&fields=identifier,title&count=1000
+ACiQ|https://archive.org/services/search/v1/scrape?q=title%3Aaciq&fields=identifier,title&count=1000
+Olimpia Splendid|https://archive.org/services/search/v1/scrape?q=title%3A%22olimpia%20splendid%22&fields=identifier,title&count=1000
+Hotpoint (PTAC brand)|https://archive.org/services/search/v1/scrape?q=title%3Ahotpoint%20AND%20title%3A%28ptac%20OR%20conditioner%20OR%20zoneline%29&fields=identifier,title&count=1000
+Broan-NuTone Commercial|https://archive.org/services/search/v1/scrape?q=title%3Abroan%20AND%20title%3A%28erv%20OR%20hrv%20OR%20ventilator%20OR%20damper%20OR%20fan%29&fields=identifier,title&count=1000
+Swegon North America|https://archive.org/services/search/v1/scrape?q=title%3Aswegon&fields=identifier,title&count=1000
+Halton|https://archive.org/services/search/v1/scrape?q=title%3Ahalton%20AND%20title%3A%28hood%20OR%20ventilation%20OR%20beam%20OR%20diffuser%29&fields=identifier,title&count=1000
+Xylem (Bell & Gossett)|https://archive.org/services/search/v1/scrape?q=title%3A%22bell%20gossett%22&fields=identifier,title&count=1000
+Fulton Companies|https://archive.org/services/search/v1/scrape?q=title%3Afulton%20AND%20title%3A%28boiler%20OR%20heater%20OR%20pulse%20OR%20vantage%29&fields=identifier,title&count=1000
+Grundfos|https://archive.org/services/search/v1/scrape?q=title%3Agrundfos&fields=identifier,title&count=1000
+Watts Water Technologies (AERCO)|https://archive.org/services/search/v1/scrape?q=title%3Aaerco&fields=identifier,title&count=1000
+Condair Group (Nortec)|https://archive.org/services/search/v1/scrape?q=title%3Anortec%20AND%20title%3A%28humidifier%20OR%20humidifiers%20OR%20steam%20OR%20series%29&fields=identifier,title&count=1000
+Condair Group (Nortec)|https://archive.org/services/search/v1/scrape?q=title%3Acondair&fields=identifier,title&count=1000
+Robur|https://archive.org/services/search/v1/scrape?q=title%3Arobur&fields=identifier,title&count=1000
+Senville|https://archive.org/services/search/v1/scrape?q=title%3Asenville&fields=identifier,title&count=1000
+Tekmar Controls|https://archive.org/services/search/v1/scrape?q=title%3Atekmar&fields=identifier,title&count=1000
+R.W. Beckett Corporation|https://archive.org/services/search/v1/scrape?q=title%3Abeckett%20AND%20title%3A%28burner%20OR%20heatmanager%20OR%20control%29&fields=identifier,title&count=1000
+Rinnai America|https://archive.org/services/search/v1/scrape?q=title%3Arinnai&fields=identifier,title&count=1000
+Suncourt Inc|https://archive.org/services/search/v1/scrape?q=title%3Asuncourt&fields=identifier,title&count=1000
