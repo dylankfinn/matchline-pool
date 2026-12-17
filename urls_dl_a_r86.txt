@@ -1,0 +1,29 @@
+Vulcan|https://www.literature.mestek.com/dms/Vulcan Radiator/Horizontal  Vertical UHs/VHV-9.pdf|Vulcan VHV unit heaters
+Beacon Morris|https://res.cloudinary.com/dzhpkjoqj/BeaconMorris/BHVC-18R.pdf|BHVC unit heaters
+Modine|https://res.cloudinary.com/dzhpkjoqj/image/upload/MODINE/MOD-SPEC-11-160|Modine spec 11-160
+Burnham Holdings (Commercial)|https://pimmedia.winsupplyinc.com/pim/SPEC/092017/BURNHAM-BOILERS_20X512GC_261620X512GC_SPEC.pdf|Baseboards and radiators cast iron (water and steam)
+Burnham Holdings (Commercial)|https://fergusonprod.a.bigcontent.io/v1/static/516824_1703154_specification|Baseray, radiant and Slenderized radiators specification
+Burnham Holdings (Commercial)|https://heatinghelp.com/assets/documents/Burnham-America.pdf|Burnham America radiator history and ratings
+Burnham Holdings (Commercial)|http://hvac.amickracing.com/Hydronics/STEAM%20&%20Hot%20Water%20.pdf|Burnham heating helper (steam and hot water)
+AMTROL|https://zeus.phys.uconn.edu/wiki/images/Amtrol-extrol-expantion-tank-specs.pdf|Extrol expansion tank specs
+AMTROL|https://www.amtrol.com/wp-content/uploads/2019/06/9017-109-06_19-MC10001-TXT-ASME-Typ-Spec.pdf|ASME typical spec 2019
+AMTROL|https://www.gtsanders.com/userfiles/ad/documents/Amtrol_143-327_Catalog.pdf|143-327 catalog
+AMTROL|https://www.amtrol.com/wp-content/uploads/2023/11/MC4400_01_24_Submittal_Data_Book-23-35.pdf|Submittal data book MC4400 pages 23-35
+AMTROL|https://www.amtrol.com/wp-content/uploads/2026/04/9017-109-04_26-MC10001-TXT-ASME-Specifications.pdf|ASME specifications 2026
+AMTROL|https://www.amtrol.com/wp-content/uploads/2025/10/MC4090-09_25-ThermXtrol-Brochure.pdf|ThermXtrol brochure 2025
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--JGg30apJ--/qd0ivubath5bdwfdgugt.pdf|Zoneline document qd0ivubath
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--HcwEYDAL--/msua3h0lqvi0silkqlct.pdf|Zoneline document msua3h0lqv
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--KuF4CHHQ--/aaujhuobuaca5jmeu3tv.pdf|Zoneline document aaujhuobua
+Haier (GE Appliances)|https://assets.ajmadison.com/ajmadison/itemdocs/GE-AZ65H12DQM-Specifications.pdf|Zoneline AZ65H12DQM specs
+Haier (GE Appliances)|https://assets.ajmadison.com/ajmadison/itemdocs/ge_AZ65H09DAD_specs.pdf|Zoneline AZ65H09DAD specs
+Haier (GE Appliances)|https://assets.ajmadison.com/ajmadison/itemdocs/ge_AZ65H09EAC_specs.pdf|Zoneline AZ65H09EAC specs
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--1WbBbEmw--/dryo2bqyzxbfiysl8wba.pdf|Zoneline document dryo2bqyzx
+Haier (GE Appliances)|https://powerequipmentdirect.com/manuals/e17bf1ab97a2198fce8fd603e1773525.pdf|Zoneline vertical manual copy
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--aXlAfemQ--/65c44b5dc3bdfd7aa670866545b9140cfa54f398.pdf|Zoneline document 65c44b5d
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--OyI7iDrr--/01924e8976dadc28eda2ddd9eb707741bf9a46cd.pdf|Zoneline document 01924e89
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--1gAKz149--/c6bdfc74804a99325bb0df96fcb8ac02fe2034da.pdf|Zoneline document c6bdfc74
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--SFmDIkzW--/aez50izeosa6dovz5lxx.pdf|Zoneline document aez50izeos
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--meLfY53V--/f37308fe78741d1c0d9fa58076280fbb26ad8c7c.pdf|Zoneline document f37308fe
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--53F4AsBW--/fd847276460a5fd0b6a20f308b270f4128a2c6c9.pdf|Zoneline document fd847276
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--by_JGl9K--/cc107b6eb9cd039b5719798209c36679372e3462.pdf|Zoneline document cc107b6e
+Haier (GE Appliances)|https://products-salsify.geappliances.com/image/upload/s--ug6j-2px--/lnt3sspdjpt9kqhxqaeq.pdf|Zoneline document lnt3sspdjp
