@@ -92,3 +92,5 @@ Xenon Corporation|https://www.xenoncorp.com/wp-json/wp/v2/media?per_page=100&mim
 Xenon Corporation|https://www.xenoncorp.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
 ZONEFIRST|https://www.zonefirst.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
 ZONEFIRST|https://www.zonefirst.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Cleatech|https://www.laboratory-supply.net/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Cleatech|https://www.laboratory-supply.net/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
