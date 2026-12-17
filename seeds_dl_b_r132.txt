@@ -1,0 +1,63 @@
+Space-Ray|https://archive.org/services/search/v1/scrape?q=title%3A%22space-ray%22%20OR%20title%3Aspaceray%20OR%20title%3A%22space%20ray%22&fields=identifier,title&count=1000
+Gas Fired Products|https://archive.org/services/search/v1/scrape?q=title%3A%22gas%20fired%20products%22&fields=identifier,title&count=1000
+Johnston Boiler|https://archive.org/services/search/v1/scrape?q=title%3A%22johnston%20boiler%22&fields=identifier,title&count=1000
+Electrocorp|https://archive.org/services/search/v1/scrape?q=title%3Aelectrocorp&fields=identifier,title&count=1000
+Kadant Johnson|https://archive.org/services/search/v1/scrape?q=title%3A%22kadant%20johnson%22%20OR%20title%3A%22johnson%20corporation%22%20AND%20title%3Ajoint&fields=identifier,title&count=1000
+Superior Radiant Products|https://archive.org/services/search/v1/scrape?q=title%3A%22superior%20radiant%22&fields=identifier,title&count=1000
+Vortec|https://archive.org/services/search/v1/scrape?q=title%3Avortec%20AND%20title%3A%28cooler%20OR%20tube%20OR%20vortex%20OR%20air%29&fields=identifier,title&count=1000
+Yazaki|https://archive.org/services/search/v1/scrape?q=title%3Ayazaki%20AND%20title%3A%28chiller%20OR%20aroace%20OR%20absorption%29&fields=identifier,title&count=1000
+Kawasaki Heavy Industries|https://archive.org/services/search/v1/scrape?q=title%3Akawasaki%20AND%20title%3A%28chiller%20OR%20absorption%29&fields=identifier,title&count=1000
+Winters Instruments|https://archive.org/services/search/v1/scrape?q=title%3A%22winters%20instruments%22%20OR%20title%3Awinters%20AND%20title%3A%28gauge%20OR%20thermometer%29&fields=identifier,title&count=1000
+GEA North America|https://archive.org/services/search/v1/scrape?q=title%3Agea%20AND%20title%3A%28chiller%20OR%20compressor%20OR%20heat%20OR%20refrigeration%20OR%20coil%29&fields=identifier,title&count=1000
+Hygromatik|https://archive.org/services/search/v1/scrape?q=title%3Ahygromatik&fields=identifier,title&count=1000
+ASCO|https://archive.org/services/search/v1/scrape?q=title%3Aasco%20AND%20title%3A%28valve%20OR%20solenoid%20OR%20redhat%29&fields=identifier,title&count=1000
+Guntner|https://archive.org/services/search/v1/scrape?q=title%3Aguntner%20OR%20title%3A%22g%C3%BCntner%22&fields=identifier,title&count=1000
+Glasfloss Industries|https://archive.org/services/search/v1/scrape?q=title%3Aglasfloss&fields=identifier,title&count=1000
+Cleveland Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22cleveland%20controls%22&fields=identifier,title&count=1000
+WAGO|https://archive.org/services/search/v1/scrape?q=title%3Awago&fields=identifier,title&count=1000
+TRUaire|https://archive.org/services/search/v1/scrape?q=title%3Atruaire&fields=identifier,title&count=1000
+Tate Access Floors|https://archive.org/services/search/v1/scrape?q=title%3A%22tate%20access%22&fields=identifier,title&count=1000
+CosaTron|https://archive.org/services/search/v1/scrape?q=title%3Acosatron&fields=identifier,title&count=1000
+Synexis|https://archive.org/services/search/v1/scrape?q=title%3Asynexis&fields=identifier,title&count=1000
+Polaris Heat Exchangers|https://archive.org/services/search/v1/scrape?q=title%3Apolaris%20AND%20title%3A%22heat%20exchanger%22&fields=identifier,title&count=1000
+Hammond Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3A%22hammond%20manufacturing%22%20OR%20title%3Ahammond%20AND%20title%3A%28enclosure%20OR%20transformer%29&fields=identifier,title&count=1000
+Eldon Enclosures|https://archive.org/services/search/v1/scrape?q=title%3Aeldon%20AND%20title%3Aenclosure&fields=identifier,title&count=1000
+Pluggit|https://archive.org/services/search/v1/scrape?q=title%3Apluggit&fields=identifier,title&count=1000
+Klingenburg|https://archive.org/services/search/v1/scrape?q=title%3Aklingenburg&fields=identifier,title&count=1000
+Coilmaster Corp|https://archive.org/services/search/v1/scrape?q=title%3Acoilmaster&fields=identifier,title&count=1000
+Temspec|https://archive.org/services/search/v1/scrape?q=title%3Atemspec&fields=identifier,title&count=1000
+Kinetics Noise Control|https://archive.org/services/search/v1/scrape?q=title%3A%22kinetics%20noise%22%20OR%20title%3Akinetics%20AND%20title%3A%28isolator%20OR%20isolation%29&fields=identifier,title&count=1000
+Dow Heat Transfer Fluids|https://archive.org/services/search/v1/scrape?q=title%3Adowtherm%20OR%20title%3Adowfrost&fields=identifier,title&count=1000
+Fresh-Aire UV|https://archive.org/services/search/v1/scrape?q=title%3A%22fresh-aire%22&fields=identifier,title&count=1000
+Haakon Industries|https://archive.org/services/search/v1/scrape?q=title%3Ahaakon&fields=identifier,title&count=1000
+PumpWorks|https://archive.org/services/search/v1/scrape?q=title%3Apumpworks&fields=identifier,title&count=1000
+Envirco|https://archive.org/services/search/v1/scrape?q=title%3Aenvirco&fields=identifier,title&count=1000
+Infinitum Electric|https://archive.org/services/search/v1/scrape?q=title%3Ainfinitum%20AND%20title%3Amotor&fields=identifier,title&count=1000
+Paragon Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22paragon%20controls%22&fields=identifier,title&count=1000
+Delhi Industries|https://archive.org/services/search/v1/scrape?q=title%3Adelhi%20AND%20title%3A%28fan%20OR%20blower%29&fields=identifier,title&count=1000
+Plasticair|https://archive.org/services/search/v1/scrape?q=title%3Aplasticair&fields=identifier,title&count=1000
+Moffitt|https://archive.org/services/search/v1/scrape?q=title%3Amoffitt%20AND%20title%3A%28fan%20OR%20ventilator%29&fields=identifier,title&count=1000
+Quilt|https://archive.org/services/search/v1/scrape?q=title%3Aquilt%20AND%20title%3A%22heat%20pump%22&fields=identifier,title&count=1000
+Annexair|https://archive.org/services/search/v1/scrape?q=title%3Aannexair&fields=identifier,title&count=1000
+Hays Fluid Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22hays%20fluid%22%20OR%20title%3A%22hays%20mesurflo%22&fields=identifier,title&count=1000
+Lau Industries|https://archive.org/services/search/v1/scrape?q=title%3Alau%20AND%20title%3A%28blower%20OR%20fan%29&fields=identifier,title&count=1000
+Thermo Dynamics|https://archive.org/services/search/v1/scrape?q=title%3A%22thermo%20dynamics%22%20AND%20title%3A%28boiler%20OR%20solar%29&fields=identifier,title&count=1000
+Channel Products|https://archive.org/services/search/v1/scrape?q=title%3A%22channel%20products%22&fields=identifier,title&count=1000
+United CoolAir (UCA)|https://www.unitedcoolair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+United CoolAir (UCA)|https://www.unitedcoolair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+United CoolAir (UCA)|https://www.unitedcoolair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+United CoolAir (UCA)|https://www.unitedcoolair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
+United CoolAir (UCA)|https://www.unitedcoolair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=7
+United CoolAir (UCA)|https://www.unitedcoolair.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=8
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=7
+Ebara Pumps Americas|https://www.pumpsebara.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=8
+Hollingsworth & Vose|https://www.hollingsworth-vose.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Hollingsworth & Vose|https://www.hollingsworth-vose.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+Hollingsworth & Vose|https://www.hollingsworth-vose.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+Hollingsworth & Vose|https://www.hollingsworth-vose.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
+Hollingsworth & Vose|https://www.hollingsworth-vose.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=7
+Hollingsworth & Vose|https://www.hollingsworth-vose.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=8
