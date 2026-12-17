@@ -20,3 +20,6 @@ RGF Environmental Group|https://rgf.com/wp-json/wp/v2/media?per_page=100&mime_ty
 RGF Environmental Group|https://rgf.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
 Antec Controls|https://holyoake.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=antec&page=1
 Antec Controls|https://holyoake.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=antec&page=2
+DST Seibu Giken|https://www.dst-sg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=EN&page=1
+DST Seibu Giken|https://www.dst-sg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=EN&page=2
+DST Seibu Giken|https://www.dst-sg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=EN&page=3
