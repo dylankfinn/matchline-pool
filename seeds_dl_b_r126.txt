@@ -103,13 +103,6 @@ Glasfloss Industries|https://www.hts.com/wp-json/wp/v2/media?search=glasfloss&mi
 Glasfloss Industries|https://airreps.com/wp-json/wp/v2/media?search=glasfloss&mime_type=application/pdf&per_page=100&page=1
 Glasfloss Industries|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=glasfloss&mime_type=application/pdf&per_page=100&page=1
 Glasfloss Industries|https://www.long.com/wp-json/wp/v2/media?search=glasfloss&mime_type=application/pdf&per_page=100&page=1
-Hermetic-Pumps|https://www.deppmann.com/wp-json/wp/v2/media?search=hermetic&mime_type=application/pdf&per_page=100&page=1
-Hermetic-Pumps|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=hermetic&mime_type=application/pdf&per_page=100&page=1
-Hermetic-Pumps|https://havtech.com/wp-json/wp/v2/media?search=hermetic&mime_type=application/pdf&per_page=100&page=1
-Hermetic-Pumps|https://www.hts.com/wp-json/wp/v2/media?search=hermetic&mime_type=application/pdf&per_page=100&page=1
-Hermetic-Pumps|https://airreps.com/wp-json/wp/v2/media?search=hermetic&mime_type=application/pdf&per_page=100&page=1
-Hermetic-Pumps|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=hermetic&mime_type=application/pdf&per_page=100&page=1
-Hermetic-Pumps|https://www.long.com/wp-json/wp/v2/media?search=hermetic&mime_type=application/pdf&per_page=100&page=1
 Icestor|https://www.deppmann.com/wp-json/wp/v2/media?search=icestor&mime_type=application/pdf&per_page=100&page=1
 Icestor|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=icestor&mime_type=application/pdf&per_page=100&page=1
 Icestor|https://havtech.com/wp-json/wp/v2/media?search=icestor&mime_type=application/pdf&per_page=100&page=1
@@ -201,13 +194,6 @@ Roof Products and Systems|https://www.hts.com/wp-json/wp/v2/media?search=roof+pr
 Roof Products and Systems|https://airreps.com/wp-json/wp/v2/media?search=roof+products&mime_type=application/pdf&per_page=100&page=1
 Roof Products and Systems|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=roof+products&mime_type=application/pdf&per_page=100&page=1
 Roof Products and Systems|https://www.long.com/wp-json/wp/v2/media?search=roof+products&mime_type=application/pdf&per_page=100&page=1
-Sellers Boiler|https://www.deppmann.com/wp-json/wp/v2/media?search=sellers&mime_type=application/pdf&per_page=100&page=1
-Sellers Boiler|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=sellers&mime_type=application/pdf&per_page=100&page=1
-Sellers Boiler|https://havtech.com/wp-json/wp/v2/media?search=sellers&mime_type=application/pdf&per_page=100&page=1
-Sellers Boiler|https://www.hts.com/wp-json/wp/v2/media?search=sellers&mime_type=application/pdf&per_page=100&page=1
-Sellers Boiler|https://airreps.com/wp-json/wp/v2/media?search=sellers&mime_type=application/pdf&per_page=100&page=1
-Sellers Boiler|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=sellers&mime_type=application/pdf&per_page=100&page=1
-Sellers Boiler|https://www.long.com/wp-json/wp/v2/media?search=sellers&mime_type=application/pdf&per_page=100&page=1
 Shoemaker Manufacturing|https://www.deppmann.com/wp-json/wp/v2/media?search=shoemaker&mime_type=application/pdf&per_page=100&page=1
 Shoemaker Manufacturing|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=shoemaker&mime_type=application/pdf&per_page=100&page=1
 Shoemaker Manufacturing|https://havtech.com/wp-json/wp/v2/media?search=shoemaker&mime_type=application/pdf&per_page=100&page=1
@@ -215,13 +201,6 @@ Shoemaker Manufacturing|https://www.hts.com/wp-json/wp/v2/media?search=shoemaker
 Shoemaker Manufacturing|https://airreps.com/wp-json/wp/v2/media?search=shoemaker&mime_type=application/pdf&per_page=100&page=1
 Shoemaker Manufacturing|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=shoemaker&mime_type=application/pdf&per_page=100&page=1
 Shoemaker Manufacturing|https://www.long.com/wp-json/wp/v2/media?search=shoemaker&mime_type=application/pdf&per_page=100&page=1
-SPP Pumps|https://www.deppmann.com/wp-json/wp/v2/media?search=spp&mime_type=application/pdf&per_page=100&page=1
-SPP Pumps|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=spp&mime_type=application/pdf&per_page=100&page=1
-SPP Pumps|https://havtech.com/wp-json/wp/v2/media?search=spp&mime_type=application/pdf&per_page=100&page=1
-SPP Pumps|https://www.hts.com/wp-json/wp/v2/media?search=spp&mime_type=application/pdf&per_page=100&page=1
-SPP Pumps|https://airreps.com/wp-json/wp/v2/media?search=spp&mime_type=application/pdf&per_page=100&page=1
-SPP Pumps|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=spp&mime_type=application/pdf&per_page=100&page=1
-SPP Pumps|https://www.long.com/wp-json/wp/v2/media?search=spp&mime_type=application/pdf&per_page=100&page=1
 Tecogen|https://www.deppmann.com/wp-json/wp/v2/media?search=tecogen&mime_type=application/pdf&per_page=100&page=1
 Tecogen|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=tecogen&mime_type=application/pdf&per_page=100&page=1
 Tecogen|https://havtech.com/wp-json/wp/v2/media?search=tecogen&mime_type=application/pdf&per_page=100&page=1
@@ -313,20 +292,6 @@ Parker Boiler Co.|https://www.hts.com/wp-json/wp/v2/media?search=parker+boiler&m
 Parker Boiler Co.|https://airreps.com/wp-json/wp/v2/media?search=parker+boiler&mime_type=application/pdf&per_page=100&page=1
 Parker Boiler Co.|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=parker+boiler&mime_type=application/pdf&per_page=100&page=1
 Parker Boiler Co.|https://www.long.com/wp-json/wp/v2/media?search=parker+boiler&mime_type=application/pdf&per_page=100&page=1
-Niles Steel Tank|https://www.deppmann.com/wp-json/wp/v2/media?search=niles&mime_type=application/pdf&per_page=100&page=1
-Niles Steel Tank|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=niles&mime_type=application/pdf&per_page=100&page=1
-Niles Steel Tank|https://havtech.com/wp-json/wp/v2/media?search=niles&mime_type=application/pdf&per_page=100&page=1
-Niles Steel Tank|https://www.hts.com/wp-json/wp/v2/media?search=niles&mime_type=application/pdf&per_page=100&page=1
-Niles Steel Tank|https://airreps.com/wp-json/wp/v2/media?search=niles&mime_type=application/pdf&per_page=100&page=1
-Niles Steel Tank|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=niles&mime_type=application/pdf&per_page=100&page=1
-Niles Steel Tank|https://www.long.com/wp-json/wp/v2/media?search=niles&mime_type=application/pdf&per_page=100&page=1
-Carver Pump Company|https://www.deppmann.com/wp-json/wp/v2/media?search=carver&mime_type=application/pdf&per_page=100&page=1
-Carver Pump Company|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=carver&mime_type=application/pdf&per_page=100&page=1
-Carver Pump Company|https://havtech.com/wp-json/wp/v2/media?search=carver&mime_type=application/pdf&per_page=100&page=1
-Carver Pump Company|https://www.hts.com/wp-json/wp/v2/media?search=carver&mime_type=application/pdf&per_page=100&page=1
-Carver Pump Company|https://airreps.com/wp-json/wp/v2/media?search=carver&mime_type=application/pdf&per_page=100&page=1
-Carver Pump Company|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=carver&mime_type=application/pdf&per_page=100&page=1
-Carver Pump Company|https://www.long.com/wp-json/wp/v2/media?search=carver&mime_type=application/pdf&per_page=100&page=1
 Buffalo Pumps (Air & Liquid Systems)|https://www.deppmann.com/wp-json/wp/v2/media?search=buffalo+pumps&mime_type=application/pdf&per_page=100&page=1
 Buffalo Pumps (Air & Liquid Systems)|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=buffalo+pumps&mime_type=application/pdf&per_page=100&page=1
 Buffalo Pumps (Air & Liquid Systems)|https://havtech.com/wp-json/wp/v2/media?search=buffalo+pumps&mime_type=application/pdf&per_page=100&page=1
@@ -341,13 +306,6 @@ Ebara Pumps Americas|https://www.hts.com/wp-json/wp/v2/media?search=ebara&mime_t
 Ebara Pumps Americas|https://airreps.com/wp-json/wp/v2/media?search=ebara&mime_type=application/pdf&per_page=100&page=1
 Ebara Pumps Americas|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=ebara&mime_type=application/pdf&per_page=100&page=1
 Ebara Pumps Americas|https://www.long.com/wp-json/wp/v2/media?search=ebara&mime_type=application/pdf&per_page=100&page=1
-Badger Meter|https://www.deppmann.com/wp-json/wp/v2/media?search=badger&mime_type=application/pdf&per_page=100&page=1
-Badger Meter|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=badger&mime_type=application/pdf&per_page=100&page=1
-Badger Meter|https://havtech.com/wp-json/wp/v2/media?search=badger&mime_type=application/pdf&per_page=100&page=1
-Badger Meter|https://www.hts.com/wp-json/wp/v2/media?search=badger&mime_type=application/pdf&per_page=100&page=1
-Badger Meter|https://airreps.com/wp-json/wp/v2/media?search=badger&mime_type=application/pdf&per_page=100&page=1
-Badger Meter|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=badger&mime_type=application/pdf&per_page=100&page=1
-Badger Meter|https://www.long.com/wp-json/wp/v2/media?search=badger&mime_type=application/pdf&per_page=100&page=1
 Functional Devices|https://www.deppmann.com/wp-json/wp/v2/media?search=functional+devices&mime_type=application/pdf&per_page=100&page=1
 Functional Devices|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=functional+devices&mime_type=application/pdf&per_page=100&page=1
 Functional Devices|https://havtech.com/wp-json/wp/v2/media?search=functional+devices&mime_type=application/pdf&per_page=100&page=1
@@ -397,13 +355,6 @@ Heat Timer|https://www.hts.com/wp-json/wp/v2/media?search=heat+timer&mime_type=a
 Heat Timer|https://airreps.com/wp-json/wp/v2/media?search=heat+timer&mime_type=application/pdf&per_page=100&page=1
 Heat Timer|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=heat+timer&mime_type=application/pdf&per_page=100&page=1
 Heat Timer|https://www.long.com/wp-json/wp/v2/media?search=heat+timer&mime_type=application/pdf&per_page=100&page=1
-IBC Technologies|https://www.deppmann.com/wp-json/wp/v2/media?search=ibc&mime_type=application/pdf&per_page=100&page=1
-IBC Technologies|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=ibc&mime_type=application/pdf&per_page=100&page=1
-IBC Technologies|https://havtech.com/wp-json/wp/v2/media?search=ibc&mime_type=application/pdf&per_page=100&page=1
-IBC Technologies|https://www.hts.com/wp-json/wp/v2/media?search=ibc&mime_type=application/pdf&per_page=100&page=1
-IBC Technologies|https://airreps.com/wp-json/wp/v2/media?search=ibc&mime_type=application/pdf&per_page=100&page=1
-IBC Technologies|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=ibc&mime_type=application/pdf&per_page=100&page=1
-IBC Technologies|https://www.long.com/wp-json/wp/v2/media?search=ibc&mime_type=application/pdf&per_page=100&page=1
 L.B. White Company|https://www.deppmann.com/wp-json/wp/v2/media?search=lb+white&mime_type=application/pdf&per_page=100&page=1
 L.B. White Company|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=lb+white&mime_type=application/pdf&per_page=100&page=1
 L.B. White Company|https://havtech.com/wp-json/wp/v2/media?search=lb+white&mime_type=application/pdf&per_page=100&page=1
@@ -474,13 +425,6 @@ Evergreen UV|https://www.hts.com/wp-json/wp/v2/media?search=evergreen+uv&mime_ty
 Evergreen UV|https://airreps.com/wp-json/wp/v2/media?search=evergreen+uv&mime_type=application/pdf&per_page=100&page=1
 Evergreen UV|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=evergreen+uv&mime_type=application/pdf&per_page=100&page=1
 Evergreen UV|https://www.long.com/wp-json/wp/v2/media?search=evergreen+uv&mime_type=application/pdf&per_page=100&page=1
-Genesis International|https://www.deppmann.com/wp-json/wp/v2/media?search=genesis&mime_type=application/pdf&per_page=100&page=1
-Genesis International|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=genesis&mime_type=application/pdf&per_page=100&page=1
-Genesis International|https://havtech.com/wp-json/wp/v2/media?search=genesis&mime_type=application/pdf&per_page=100&page=1
-Genesis International|https://www.hts.com/wp-json/wp/v2/media?search=genesis&mime_type=application/pdf&per_page=100&page=1
-Genesis International|https://airreps.com/wp-json/wp/v2/media?search=genesis&mime_type=application/pdf&per_page=100&page=1
-Genesis International|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=genesis&mime_type=application/pdf&per_page=100&page=1
-Genesis International|https://www.long.com/wp-json/wp/v2/media?search=genesis&mime_type=application/pdf&per_page=100&page=1
 Hranec Corporation|https://www.deppmann.com/wp-json/wp/v2/media?search=hranec&mime_type=application/pdf&per_page=100&page=1
 Hranec Corporation|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=hranec&mime_type=application/pdf&per_page=100&page=1
 Hranec Corporation|https://havtech.com/wp-json/wp/v2/media?search=hranec&mime_type=application/pdf&per_page=100&page=1
@@ -495,13 +439,6 @@ Trimteck|https://www.hts.com/wp-json/wp/v2/media?search=trimteck&mime_type=appli
 Trimteck|https://airreps.com/wp-json/wp/v2/media?search=trimteck&mime_type=application/pdf&per_page=100&page=1
 Trimteck|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=trimteck&mime_type=application/pdf&per_page=100&page=1
 Trimteck|https://www.long.com/wp-json/wp/v2/media?search=trimteck&mime_type=application/pdf&per_page=100&page=1
-Peerless Industrial Group|https://www.deppmann.com/wp-json/wp/v2/media?search=peerless&mime_type=application/pdf&per_page=100&page=1
-Peerless Industrial Group|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=peerless&mime_type=application/pdf&per_page=100&page=1
-Peerless Industrial Group|https://havtech.com/wp-json/wp/v2/media?search=peerless&mime_type=application/pdf&per_page=100&page=1
-Peerless Industrial Group|https://www.hts.com/wp-json/wp/v2/media?search=peerless&mime_type=application/pdf&per_page=100&page=1
-Peerless Industrial Group|https://airreps.com/wp-json/wp/v2/media?search=peerless&mime_type=application/pdf&per_page=100&page=1
-Peerless Industrial Group|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?search=peerless&mime_type=application/pdf&per_page=100&page=1
-Peerless Industrial Group|https://www.long.com/wp-json/wp/v2/media?search=peerless&mime_type=application/pdf&per_page=100&page=1
 ECR International (US Boiler)|https://www.deppmann.com/wp-json/wp/v2/media?search=ecr+international&mime_type=application/pdf&per_page=100&page=1
 ECR International (US Boiler)|https://www.rfmacdonald.com/wp-json/wp/v2/media?search=ecr+international&mime_type=application/pdf&per_page=100&page=1
 ECR International (US Boiler)|https://havtech.com/wp-json/wp/v2/media?search=ecr+international&mime_type=application/pdf&per_page=100&page=1
