@@ -1,0 +1,6 @@
+Mitsubishi Electric (METUS)|https://archive.org/services/search/v1/scrape?q=title%3Amitsubishi%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20split%20OR%20slim%20OR%20ventilator%20OR%20lossnay%29&fields=identifier,title&count=1000
+Bosch Home Comfort|https://archive.org/services/search/v1/scrape?q=title%3Abosch%20AND%20title%3A%28boiler%20OR%20furnace%20OR%20conditioner%20OR%20pump%20OR%20heater%20OR%20geothermal%29&fields=identifier,title&count=1000
+Samsung Electronics (HVAC incl. FläktGroup)|https://archive.org/services/search/v1/scrape?q=title%3Asamsung%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20dvm%20OR%20split%20OR%20ehs%29&fields=identifier,title&count=1000
+Paloma Rheem (Rheem, Fujitsu General)|https://archive.org/services/search/v1/scrape?q=title%3Arheem%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20furnace%20OR%20boiler%20OR%20heater%20OR%20air%29&fields=identifier,title&count=1000
+Paloma Rheem (Rheem, Fujitsu General)|https://archive.org/services/search/v1/scrape?q=title%3Afujitsu%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20split%20OR%20halcyon%20OR%20airstage%29&fields=identifier,title&count=1000
+Mitsubishi Heavy Industries Thermal Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22mitsubishi%20heavy%22&fields=identifier,title&count=1000

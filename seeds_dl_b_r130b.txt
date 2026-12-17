@@ -1,0 +1,14 @@
+Vertiv (Thermal)|https://archive.org/services/search/v1/scrape?q=title%3Aliebert%20AND%20title%3A%28cooling%20OR%20air%20OR%20deluxe%20OR%20challenger%20OR%20conditioner%20OR%20precision%20OR%20chiller%29&fields=identifier,title&count=1000
+Bard Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3Abard%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20wall%20OR%20furnace%20OR%20thermostat%20OR%20economizer%20OR%20heater%20OR%20mount%20OR%20qtec%20OR%20manual%29%20AND%20NOT%20title%3A%28access%20OR%20medical%20OR%20catheter%20OR%20biopsy%29&fields=identifier,title&count=1000
+Soler & Palau|https://archive.org/services/search/v1/scrape?q=title%3A%22soler%20palau%22&fields=identifier,title&count=1000
+Wilo|https://archive.org/services/search/v1/scrape?q=title%3Awilo&fields=identifier,title&count=1000
+Uponor (radiant)|https://archive.org/services/search/v1/scrape?q=title%3Auponor&fields=identifier,title&count=1000
+Napoleon (Wolf Steel)|https://archive.org/services/search/v1/scrape?q=title%3Anapoleon%20AND%20title%3A%28furnace%20OR%20boiler%20OR%20heat%20OR%20conditioner%20OR%20fireplace%29&fields=identifier,title&count=1000
+Aquatherm|https://archive.org/services/search/v1/scrape?q=title%3Aaquatherm&fields=identifier,title&count=1000
+Olimpia Splendid|https://archive.org/services/search/v1/scrape?q=title%3A%22olimpia%20splendid%22&fields=identifier,title&count=1000
+Broan-NuTone Commercial|https://archive.org/services/search/v1/scrape?q=title%3Abroan%20AND%20title%3A%28erv%20OR%20hrv%20OR%20ventilator%20OR%20damper%20OR%20fan%29&fields=identifier,title&count=1000
+Grundfos|https://archive.org/services/search/v1/scrape?q=title%3Agrundfos&fields=identifier,title&count=1000
+Condair Group (Nortec)|https://archive.org/services/search/v1/scrape?q=title%3Anortec%20AND%20title%3A%28humidifier%20OR%20humidifiers%20OR%20steam%20OR%20series%29&fields=identifier,title&count=1000
+Condair Group (Nortec)|https://archive.org/services/search/v1/scrape?q=title%3Acondair&fields=identifier,title&count=1000
+R.W. Beckett Corporation|https://archive.org/services/search/v1/scrape?q=title%3Abeckett%20AND%20title%3A%28burner%20OR%20heatmanager%20OR%20control%29&fields=identifier,title&count=1000
+Rinnai America|https://archive.org/services/search/v1/scrape?q=title%3Arinnai&fields=identifier,title&count=1000
