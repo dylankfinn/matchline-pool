@@ -11,3 +11,4 @@ Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HHESFCO1310-1.pdf
 Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HHEIVXMN1202.pdf|Hitachi HHEIVXMN1202 technical manual
 Hitachi|https://www.rsd.net/assets/item/2576.pdf|Hitachi VRF literature (distributor copy)
 Daikin Applied|https://tahoeweb.daikinapplied.com/api/general/DownloadDocumentByName/media/CAT_1620.pdf|CAT 1620 self-contained unit ventilators AZQ AZR AZU
+Magic Aire|https://archive.org/download/manualsonline-id-9a4a7bdf-d045-490c-86a0-3d3354729cf4/9a4a7bdf-d045-490c-86a0-3d3354729cf4.pdf|Magic Aire HB series fan coil manual (archive copy)
