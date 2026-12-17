@@ -124,6 +124,10 @@ def is_doc(u):
     p = urllib.parse.urlparse(u)
     if p.path.lower().endswith(DOC_EXT) or ID_DOWNLOAD.search(p.path):
         return True
+    # Digital asset centers that serve files by numeric id, e.g. Camfil's
+    # product sheets https://damcenter.camfil.com/media/1121?timestamp=...
+    if p.netloc.lower().startswith("damcenter.") and re.match(r"^/media/\d+/?$", p.path):
+        return True
     # WordPress Download Manager: /download/<slug>/?wpdmdl=<id> serves the file
     # (a /download/<slug>/ page alone is HTML; non-PDFs are rejected on download).
     if "wpdmdl" in urllib.parse.parse_qs(p.query):
