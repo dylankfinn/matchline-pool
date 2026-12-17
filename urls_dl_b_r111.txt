@@ -1,0 +1,44 @@
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-7260.pdf|Grundfos literature 7260
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-937.pdf|Grundfos literature 937
+Grundfos|https://api.grundfos.com/literature/Grundfosliterature-942.pdf|Grundfos literature 942
+Belimo|https://libertysupply.com/cdn/shop/files/NMCB24-SR_Datasheet.pdf|NMCB24-SR datasheet
+Belimo|https://libertysupply.com/cdn/shop/files/ZONE24NO-S_Datasheet.pdf|ZONE24NO-S datasheet
+Belimo|https://literature.neuco.com/belimo_lf24-sr-e_us_datasheet_en-us.pdf|LF24-SR-E US datasheet
+Belimo|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/BELIMO_LF24_SR_US_Specification_Sheet.pdf|LF24-SR US specification sheet
+Grundfos|https://s3.amazonaws.com/zcom-media/sites/a0i0L00000VJ0SJQA1/media/mediamanager/Grundfos-CRT-CRTE-50-60hz-Data.pdf|CRT/CRTE 50/60 Hz data
+Belimo|https://www.belimo.com.cn/mam/americas/marketing_communication/brochures/control_valves/belimo_globe-valve_brochure_en-us.pdf|Globe Valve Actuator Brochure
+Belimo|https://www.belimo.com.cn/mam/americas/marketing_communication/brochures/control_valves/belimo_piv_brochure_en-us.pdf|PIV brochure
+Belimo|https://www.belimo.com.cn/mam/americas/marketing_communication/brochures/product-overview.pdf|Belimo Americas Product Overview
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Support%20material/belimo_globe-valve-close-off_pressures_en-us.pdf|Globe Valve Close-Off Pressures
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Tech%20docs/belimo_ball-valve_technical-documentation_en-us.pdf|Ball valve technical documentation
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Tech%20docs/belimo_ccv-technical-documentation_en-us.pdf|CCV technical documentation
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Tech%20docs/belimo_energy-valve_technical-documentation_version-2_en-us.pdf|Energy Valve Technical Documentation v2
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Tech%20docs/belimo_globe-valve_technical-documentation_en-us.pdf|Globe Valve Technical Documentation
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Tech%20docs/belimo_hd-hdu-l-butterfly_technical-documentation_en-us.pdf|HD HDU butterfly technical documentation
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Tech%20docs/belimo_piping-package_technical-documentation_en-us.pdf|Piping package technical documentation
+Belimo|https://www.belimo.com.cn/mam/americas/technical_documents/Tech%20docs/belimo_v-ball_technical-documentation_en-us.pdf|V-ball technical documentation
+Belimo|https://www.belimo.com.cn/mam/europe/technical-documentation/technical-leaflets/air_applications/belimo_complete-air-applications_technical-brochure_en-gb.pdf|Complete air applications technical brochure
+Belimo|https://www.belimo.com.cn/mam/europe/technical-documentation/technical-leaflets/air_applications/belimo_non-fail-safe-actuators_air-applications_technical-brochure_en-gb.pdf|Non-fail-safe actuators technical brochure
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets-assembly/en-us/belimo_B209_LFX24-SR_US_assembly_en-us.pdf|B209 LFX24-SR assembly
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_EV..F_BAC_datasheet_en-gb.pdf|Energy Valve EV..F-BAC datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_EV..R3_BAC_datasheet_en-gb.pdf|Energy Valve EV..R3-BAC datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_EV050R2_BAC-N_datasheet_en-gb.pdf|EV050R2-BAC-N datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_FSAF24A_datasheet_en-gb.pdf|FSAF24A datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_GK24A-MF_datasheet_en-gb.pdf|GK24A-MF datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_GM24A-MF_datasheet_en-gb.pdf|GM24A-MF datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_GM24A-MP_datasheet_en-gb.pdf|GM24A-MP datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_LF24-SR_datasheet_en-gb.pdf|LF24-SR datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_LMQ24A-MF_datasheet_en-gb.pdf|LMQ24A-MF datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_NM24A-MP_datasheet_en-gb.pdf|NM24A-MP datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_NM24P-MP_datasheet_en-gb.pdf|NM24P-MP datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-gb/belimo_SM24P-MP_datasheet_en-gb.pdf|SM24P-MP datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-us/belimo_AFB24-MFT-S-X1_datasheet_en-us.pdf|AFB24-MFT-S X1 datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-us/belimo_AFX24-SR-S_datasheet_en-us.pdf|AFX24-SR-S datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-us/belimo_AFX24-SR_N4_datasheet_en-us.pdf|AFX24-SR N4 datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-us/belimo_EV050S-055_LRX24-EV_datasheet_en-us.pdf|EV050S-055 LRX24-EV datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-us/belimo_EV075_LRX-E_datasheet_en-us.pdf|EV075 LRX-E datasheet
+Belimo|https://www.belimo.com.cn/mam/general-documents/datasheets/en-us/belimo_LFX24-SR_US_datasheet_en-us.pdf|LFX24-SR US datasheet
+Belimo|https://www.boilerwarehouse.com/uploads/shop/downloads/belimo_lf24-sr-s_us_datasheet.pdf|LF24-SR-S US datasheet
+Grundfos|https://www.grundfos.com/content/dam/local/en-us/activity-assets/domestic-cold-water/downloads/LMGSL001_Magna3%20leaflet_0221.pdf|MAGNA3 leaflet
+Belimo|https://www.rsd.net/assets/item/2998.pdf|LF24-SR datasheet (distributor)
+Belimo|https://zotsupply.com/content/PDFs/Belimo/Economizer/belimo_ECON-ZIP_Accessory_datasheet_en-us.pdf|ECON-ZIP accessory datasheet
