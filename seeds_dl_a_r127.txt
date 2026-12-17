@@ -5,3 +5,9 @@ Cascade Pump Company|https://cascadepump.com/standard-design-specification/
 Design Architectural Heating|https://designarchitecturalheating.com/
 RAE Coils|https://northstock.com/rae-coils
 RAE Coils|https://hts.com/texas/manufacturer/rae-coils/?l=dallas
+Empire Comfort Systems|https://www.empirecomfort.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Empire Comfort Systems|https://www.empirecomfort.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Empire Comfort Systems|https://www.empirecomfort.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Empire Comfort Systems|https://www.empirecomfort.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+Empire Comfort Systems|https://www.empirecomfort.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+Empire Comfort Systems|https://www.empirecomfort.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
