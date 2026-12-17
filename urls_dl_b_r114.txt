@@ -1,0 +1,14 @@
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10320281|Siemens document A6V10320281
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10308412|Siemens document A6V10308412
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10435984|Siemens document A6V10435984
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10434417|Siemens document A6V10434417
+Siemens Smart Infrastructure (Buildings)|https://cache.industry.siemens.com/dl/files/202/109787202/att_1043956/v3/45072.pdf|OpenAir GCA technical instructions 155-173P25
+Siemens Smart Infrastructure (Buildings)|https://support.industry.siemens.com/cs/attachments/109788416/A6V10308412.pdf|APOGEE terminal box controller owner's manual
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/~t8Ey9CXVjMDpl3crb27ZQ/content|APOGEE ATEC electronic output
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/1cD2W0aKKj4qhlsQqBqpgA/content|APOGEE constant volume controller
+Siemens Smart Infrastructure (Buildings)|https://sid.siemens.com/api/khub/documents/ia3_VH2PTZKq8VIz14JebQ/content|APOGEE unit vent controller
+Siemens Smart Infrastructure (Buildings)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/GCA161.1U-user.pdf|GCA technical instructions
+Siemens Smart Infrastructure (Buildings)|https://www.literature.mestek.com/dms/Arrow/Siemens%20GCA%20TECHNICAL%20SHEETS.pdf|GCA technical sheets
+Siemens Smart Infrastructure (Buildings)|https://www.hvacusa.com/media/datasheetfiles/GCA151.1U-signed.pdf|GCA151.1U technical instructions
+Siemens Smart Infrastructure (Buildings)|https://valvesolutions.com/docs/actuators/oem/Siemens/GCA.pdf|GCA technical instructions 2015
+Siemens Smart Infrastructure (Buildings)|https://www.kele.com/Catalog/02%20Actuators_Dampers/PDFs/GCA%20Technical%20Instructions.pdf|GCA technical instructions (Kele)
