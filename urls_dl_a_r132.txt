@@ -1,0 +1,22 @@
+Selkirk|https://inspectapedia.com/chimneys/MetalBestos-S3-Chimney-Installation-Instructions.pdf|Metalbestos S3 chimney installation instructions
+Selkirk|https://sweets.construction.com/swts_content_files/151682/469038.pdf|Sweets catalog copy
+Selkirk|https://cdn.shopify.com/s/files/1/0100/7917/4734/files/Installation_Instructions_edcf8c48-583d-4cee-87c8-051e4a97b637.pdf|Installation instructions
+Selkirk|https://cdn.shopify.com/s/files/1/0100/7917/4734/files/Saf-T_Liner_Installation_and_Maintenance.pdf|Saf-T Liner installation and maintenance
+Selkirk|https://cdn.shopify.com/s/files/1/0100/7917/4734/files/P_Sheet_General_Installation_Instructions.pdf|P sheet general installation instructions
+Selkirk|https://cdn.shopify.com/s/files/1/0591/9912/7740/files/All_Fuel_Chimney_UltraTemp_Catalog.pdf|All fuel chimney UltraTemp catalog
+Selkirk|https://xrefs1.plumbersstock.com/product/_/2/_206520_installation_manual-abk4tie0ouki.pdf|206520 installation manual
+Selkirk|https://xrefs0.plumbersstock.com/product/_/1/_105060_installation_manual-mrywknbxzk09.pdf|105060 installation manual
+HTP (Heat Transfer Products)|https://wizard.youngsupply.com/files/52-15405.pdf|HTP document
+Magic Pak|https://inspectapedia.com/heat/Magic-Pak-V-Series-Packaged-HVAC-Product-Selection-Manual.pdf|V series product selection manual
+Trion|https://www.allfilters.com/files/trion-air-bear-dab447380-510-manual.pdf|Air Bear manual
+Trion|https://www.allfilters.com/files/trion-air-bear-cub-manual.pdf|Air Bear Cub manual
+Trion|https://resource.gemaire.com/is/content/Watscocom/Gemaire/trion_455602-025_article_1410348599767_en_ii.pdf?fmt=pdf|455602-025 document
+Trion|https://d2yn8sruhmqjt4.cloudfront.net/userfiles/documents/inriver/original/666021_tri447380511-installation-manual-2015.pdf|447380-511 installation manual
+Trion|https://hvacdirect.com/media/pdf/Trion Product Information Sheet.pdf|Product information sheet
+Canarm|https://cdn.gescan.com/PIM_Docs/Docs/STEP_ASSETS_PDF/160543397.pdf|Canarm product document
+Canarm|https://res.cloudinary.com/aquifer-distribution/image/upload/v1760547543/aquifer-hvac-hydronics-catalogue-2025_w1jimi.pdf|HVAC hydronics catalogue (distributor)
+Duro Dyne|https://econtent.adhq.com/dam/Original/579/Duro_Dyne_30350_Catalog.pdf|30350 catalog
+Duro Dyne|https://www.durodyne.com/pdf/Conduit-LitSheet.pdf|Conduit lit sheet
+Duro Dyne|https://econtent.adhq.com/dam/Original/559/Duro_Dyne_26036_Manual.pdf|26036 manual
+Duro Dyne|https://durodyne.com/wp-content/legacy/pdf/DynOLoc-DStud_LitSheet.pdf|DynOLoc D-Stud lit sheet
+Klimaire Products|https://attachments.heatandcool.com/1273/KIWQ-KOIQ_SERIES_-_SERVICE_MANUAL.pdf|KIWQ KOIQ series service manual
