@@ -1,0 +1,6 @@
+Airia Brands|https://archive.org/services/search/v1/scrape?q=title%3Alifebreath%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+ECR International (US Boiler)|https://archive.org/services/search/v1/scrape?q=title%3Acrown%20AND%20title%3Aboiler%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Thermal Care, Inc.|https://archive.org/services/search/v1/scrape?q=title%3Aaccuchiller&fields=identifier,title&count=1000
+Functional Devices|https://archive.org/services/search/v1/scrape?q=title%3Arib%20AND%20title%3A%28relay%20OR%20relays%20OR%20functional%29&fields=identifier,title&count=1000
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Aaaf%20AND%20title%3A%28filter%20OR%20filters%20OR%20hepa%20OR%20collector%29&fields=identifier,title&count=1000
+Filtration Group (HVAC Filtration)|https://archive.org/services/search/v1/scrape?q=title%3A%28purolator%20OR%20airguard%20OR%20clarcor%29%20AND%20title%3A%28filter%20OR%20filters%20OR%20air%29&fields=identifier,title&count=1000
