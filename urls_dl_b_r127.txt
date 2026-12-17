@@ -1,3 +1,25 @@
 Carnes Company|https://northstock.com/content/product-catalogs/carnes/carnes-all-product-catalog.pdf|Carnes all-product catalog
 Carnes Company|https://acomee.com.mx/catalogos/catalogosc/CARNES.pdf|Carnes general products catalog CG-09O
 Cleaver-Brooks|https://legacy.winnipeg.ca/finance/findata/matmgt/documents/2025/362-2025/362-2025_Appendix%20F%20-%20CLEAVER-BROOKS%20MODEL%20CB,%20CB-LE%20PACKAGED%20BOILER%20(750-184).pdf|Model CB / CB-LE packaged boiler manual 750-184
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/catalogs/products/Product_Catalog_EC_centrifugal_fans_RadiPac_2_RadiFit_Edition_2023_10_.pdf|RadiPac 2 / RadiFit catalog 2023
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/catalogs/products/Product_Catalogue_EC_centrifugal_fans_RadiPac_-_RadiFit_Edition_2021_05_.pdf|RadiPac / RadiFit catalog 2021
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/catalogs/products/Product_Catalog_EC_radial_fans_RadiPac_C_Edition_2022_10_.pdf|RadiPac C catalog 2022
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/brochures/products/ebmpapst_RadiPac_Brochure_EN.pdf|RadiPac brochure
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/industries/air-conditioning/ahu/ebm-papst_AHU-Broschuere_EN.pdf|AHU brochure
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecifcation_RadiPac_250-1000_EN.pdf|RadiPac 250-1000 tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tender-specification_RadiPac_310-630_EN.pdf|RadiPac 310-630 tender specification
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecifcation_RadiPac_355-630_with_high_static_pressure_EN.pdf|RadiPac 355-630 high static tender specification
+Wilo|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Wilo-2164606-Submittal-Sheet.pdf|2164606 submittal sheet
+Wilo|https://cdn.shopify.com/s/files/1/0484/9575/5432/files/Wilo_Stratos_Maxo_Z_1.25x3-25_Submittal.pdf|Stratos MAXO-Z 1.25x3-25 submittal
+Wilo|https://cms.media.wilo.com/cdndoc/wilo204300/2116534/wilo204300.pdf|Wilo document 204300
+Wilo|https://cms.media.wilo.com/cdndoc/wilo361672/4190924/wilo361672.pdf|Wilo document 361672
+Wilo|https://cms.media.wilo.com/cdndoc/wilo204285/2116357/wilo204285.pdf|Wilo document 204285
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748505/10430972/wilo748505.pdf|Wilo document 748505
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748524/10431050/wilo748524.pdf|Wilo document 748524
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748525/10431062/wilo748525.pdf|Wilo document 748525
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748523/10431056/wilo748523.pdf|Wilo document 748523
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748520/10431092/wilo748520.pdf|Wilo document 748520
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748513/10431008/wilo748513.pdf|Wilo document 748513
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748515/10430996/wilo748515.pdf|Wilo document 748515
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748521/10431086/wilo748521.pdf|Wilo document 748521
+Wilo|https://cms.media.wilo.com/dcidocpfinder/wilo748514/10431002/wilo748514.pdf|Wilo document 748514
