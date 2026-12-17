@@ -1,0 +1,13 @@
+Accelsius|https://www.equuscs.com/wp-content/uploads/Accelsius-and-ECS-Direct-to-Chip-Liquid-Cooling-Solution.pdf|Accelsius and ECS direct-to-chip solution brief
+Samsung Electronics (HVAC incl. FläktGroup)|https://www.hvacinformed.com/datasheets/samsung-am264bxvgjr-aa-heat-pump/co-1573563922-ga/tdb-dvm-s2-vrf-odu-heat-recovery-ver-1-1-220926.pdf|DVM S2 America HR technical data book (60Hz)
+Samsung Electronics (HVAC incl. FläktGroup)|https://www.hvacinformed.com/datasheets/samsung-am072bxvgfh-aa-heat-pump/co-1573563922-ga/tdb-dvm-s2-vrf-odu-heat-pump-ver-1-1-220926.pdf|DVM S2 America HP technical data book (60Hz)
+Samsung Electronics (HVAC incl. FläktGroup)|https://samsung-climatesolutions.com/content/dam/dtnl-aem-samsung-seace/lt/documents/TDB%20VRF%20ODU%20DVM%20S2%20R410A,%2050Hz,%20HR%20for%20Baltics_Ver.2.1_251222.pdf|DVM S2 HR technical data book 50Hz
+Samsung Electronics (HVAC incl. FläktGroup)|https://topservice.ps/wp-content/uploads/2022/01/TDB-VRF-ODU-DVM-S2-R410A-50Hz-HP-for-Europe_Ver.3.0_210705.pdf|DVM S2 HP technical data book Europe
+Samsung Electronics (HVAC incl. FläktGroup)|https://www.essaircon.com/sites/default/files/2024-06/3-pipe_hr_outdoor_0.pdf|DVM S2 3-pipe HR outdoor technical data book
+Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/p5/common/techinfo/common-techinfo-ehs-idu-and-odu-tdm-for-europe-50hz-ver1-5-tdb.pdf|EHS technical data book
+Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/p5/common/techinfo/common-techinfo-vrf-odu-dvm-s-2layer-for-europe-50hz-ver-1-3-tdb.pdf|DVM S 2-layer technical data book
+Samsung Electronics (HVAC incl. FläktGroup)|https://partnerhub.samsung.com/sfc/servlet.shepherd/document/download/0692y000009k3r6AAA|partner hub document
+Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/assets/id/catalogue/b2b/2021/samsung-SAC-Catalogue-2020-2021.pdf|SAC catalogue 2020-2021
+Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/p5/lv/business/climate/hvm/HVM_brochure_2019.pdf|HVM brochure 2019
+Samsung Electronics (HVAC incl. FläktGroup)|https://images.samsung.com/is/content/samsung/p5/bg/HVM_brochure_A5_EN_dr04bw.pdf|HVM brochure A5
+Samsung Electronics (HVAC incl. FläktGroup)|https://archive.org/download/manualsonline-id-645fe809-4380-4fc5-be82-e67e4301ef75/645fe809-4380-4fc5-be82-e67e4301ef75.pdf|DVM manual (archive copy)
