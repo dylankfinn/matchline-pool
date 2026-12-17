@@ -5,3 +5,14 @@ Condair Group (Nortec)|https://acomee.com.mx/catalogos/catalogosn/NORTEC.pdf|Nor
 Yaskawa (HVAC drives)|https://bim.yaskawa.com/Asset/HV600-Catalog.pdf|HV600 catalog
 Yaskawa (HVAC drives)|https://www.cochranesupply.com/media/assets/product/documents/Yaskawa/HV60U4052CTA_Data%20Sheet.pdf|HV600 HV60U4052CTA data sheet
 CDI Curbs|https://cdn.bakerdist.com/cdi_1-3000-4000_article_1787820204176997_en_ii.pdf|Curb adapter 1-3000-4000
+Watts Water Technologies (AERCO)|https://www.aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57922-source/639179222240000000/aerco-benchmark-technical-data-sheet.pdf|Benchmark technical data sheet
+Watts Water Technologies (AERCO)|https://www.aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/563894-source/aerco-portfolio-brochure.pdf|AERCO portfolio brochure
+Watts Water Technologies (AERCO)|https://www.aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57911-source/benchmark-platinum-edge-brochure|Benchmark Platinum Edge brochure
+Watts Water Technologies (AERCO)|https://www.aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57910-source/benchmark-metric-brochure|Benchmark metric brochure
+Watts Water Technologies (AERCO)|https://aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/57920-source/bmk-metric-tds|BMK metric technical data sheet
+Watts Water Technologies (AERCO)|https://aerco.com/dfsmedia/0533dbba17714b1ab581ab07a4cbb521/74931-source/benchmark-with-c-more-technical-data-sheet|Benchmark with C-More technical data sheet
+Super Radiator Coils|https://www.superradiatorcoils.com/hubfs/Brochures/Coil-Product-Brochure-4th-Edition-DEC-2017_Web.pdf|Coil product brochure 4th edition
+Super Radiator Coils|https://www.superradiatorcoils.com/hubfs/Brochures/Coil%20Products%20Brochure%20-%2009-10-2024%20-%20web.pdf|Coil products brochure 2024
+Super Radiator Coils|https://www.superradiatorcoils.com/hubfs/Brochures/SRC%20Main%20Brochure%20-%2009-03-2024%20-%20web.pdf|Main brochure 2024
+ClimaCool|https://www.hts.com/wp-content/uploads/2019/03/UCWH_Brochure-2.pdf|UCW-H brochure
+ClimaCool|https://www.hts.com/wp-content/uploads/2019/03/UGW_Brochure-1.pdf|UGW brochure
