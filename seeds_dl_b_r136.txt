@@ -1,0 +1,36 @@
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Amcquay%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Agoodman%20AND%20title%3A%28furnace%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20gas%20OR%20thermostat%20OR%20handler%20OR%20ptac%20OR%20condensing%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Aamana%20AND%20title%3A%28conditioner%20OR%20furnace%20OR%20pump%20OR%20ptac%20OR%20pthp%20OR%20terminal%20OR%20coil%20OR%20handler%20OR%20hvac%20OR%20condensing%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Ajanitrol%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Daikin Industries|https://archive.org/services/search/v1/scrape?q=title%3Aflanders%20AND%20title%3A%28filter%20OR%20filters%20OR%20hepa%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Abryant%20AND%20title%3A%28furnace%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20rooftop%20OR%20packaged%20OR%20thermostat%20OR%20handler%20OR%20evolution%20OR%20fan%20OR%20zone%20OR%20ventilator%20OR%20humidifier%20OR%20boiler%20OR%20heat%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Apayne%20AND%20title%3A%28furnace%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20packaged%20OR%20thermostat%20OR%20handler%20OR%20heat%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3A%28heil%20OR%20tempstar%20OR%20comfortmaker%20OR%20arcoaire%20OR%20keeprite%29%20AND%20title%3A%28furnace%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20packaged%20OR%20thermostat%20OR%20handler%20OR%20heat%20OR%20condensing%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Aviessmann%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Aciat%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Atoshiba%20AND%20title%3A%28conditioner%20OR%20pump%20OR%20vrf%20OR%20split%20OR%20carrier%20OR%20cassette%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Carrier Global|https://archive.org/services/search/v1/scrape?q=title%3Acarrier%20AND%20title%3A%28rooftop%20OR%20packaged%20OR%20weathermaker%20OR%20infinity%20OR%20weathermaster%20OR%20aquasnap%20OR%20aquaedge%20OR%20centrifugal%20OR%20screw%20OR%20reciprocating%20OR%20handler%20OR%20condensing%20OR%20terminal%20OR%20comfort%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Paloma Rheem (Rheem, Fujitsu General)|https://archive.org/services/search/v1/scrape?q=title%3Araypak%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Paloma Rheem (Rheem, Fujitsu General)|https://archive.org/services/search/v1/scrape?q=title%3Aruud%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Mitsubishi Electric (METUS)|https://archive.org/services/search/v1/scrape?q=title%3A%22city%20multi%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Mitsubishi Electric (METUS)|https://archive.org/services/search/v1/scrape?q=title%3Aclimaveneta&fields=identifier,title&count=1000
+Mitsubishi Electric (METUS)|https://archive.org/services/search/v1/scrape?q=title%3Aecodan&fields=identifier,title&count=1000
+Mitsubishi Electric (METUS)|https://archive.org/services/search/v1/scrape?q=title%3Alossnay%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Xylem (Bell & Gossett)|https://archive.org/services/search/v1/scrape?q=title%3Agoulds%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Xylem (Bell & Gossett)|https://archive.org/services/search/v1/scrape?q=title%3Alowara%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Xylem (Bell & Gossett)|https://archive.org/services/search/v1/scrape?q=title%3Amcdonnell%20AND%20title%3Amiller&fields=identifier,title&count=1000
+Xylem (Bell & Gossett)|https://archive.org/services/search/v1/scrape?q=title%3A%22hoffman%20specialty%22&fields=identifier,title&count=1000
+Bosch Home Comfort|https://archive.org/services/search/v1/scrape?q=title%3Abuderus&fields=identifier,title&count=1000
+Bosch Home Comfort|https://archive.org/services/search/v1/scrape?q=title%3A%22florida%20heat%20pump%22&fields=identifier,title&count=1000
+Twin City Fan Companies|https://archive.org/services/search/v1/scrape?q=title%3Aaerovent&fields=identifier,title&count=1000
+Twin City Fan Companies|https://archive.org/services/search/v1/scrape?q=title%3Aclarage&fields=identifier,title&count=1000
+Samsung Electronics (HVAC incl. FläktGroup)|https://archive.org/services/search/v1/scrape?q=title%3Asemco%20AND%20title%3A%28wheel%20OR%20energy%20OR%20recovery%20OR%20pinnacle%20OR%20unit%20OR%20desiccant%29&fields=identifier,title&count=1000
+Samsung Electronics (HVAC incl. FläktGroup)|https://archive.org/services/search/v1/scrape?q=title%3Aflakt%20OR%20title%3Aflaktgroup%20OR%20title%3A%22flakt%20woods%22&fields=identifier,title&count=1000
+Siemens Smart Infrastructure (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3Adesigo&fields=identifier,title&count=1000
+Siemens Smart Infrastructure (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3Aapogee%20AND%20title%3A%28siemens%20OR%20insight%20OR%20controller%20OR%20building%20OR%20p2%20OR%20bacnet%29&fields=identifier,title&count=1000
+Watts Water Technologies (AERCO)|https://archive.org/services/search/v1/scrape?q=title%3Awatts%20AND%20title%3A%28valve%20OR%20backflow%20OR%20radiant%20OR%20regulator%20OR%20mixing%20OR%20boiler%20OR%20snowmelt%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Grundfos|https://archive.org/services/search/v1/scrape?q=title%3A%22peerless%20pump%22&fields=identifier,title&count=1000
+Grundfos|https://archive.org/services/search/v1/scrape?q=title%3Apaco%20AND%20title%3A%28pump%20OR%20pumps%29&fields=identifier,title&count=1000
+AAON|https://archive.org/services/search/v1/scrape?q=title%3Abasx&fields=identifier,title&count=1000
+Uponor (radiant)|https://archive.org/services/search/v1/scrape?q=title%3Awirsbo&fields=identifier,title&count=1000
+Vertiv (Thermal)|https://archive.org/services/search/v1/scrape?q=title%3Avertiv%20AND%20title%3A%28cooling%20OR%20thermal%20OR%20liebert%20OR%20chiller%20OR%20crac%20OR%20precision%29&fields=identifier,title&count=1000
