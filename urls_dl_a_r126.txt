@@ -68,3 +68,9 @@ Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditio
 Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditioning/2023/hitachi-vrf-sigma-standard-and-high-performance-series-datasheet.pdf|VRF Sigma datasheet
 Hitachi|https://device.report/m/f0dc5bd21080a2ec6a502a1bc80fb02e23a775ce0598ddbb31740e4da57b98d3|air365 Max document copy
 Hitachi|https://device.report/m/d6b5f435ede3b59db5bfd84bb0a82766c507dff261ab0bb13887485a6c87c4e3|air365 Max document copy 2
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/RAE-Coils-Booster-Coil-Flyer.pdf|Booster coil flyer
+RAE Coils|https://northstock.com/content/product-catalogs/rae-coils/Blank-Coil-Drawings.pdf|Blank coil drawings
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/coils_ref_guide_new-4.pdf|Coils reference guide
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/evaporator_expansion-1.pdf|Evaporator expansion
+RAE Coils|https://www.hts.com/wp-content/uploads/2019/03/insulated-coil-boxes-1.pdf|Insulated coil boxes
+Magic Aire|https://www.genemco.com/cdn/shop/files/magicaireairhandler180-BMW-6.pdf|Air handler BMW
