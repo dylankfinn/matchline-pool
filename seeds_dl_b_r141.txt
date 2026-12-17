@@ -1,0 +1,22 @@
+Miura|https://miuraboiler.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Miura|https://miuraboiler.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Miura|https://miuraboiler.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Miura|https://miuraboiler.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+Miura|https://miuraboiler.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+PumpWorks|https://www.pumpworks.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+PumpWorks|https://www.pumpworks.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+PumpWorks|https://www.pumpworks.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+PumpWorks|https://www.pumpworks.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+Computrols|https://www.computrols.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Computrols|https://www.computrols.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Computrols|https://www.computrols.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+National Pump Company|https://www.nationalpumpcompany.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+National Pump Company|https://www.nationalpumpcompany.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+National Pump Company|https://www.nationalpumpcompany.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Temspec|https://temspec.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Temspec|https://temspec.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Temspec|https://temspec.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Glasfloss Industries|https://www.glasfloss.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Glasfloss Industries|https://www.glasfloss.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Glasfloss Industries|https://www.glasfloss.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Glasfloss Industries|https://www.glasfloss.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
