@@ -23,3 +23,6 @@ Antec Controls|https://holyoake.com/wp-json/wp/v2/media?per_page=100&mime_type=a
 DST Seibu Giken|https://www.dst-sg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=EN&page=1
 DST Seibu Giken|https://www.dst-sg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=EN&page=2
 DST Seibu Giken|https://www.dst-sg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=EN&page=3
+Cooney Technologies|https://cooneytechnologies.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Cooney Technologies|https://cooneytechnologies.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Cooney Technologies|https://cooneytechnologies.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
