@@ -103,3 +103,25 @@ Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVS%
 Carver Pump Company|https://www.acomee.com.mx/catalogos/catalogosc/CARVER%20GVC%20SERIES%20PUMPS.pdf|GVC series pumps
 Carver Pump Company|https://otcindustrial.com/media/sftp_uploads/documents/brochures/CarverPump/G2C-IOM-3c.pdf|G2C IOM
 Carver Pump Company|https://otcindustrial.com/media/sftp_uploads/documents/brochures/CarverPump/G2S-IOM-2b.pdf|G2S IOM
+EarthLinked Technologies|https://earthlinked.com/wp-content/uploads/2014/11/ProductGuide_02-27-17.pdf|Product Guide
+EarthLinked Technologies|https://earthlinked.com/wp-content/uploads/2015/11/ETI-SSPT-60CLPS-11.20.15.pdf|System Sizing and Performance Tables
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acstationary/ACWC-120-Q-ST-0520.pdf|ACWC-120-Q-ST
+Cold Shot Chillers|https://www.waterchillers.com/media/pdf/acportable/ACWC-018-Q-0520.pdf|ACWC-018-Q
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acportable/ACWC-240-E_0520.pdf|ACWC-240-E
+Cold Shot Chillers|https://waterchillers.com/media/pdf/acstationary/ACWC-90-Q-ST-0520.pdf|ACWC-90-Q-ST
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Application-Catalog.pdf|Drake Application Catalog
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Refrigeration-Brochure.pdf|Drake Refrigeration Brochure
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Comfort-Cooling-Chiller-Brochure.pdf|Drake Comfort Cooling Chiller Brochure
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Installation-Manual-Drake-Micro-gse2.pdf|Installation Manual Micro
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/1-Drake-Installation-Manual-MMAG-2020.pdf|Installation Manual MMAG 2020
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/Drake-Installation-Manual-MCS-MAGNUM-3j3e.pdf|Installation Manual MCS Magnum
+Drake Refrigeration, Inc.|https://drakechillers.squarespace.com/s/PAC1000D-S-ref.pdf|PAC1000D-S
+Drake Refrigeration, Inc.|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/d/4376508/Drake_ss1.pdf|Drake sheet 1
+Drake Refrigeration, Inc.|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/d/4376508/Drake_ss2.pdf|Drake sheet 2
+Drake Refrigeration, Inc.|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/d/4376508/Drake_ss3.pdf|Drake sheet 3
+Drake Refrigeration, Inc.|https://achrnews.com/ext/resources/images/directories/hvacr_directory/2024/d/4376508/Drake_ss4.pdf|Drake sheet 4
+Drake Refrigeration, Inc.|https://www.uri.com/INTERSHOP/static/BOS/URI-URIUS-Site/-/URI/en_US/manuals/II-Drake-package-air-cooled-split-system-air-cooled-packaged-water-cooled-tank-pump.pdf|Drake package installation
+Drake Refrigeration, Inc.|https://www.uri.com/INTERSHOP/static/BOS/URI-URIUS-Site/-/URI/en_US/manuals/TDS-Drake-PAC1000D-T.pdf|TDS PAC1000D-T
+Drake Refrigeration, Inc.|https://oshpd.ca.gov/wp-content/uploads/2020/10/OSP-0260.pdf|OSP-0260
+Badger Meter|https://assets.kele.com/Catalog/07%20Flow/PDFs/3050%20Technical%20Brief(2).pdf|3050 Technical Brief
+Badger Meter|https://www.kele.com/assets/product/nl8p1hcolbdxw9hhxcxd/series_380_product_data_sheet.pdf|Series 380 product data sheet

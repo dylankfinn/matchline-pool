@@ -30,3 +30,7 @@ Cielo (controls)|https://cielowigle.com/wp-json/wp/v2/media?per_page=100&mime_ty
 Cielo (controls)|https://cielowigle.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
 Dwyer Instruments|https://mmcontrol.com/Dwyer.php
 Dwyer Instruments|https://www.dwyeromega.com/en-us/duct-transmitters/p/Transmitter-Duct
+EarthLinked Technologies|https://earthlinked.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+EarthLinked Technologies|https://earthlinked.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Cold Shot Chillers|https://waterchillers.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Cold Shot Chillers|https://waterchillers.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
