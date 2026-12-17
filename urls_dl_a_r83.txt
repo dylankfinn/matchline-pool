@@ -1,0 +1,28 @@
+TPI Corporation|https://hvacdiscounters.com/customer/docs/skudocs/tpi2900-submittal-sheet.pdf|TPI 2900 submittal
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_UUH_Series_Horizontal_Fan_Forced_Unit_Heater_Submittal_Sheet.pdf|Markel UUH unit heater submittal
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_5100_Series_Taskmaster_Unit_Heaters_Submittal_Data_Sheet.pdf|Markel 5100 Taskmaster unit heater submittal
+Berko|https://www.marleymep.com/wp-content/uploads/MEP_CUHS900-UnitHeat-B_Submittal_2025-07-web.pdf|Berko CUHS900 submittal 2025
+Berko|https://marleymep.com/wp-content/uploads/zss-bhuho_0_0.pdf|Berko BHUHO spec
+Berko|https://marleymep.com/wp-content/uploads/CU_CUH-Heating-Spec.pdf|Berko CU CUH heating spec
+Berko|https://www.marleymep.com/wp-content/uploads/Submittal_HUHAA-UnitHeat-B_2026-06_v1-Fillable.pdf|Berko HUHAA submittal 2026
+Berko|https://www.marleymep.com/wp-content/uploads/Submittal_HUHAA-PRO-UnitHeat-B_2026-06_v5-Fillable.pdf|Berko HUHAA PRO submittal 2026
+Berko|https://marleymep.com/wp-content/uploads/Submittal_HUHAA-PRO-UnitHeat-B_2022-11_v2-Fillable_0.pdf|Berko HUHAA PRO submittal 2022
+Berko|https://marleymep.com/wp-content/uploads/MEP_CUHS900-UnitHeat-B_Flyer_2023-10-web.pdf|Berko CUHS900 flyer 2023
+Berko|https://marleymep.com/wp-content/uploads/MEP_CUHS900-UnitHeat-B_Flyer_2026-08-web.pdf|Berko CUHS900 flyer 2026
+Berko|https://marleymep.com/wp-content/uploads/MEP_FFCH-CeilingHeat-B_Submittal_2025-03-web.pdf|Berko FFCH ceiling heater submittal
+Marley Engineered Products|https://marleymep.com/wp-content/uploads/OCE-DUCT_1021_0.pdf|Duct heater OCE
+QMark|https://www.marleymep.com/wp-content/uploads/MEP-QMark-DigitalCatalog_2025-11-web.pdf|QMark digital catalog 2025-11
+QMark|https://marleymep.com/wp-content/uploads/QMARK-THX-Submittal_v10-Form.pdf|QMark THX submittal form
+QMark|https://marleymep.com/wp-content/uploads/MEP_SLQDB-Convector-Q_Submittal_2024-01-web.pdf|QMark SLQDB submittal 2024
+QMark|https://marleymep.com/wp-content/uploads/Submittal_QWD-HEP-Q_2024-04-2_v2-Fillable.pdf|QMark QWD submittal
+QMark|https://www.marleymep.com/wp-content/uploads/MEP_ThermazoneThin-RadiantHeat-Q_Submittal_2026-06-web.pdf|QMark Thermazone Thin submittal
+QMark|https://www.marleymep.com/wp-content/uploads/Submittal_MUH-PRO-UnitHeat-Q_2026-06_v5-Fillable.pdf|QMark MUH PRO submittal
+QMark|https://marleymep.com/wp-content/uploads/MEP-QMark-DigitalCatalog_2023-12-web.pdf|QMark digital catalog 2023-12
+Berko|https://marleymep.com/wp-content/uploads/MEP_BKOC-Baseboard-B_Submittal_2023-12-web.pdf|Berko BKOC baseboard submittal 2023
+Berko|https://marleymep.com/wp-content/uploads/MEP_ASLC-Convector-B_Submittal_2024-01-web.pdf|Berko ASLC convector submittal 2024
+Berko|https://marleymep.com/wp-content/uploads/zss-bobdo.pdf|Berko BOBDO spec
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_8800_Series_Institutional_Wall_Convector_Submittal_Sheet.pdf|Markel 8800 convector submittal
+Indeeco|https://indeeco.com/wp-content/uploads/2022/09/Convector_Submittal_Rev1.pdf|Indeeco convector submittal
+Markel|https://morelectricheating.com/media/assets/product/documents/TPI_Corp_Markel_3320_Series_Fan_Forced_Electric_Wall_Heater_Submittal_Sheet.pdf|Markel 3320 submittal
+QMark|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Qmark - FBE15002 - Product Overview.pdf|QMark FBE product overview
+QMark|https://marleymep.com/wp-content/uploads/MEP_ST-Convector-Q_Flyer_2024-01-web.pdf|QMark ST convector flyer
