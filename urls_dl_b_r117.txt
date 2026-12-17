@@ -1,0 +1,15 @@
+FRAL S.r.l.|https://www.puravent.co.uk/pub/media/resources/brand-pdfs/FRAL_FDND33.pdf|FDND33 dehumidifier data sheet
+FRAL S.r.l.|https://greentronic.de/media/neuepdfs/Fral_fsc40_portable_airconditioner_Datenblatt.pdf|FSC40 portable air conditioner data sheet
+ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Asco_304354_Catalog.pdf|304354 catalog page
+ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Asco_8030G13_120V_Catalog.pdf|8030G13 catalog page
+ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Asco_8210G95_Catalog.pdf|8210G95 catalog page
+ASCO|https://www.sidharvey.com/documents/ASCO_CATALOG.pdf|ASCO refrigeration catalog
+ASCO|https://store.flw.com/content/101600/5814/asco-2-way-solenoid-valve-series-8210.pdf|Series 8210 2-way solenoid valve
+ASCO|https://cdn11.bigcommerce.com/s-ca10qrhzok/content/documents/emerson-asco-selecting-and-ordering-the-right-valve-pg-1_4-catalog.pdf|Selecting and ordering the right valve
+ASCO|https://s1-live.emerson.com/documents/automation/catalog-normally-closed-series-262-263-asco-en-4207474.pdf|Series 262/263 catalog
+ASCO|https://d1-auth.emerson.com/documents/automation/catalog-low-power-v7704-en-6369490.pdf|Low power valves catalog
+ASCO|https://d1-auth.emerson.com/documents/automation/catalog-next-generation-valves-asco-en-3674096.pdf|Next generation valves catalog
+MANN+Hummel|https://www.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/main-page/campaign/datacenter-us/air-filtration-in-data-centers-brochure.pdf|Air filtration in data centers brochure (US)
+MANN+Hummel|https://www.filtersales.com/pdf/600-4-Prime13-Datasheet.pdf|Prime13 data sheet
+MANN+Hummel|https://www.interempresas.net/FeriaVirtual/Catalogos_y_documentos/4618/MH_IA_Katalog_EN_prod_ANSICHT-03.PDF|Industrial air filtration catalog
+Evoqua Water Technologies|https://epiprod.evoqua.com/siteassets/documents/products/disinfection/ds-vx-maxi-en-ps.pdf|VX maxi data sheet
