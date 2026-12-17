@@ -24,7 +24,6 @@ SPX Technologies (HVAC segment)|https://archive.org/services/search/v1/scrape?q=
 SPX Technologies (HVAC segment)|https://archive.org/services/search/v1/scrape?q=title%3Aheatrex%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
 SPX Technologies (HVAC segment)|https://archive.org/services/search/v1/scrape?q=title%3A%22williamson-thermoflo%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
 SPX Technologies (HVAC segment)|https://archive.org/services/search/v1/scrape?q=title%3A%22cincinnati%20fan%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
-Mestek|https://archive.org/services/search/v1/scrape?q=title%3Aspacepak%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
 Mestek|https://archive.org/services/search/v1/scrape?q=title%3Adadanco%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
 Mestek|https://archive.org/services/search/v1/scrape?q=title%3Akoldwave%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
 Mestek|https://archive.org/services/search/v1/scrape?q=title%3A%22arrow%20united%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
@@ -53,3 +52,9 @@ Selkirk|https://archive.org/services/search/v1/scrape?q=title%3Ametalbestos%20AN
 Carel|https://archive.org/services/search/v1/scrape?q=title%3Aheatersteam%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
 Spirax Sarco|https://archive.org/services/search/v1/scrape?q=title%3Agestra%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
 4Front Engineered Solutions|https://archive.org/services/search/v1/scrape?q=title%3A%22epic%20fans%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Lennox International|https://archive.org/services/search/v1/scrape?q=title%3A%22armstrong%20air%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Lennox International|https://archive.org/services/search/v1/scrape?q=title%3Aducane%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Lennox International|https://archive.org/services/search/v1/scrape?q=title%3A%22aire-flo%22%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Lennox International|https://archive.org/services/search/v1/scrape?q=title%3Aconcord%20AND%20title%3A%28furnace%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20handler%20OR%20condensing%20OR%20thermostat%20OR%20heater%29%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Madison Air Solutions|https://archive.org/services/search/v1/scrape?q=title%3Aintertherm%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
+Johnson Controls (YORK)|https://archive.org/services/search/v1/scrape?q=title%3Aevcon%20AND%20identifier%3Amanual%2A&fields=identifier,title&count=1000
