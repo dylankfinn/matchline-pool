@@ -26,3 +26,5 @@ DST Seibu Giken|https://www.dst-sg.com/wp-json/wp/v2/media?per_page=100&mime_typ
 Cooney Technologies|https://cooneytechnologies.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
 Cooney Technologies|https://cooneytechnologies.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
 Cooney Technologies|https://cooneytechnologies.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Wakefield Acoustics|https://www.cecoenviro.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=wakefield
+Fisher-Klosterman|https://www.cecoenviro.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=klosterman
