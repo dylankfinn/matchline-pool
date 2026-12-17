@@ -31,3 +31,6 @@ Mainstream Engineering / Mainstream fan arrays|https://www.mmsus.com/wp-json/wp/
 Mainstream Engineering / Mainstream fan arrays|https://www.mmsus.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
 Budzar Industries|https://www.bvthermal.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
 Budzar Industries|https://www.bvthermal.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Magic Aire|https://hvacquick.com/products/commercial/Commercial-Fans/Fan-Coils-Air-Handling-Units/Magic-Aire-Direct-Drive-Air-Handling-Units
+Magic Aire|https://hvacquick.com/products/commercial/Commercial-Fans/Fan-Coils-Air-Handling-Units/MagicAire-Belt-Drive-Air-Handling-Units
+Magic Aire|https://www.hvacquick.com/products/brands/Magic-Aire
