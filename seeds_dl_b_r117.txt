@@ -1,93 +1,26 @@
-Aspen Fan Coils|https://www.aspenmfg.com/
-Aspen Fan Coils|https://www.aspenmfg.com/resources
-Kinetics Noise Control|https://sweets.construction.com/swts_content_files/562/P368749.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Home.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Guides_and_manuals/Guides_&_Manuals.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/SL_series/SL_appliances.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/VX_series/VX_appliances.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/CX_series/CX_appliances.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/EX_series/EX_Models.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/HC_series/HC_appliances.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/DC_series/DC_appliances.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/HPX_series/HPX_appliances.htm
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/AHU_series/AHU_appliances.htm
-Heat Timer|https://heat-timer.com/all-heat-timer-products/
-Sellers Boiler|https://emersonswan.com/?p=1052
-Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=aerco
-Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=benchmark
-Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=innovation
-Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=smartplate
-Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=bmk
-Ultraviolet Devices Inc (UVDI)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=uvdi
-Ultraviolet Devices Inc (UVDI)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=vmax
-Petra Engineering Industries|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=petra
-Haakon Industries|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=airpak
-Kinetics Noise Control|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kinetics
-Kees Inc.|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kees
-Kees Inc.|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kees
-Kees Inc.|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kees
-Kees Inc.|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kees
-Kinetics Noise Control|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kinetics
-Kinetics Noise Control|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kinetics
-Kinetics Noise Control|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kinetics
-Kinetics Noise Control|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kinetics
-MANN+Hummel|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=mann-hummel
-MANN+Hummel|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=mann-hummel
-MANN+Hummel|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=mann-hummel
-MANN+Hummel|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=mann-hummel
-Miura|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=miura
-Miura|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=miura
-Miura|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=miura
-Miura|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=miura
-Velan|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=velan
-Velan|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=velan
-Velan|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=velan
-Velan|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=velan
-Camus Hydronics|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=camus
-Camus Hydronics|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=camus
-Camus Hydronics|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=camus
-Camus Hydronics|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=camus
-Condair Group (Nortec)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=condair
-Condair Group (Nortec)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=condair
-Condair Group (Nortec)|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=condair
-Condair Group (Nortec)|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=condair
-Condair Group (Nortec)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=nortec
-Condair Group (Nortec)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=nortec
-Condair Group (Nortec)|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=nortec
-Condair Group (Nortec)|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=nortec
-Forbes Marshall|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=forbes
-Forbes Marshall|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=forbes
-Forbes Marshall|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=forbes
-Forbes Marshall|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=forbes
-Guntner|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=guntner
-Guntner|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=guntner
-Guntner|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=guntner
-Guntner|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=guntner
-Fresh-Aire UV|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=fresh-aire
-Fresh-Aire UV|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=fresh-aire
-Fresh-Aire UV|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=fresh-aire
-Fresh-Aire UV|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=fresh-aire
-Loytec|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=loytec
-Loytec|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=loytec
-Loytec|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=loytec
-Loytec|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=loytec
-Yaskawa (HVAC drives)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=yaskawa
-Yaskawa (HVAC drives)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=yaskawa
-Yaskawa (HVAC drives)|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=yaskawa
-Yaskawa (HVAC drives)|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=yaskawa
-Haakon Industries|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=haakon
-Haakon Industries|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=haakon
-Haakon Industries|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=haakon
-Haakon Industries|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=haakon
-Annexair|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=annexair
-Annexair|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=annexair
-Annexair|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=annexair
-Annexair|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=annexair
-Proco Products|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=proco
-Proco Products|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=proco
-Proco Products|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=proco
-Proco Products|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=proco
-Wanner Engineering (Hydra-Cell)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=hydra-cell
-Wanner Engineering (Hydra-Cell)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=hydra-cell
-Wanner Engineering (Hydra-Cell)|https://www.hoffman-hoffman.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=hydra-cell
-Wanner Engineering (Hydra-Cell)|https://www.havtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=hydra-cell
+AAON|https://www.amca.org/certified-listed/products.html?c=3081
+Twin City Fan Companies|https://www.amca.org/certified-listed/products.html?c=1265
+Twin City Fan Companies|https://www.amca.org/certified-listed/products.html?c=886
+Air Balance|https://www.amca.org/certified-listed/products.html?c=889
+Air Performance|https://www.amca.org/certified-listed/products.html?c=2417
+Aire Technologies|https://www.amca.org/certified-listed/products.html?c=3258
+Airmaster Fans|https://www.amca.org/certified-listed/products.html?c=899
+Berner International Corp|https://www.amca.org/certified-listed/products.html?c=936
+CaptiveAire|https://www.amca.org/certified-listed/products.html?c=953
+Redd-i|https://www.amca.org/certified-listed/products.html?c=954
+Carnes Company|https://www.amca.org/certified-listed/products.html?c=956
+CDI Curbs|https://www.amca.org/certified-listed/products.html?c=11830
+Dayus Register & Grille|https://www.amca.org/certified-listed/products.html?c=11876
+ebm-papst|https://www.amca.org/certified-listed/products.html?c=1003
+FloAire|https://www.amca.org/certified-listed/products.html?c=2160
+Lau Industries|https://www.amca.org/certified-listed/products.html?c=1099
+Moffitt|https://www.amca.org/certified-listed/products.html?c=1132
+Nailor Industries|https://www.amca.org/certified-listed/products.html?c=1140
+New York Blower|https://www.amca.org/certified-listed/products.html?c=1250
+Plasticair|https://www.amca.org/certified-listed/products.html?c=1181
+Reversomatic Manufacturing|https://www.amca.org/certified-listed/products.html?c=1194
+Air Distribution Technologies (ADT)|https://www.amca.org/certified-listed/products.html?c=1202
+Air Distribution Technologies (ADT)|https://www.amca.org/certified-listed/products.html?c=3017
+Air Distribution Technologies (ADT)|https://www.amca.org/certified-listed/products.html?c=1178
+United Enertech|https://www.amca.org/certified-listed/products.html?c=1271
+Phoenix Mfg|https://www.amca.org/certified-listed/products.html?c=1180

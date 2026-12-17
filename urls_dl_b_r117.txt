@@ -1,27 +1,25 @@
-FRAL S.r.l.|https://www.puravent.co.uk/pub/media/resources/brand-pdfs/FRAL_FDND33.pdf|FDND33 dehumidifier data sheet
-FRAL S.r.l.|https://greentronic.de/media/neuepdfs/Fral_fsc40_portable_airconditioner_Datenblatt.pdf|FSC40 portable air conditioner data sheet
-ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents1/Asco_304354_Catalog.pdf|304354 catalog page
-ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Asco_8030G13_120V_Catalog.pdf|8030G13 catalog page
-ASCO|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/Asco_8210G95_Catalog.pdf|8210G95 catalog page
-ASCO|https://www.sidharvey.com/documents/ASCO_CATALOG.pdf|ASCO refrigeration catalog
-ASCO|https://store.flw.com/content/101600/5814/asco-2-way-solenoid-valve-series-8210.pdf|Series 8210 2-way solenoid valve
-ASCO|https://cdn11.bigcommerce.com/s-ca10qrhzok/content/documents/emerson-asco-selecting-and-ordering-the-right-valve-pg-1_4-catalog.pdf|Selecting and ordering the right valve
-ASCO|https://s1-live.emerson.com/documents/automation/catalog-normally-closed-series-262-263-asco-en-4207474.pdf|Series 262/263 catalog
-ASCO|https://d1-auth.emerson.com/documents/automation/catalog-low-power-v7704-en-6369490.pdf|Low power valves catalog
-ASCO|https://d1-auth.emerson.com/documents/automation/catalog-next-generation-valves-asco-en-3674096.pdf|Next generation valves catalog
-MANN+Hummel|https://www.mann-hummel.com/content/dam/website/mann-hummel/air-filtration/main-page/campaign/datacenter-us/air-filtration-in-data-centers-brochure.pdf|Air filtration in data centers brochure (US)
-MANN+Hummel|https://www.filtersales.com/pdf/600-4-Prime13-Datasheet.pdf|Prime13 data sheet
-MANN+Hummel|https://www.interempresas.net/FeriaVirtual/Catalogos_y_documentos/4618/MH_IA_Katalog_EN_prod_ANSICHT-03.PDF|Industrial air filtration catalog
-Evoqua Water Technologies|https://epiprod.evoqua.com/siteassets/documents/products/disinfection/ds-vx-maxi-en-ps.pdf|VX maxi data sheet
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Guides_and_manuals/Buffer_tank/IBT_Buffer_Tank_ENG.pdf|IBT buffer tank manual
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Guides_and_manuals/Sky-35_Controller/120-542E2_Sky-35_I&O.pdf|Sky-35 controller I&O
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Guides_and_manuals/V10_portal/IBC%20Portal.pdf|V10 portal guide
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Guides_and_manuals/T_and_S_series_heat_exchanger/IBC%20S%20Line%20Heat%20Exchanger%20Manual.pdf|S line heat exchanger manual
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Guides_and_manuals/T_and_S_series_heat_exchanger/IBC%20T%20Series%20Heat%20ExchangerR1.pdf|T series heat exchanger manual
-IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/Installation_&_Maintenance/Knowledge_base/PDF/BACnet%20Interface%20(V-10%20controller)%20configuration.pdf|BACnet interface V-10 configuration
-Heat Timer|https://heat-timer.com/wp-content/uploads/2025/01/059361-00-CV-Xducer-Man.pdf|Current voltage transducer manual
-Heat Timer|https://heat-timer.com/wp-content/uploads/2025/01/059360-00-PNEUMATIC-XDUCER-Man_.pdf|Electro pneumatic transducer manual
-Heat Timer|https://heat-timer.com/wp-content/uploads/2023/08/heat-timer-3-in-1.pdf|3-in-1 temperature sensor
-Newmac Manufacturing|https://manuals.stove-parts-unlimited.com/wood/newmac/newmac-comboengjune2013-owners-manual.pdf|Combination furnace owner's manual
-Pluggit|https://www.elektrodesign.cz/upload/Downloads/images/table/20/item/12116/PLUGGIT-AVENT.pdf|Avent ventilation units
-Pluggit|https://www.elektrodesign.cz/upload/Downloads/images/table/20/item/12116/NAVOD-PLUGGIT_AP.pdf|Avent AP instructions
+Epic Fans|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28832/Catalog/EPIC%20Brevis%20Fan%20Spec%20Sheet%20Submittal.pdf|EPIC Brevis Fan Spec Sheet Submittal
+Epic Fans|https://amcaconnectstorage.blob.core.windows.net/prod-public/CRP/28831/Catalog/EPIC%20Apex%20Fan%20Spec%20Sheet%20Submittal.pdf|EPIC Apex Fan Spec Sheet Submittal
+Delhi Industries|https://z1.grr.object.ussignal.com/AMCA_PROD/CRP/606/463.1/Catalog/17384_Catalog_DELHI-DIST-FEB-13%20February%202013.pdf|Delhi distribution catalog Feb 2013
+Airmaster Fans|https://docs.steinerelectric.com/Airmaster_01683_Catalog.pdf|Airmaster 01683 Catalog
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/high_ambient_airmaster_fans.pdf|High ambient Airmaster fans
+Airmaster Fans|https://cdn.shopify.com/s/files/1/0268/0409/3117/files/AMF-71582-Catalog.pdf|AMF 71582 Catalog
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-Low-Pressure-Industrial-Duty-Fan-PD-Series-Submittal-Sheet.pdf|PD Series Submittal Sheet
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-Commercial-Air-Circulators-Non-Oscillating-Submittal-Sheet.pdf|Commercial Air Circulators Non Oscillating Submittal Sheet
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-Heavy-Duty-Safety-Yellow-Air-Circulators-Submittal-Sheet.pdf|Heavy Duty Safety Yellow Air Circulators Submittal Sheet
+Airmaster Fans|https://morelectricheating.com/media/assets/product/documents/Air-Master-230V-460V-Heavy-Duty-Air-Circulators-Non-Oscillating-.25HP-Submittal-Sheet.pdf|230V 460V Heavy Duty Air Circulators Submittal Sheet
+Airmaster Fans|https://www.stoneway.com/resources/Air-Master/71572/Brochure.pdf|71572 Brochure
+Airmaster Fans|https://cdn.dgisupply.ca/img/product-images/Asset_URL/Airmaster_21700_Specification_Sheet.pdf|21700 Specification Sheet
+Aerofin|https://www.aerofin.com/sites/default/files/Aerofin%20General%20Products%20Catalog_0.pdf|Aerofin General Products Catalog
+Haakon Industries|https://hcai.ca.gov/wp-content/uploads/2022/11/OSP-0301.pdf|OSP-0301 Haakon AHU preapproval
+Buffalo Pumps (Air & Liquid Systems)|https://buffalopumps.com/index.php/download_file/view/1381/86|Buffalo Pumps document 1381
+Austin Air Systems|https://s3-assets.sylvane.com/media/documents/products/austin-air-healthmate-plus-specification-sheet.pdf|HealthMate Plus specification sheet
+Austin Air Systems|https://www.sylvane.com/cdn/shop/files/spec-sheet-austin-air-healthmate-jr-air-purifier.pdf|HealthMate Jr spec sheet
+Austin Air Systems|https://cdn.shopify.com/s/files/1/0794/3104/1346/files/HMP_-_3-7-22.pdf|HealthMate Plus sheet
+Enlighted|https://files.orionlighting.com/resources/PRODUCT/Controls-Sensors/Enlighted%20Advanced%20Sensors.pdf|Enlighted Advanced Sensors
+Enlighted|https://files.orionlighting.com/resources/PRODUCT/Controls-Sensors/Controls%20New%20File%20Name%20Structure/EN_Enlighted_Troffer.pdf|Enlighted Troffer
+Eliwell|https://docs.rs-online.com/8612/0900766b811468c2.pdf|Eliwell ID Next datasheet
+Eliwell|https://docs.rs-online.com/a8b5/0900766b811468c3.pdf|Eliwell ID Next datasheet 2
+Eliwell|https://docs.rs-online.com/fe74/0900766b8114647c.pdf|Eliwell controller datasheet
+Eliwell|https://arbo.it/content/product_assets/f4/77/f47727ab713f1866c08303a0e0a2e552/schede_tecniche/IDN974PED303000.pdf|IDN974 technical sheet
+Reliable Controls|https://www.acomee.com.mx/catalogos/catalogosr/RELIABLE%20CONTROLS.pdf|Reliable Controls catalog
