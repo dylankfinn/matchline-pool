@@ -1,0 +1,8 @@
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=7
+AMTROL|https://www.amtrol.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=8
