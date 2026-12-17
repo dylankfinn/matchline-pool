@@ -64,3 +64,7 @@ Cascade Pump Company|https://cascadepump.com/wp-content/uploads/2026/08/Final-Br
 Cascade Pump Company|https://cascadepump.com/wp-content/uploads/2026/09/Cascade-Horizontal-Pump-Brochure-Bi-Fold_FINAL.pdf|Horizontal pump brochure
 Cascade Pump Company|https://cascadepump.com/wp-content/uploads/2026/09/NSF-Flyer_FINAL.pdf|NSF flyer
 Cascade Pump Company|https://cascadepump.com/wp-content/uploads/2018/12/Smaller-2018-Brochure.pdf|2018 brochure
+Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditioning/2023/hitachi-vrf-series-datasheet.pdf|VRF series datasheet
+Hitachi|https://www.hawco.co.uk/content/files/brochures/air/hitachi-air-conditioning/2023/hitachi-vrf-sigma-standard-and-high-performance-series-datasheet.pdf|VRF Sigma datasheet
+Hitachi|https://device.report/m/f0dc5bd21080a2ec6a502a1bc80fb02e23a775ce0598ddbb31740e4da57b98d3|air365 Max document copy
+Hitachi|https://device.report/m/d6b5f435ede3b59db5bfd84bb0a82766c507dff261ab0bb13887485a6c87c4e3|air365 Max document copy 2
