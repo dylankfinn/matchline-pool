@@ -60,3 +60,17 @@ Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-rs-operation-manual
 Condair Group (Nortec)|https://www.condairgroup.com/m/0/pro-rs-en-240709.pdf|Condair RS product sheet (group)
 IBC Technologies|https://parcelsfolder.portlandmaine.gov/Files/013/013%20%20E003/HVAC%20Permits/2.%20Documents/Installation%20Manual%20SL_20-115_G2_Installation.pdf|SL 20-115 G2 installation manual
 IBC Technologies|https://res.cloudinary.com/dzhpkjoqj/IBC/Quick_start_85_115_160_199_yoim53.pdf|Quick start 85/115/160/199
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/01-TOC-and-Recent-Innovations-2020.pdf|Dwyer 2020 catalog 01 TOC and recent innovations
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/02-Pressure-2020.pdf|Dwyer 2020 catalog 02 Pressure
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/03-Air-Quality-2020.pdf|Dwyer 2020 catalog 03 Air Quality
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/04-Flow-2020.pdf|Dwyer 2020 catalog 04 Flow
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/06-Level-2020.pdf|Dwyer 2020 catalog 06 Level
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/07-Process-Control-2020.pdf|Dwyer 2020 catalog 07 Process Control
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/08-Test-and-Data-2020.pdf|Dwyer 2020 catalog 08 Test and Data
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/09-Valves-2020.pdf|Dwyer 2020 catalog 09 Valves
+Dwyer Instruments|https://www.mmcontrol.com/Dwyer/pdf/11-Tech-Guide-And-Index-2020.pdf|Dwyer 2020 catalog 11 Tech Guide and Index
+Dwyer Instruments|https://dwyer-inst.com/media/customuploads/files/P-IDPT.pdf|IDPT bulletin
+Dwyer Instruments|https://dwyer-inst.com/media/customuploads/files/E-60_1.pdf|E-60 bulletin
+Dwyer Instruments|https://dwyer-inst.com/media/customuploads/files/P-616W-1.pdf|616W bulletin
+Dwyer Instruments|https://dwyer-inst.com/media/customuploads/files/629C.pdf|629C bulletin
+Dwyer Instruments|https://assets.dwyeromega.com/0/datasheets/5413_transmitters-duct.pdf|Duct transmitters datasheet

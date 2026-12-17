@@ -28,3 +28,5 @@ Amiad Water Systems|https://us.amiad.com/wp-json/wp/v2/media?per_page=100&mime_t
 Amiad Water Systems|https://us.amiad.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
 Cielo (controls)|https://cielowigle.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
 Cielo (controls)|https://cielowigle.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Dwyer Instruments|https://mmcontrol.com/Dwyer.php
+Dwyer Instruments|https://www.dwyeromega.com/en-us/duct-transmitters/p/Transmitter-Duct
