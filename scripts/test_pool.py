@@ -59,6 +59,13 @@ class FakeGitHub:
             return self.ok()
         if a[0] == "api":
             path = [x for x in a[1:] if x.startswith("repos/")][0]
+            m = re.match(r"repos/[^/]+/[^/]+/releases/assets/(\d+)$", path)
+            if m and "DELETE" in a:
+                for (repo, tag, name), aid in list(self.ids.items()):
+                    if aid == int(m.group(1)) and name in self.repos[repo][tag]["assets"]:
+                        del self.repos[repo][tag]["assets"][name]
+                        return self.ok()
+                return self.err("HTTP 404: Not Found")
             m = re.match(r"repos/([^/]+/[^/]+)/releases/tags/(.+)$", path)
             if m:
                 return self.ok(json.dumps(self.rel_json(m.group(2)))) if m.group(2) in self.rels() else self.err("HTTP 404: Not Found")
@@ -169,6 +176,36 @@ def main():
         assert pool.tag_of("Series 2") == "pool-series-2"
         assert pool.split_part("pool-series-2") == ("pool-series-2", 1)
         assert pool.split_part("pool-series-2--3") == ("pool-series-2", 3)
+        # 6. Customer paperwork in a run's output is never published.
+        out = os.path.join(tmp, "f")
+        fake_out(out, "Vent Maker", 2)
+        d = os.path.join(out, "Vent Maker")
+        m = json.load(open(os.path.join(d, "_manifest.json")))
+        for f, t in [("Other/Gmail-Your-order-has-been-received.pdf", "Gmail - Your order has been received!"),
+                     ("Other/Maker-po154036.pdf", "Maker po#154036")]:
+            os.makedirs(os.path.join(d, "Other"), exist_ok=True)
+            open(os.path.join(d, f), "wb").write(b"%PDF x")
+            m.append({"file": f, "u": "https://example.com/" + f, "text": t})
+        json.dump(m, open(os.path.join(d, "_manifest.json"), "w"))
+        log = run("publish", out)
+        assert "+2" in log and log.count("private paperwork") == 2, log
+        names = set(rels["pool-vent-maker"]["assets"])
+        assert not [n for n in names if "Gmail" in n or "po154036" in n], names
+
+        # 7. purge removes paperwork already in the pool, and its manifest rows.
+        rels["pool-vent-maker"]["assets"]["Other__Gmail-Your-order-has-been-received.pdf"] = b"%PDF x"
+        mf = json.loads(rels["pool-vent-maker"]["assets"]["_manifest.json"])
+        mf.append({"file": "Other/Gmail-Your-order-has-been-received.pdf", "u": "https://example.com/g.pdf",
+                   "asset": "Other__Gmail-Your-order-has-been-received.pdf"})
+        rels["pool-vent-maker"]["assets"]["_manifest.json"] = json.dumps(mf).encode()
+        log = run("purge", True)
+        assert "would remove 1" in log and "Gmail" in rels["pool-vent-maker"]["assets"].__repr__(), log
+        log = run("purge")
+        assert "removed 1 private" in log, log
+        assert not [n for n in rels["pool-vent-maker"]["assets"] if "Gmail" in n]
+        mf = json.loads(rels["pool-vent-maker"]["assets"]["_manifest.json"])
+        assert len(mf) == 2 and not [e for e in mf if "Gmail" in e["file"]], mf
+        assert "removed 0 private" in run("purge")
         print("pool overflow parts: all checks passed")
     finally:
         shutil.rmtree(tmp)

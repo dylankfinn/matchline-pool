@@ -8,6 +8,8 @@ out/_report.csv with every URL's status. Public pages only, no logins.
 """
 import csv, html, json, os, re, sys, threading, time, urllib.parse, urllib.request, urllib.robotparser, zlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from private_docs import private_reason, private_content
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 OUT = "out"
@@ -348,6 +350,12 @@ def download(maker, urls, report):
             if urllib.parse.urlparse(u).query or base.lower() in ("content", "download", "file", "view", "document"):
                 base += "_" + format(zlib.crc32(u.encode()), "08x")
             name = base + ".pdf"
+        # Customer paperwork a maker left in its public media (order emails,
+        # POs, invoices, quotes, tax or card forms) never goes in the pool.
+        why = private_reason(name, t) or private_reason(file_name(u))
+        if why:
+            report.append([maker, u, "pdf", f"skipped: private paperwork ({why})", 0])
+            continue
         folder = doc_type(name, t)
         path = f"{OUT}/{safe(maker)}/{folder}/{name}"
         if os.path.exists(path):
@@ -359,6 +367,11 @@ def download(maker, urls, report):
                 continue
             os.makedirs(os.path.dirname(path), exist_ok=True)
             open(path, "wb").write(data)
+            why = private_content(path)
+            if why:
+                os.remove(path)
+                report.append([maker, u, "pdf", f"skipped: private paperwork ({why})", len(data)])
+                continue
             manifest.append({"file": f"{folder}/{name}", "u": u, "text": t})
             report.append([maker, u, "pdf", "ok", len(data)])
             n += 1
