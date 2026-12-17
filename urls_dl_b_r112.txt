@@ -1,0 +1,48 @@
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=20063|Siemens document 20063
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=44835|Siemens document 44835
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=44841|Siemens document 44841
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=44952|Siemens document 44952
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=44954|Siemens document 44954
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10084290|Siemens document A6V10084290
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10219041|Siemens document A6V10219041
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10281459|Siemens document A6V10281459
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10302903|Siemens document A6V10302903
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10304975|Siemens document A6V10304975
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10323059|Siemens document A6V10323059
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10333080|Siemens document A6V10333080
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10590810|Siemens document A6V10590810
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10877569|Siemens document A6V10877569
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V10990076|Siemens document A6V10990076
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V11232574|Siemens document A6V11232574
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V11272745|Siemens document A6V11272745
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V11569579|Siemens document A6V11569579
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V11885090|Siemens document A6V11885090
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V11948472|Siemens document A6V11948472
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12001603|Siemens document A6V12001603
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12027144|Siemens document A6V12027144
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12027147|Siemens document A6V12027147
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12103468|Siemens document A6V12103468
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12250551|Siemens document A6V12250551
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12250561|Siemens document A6V12250561
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12389902|Siemens document A6V12389902
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12957862|Siemens document A6V12957862
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V12965953|Siemens document A6V12965953
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V13056309|Siemens document A6V13056309
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V13353952|Siemens document A6V13353952
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V13495554|Siemens document A6V13495554
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V14075210|Siemens document A6V14075210
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V14183998|Siemens document A6V14183998
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V14319960|Siemens document A6V14319960
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V14651312|Siemens document A6V14651312
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V14651895|Siemens document A6V14651895
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V14900651|Siemens document A6V14900651
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V15901349|Siemens document A6V15901349
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/Binary/GetStream?KEY=16&VALUE=A6V16159650|Siemens document A6V16159650
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230511_002043_666/Assets/45064_Flowrite%20VF%20599%20Series%20Two-Way%20Valves%202-1_2%20to%206-i_en.pdf|Flowrite VF 599 two-way valves 2-1/2 to 6 in
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230511_002043_666/Assets/45121_599%20Series%20Zone%20Valve%20Bodies_%20%20Two-Way%20and%20Three-W_en.pdf|599 series zone valve bodies
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230505_205831_049/Assets/44966_3-Way%201_2-2-Inch%20Valve%20ANSI%20Class%20Bronze%20Body%20Subm_en.pdf|3-way 1/2-2 in valve submittal
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/US/en_20230511_002043_666/Assets/45140_599%20Series%202-Way%20Ball%20Valves%20Technical%20Instruction_en.pdf|599 series 2-way ball valves technical instruction
+Siemens Smart Infrastructure (Buildings)|https://hit.sbt.siemens.com/RWD/DB/HQEU/en_20230228_124012_758/Assets/A6V13202299_Desigo_%20PXC4%20PXC5%20_%20PXC7%20Automation%20controls%20for%20_en.pdf|Desigo PXC4/PXC5/PXC7 automation controls
+Siemens Smart Infrastructure (Buildings)|https://cdn.shopify.com/s/files/1/1467/2928/files/Flowrite-599-Series-2-way-Valves-1-2-to-2-Inch.pdf|Flowrite 599 2-way valves 1/2 to 2 in
+Siemens Smart Infrastructure (Buildings)|https://cdn.shopify.com/s/files/1/1467/2928/files/Flowrite-599-Series-2-way-Valves-2-1-2-to-6-Inch.pdf|Flowrite 599 2-way valves 2-1/2 to 6 in
+Siemens Smart Infrastructure (Buildings)|https://assets.new.siemens.com/siemens/assets/api/uuid:68faa583-cf90-4033-9114-eb44b4044283/si-kr-bas-catalogue-fy22-fid-sensor.pdf|Field devices sensor catalogue
