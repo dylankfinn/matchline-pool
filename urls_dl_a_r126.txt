@@ -50,3 +50,9 @@ Hitachi|https://library.e.abb.com/public/f5b161ff9bfd4e21a63af170b70f70b0/HITACH
 Hitachi|https://new.abb.com/docs/librariesprovider8/air-conditioning-systems/ctlg-hitachi-ivx-standard.pdf|IVX catalog
 Hitachi|https://new.abb.com/docs/librariesprovider8/air-conditioning-systems/lflt-hitachi-set-free-mini4e50d1eec1f463c09537ff0000433538.pdf|Set Free mini leaflet
 Hitachi|https://www.jci-hitachi.com/wp-content/uploads/2018/11/HR-E591T.pdf|HR-E591T
+Kinetics Noise Control|https://sweets.construction.com/swts_content_files/562/562922.pdf|Kinetics Sweets 562922
+Kinetics Noise Control|https://sweets.construction.com/swts_content_files/562/562133.pdf|Kinetics Sweets 562133
+Kinetics Noise Control|https://sweets.construction.com/swts_content_files/562/562388.pdf|Kinetics Sweets 562388
+Kinetics Noise Control|https://inoise.squarespace.com/s/Model-SRH-Spring-and-Neoprene-Isolation-Hanger.pdf|Model SRH hanger
+Design Architectural Heating|https://designarchitecturalheating.com/wp-content/uploads/2010/09/WSB_WLB_install_instrctns.pdf|WSB WLB installation instructions
+Design Architectural Heating|https://designarchitecturalheating.com/wp-content/uploads/2010/09/operating-instructions.pdf|Operating instructions
