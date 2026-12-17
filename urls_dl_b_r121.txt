@@ -159,10 +159,3 @@ GeneralAire|https://impressiveclimate.com/wp-content/uploads/2021/08/Generalaire
 GeneralAire|https://impressiveclimate.com/wp-content/uploads/2021/08/Generalaire-Model-570-Spec-Sheet.pdf|Model 570 spec sheet
 GeneralAire|https://www.sidharvey.com/documents/UNI-22394_Broc.pdf|GeneralAire brochure
 GeneralAire|https://res.cloudinary.com/wholesale-plumbing/image/upload/Documents2/GeneralAire_GF_3200DMM_Catalog.pdf|3200DMM catalog
-Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/ECO_Submittal.pdf|ECO Submittal
-Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/Shop_Prop_Series_Literature.pdf|Shop Prop Series Literature
-Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_da71af8fca3d46f7927c0f59d2726e77.pdf|Airmaster document da71af8f
-Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_f0913aa3eea44970b218b3557b27b2db.pdf|Airmaster document f0913aa3
-Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_4a9846e607db495fbd427de10438cbd5.pdf|Airmaster document 4a9846e6
-Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_9da9ea96d4704a11b25b63e7a0abc547.pdf|Airmaster document 9da9ea96
-Airmaster Fans|https://cdn.shopify.com/s/files/1/0972/5538/files/7e95e8_d9736cd54a5343989b64829773169018.pdf|Airmaster document d9736cd5
