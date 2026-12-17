@@ -23,3 +23,15 @@ KMC Controls|https://www.kmccontrols.com/wp-json/wp/v2/media?per_page=100&mime_t
 KMC Controls|https://www.kmccontrols.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=8
 KMC Controls|https://www.kmccontrols.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=9
 KMC Controls|https://www.kmccontrols.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=10
+Islandaire|https://islandaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Islandaire|https://islandaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Islandaire|https://islandaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Islandaire|https://islandaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+Islandaire|https://islandaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+Islandaire|https://islandaire.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
+A-J Manufacturing Co.|https://www.ajmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+A-J Manufacturing Co.|https://www.ajmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+A-J Manufacturing Co.|https://www.ajmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+A-J Manufacturing Co.|https://www.ajmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+A-J Manufacturing Co.|https://www.ajmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+A-J Manufacturing Co.|https://www.ajmfg.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
