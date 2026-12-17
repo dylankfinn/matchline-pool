@@ -1,0 +1,107 @@
+Reznor|https://archive.org/services/search/v1/scrape?q=title%3Areznor&fields=identifier,title&count=1000
+Magic Aire|https://archive.org/services/search/v1/scrape?q=title%3A%28magicaire%20OR%20%22magic%20aire%22%29&fields=identifier,title&count=1000
+Hitachi|https://archive.org/services/search/v1/scrape?q=title%3Ahitachi%20AND%20title%3A%28conditioner%20OR%20%22heat%20pump%22%20OR%20vrf%20OR%20utopia%20OR%20%22set%20free%22%20OR%20airhome%20OR%20%22air365%22%20OR%20multi%20OR%20ductless%29&fields=identifier,title&count=1000
+Modine|https://archive.org/services/search/v1/scrape?q=title%3Amodine&fields=identifier,title&count=1000
+Mestek|https://archive.org/services/search/v1/scrape?q=title%3Amestek&fields=identifier,title&count=1000
+Sterling|https://archive.org/services/search/v1/scrape?q=title%3Asterling%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Vulcan|https://archive.org/services/search/v1/scrape?q=title%3Avulcan%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Beacon Morris|https://archive.org/services/search/v1/scrape?q=title%3A%22beacon%20morris%22&fields=identifier,title&count=1000
+Airtherm|https://archive.org/services/search/v1/scrape?q=title%3Aairtherm&fields=identifier,title&count=1000
+Slant/Fin|https://archive.org/services/search/v1/scrape?q=title%3A%28slantfin%20OR%20%22slant%20fin%22%29&fields=identifier,title&count=1000
+Markel|https://archive.org/services/search/v1/scrape?q=title%3Amarkel%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Chromalox|https://archive.org/services/search/v1/scrape?q=title%3Achromalox&fields=identifier,title&count=1000
+Indeeco|https://archive.org/services/search/v1/scrape?q=title%3Aindeeco&fields=identifier,title&count=1000
+QMark|https://archive.org/services/search/v1/scrape?q=title%3Aqmark&fields=identifier,title&count=1000
+Berko|https://archive.org/services/search/v1/scrape?q=title%3Aberko&fields=identifier,title&count=1000
+Marley Engineered Products|https://archive.org/services/search/v1/scrape?q=title%3Amarley%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+King Electric|https://archive.org/services/search/v1/scrape?q=title%3A%22king%20electric%22&fields=identifier,title&count=1000
+Groupe ACD / Ouellet|https://archive.org/services/search/v1/scrape?q=title%3Aouellet&fields=identifier,title&count=1000
+Friedrich|https://archive.org/services/search/v1/scrape?q=title%3Afriedrich%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Trane Technologies|https://archive.org/services/search/v1/scrape?q=title%3Atrane&fields=identifier,title&count=1000
+Lennox International|https://archive.org/services/search/v1/scrape?q=title%3Alennox&fields=identifier,title&count=1000
+Johnson Controls (YORK)|https://archive.org/services/search/v1/scrape?q=title%3A%28york%20OR%20%22johnson%20controls%22%29%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Fraser-Johnston|https://archive.org/services/search/v1/scrape?q=title%3A%22fraser%20johnston%22&fields=identifier,title&count=1000
+A. O. Smith (Lochinvar)|https://archive.org/services/search/v1/scrape?q=title%3Alochinvar&fields=identifier,title&count=1000
+Bradford White (Laars)|https://archive.org/services/search/v1/scrape?q=title%3Alaars&fields=identifier,title&count=1000
+Burnham Holdings (Commercial)|https://archive.org/services/search/v1/scrape?q=title%3Aburnham%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Energy Kinetics|https://archive.org/services/search/v1/scrape?q=title%3A%22energy%20kinetics%22&fields=identifier,title&count=1000
+NTI (Northern Thermal Inc.)|https://archive.org/services/search/v1/scrape?q=title%3A%28nti%20AND%20boiler%29&fields=identifier,title&count=1000
+IBC Technologies|https://archive.org/services/search/v1/scrape?q=title%3A%22ibc%22%20AND%20title%3Aboiler&fields=identifier,title&count=1000
+Superior Boiler|https://archive.org/services/search/v1/scrape?q=title%3A%22superior%20boiler%22&fields=identifier,title&count=1000
+Taco Comfort Solutions|https://archive.org/services/search/v1/scrape?q=title%3Ataco%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Caleffi|https://archive.org/services/search/v1/scrape?q=title%3Acaleffi&fields=identifier,title&count=1000
+Honeywell Building Automation|https://archive.org/services/search/v1/scrape?q=title%3Ahoneywell%20AND%20title%3A%28thermostat%20OR%20damper%20OR%20valve%20OR%20actuator%20OR%20controller%20OR%20zone%20OR%20humidifier%20OR%20economizer%20OR%20%22gas%20valve%22%29&fields=identifier,title&count=1000
+Resideo|https://archive.org/services/search/v1/scrape?q=title%3Aresideo&fields=identifier,title&count=1000
+Bacharach|https://archive.org/services/search/v1/scrape?q=title%3Abacharach&fields=identifier,title&count=1000
+DriSteem|https://archive.org/services/search/v1/scrape?q=title%3A%28dristeem%20OR%20%22dri-steem%22%29&fields=identifier,title&count=1000
+Data Aire|https://archive.org/services/search/v1/scrape?q=title%3A%22data%20aire%22&fields=identifier,title&count=1000
+STULZ|https://archive.org/services/search/v1/scrape?q=title%3Astulz&fields=identifier,title&count=1000
+Space-Ray|https://archive.org/services/search/v1/scrape?q=title%3A%28spaceray%20OR%20%22space-ray%22%20OR%20%22space%20ray%22%29&fields=identifier,title&count=1000
+Hart & Cooley|https://archive.org/services/search/v1/scrape?q=title%3A%22hart%20cooley%22&fields=identifier,title&count=1000
+DuraVent|https://archive.org/services/search/v1/scrape?q=title%3Aduravent&fields=identifier,title&count=1000
+GeneralAire|https://archive.org/services/search/v1/scrape?q=title%3Ageneralaire&fields=identifier,title&count=1000
+Maxitrol|https://archive.org/services/search/v1/scrape?q=title%3Amaxitrol&fields=identifier,title&count=1000
+Power Flame Incorporated|https://archive.org/services/search/v1/scrape?q=title%3A%22power%20flame%22&fields=identifier,title&count=1000
+Wayne Combustion Systems|https://archive.org/services/search/v1/scrape?q=title%3Awayne%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Airmaster Fans|https://archive.org/services/search/v1/scrape?q=title%3Aairmaster&fields=identifier,title&count=1000
+Canarm|https://archive.org/services/search/v1/scrape?q=title%3Acanarm&fields=identifier,title&count=1000
+Air-King Limited|https://archive.org/services/search/v1/scrape?q=title%3A%22air%20king%22&fields=identifier,title&count=1000
+Loren Cook Company|https://archive.org/services/search/v1/scrape?q=title%3A%22loren%20cook%22&fields=identifier,title&count=1000
+Woods Fans|https://archive.org/services/search/v1/scrape?q=title%3Awoods%20AND%20title%3Afan&fields=identifier,title&count=1000
+Baltimore Aircoil Company|https://archive.org/services/search/v1/scrape?q=title%3A%22baltimore%20aircoil%22&fields=identifier,title&count=1000
+Cambridge Engineering|https://archive.org/services/search/v1/scrape?q=title%3Acambridge%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Zehnder Rittling|https://archive.org/services/search/v1/scrape?q=title%3A%28rittling%20OR%20zehnder%29&fields=identifier,title&count=1000
+DESA LLC|https://archive.org/services/search/v1/scrape?q=title%3Adesa%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Dust Free|https://archive.org/services/search/v1/scrape?q=title%3A%22dust%20free%22&fields=identifier,title&count=1000
+Systemair (incl. Fantech)|https://archive.org/services/search/v1/scrape?q=title%3A%28fantech%20OR%20systemair%29&fields=identifier,title&count=1000
+Marvair|https://archive.org/services/search/v1/scrape?q=title%3Amarvair&fields=identifier,title&count=1000
+Copeland (Vilter)|https://archive.org/services/search/v1/scrape?q=title%3A%28copeland%20OR%20vilter%29%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Delta Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22delta%20controls%22&fields=identifier,title&count=1000
+Distech Controls|https://archive.org/services/search/v1/scrape?q=title%3Adistech&fields=identifier,title&count=1000
+Schneider Electric (Buildings)|https://archive.org/services/search/v1/scrape?q=title%3Aschneider%20AND%20title%3A%28thermostat%20OR%20controller%20OR%20hvac%20OR%20valve%20OR%20actuator%20OR%20%22smartx%22%20OR%20viconics%29&fields=identifier,title&count=1000
+Setra Systems|https://archive.org/services/search/v1/scrape?q=title%3Asetra&fields=identifier,title&count=1000
+Vaisala|https://archive.org/services/search/v1/scrape?q=title%3Avaisala&fields=identifier,title&count=1000
+Bray International|https://archive.org/services/search/v1/scrape?q=title%3Abray%20AND%20title%3A%28valve%20OR%20actuator%29&fields=identifier,title&count=1000
+Griswold Controls|https://archive.org/services/search/v1/scrape?q=title%3Agriswold%20AND%20title%3Avalve&fields=identifier,title&count=1000
+Crane Pumps & Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22crane%20pumps%22&fields=identifier,title&count=1000
+Tsurumi Pump|https://archive.org/services/search/v1/scrape?q=title%3Atsurumi&fields=identifier,title&count=1000
+Smith & Loveless|https://archive.org/services/search/v1/scrape?q=title%3A%22smith%20loveless%22&fields=identifier,title&count=1000
+KSB|https://archive.org/services/search/v1/scrape?q=title%3Aksb%20AND%20title%3Apump&fields=identifier,title&count=1000
+Flowserve|https://archive.org/services/search/v1/scrape?q=title%3Aflowserve&fields=identifier,title&count=1000
+Sulzer|https://archive.org/services/search/v1/scrape?q=title%3Asulzer%20AND%20title%3Apump&fields=identifier,title&count=1000
+Nidec Motor Corporation|https://archive.org/services/search/v1/scrape?q=title%3A%28nidec%20OR%20%22us%20motors%22%29&fields=identifier,title&count=1000
+Dantherm Group|https://archive.org/services/search/v1/scrape?q=title%3Adantherm&fields=identifier,title&count=1000
+Ambi-Rad|https://archive.org/services/search/v1/scrape?q=title%3Aambirad&fields=identifier,title&count=1000
+Galletti|https://archive.org/services/search/v1/scrape?q=title%3Agalletti&fields=identifier,title&count=1000
+Mainstream Engineering / Mainstream fan arrays|https://archive.org/services/search/v1/scrape?q=title%3A%22mainstream%20engineering%22&fields=identifier,title&count=1000
+Nederman|https://archive.org/services/search/v1/scrape?q=title%3Anederman&fields=identifier,title&count=1000
+EBAC Industrial Products|https://archive.org/services/search/v1/scrape?q=title%3Aebac&fields=identifier,title&count=1000
+Dri-Eaz (Legend Brands)|https://archive.org/services/search/v1/scrape?q=title%3A%28%22dri-eaz%22%20OR%20drieaz%29&fields=identifier,title&count=1000
+Weksler Instruments|https://archive.org/services/search/v1/scrape?q=title%3Aweksler&fields=identifier,title&count=1000
+Ashcroft|https://archive.org/services/search/v1/scrape?q=title%3Aashcroft&fields=identifier,title&count=1000
+Sensidyne|https://archive.org/services/search/v1/scrape?q=title%3Asensidyne&fields=identifier,title&count=1000
+WAGO|https://archive.org/services/search/v1/scrape?q=title%3Awago&fields=identifier,title&count=1000
+Eaton|https://archive.org/services/search/v1/scrape?q=title%3Aeaton%20AND%20title%3A%28drive%20OR%20hvac%20OR%20vfd%20OR%20starter%29&fields=identifier,title&count=1000
+Contemporary Controls|https://archive.org/services/search/v1/scrape?q=title%3A%22contemporary%20controls%22&fields=identifier,title&count=1000
+OJ Electronics|https://archive.org/services/search/v1/scrape?q=title%3A%22oj%20electronics%22&fields=identifier,title&count=1000
+EnOcean|https://archive.org/services/search/v1/scrape?q=title%3Aenocean&fields=identifier,title&count=1000
+Kawasaki Heavy Industries|https://archive.org/services/search/v1/scrape?q=title%3Akawasaki%20AND%20title%3A%28chiller%20OR%20absorption%29&fields=identifier,title&count=1000
+Hidrostal North America|https://archive.org/services/search/v1/scrape?q=title%3Ahidrostal&fields=identifier,title&count=1000
+Vortec|https://archive.org/services/search/v1/scrape?q=title%3Avortec%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Movex|https://archive.org/services/search/v1/scrape?q=title%3Amovex&fields=identifier,title&count=1000
+Envira-North Systems|https://archive.org/services/search/v1/scrape?q=title%3A%28envira%20OR%20%22altra-air%22%29&fields=identifier,title&count=1000
+Kinetics Noise Control|https://archive.org/services/search/v1/scrape?q=title%3A%22kinetics%20noise%22&fields=identifier,title&count=1000
+Pate Company|https://archive.org/services/search/v1/scrape?q=title%3A%22pate%20company%22&fields=identifier,title&count=1000
+Aero Tech Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3A%22aero%20tech%22%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Kampmann|https://archive.org/services/search/v1/scrape?q=title%3Akampmann&fields=identifier,title&count=1000
+Engineered Air|https://archive.org/services/search/v1/scrape?q=title%3A%22engineered%20air%22&fields=identifier,title&count=1000
+Jaga|https://archive.org/services/search/v1/scrape?q=title%3Ajaga%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Airius|https://archive.org/services/search/v1/scrape?q=title%3Aairius&fields=identifier,title&count=1000
+Pottorff|https://archive.org/services/search/v1/scrape?q=title%3Apottorff&fields=identifier,title&count=1000
+Eurovac|https://archive.org/services/search/v1/scrape?q=title%3Aeurovac&fields=identifier,title&count=1000
+Panasonic (HVAC)|https://archive.org/services/search/v1/scrape?q=title%3Apanasonic%20AND%20title%3A%28ventilation%20OR%20%22whisper%22%20OR%20%22fan%22%20OR%20conditioner%20OR%20%22heat%20pump%22%20OR%20ductless%29&fields=identifier,title&count=1000
+Hisense HVAC|https://archive.org/services/search/v1/scrape?q=title%3Ahisense%20AND%20title%3A%28conditioner%20OR%20%22heat%20pump%22%20OR%20vrf%20OR%20ductless%20OR%20split%29&fields=identifier,title&count=1000
+Schwank|https://archive.org/services/search/v1/scrape?q=title%3Aschwank&fields=identifier,title&count=1000
+Unilux|https://archive.org/services/search/v1/scrape?q=title%3Aunilux%20AND%20title%3A%28heater%20OR%20boiler%20OR%20fan%20OR%20conditioner%20OR%20pump%20OR%20coil%20OR%20chiller%20OR%20furnace%20OR%20ventilator%20OR%20humidifier%20OR%20thermostat%20OR%20damper%20OR%20radiator%20OR%20heating%20OR%20hvac%20OR%20burner%20OR%20controller%20OR%20valve%20OR%20dehumidifier%20OR%20exhaust%20OR%20blower%20OR%20tower%29&fields=identifier,title&count=1000
+Mars Air Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22mars%20air%22&fields=identifier,title&count=1000
+Multi-Aqua|https://archive.org/services/search/v1/scrape?q=title%3A%22multi-aqua%22&fields=identifier,title&count=1000
