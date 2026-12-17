@@ -143,3 +143,15 @@ Teikoku USA|https://archive.org/services/search/v1/scrape?q=title%3Ateikoku&fiel
 Tongdy Control Technology|https://archive.org/services/search/v1/scrape?q=title%3Atongdy&fields=identifier,title&count=1000
 Linea ModWerks|https://archive.org/services/search/v1/scrape?q=title%3Amodwerks&fields=identifier,title&count=1000
 SPX Technologies (HVAC segment)|https://archive.org/services/search/v1/scrape?q=title%3Amarley%20AND%20title%3A%22cooling%20tower%22&fields=identifier,title&count=1000
+Bravo (mini split brand)|https://archive.org/services/search/v1/scrape?q=title%3Abravo%20AND%20title%3A%28conditioner%20OR%20split%20OR%20pump%29&fields=identifier,title&count=1000
+Olmo|https://archive.org/services/search/v1/scrape?q=title%3Aolmo%20AND%20title%3A%28conditioner%20OR%20split%20OR%20pump%29&fields=identifier,title&count=1000
+Mits Airconditioning|https://archive.org/services/search/v1/scrape?q=title%3Amits%20AND%20title%3A%28conditioner%20OR%20split%29&fields=identifier,title&count=1000
+Jetson|https://archive.org/services/search/v1/scrape?q=title%3Ajetson%20AND%20title%3A%28chiller%20OR%20chillers%29&fields=identifier,title&count=1000
+Discflo Pumps|https://archive.org/services/search/v1/scrape?q=title%3Adiscflo&fields=identifier,title&count=1000
+Vertiflo Pump|https://archive.org/services/search/v1/scrape?q=title%3Avertiflo&fields=identifier,title&count=1000
+Freudenberg Filtration Technologies|https://archive.org/services/search/v1/scrape?q=title%3Aviledon&fields=identifier,title&count=1000
+Freudenberg Filtration Technologies|https://archive.org/services/search/v1/scrape?q=title%3Afreudenberg%20AND%20title%3A%28filter%20OR%20filters%20OR%20filtration%29&fields=identifier,title&count=1000
+EvapTech|https://archive.org/services/search/v1/scrape?q=title%3Aevaptech&fields=identifier,title&count=1000
+Tasseron Sensors & Controls|https://archive.org/services/search/v1/scrape?q=title%3Atasseron&fields=identifier,title&count=1000
+HeatLink Group|https://archive.org/services/search/v1/scrape?q=title%3Aheatlink&fields=identifier,title&count=1000
+Propak Systems|https://archive.org/services/search/v1/scrape?q=title%3Apropak%20AND%20title%3A%28hvac%20OR%20rooftop%20OR%20unit%29&fields=identifier,title&count=1000
