@@ -54,3 +54,9 @@ Cielo (controls)|https://s3.amazonaws.com/s3.supplyhouse.com/product_files/Cielo
 Accurate Perforating|https://accurateperforating.com/sites/default/files/2025-04/accurate_perforating_brochure_1-compressed.pdf|Accurate Perforating brochure
 Accurate Perforating|https://www.accurateperforating.com/sites/default/files/Architectural%20Applications.pdf|Architectural Applications
 Gofog|https://www.hts.com/wp-content/uploads/2019/03/GoFog_Catalog-3.pdf|GoFog Catalog
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-rs-brochure-en-rt.pdf|Condair RS brochure (UK)
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-rs-installation-manual-en-pf.pdf|Condair RS installation manual (UK)
+Condair Group (Nortec)|https://www.condair.co.uk/m/0/condair-rs-operation-manual-en-pf.pdf|Condair RS operation manual (UK)
+Condair Group (Nortec)|https://www.condairgroup.com/m/0/pro-rs-en-240709.pdf|Condair RS product sheet (group)
+IBC Technologies|https://parcelsfolder.portlandmaine.gov/Files/013/013%20%20E003/HVAC%20Permits/2.%20Documents/Installation%20Manual%20SL_20-115_G2_Installation.pdf|SL 20-115 G2 installation manual
+IBC Technologies|https://res.cloudinary.com/dzhpkjoqj/IBC/Quick_start_85_115_160_199_yoim53.pdf|Quick start 85/115/160/199
