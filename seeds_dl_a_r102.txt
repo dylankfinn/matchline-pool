@@ -1,0 +1,8 @@
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=5
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=6
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=7
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=8
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=9
+UV Resources|https://www.uvresources.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=10
