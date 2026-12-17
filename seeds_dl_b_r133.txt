@@ -1,0 +1,58 @@
+Maxitrol|https://archive.org/services/search/v1/scrape?q=title%3Amaxitrol&fields=identifier,title&count=1000
+Drake Refrigeration, Inc.|https://archive.org/services/search/v1/scrape?q=title%3A%22drake%20refrigeration%22&fields=identifier,title&count=1000
+Cielo (controls)|https://archive.org/services/search/v1/scrape?q=title%3Acielo%20AND%20title%3A%28thermostat%20OR%20breez%20OR%20smart%29&fields=identifier,title&count=1000
+Carver Pump Company|https://archive.org/services/search/v1/scrape?q=title%3A%22carver%20pump%22&fields=identifier,title&count=1000
+Minco|https://archive.org/services/search/v1/scrape?q=title%3Aminco%20AND%20title%3A%28heater%20OR%20sensor%29&fields=identifier,title&count=1000
+CoolIT Systems|https://archive.org/services/search/v1/scrape?q=title%3Acoolit&fields=identifier,title&count=1000
+Calcana Infrared|https://archive.org/services/search/v1/scrape?q=title%3Acalcana&fields=identifier,title&count=1000
+Airmaster Fans|https://archive.org/services/search/v1/scrape?q=title%3Aairmaster%20AND%20title%3Afan&fields=identifier,title&count=1000
+AB Regin|https://archive.org/services/search/v1/scrape?q=title%3Aregin&fields=identifier,title&count=1000
+Cold Shot Chillers|https://archive.org/services/search/v1/scrape?q=title%3A%22cold%20shot%22&fields=identifier,title&count=1000
+GeneralAire|https://archive.org/services/search/v1/scrape?q=title%3Ageneralaire%20OR%20title%3A%22general%20aire%22&fields=identifier,title&count=1000
+Rotork|https://archive.org/services/search/v1/scrape?q=title%3Arotork&fields=identifier,title&count=1000
+Van-Packer|https://archive.org/services/search/v1/scrape?q=title%3A%22van-packer%22%20OR%20title%3Avanpacker&fields=identifier,title&count=1000
+Poolpak|https://archive.org/services/search/v1/scrape?q=title%3Apoolpak&fields=identifier,title&count=1000
+Unilux|https://archive.org/services/search/v1/scrape?q=title%3Aunilux%20AND%20title%3Aboiler&fields=identifier,title&count=1000
+Aspen Fan Coils|https://archive.org/services/search/v1/scrape?q=title%3Aaspen%20AND%20title%3Acoil&fields=identifier,title&count=1000
+Galletti|https://archive.org/services/search/v1/scrape?q=title%3Agalletti&fields=identifier,title&count=1000
+Purmo (Purmo USA / QHT)|https://archive.org/services/search/v1/scrape?q=title%3Apurmo&fields=identifier,title&count=1000
+Shoemaker Manufacturing|https://archive.org/services/search/v1/scrape?q=title%3Ashoemaker%20AND%20title%3A%28diffuser%20OR%20grille%20OR%20register%29&fields=identifier,title&count=1000
+Lumalier|https://archive.org/services/search/v1/scrape?q=title%3Alumalier&fields=identifier,title&count=1000
+Evergreen UV|https://archive.org/services/search/v1/scrape?q=title%3A%22evergreen%20uv%22&fields=identifier,title&count=1000
+Miura|https://archive.org/services/search/v1/scrape?q=title%3Amiura%20AND%20title%3Aboiler&fields=identifier,title&count=1000
+Hermetic-Pumps|https://archive.org/services/search/v1/scrape?q=title%3A%22hermetic%20pumps%22%20OR%20title%3A%22hermetic-pumps%22&fields=identifier,title&count=1000
+Peerless Industrial Group|https://archive.org/services/search/v1/scrape?q=title%3Apeerless%20AND%20title%3A%28boiler%20OR%20pump%29&fields=identifier,title&count=1000
+Powrmatic|https://archive.org/services/search/v1/scrape?q=title%3Apowrmatic&fields=identifier,title&count=1000
+Sussman Electric Boilers|https://archive.org/services/search/v1/scrape?q=title%3Asussman&fields=identifier,title&count=1000
+Resideo|https://archive.org/services/search/v1/scrape?q=title%3Aresideo&fields=identifier,title&count=1000
+Resideo|https://archive.org/services/search/v1/scrape?q=title%3Ahoneywell%20AND%20title%3A%28thermostat%20OR%20zone%20OR%20damper%20OR%20humidifier%20OR%20aquastat%20OR%20%22gas%20valve%22%20OR%20%22zone%20valve%22%20OR%20%22air%20cleaner%22%20OR%20ventilator%29&fields=identifier,title&count=1000
+Acutherm|https://archive.org/services/search/v1/scrape?q=title%3Aacutherm&fields=identifier,title&count=1000
+Babcock Wanson|https://archive.org/services/search/v1/scrape?q=title%3A%22babcock%20wanson%22&fields=identifier,title&count=1000
+Mason Industries|https://archive.org/services/search/v1/scrape?q=title%3A%22mason%20industries%22&fields=identifier,title&count=1000
+Security Chimneys|https://archive.org/services/search/v1/scrape?q=title%3A%22security%20chimneys%22%20OR%20title%3Asecuritychimneys&fields=identifier,title&count=1000
+Whalen Company|https://archive.org/services/search/v1/scrape?q=title%3Awhalen%20AND%20title%3A%28heat%20pump%20OR%20fan%20coil%20OR%20vertical%29&fields=identifier,title&count=1000
+AlorAir|https://archive.org/services/search/v1/scrape?q=title%3Aaloraire%20OR%20title%3Aalorair&fields=identifier,title&count=1000
+Cooper & Hunter|https://archive.org/services/search/v1/scrape?q=title%3A%22cooper%20%26%20hunter%22%20OR%20title%3A%22cooper%20and%20hunter%22%20OR%20title%3A%22cooper%20hunter%22&fields=identifier,title&count=1000
+ATH / HydroTherm|https://archive.org/services/search/v1/scrape?q=title%3Ahydrotherm&fields=identifier,title&count=1000
+Sulzer|https://archive.org/services/search/v1/scrape?q=title%3Asulzer%20AND%20title%3Apump&fields=identifier,title&count=1000
+Fr. Sauter AG|https://archive.org/services/search/v1/scrape?q=title%3Asauter%20AND%20title%3A%28controller%20OR%20valve%20OR%20actuator%20OR%20ey%20OR%20flexotron%29&fields=identifier,title&count=1000
+Griswold Controls|https://archive.org/services/search/v1/scrape?q=title%3Agriswold%20AND%20title%3A%28valve%20OR%20controls%29&fields=identifier,title&count=1000
+Air-King Limited|https://archive.org/services/search/v1/scrape?q=title%3A%22air%20king%22%20OR%20title%3A%22air-king%22&fields=identifier,title&count=1000
+Bray International|https://archive.org/services/search/v1/scrape?q=title%3Abray%20AND%20title%3A%28valve%20OR%20actuator%29&fields=identifier,title&count=1000
+OJ Electronics|https://archive.org/services/search/v1/scrape?q=title%3A%22oj%20electronics%22%20OR%20title%3A%22oj%20microline%22&fields=identifier,title&count=1000
+Energy Kinetics|https://archive.org/services/search/v1/scrape?q=title%3A%22energy%20kinetics%22%20OR%20title%3A%22system%202000%22&fields=identifier,title&count=1000
+Stiebel Eltron|https://archive.org/services/search/v1/scrape?q=title%3A%22stiebel%20eltron%22%20OR%20title%3Astiebel&fields=identifier,title&count=1000
+Sensidyne|https://archive.org/services/search/v1/scrape?q=title%3Asensidyne&fields=identifier,title&count=1000
+SJE Inc.|https://archive.org/services/search/v1/scrape?q=title%3Asje%20OR%20title%3A%22sje-rhombus%22&fields=identifier,title&count=1000
+Kooltronic|https://archive.org/services/search/v1/scrape?q=title%3Akooltronic&fields=identifier,title&count=1000
+Multi-Aqua|https://archive.org/services/search/v1/scrape?q=title%3A%22multi-aqua%22%20OR%20title%3Amultiaqua&fields=identifier,title&count=1000
+Proco Products|https://archive.org/services/search/v1/scrape?q=title%3Aproco%20AND%20title%3A%28joint%20OR%20expansion%20OR%20connector%29&fields=identifier,title&count=1000
+Ductmate Industries|https://archive.org/services/search/v1/scrape?q=title%3Aductmate&fields=identifier,title&count=1000
+Kruger Ventilation Industries|https://archive.org/services/search/v1/scrape?q=title%3Akruger%20AND%20title%3Afan&fields=identifier,title&count=1000
+Blue Box Group|https://archive.org/services/search/v1/scrape?q=title%3A%22blue%20box%22%20AND%20title%3A%28chiller%20OR%20heat%20pump%29&fields=identifier,title&count=1000
+Prolon Controls|https://archive.org/services/search/v1/scrape?q=title%3Aprolon&fields=identifier,title&count=1000
+Price Pump Company|https://archive.org/services/search/v1/scrape?q=title%3A%22price%20pump%22&fields=identifier,title&count=1000
+Hidrostal North America|https://archive.org/services/search/v1/scrape?q=title%3Ahidrostal&fields=identifier,title&count=1000
+Sentry Air Systems|https://archive.org/services/search/v1/scrape?q=title%3A%22sentry%20air%22&fields=identifier,title&count=1000
+Donaldson Torit|https://archive.org/services/search/v1/scrape?q=title%3Atorit%20OR%20title%3A%22donaldson%22%20AND%20title%3A%28collector%20OR%20filter%29&fields=identifier,title&count=1000
+Berner International Corp|https://archive.org/services/search/v1/scrape?q=title%3Aberner%20AND%20title%3A%28air%20curtain%20OR%20door%29&fields=identifier,title&count=1000
