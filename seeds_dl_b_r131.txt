@@ -1,0 +1,51 @@
+Dwyer Instruments|https://archive.org/services/search/v1/scrape?q=title%3Adwyer&fields=identifier,title&count=1000
+Badger Meter|https://archive.org/services/search/v1/scrape?q=title%3A%22badger%20meter%22&fields=identifier,title&count=1000
+WIKA|https://archive.org/services/search/v1/scrape?q=title%3Awika&fields=identifier,title&count=1000
+Trerice|https://archive.org/services/search/v1/scrape?q=title%3Atrerice&fields=identifier,title&count=1000
+TLV|https://archive.org/services/search/v1/scrape?q=title%3Atlv%20AND%20title%3A%28steam%20OR%20trap%20OR%20valve%29&fields=identifier,title&count=1000
+Velan|https://archive.org/services/search/v1/scrape?q=title%3Avelan&fields=identifier,title&count=1000
+Veris Industries|https://archive.org/services/search/v1/scrape?q=title%3Averis%20AND%20title%3A%28sensor%20OR%20transducer%20OR%20meter%20OR%20transmitter%29&fields=identifier,title&count=1000
+Functional Devices|https://archive.org/services/search/v1/scrape?q=title%3A%22functional%20devices%22&fields=identifier,title&count=1000
+Greystone Energy Systems|https://archive.org/services/search/v1/scrape?q=title%3Agreystone%20AND%20title%3A%28sensor%20OR%20transmitter%20OR%20detector%29&fields=identifier,title&count=1000
+Macurco (Aerionic)|https://archive.org/services/search/v1/scrape?q=title%3Amacurco&fields=identifier,title&count=1000
+Det-Tronics|https://archive.org/services/search/v1/scrape?q=title%3Adettronics%20OR%20title%3A%22det%20tronics%22&fields=identifier,title&count=1000
+Dent Instruments|https://archive.org/services/search/v1/scrape?q=title%3A%22dent%20instruments%22&fields=identifier,title&count=1000
+TSI Incorporated|https://archive.org/services/search/v1/scrape?q=title%3Atsi%20AND%20title%3A%28velocicalc%20OR%20anemometer%20OR%20monitor%20OR%20meter%20OR%20hood%20OR%20dusttrak%20OR%20q-trak%29&fields=identifier,title&count=1000
+Staco Energy|https://archive.org/services/search/v1/scrape?q=title%3Astaco&fields=identifier,title&count=1000
+Yaskawa (HVAC drives)|https://archive.org/services/search/v1/scrape?q=title%3Ayaskawa%20AND%20title%3A%28hvac%20OR%20drive%20OR%20inverter%20OR%20z1000%20OR%20e7%29&fields=identifier,title&count=1000
+Rittal|https://archive.org/services/search/v1/scrape?q=title%3Arittal%20AND%20title%3A%28cooling%20OR%20conditioner%20OR%20chiller%20OR%20climate%29&fields=identifier,title&count=1000
+nVent (Hoffman)|https://archive.org/services/search/v1/scrape?q=title%3Ahoffman%20AND%20title%3A%28cooling%20OR%20conditioner%20OR%20enclosure%29&fields=identifier,title&count=1000
+Ebara Pumps Americas|https://archive.org/services/search/v1/scrape?q=title%3Aebara%20AND%20title%3Apump&fields=identifier,title&count=1000
+SPP Pumps|https://archive.org/services/search/v1/scrape?q=title%3A%22spp%20pumps%22&fields=identifier,title&count=1000
+Buffalo Pumps (Air & Liquid Systems)|https://archive.org/services/search/v1/scrape?q=title%3A%22buffalo%20pumps%22&fields=identifier,title&count=1000
+Wanner Engineering (Hydra-Cell)|https://archive.org/services/search/v1/scrape?q=title%3A%22hydra%20cell%22&fields=identifier,title&count=1000
+L.B. White Company|https://archive.org/services/search/v1/scrape?q=title%3A%22lb%20white%22%20OR%20title%3A%22l.b.%20white%22&fields=identifier,title&count=1000
+Zonex Systems|https://archive.org/services/search/v1/scrape?q=title%3Azonex&fields=identifier,title&count=1000
+Applied Comfort Products|https://archive.org/services/search/v1/scrape?q=title%3A%22applied%20comfort%22&fields=identifier,title&count=1000
+Thermal Care, Inc.|https://archive.org/services/search/v1/scrape?q=title%3A%22thermal%20care%22&fields=identifier,title&count=1000
+Desiccant Rotors International|https://archive.org/services/search/v1/scrape?q=title%3A%22desiccant%20rotors%22&fields=identifier,title&count=1000
+Weir Pump and Valve Solutions|https://archive.org/services/search/v1/scrape?q=title%3Aweir%20AND%20title%3A%28pump%20OR%20valve%29&fields=identifier,title&count=1000
+Columbia Boiler Company|https://archive.org/services/search/v1/scrape?q=title%3A%22columbia%20boiler%22&fields=identifier,title&count=1000
+Parker Boiler Co.|https://archive.org/services/search/v1/scrape?q=title%3A%22parker%20boiler%22&fields=identifier,title&count=1000
+Sellers Boiler|https://archive.org/services/search/v1/scrape?q=title%3A%22sellers%20boiler%22&fields=identifier,title&count=1000
+Smith Cast Iron Boilers|https://archive.org/services/search/v1/scrape?q=title%3A%22smith%20cast%20iron%22%20OR%20title%3A%22smith%20boiler%22&fields=identifier,title&count=1000
+Hydromx|https://archive.org/services/search/v1/scrape?q=title%3Ahydromx&fields=identifier,title&count=1000
+Ushio America (Care222 far-UVC)|https://archive.org/services/search/v1/scrape?q=title%3Aushio%20AND%20title%3A%28care222%20OR%20uv%20OR%20lamp%29&fields=identifier,title&count=1000
+Kieback&Peter|https://archive.org/services/search/v1/scrape?q=title%3Akieback&fields=identifier,title&count=1000
+Intesis (HMS Networks)|https://archive.org/services/search/v1/scrape?q=title%3Aintesis%20OR%20title%3Aintesisbox&fields=identifier,title&count=1000
+Loytec|https://archive.org/services/search/v1/scrape?q=title%3Aloytec&fields=identifier,title&count=1000
+iSMA Controlli|https://archive.org/services/search/v1/scrape?q=title%3Aisma%20AND%20title%3Acontrolli&fields=identifier,title&count=1000
+Thermokon Sensortechnik|https://archive.org/services/search/v1/scrape?q=title%3Athermokon&fields=identifier,title&count=1000
+SE-Elektronic|https://archive.org/services/search/v1/scrape?q=title%3A%22se-elektronic%22%20OR%20title%3A%22se%20elektronic%22&fields=identifier,title&count=1000
+Eliwell|https://archive.org/services/search/v1/scrape?q=title%3Aeliwell&fields=identifier,title&count=1000
+Carlin Combustion Technology|https://archive.org/services/search/v1/scrape?q=title%3Acarlin%20AND%20title%3A%28burner%20OR%20combustion%20OR%20control%29&fields=identifier,title&count=1000
+Elbi of America|https://archive.org/services/search/v1/scrape?q=title%3Aelbi&fields=identifier,title&count=1000
+Niles Steel Tank|https://archive.org/services/search/v1/scrape?q=title%3A%22niles%20steel%22&fields=identifier,title&count=1000
+Hager Group|https://archive.org/services/search/v1/scrape?q=title%3Ahager%20AND%20title%3A%28thermostat%20OR%20control%20OR%20heating%29&fields=identifier,title&count=1000
+Northern Heat Pump|https://archive.org/services/search/v1/scrape?q=title%3A%22northern%20heat%20pump%22&fields=identifier,title&count=1000
+Air Performance|https://archive.org/services/search/v1/scrape?q=title%3A%22air%20performance%22%20AND%20title%3Afan&fields=identifier,title&count=1000
+Durkeesox|https://archive.org/services/search/v1/scrape?q=title%3Adurkeesox%20OR%20title%3Aductsox&fields=identifier,title&count=1000
+Mee Industries|https://archive.org/services/search/v1/scrape?q=title%3A%22mee%20industries%22%20OR%20title%3Ameefog&fields=identifier,title&count=1000
+Viega|https://archive.org/services/search/v1/scrape?q=title%3Aviega%20AND%20title%3A%28radiant%20OR%20heating%20OR%20manifold%20OR%20propress%20OR%20pex%29&fields=identifier,title&count=1000
+Tecogen|https://archive.org/services/search/v1/scrape?q=title%3Atecogen&fields=identifier,title&count=1000
+Staco Energy|https://archive.org/services/search/v1/scrape?q=title%3A%22staco%20energy%22&fields=identifier,title&count=1000
