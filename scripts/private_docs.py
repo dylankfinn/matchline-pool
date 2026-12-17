@@ -37,10 +37,33 @@ CONTENT_RULES = [
     ("email printout", r"^\s*gmail\s*[-\u2013]|^\s*from:.*\n\s*(sent|date):.*\n\s*to:"),
     ("tax form", r"request\s+for\s+taxpayer\s+identification"),
     ("payment form", r"credit\s+card\s+(number|authori[sz]ation)"),
+    # A filled-in submittal transmittal (dated, for a named project or job):
+    # one contractor's job paperwork, e.g. archive.org copies of old submittals.
+    ("job transmittal", r"\btransmittal\b[\s\S]{0,3000}\bdate\s*:\s*\d{1,2}/\d{1,2}/\d{2,4}[\s\S]{0,3000}\b(project|job)\s*:\s*\S"),
+    ("job transmittal", r"\btransmittal\b[\s\S]{0,3000}\b(project|job)\s*:\s*\S[\s\S]{0,3000}\bdate\s*:\s*\d{1,2}/\d{1,2}/\d{2,4}"),
     ("order paperwork", r"\b(purchase\s+order|sales\s+order|invoice|order\s+acknowledge?ment|packing\s+slip)\b[\s\S]{0,4000}\bship\s*to\b"),
     ("order paperwork", r"\bship\s*to\b[\s\S]{0,4000}\b(purchase\s+order|sales\s+order|invoice|order\s+acknowledge?ment|packing\s+slip)\b"),
 ]
 _CONTENT = [(why, re.compile(p, re.I | re.M)) for why, p in CONTENT_RULES]
+
+
+# Files found by hand whose names give nothing away: (release tag, asset name)
+# and their source URLs, so fetch.py never downloads them again and purge
+# deletes them.
+BLOCKED = {
+    # Compu-Aire: a 2012 contractor submittal transmittal for a named job.
+    ("pool-compu-aire", "Specs__749691.pdf"),
+    ("pool-compu-aire", "Specs__7444532.pdf"),
+}
+BLOCKED_URLS = {
+    "https://archive.org/download/manualzz-id-749691/749691.pdf",
+    "https://archive.org/download/manualzilla-id-7444532/7444532.pdf",
+}
+
+
+def blocked(tag="", asset="", url=""):
+    base = re.sub(r"--\d+$", "", tag or "")
+    return (base, asset) in BLOCKED or (url or "") in BLOCKED_URLS
 
 
 def private_reason(name, text=""):

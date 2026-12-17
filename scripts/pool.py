@@ -22,7 +22,7 @@ in a slug, so a part tag can't clash with another maker's tag.
 """
 import shutil, datetime, hashlib, json, os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from private_docs import private_reason, private_content
+from private_docs import private_reason, private_content, blocked
 
 RATE_RE = re.compile(r"rate limit|secondary rate|abuse detection", re.I)
 WAITED = [0]  # seconds spent waiting for GitHub's rate limit this run
@@ -217,7 +217,8 @@ def publish(out_dir):
             src = os.path.join(out_dir, maker_dir, e["file"])
             if not os.path.isfile(src) or e["u"] in have_urls:
                 continue
-            why = private_reason(e["file"], e.get("text", "")) or private_content(src)
+            why = (private_reason(e["file"], e.get("text", "")) or ("flagged by hand" if blocked(url=e["u"]) else "")
+                   or private_content(src))
             if why:
                 print(f"  {maker}: not publishing {e['file']}: private paperwork ({why})")
                 continue
@@ -400,12 +401,14 @@ def purge(dry_run=False):
     removed = 0
     for rel in all_releases():
         tag = rel["tag_name"]
+        def why(name):
+            return private_reason(name.split("__", 1)[-1]) or ("flagged by hand" if blocked(tag, name) else "")
         bad = {a["name"]: a["id"] for a in rel.get("assets", [])
-               if a["name"] != "_manifest.json" and private_reason(a["name"].split("__", 1)[-1])}
+               if a["name"] != "_manifest.json" and why(a["name"])}
         if not bad:
             continue
         for name in sorted(bad):
-            print(f"  {tag}: {name} ({private_reason(name.split('__', 1)[-1])})")
+            print(f"  {tag}: {name} ({why(name)})")
         if dry_run:
             removed += len(bad)
             continue

@@ -9,7 +9,7 @@ out/_report.csv with every URL's status. Public pages only, no logins.
 import csv, html, json, os, re, sys, threading, time, urllib.parse, urllib.request, urllib.robotparser, zlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from private_docs import private_reason, private_content
+from private_docs import private_reason, private_content, blocked
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 OUT = "out"
@@ -352,7 +352,7 @@ def download(maker, urls, report):
             name = base + ".pdf"
         # Customer paperwork a maker left in its public media (order emails,
         # POs, invoices, quotes, tax or card forms) never goes in the pool.
-        why = private_reason(name, t) or private_reason(file_name(u))
+        why = private_reason(name, t) or private_reason(file_name(u)) or ("flagged by hand" if blocked(url=u) else "")
         if why:
             report.append([maker, u, "pdf", f"skipped: private paperwork ({why})", 0])
             continue
