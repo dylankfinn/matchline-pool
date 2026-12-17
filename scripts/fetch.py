@@ -186,6 +186,29 @@ def allowed(u):
 # English (or unmarked) PDF's /content link, named after its file name.
 KHUB_LIST = re.compile(r"/api/khub/documents/?$")
 
+# A public WordPress media list (e.g. a rep's site:
+# https://<site>/wp-json/wp/v2/media?search=<maker>&mime_type=application/pdf&per_page=100)
+# is JSON, not HTML: add every PDF in it (source_url) with its title.
+WP_MEDIA = re.compile(r"/wp-json/wp/v2/media/?$")
+
+def wp_media(body, found):
+    try:
+        items = json.loads(body)
+    except ValueError:
+        return 0
+    n = 0
+    for it in items if isinstance(items, list) else []:
+        if not isinstance(it, dict):
+            continue
+        u = str(it.get("source_url") or "")
+        if not u.startswith("http") or not urllib.parse.urlparse(u).path.lower().endswith(".pdf"):
+            continue
+        t = it.get("title")
+        t = t.get("rendered", "") if isinstance(t, dict) else str(t or "")
+        found.setdefault(u, html.unescape(re.sub(r"<[^>]+>", "", t)).strip())
+        n += 1
+    return n
+
 def khub_documents(list_url, body, found):
     try:
         recs = json.loads(body)
@@ -235,6 +258,10 @@ def crawl(maker, page, found, report):
                 if KHUB_LIST.search(urllib.parse.urlparse(p).path):
                     n = khub_documents(p, body, found)
                     report.append([maker, p, "page", f"ok (document list, {n} PDFs)", len(body)])
+                    continue
+                if WP_MEDIA.search(urllib.parse.urlparse(p).path):
+                    n = wp_media(body, found)
+                    report.append([maker, p, "page", f"ok (media list, {n} PDFs)", len(body)])
                     continue
                 if "html" not in ctype.lower():
                     continue

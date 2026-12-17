@@ -13,3 +13,13 @@ IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/S
 IBC Technologies|https://www.ibcboiler.com/support/TIPortal/Content/A_Homepage/Series/AHU_series/AHU_appliances.htm
 Heat Timer|https://heat-timer.com/all-heat-timer-products/
 Sellers Boiler|https://emersonswan.com/?p=1052
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=aerco
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=benchmark
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=innovation
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=smartplate
+Watts Water Technologies (AERCO)|https://www.deppmann.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=bmk
+Ultraviolet Devices Inc (UVDI)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=uvdi
+Ultraviolet Devices Inc (UVDI)|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=vmax
+Petra Engineering Industries|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=petra
+Haakon Industries|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=airpak
+Kinetics Noise Control|https://www.hts.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&search=kinetics
