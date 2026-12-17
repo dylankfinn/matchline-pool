@@ -1,0 +1,5 @@
+Reznor|https://www.reznorhvac.com/product-category/space-heating/duct-furnaces/
+Reznor|https://www.reznorhvac.com/product-category/space-heating/gas-radiant/
+Reznor|https://www.reznorhvac.com/product-category/space-heating/unit-heaters/
+Reznor|https://www.reznorhvac.com/product-category/space-heating/electric-heat/
+Reznor|https://www.reznorhvac.com/product-category/air-systems/air-handlers/
