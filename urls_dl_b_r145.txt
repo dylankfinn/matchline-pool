@@ -28,3 +28,15 @@ Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=
 Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=BL.HV600.01&cmd=documents&openNewTab=true&documentName=BL.HV600.01.pdf|HV600 brochure
 Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71061732&cmd=documents&openNewTab=true&documentName=SIEPC71061732.pdf|HV600 technical manual
 Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=FL.Z1000.01&cmd=documents&openNewTab=true&documentName=FL.Z1000.01.pdf|Z1000 flyer
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tenderspecifcation_RadiPac_355-630_with_high_static_pressure_EN.pdf|RadiPac 355-630 high static tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/ebmpapst_RadiPac_C_280-630_Tenderspecification_EN.pdf|RadiPac C 280-630 tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/Tender-specification_RadiPac_310-630_EN.pdf|RadiPac 310-630 tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/ebmpapst_RadiPac_M_710-800_DV280_Tenderspecification_EN.pdf|RadiPac M 710-800 tender specification
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/ebmpapst_RadiPac_400-500_hotmedia-processair_Tenderspecification_EN.pdf|RadiPac 400-500 hot media tender specification
+ebm-papst|https://www.mouser.com/datasheet/2/120/ec_centrifugalfans_radipac_en-471449.pdf|RadiPac EC centrifugal fans catalog
+ebm-papst|https://www.mouser.lt/pdfdocs/RadiCal_Brochure.pdf|RadiCal brochure
+ebm-papst|https://www.ebmpapst.com/content/dam/ebm-papst/media/tender-specifications/ebmpapst_RadiPac_C_Cube_450-630_Tenderspecification_EN.pdf|RadiPac C Cube 450-630 tender specification
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/loc/americas/local-literature/Datacenter_Brochure.pdf|Data center brochure (Americas)
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/media/brochures/industries/Brochure_Hotel_EN.pdf|Hotel brochure
+ebm-papst|https://ebmpapst.com/content/dam/ebm-papst/loc/americas/local-literature/ebm-papst_North%20America.pdf|North America overview
+ebm-papst|https://www.ebmpapst.com.cn/content/dam/ebm-papst/media/brochures/competence/Brochure_GreenTech-EC-Technology_en.pdf|GreenTech EC technology brochure
