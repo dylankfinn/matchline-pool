@@ -29,3 +29,13 @@ Apreco|https://apreco.com/wp-json/wp/v2/media?per_page=100&mime_type=application
 Movex|https://movexinc.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
 Movex|https://movexinc.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
 Movex|https://movexinc.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Babcock Wanson|https://www.babcock-wanson.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Babcock Wanson|https://www.babcock-wanson.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Babcock Wanson|https://www.babcock-wanson.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Water Control Corporation|https://watercontrolinc.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Water Control Corporation|https://watercontrolinc.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Water Control Corporation|https://watercontrolinc.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+ETS-Lindgren|https://www.ets-lindgren.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+ETS-Lindgren|https://www.ets-lindgren.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+ETS-Lindgren|https://www.ets-lindgren.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+ETS-Lindgren|https://www.ets-lindgren.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
