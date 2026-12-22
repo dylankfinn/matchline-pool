@@ -1,0 +1,30 @@
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Kataloge/Products_2026_en.pdf|Products catalog 2026 (EN)
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Datenblätter/thanos_EVO_CRP_Panel_Datasheet_en.pdf|thanos EVO CRP panel datasheet
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Datenblätter/NOVOS_5_x_(LCD)_RS485_BACnet_Datasheet_en.pdf|NOVOS 5 RS485 BACnet datasheet
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Datenblätter/WRF06_RC_x_rH_RS485_BACnet_Datenblatt_de.pdf|WRF06 RC RS485 BACnet datasheet (DE)
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Datenblätter/SFK(H)02+_Basic_RS485_Modbus_Datenblatt_de.pdf|SFK(H)02+ Modbus datasheet (DE)
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Datenblätter/LCF02-5DO_Datenblatt_de.pdf|LCF02-5DO datasheet (DE)
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Brosch%C3%BCren/DE/Broschuere_EasySens_Gesamt_de.pdf|EasySens brochure (DE)
+Thermokon Sensortechnik|https://reverseproxy.thermokon.sepia.de/downloads/Brosch%C3%BCren/DE/Broschuere_View_de.pdf|View brochure (DE)
+Thermokon Sensortechnik|https://exhibitorsearch.messefrankfurt.com/images/original/mics/10000016202401/0011013404/1661240899755_Brochure_NOVOS_en.pdf|NOVOS brochure (EN)
+Thermokon Sensortechnik|https://assets.kele.com/Catalog/14 Network_and_Wireless/PDFs/EasySens Room Sensors DS_SR04RH-902mhz.pdf|EasySens SR04 rH 902 MHz datasheet
+Thermokon Sensortechnik|https://assets.kele.com/Catalog/14 Network_and_Wireless/PDFs/EasySens Temp Sensors SR06 LCD Datasheet.pdf|EasySens SR06 LCD datasheet
+Thermokon Sensortechnik|https://assets.kele.com/Catalog/14 Network_and_Wireless/PDFs/EasySens Room Sensors DS_SR04-CO2-902mhz.pdf|EasySens SR04 CO2 902 MHz datasheet
+Thermokon Sensortechnik|https://holderssmartbuildings.com/wp-content/uploads/2024/05/SR07_x_rH_EasySens_Datasheet_en-us.pdf|SR07 rH EasySens datasheet (en-us)
+Thermokon Sensortechnik|https://kauppa.ouman.fi/wp-content/uploads/2025/01/novos-3-co2.pdf|NOVOS 3 CO2 datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon NOVOS 3 Temp passive.pdf|NOVOS 3 Temp passive datasheet
+Thermokon Sensortechnik|https://e-mile.hu/files/Adatlap Thermokon RPF100 RPF100+.pdf|RPF100 datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon NOVOS 3 Temp Temp_rH.pdf|NOVOS 3 Temp rH datasheet
+Thermokon Sensortechnik|https://e-mile.hu/files/Adatlap Thermokon NOVOS 5 Temp LCD Temp_rH LCD.pdf|NOVOS 5 LCD datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon SR06 LCD 868 Mhz.pdf|SR06 LCD 868 MHz datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon NOVOS 5 x.pdf|NOVOS 5 x datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon NOVOS 3 CO2.pdf|NOVOS 3 CO2 datasheet (HU copy)
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon NOVOS 3 x.pdf|NOVOS 3 x datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon WRF04 CO2.pdf|WRF04 CO2 datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon NOVOS 3 x passive.pdf|NOVOS 3 x passive datasheet
+Thermokon Sensortechnik|https://www.e-mile.hu/files/Adatlap Thermokon WRF06.pdf|WRF06 datasheet
+Veris Industries|https://www.veris.com/ASSETS/DOCUMENTS/CMS/EN/2024_VerisCatalog.pdf|Veris catalog 2024
+Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=FL.HV600.01&cmd=documents&openNewTab=true&documentName=FL.HV600.01.pdf|HV600 flyer
+Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=BL.HV600.01&cmd=documents&openNewTab=true&documentName=BL.HV600.01.pdf|HV600 brochure
+Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=SIEPC71061732&cmd=documents&openNewTab=true&documentName=SIEPC71061732.pdf|HV600 technical manual
+Yaskawa (HVAC drives)|https://www.yaskawa.com/delegate/getAttachment?documentId=FL.Z1000.01&cmd=documents&openNewTab=true&documentName=FL.Z1000.01.pdf|Z1000 flyer
