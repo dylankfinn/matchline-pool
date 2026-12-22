@@ -34,3 +34,17 @@ Air Solution Company|https://www.airsolutioncompany.com/wp-json/wp/v2/media?per_
 Air Solution Company|https://www.airsolutioncompany.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
 Air Solution Company|https://www.airsolutioncompany.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
 Air Solution Company|https://www.airsolutioncompany.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=4
+Heat Timer|https://www.heat-timer.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Heat Timer|https://www.heat-timer.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Heat Timer|https://www.heat-timer.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Infinitum Electric|https://goinfinitum.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Infinitum Electric|https://goinfinitum.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Brasch Manufacturing|https://braschenvtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Brasch Manufacturing|https://braschenvtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Brasch Manufacturing|https://braschenvtech.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
+Scheuch Canada|https://scheuchna.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Scheuch Canada|https://scheuchna.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Crete Heat|https://crete-heat.com/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Elbi of America|https://elbi.net/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=1
+Elbi of America|https://elbi.net/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=2
+Elbi of America|https://elbi.net/wp-json/wp/v2/media?per_page=100&mime_type=application/pdf&page=3
